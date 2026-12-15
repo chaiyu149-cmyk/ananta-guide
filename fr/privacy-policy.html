@@ -10,11 +10,11 @@
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/android-chrome-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="../assets/android-chrome-512.png">
-<meta name="description" content="La confidentialité sur ANANTA Guide Hub : aucun compte, aucun cookie de suivi et un thème stocké localement dans votre navigateur.">
+<meta name="description" content="Confidentialité sur ANANTA Guide Hub : aucun compte ; données d’utilisation Google Analytics 4 limitées ; préférences de thème et de consentement stockées localement.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Politique de confidentialité — ANANTA Guide Hub">
-<meta property="og:description" content="Aucun compte ni cookie de suivi ; seule la préférence de thème est stockée localement.">
+<meta property="og:description" content="Aucun compte ; Google Analytics 4 est activé après consentement lorsque requis, et les choix de thème et de consentement sont stockés localement.">
 <meta property="og:image" content="https://anantacompass.com/assets/kv.webp">
 <link rel="canonical" href="https://anantacompass.com/fr/privacy-policy">
 <link rel="alternate" hreflang="en" href="https://anantacompass.com/privacy-policy">
@@ -33,9 +33,151 @@
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/base.css?v=20261215-img-fix-7">
 <link rel="stylesheet" href="../css/i18n.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Site indépendant de guides et de base de données créé par des fans pour les joueurs d'ANANTA.","inLanguage":"fr","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"WebPage","name":"Politique de confidentialité","description":"La confidentialité sur ANANTA Guide Hub : aucun compte, aucun cookie de suivi et un thème stocké localement dans votre navigateur.","headline":"Politique de confidentialité","inLanguage":"fr"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Site indépendant de guides et de base de données créé par des fans pour les joueurs d'ANANTA.","inLanguage":"fr","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"WebPage","name":"Politique de confidentialité","description":"Confidentialité sur ANANTA Guide Hub : aucun compte ; données d’utilisation Google Analytics 4 limitées ; préférences de thème et de consentement stockées localement.","headline":"Politique de confidentialité","inLanguage":"fr"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/fr/privacy-policy">
+  <script>
+(function () {
+  var productionHosts = ["anantacompass.com","www.anantacompass.com"];
+  if (productionHosts.indexOf(window.location.hostname) === -1) return;
+
+  var measurementId = "G-T3FESSK91Y";
+  var storageKey = "ananta_ga_consent_v1";
+  var consentRegions = ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"];
+  var copyByLocale = {"en":{"title":"Analytics preferences","body":"We use Google Analytics 4 to understand which guides and tools are useful. Where analytics storage requires consent, it stays disabled until you accept. You can change this choice at any time.","accept":"Accept analytics","decline":"Decline","settings":"Cookie settings","privacy":"Privacy policy"},"ja":{"title":"分析設定","body":"どのガイドやツールが役立つかを把握するため Google アナリティクス 4 を使用します。分析用ストレージに同意が必要な地域では、同意前は無効です。設定はいつでも変更できます。","accept":"分析を許可","decline":"拒否","settings":"Cookie設定","privacy":"プライバシーポリシー"},"ko":{"title":"분석 설정","body":"어떤 가이드와 도구가 유용한지 파악하기 위해 Google 애널리틱스 4를 사용합니다. 분석 저장소 동의가 필요한 지역에서는 동의 전까지 비활성화됩니다. 선택은 언제든 변경할 수 있습니다.","accept":"분석 허용","decline":"거부","settings":"쿠키 설정","privacy":"개인정보 처리방침"},"de":{"title":"Analytics-Einstellungen","body":"Wir verwenden Google Analytics 4, um zu verstehen, welche Anleitungen und Tools hilfreich sind. Wo Analytics-Speicher eine Einwilligung erfordert, bleibt diese bis zur Zustimmung deaktiviert. Du kannst deine Wahl jederzeit ändern.","accept":"Analytics akzeptieren","decline":"Ablehnen","settings":"Cookie-Einstellungen","privacy":"Datenschutzerklärung"},"fr":{"title":"Préférences d’analyse","body":"Nous utilisons Google Analytics 4 pour identifier les guides et outils utiles. Lorsque le stockage analytique nécessite un consentement, il reste désactivé jusqu’à votre accord. Vous pouvez modifier ce choix à tout moment.","accept":"Accepter Analytics","decline":"Refuser","settings":"Paramètres des cookies","privacy":"Politique de confidentialité"},"es":{"title":"Preferencias de análisis","body":"Usamos Google Analytics 4 para entender qué guías y herramientas son útiles. Cuando el almacenamiento analítico requiere consentimiento, permanece desactivado hasta que aceptes. Puedes cambiar esta elección en cualquier momento.","accept":"Aceptar analítica","decline":"Rechazar","settings":"Configuración de cookies","privacy":"Política de privacidad"},"pt-BR":{"title":"Preferências de análise","body":"Usamos o Google Analytics 4 para entender quais guias e ferramentas são úteis. Quando o armazenamento analítico exige consentimento, ele permanece desativado até você aceitar. Você pode mudar esta escolha a qualquer momento.","accept":"Aceitar analytics","decline":"Recusar","settings":"Configurações de cookies","privacy":"Política de Privacidade"},"zh-Hant":{"title":"分析偏好設定","body":"我們使用 Google Analytics 4 瞭解哪些攻略與工具對你有幫助。在分析儲存需要同意的地區，未取得同意前會保持停用。你可以隨時變更這項選擇。","accept":"同意分析","decline":"拒絕","settings":"Cookie 設定","privacy":"隱私權政策"}};
+  var localeCode = function gaLocaleCode(lang) {
+  const value = String(lang || 'en').toLowerCase();
+  if (value.startsWith('ja')) return 'ja';
+  if (value.startsWith('ko')) return 'ko';
+  if (value.startsWith('de')) return 'de';
+  if (value.startsWith('fr')) return 'fr';
+  if (value.startsWith('es')) return 'es';
+  if (value.startsWith('pt')) return 'pt-BR';
+  if (value.includes('hant') || value.startsWith('zh-tw') || value.startsWith('zh-hk')) return 'zh-Hant';
+  return 'en';
+}((document.documentElement && document.documentElement.lang) || 'en');
+  var copy = copyByLocale[localeCode] || copyByLocale.en;
+  var privacyDirs = { ja: '/ja', ko: '/ko', de: '/de', fr: '/fr', es: '/es', 'pt-BR': '/pt-br', 'zh-Hant': '/zh-hant' };
+
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function gtag() { window.dataLayer.push(arguments); };
+
+  function consentState(granted) {
+    return {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: granted ? 'granted' : 'denied'
+    };
+  }
+
+  var storedChoice = null;
+  try { storedChoice = window.localStorage.getItem(storageKey); } catch (error) {}
+
+  if (storedChoice === 'granted' || storedChoice === 'denied') {
+    window.gtag('consent', 'default', consentState(storedChoice === 'granted'));
+  } else {
+    window.gtag('consent', 'default', Object.assign({ region: consentRegions }, consentState(false)));
+    window.gtag('consent', 'default', consentState(true));
+  }
+
+  window.gtag('js', new Date());
+  window.gtag('config', measurementId);
+
+  var gaScript = document.createElement('script');
+  gaScript.async = true;
+  gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+  document.head.appendChild(gaScript);
+
+  function privacyUrl() {
+    return (privacyDirs[localeCode] || '') + '/privacy-policy';
+  }
+
+  function persistChoice(granted) {
+    var value = granted ? 'granted' : 'denied';
+    try { window.localStorage.setItem(storageKey, value); } catch (error) {}
+    window.gtag('consent', 'update', consentState(granted));
+  }
+
+  function removeBanner() {
+    var existing = document.getElementById('ananta-consent-banner');
+    if (existing && existing.parentNode) existing.parentNode.removeChild(existing);
+  }
+
+  function addSettingsControl() {
+    var host = document.querySelector('footer .fbot') || document.querySelector('footer');
+    if (!host || document.getElementById('ananta-cookie-settings')) return;
+
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.id = 'ananta-cookie-settings';
+    button.className = 'ananta-consent-settings';
+    button.textContent = copy.settings;
+    button.addEventListener('click', openBanner);
+    host.appendChild(button);
+  }
+
+  function openBanner() {
+    removeBanner();
+
+    var style = document.createElement('style');
+    style.textContent = [
+      '#ananta-consent-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:1000;max-width:520px;margin:0 auto;border:1px solid var(--glass-brd,rgba(150,170,255,.28));border-radius:16px;background:var(--surface-solid,#141630);color:var(--ink,#eef2ff);box-shadow:var(--shadow,0 24px 60px -28px rgba(0,0,0,.85));padding:18px}',
+      '#ananta-consent-banner h2{font-family:"Oxanium",system-ui,sans-serif;font-size:16px;line-height:1.3;margin:0 0 8px}',
+      '#ananta-consent-banner p{font-size:13px;line-height:1.65;color:var(--ink2,#c5cef2);margin:0 0 14px}',
+      '#ananta-consent-banner a{color:var(--accent,#809fff);text-decoration:underline}',
+      '#ananta-consent-banner .acb-actions{display:flex;gap:10px;flex-wrap:wrap}',
+      '#ananta-consent-banner button{min-height:38px;padding:0 15px;border-radius:8px;font:700 13px/1 "Manrope",system-ui,sans-serif;cursor:pointer}',
+      '#ananta-consent-banner .acb-accept{border:1px solid transparent;background:var(--accent,#4a7dff);color:var(--accent-ink,#fff)}',
+      '#ananta-consent-banner .acb-decline{border:1px solid var(--line2,rgba(255,255,255,.12));background:var(--chip,rgba(255,255,255,.07));color:var(--ink,#eef2ff)}',
+      '.ananta-consent-settings{border:0;background:none;color:var(--muted,#9ea9d0);font:600 12px/1.4 "Manrope",system-ui,sans-serif;text-decoration:underline;cursor:pointer;padding:4px}'
+    ].join('');
+    document.head.appendChild(style);
+
+    var banner = document.createElement('section');
+    banner.id = 'ananta-consent-banner';
+    banner.setAttribute('role', 'dialog');
+    banner.setAttribute('aria-live', 'polite');
+    banner.setAttribute('aria-label', copy.title);
+    banner.innerHTML =
+      '<h2></h2><p><span class="acb-body"></span> <a class="acb-privacy"></a></p>' +
+      '<div class="acb-actions">' +
+      '<button type="button" class="acb-accept" data-consent="granted"></button>' +
+      '<button type="button" class="acb-decline" data-consent="denied"></button>' +
+      '</div>';
+    banner.querySelector('h2').textContent = copy.title;
+    banner.querySelector('.acb-body').textContent = copy.body;
+    banner.querySelector('.acb-privacy').textContent = copy.privacy;
+    banner.querySelector('.acb-privacy').href = privacyUrl();
+    banner.querySelector('.acb-accept').textContent = copy.accept;
+    banner.querySelector('.acb-decline').textContent = copy.decline;
+    banner.addEventListener('click', function (event) {
+      var button = event.target.closest ? event.target.closest('[data-consent]') : null;
+      if (!button || !banner.contains(button)) return;
+      persistChoice(button.getAttribute('data-consent') === 'granted');
+      removeBanner();
+      addSettingsControl();
+    });
+
+    document.body.appendChild(banner);
+  }
+
+  function initConsentUi() {
+    if (storedChoice === 'granted' || storedChoice === 'denied') {
+      addSettingsControl();
+    } else {
+      openBanner();
+    }
+  }
+
+  window.anantaOpenConsentSettings = openBanner;
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initConsentUi);
+  } else {
+    initConsentUi();
+  }
+})();
+</script>
 </head>
 <body>
 <header>
@@ -67,10 +209,10 @@
 <section class="pagehead">
   <div class="wrap">
     <nav class="crumb"><a href="./">Accueil</a><span>›</span><span>Politique de confidentialité</span></nav>
-    <div class="kicker">Politiques du site · Dernière mise à jour le 13 décembre 2026</div>
+    <div class="kicker">Politiques du site · Dernière mise à jour le 15 décembre 2026</div>
     <h1>Politique de confidentialité</h1>
     <p class="lede">Une explication simple de ce que ce site statique stocke ou non, et de la manière de nous contacter sur la confidentialité.</p>
-    <div class="chips"><span class="chip2 hi">Aucun compte</span><span class="chip2">Aucun cookie de suivi</span><span class="chip2">Paramètre local uniquement</span></div>
+    <div class="chips"><span class="chip2 hi">Aucun compte</span><span class="chip2">Analytics après consentement</span><span class="chip2">Paramètres locaux</span></div>
   </div>
 </section>
 
@@ -89,17 +231,17 @@
       <div class="card"><h4>Résumé</h4><p style="font-size:13px;line-height:1.7;color:var(--ink2);margin:0">Ce site est statique et en lecture seule. Il n’y a aucun compte, connexion, formulaire de commentaire ou parcours d’achat. Le réglage jour/nuit est stocké uniquement dans votre navigateur.</p></div>
     </aside>
     <article class="prose">
-      <div class="artmeta"><span class="chip2 hi">Politique</span><span class="chip2">Confidentialité</span><span class="when">Mis à jour le 13 déc. 2026</span></div>
+      <div class="artmeta"><span class="chip2 hi">Politique</span><span class="chip2">Confidentialité</span><span class="when">Mis à jour le 15 déc. 2026</span></div>
 
       <h2 id="scope">Champ d’application</h2>
       <p>La présente politique s’applique à <strong>anantacompass.com</strong> (ANANTA Guide Hub), un site de guide indépendant réalisé par des fans. Elle ne couvre pas les sites tiers vers lesquels nous créons des liens, notamment le site officiel d’ANANTA, le wiki communautaire ou les boutiques de jeux. Ces sites ont leurs propres politiques.</p>
 
       <h2 id="collect">Informations que nous collectons</h2>
       <p>Nous ne vous demandons pas de créer de compte, de vous connecter, de vous abonner ou de soumettre des informations personnelles. Le site n’a ni formulaire de contact, ni formulaire de newsletter, ni section de commentaires, ni fonction de paiement. Nous ne recevons donc pas de noms, d’adresses e-mail, d’informations de paiement ou d’autres données identifiantes lors de l’utilisation normale du guide.</p>
-      <p>Le site est livré sous forme de fichiers statiques. Il n’exécute pas ses propres analyses, scripts publicitaires ou suivi comportemental, et ne dépose pas de cookies publicitaires ou de suivi. Les serveurs web standard peuvent conserver des journaux techniques de base tels que les pages demandées, le type de navigateur et les heures d’accès approximatives ; ils servent uniquement au fonctionnement du site et non à créer des profils personnels.</p>
+      <p>Le site est livré sous forme de fichiers statiques et n’affiche aucune publicité tierce. Nous utilisons Google Analytics 4 pour recueillir des statistiques d’utilisation agrégées, telles que les pages consultées, la source de trafic, le type d’appareil et de navigateur, ainsi que la région approximative, afin d’améliorer le guide. Dans les régions où le stockage analytique nécessite un consentement, il n’est activé qu’après votre acceptation. Vous pouvez refuser ou modifier ultérieurement votre choix dans les paramètres des cookies. Google traite les données analytiques conformément à sa propre politique de confidentialité. Les serveurs web standard peuvent également conserver des journaux techniques de base, tels que les pages demandées, le type de navigateur et les heures d’accès approximatives ; ils servent uniquement au fonctionnement du site et non à créer des profils personnels. Si le stockage analytique est refusé, les balises Google peuvent encore envoyer des signaux d’utilisation limités sans cookie lorsque cela est pris en charge ; ces signaux ne déposent pas de cookies Analytics. Consultez la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">politique de confidentialité de Google</a>.</p>
 
       <h2 id="local">Stockage local sur l’appareil</h2>
-      <p>Le bouton jour/nuit mémorise votre choix dans le stockage local de votre navigateur. Cette valeur reste sur votre appareil et ne nous est pas transmise. Vous pouvez l’effacer à tout moment en supprimant les données du site dans les paramètres du navigateur. JavaScript est aussi nécessaire pour le thème, le menu mobile, le filtre de recherche et les listes à onglets ; le contenu textuel reste lisible sans JavaScript, mais ces contrôles ne fonctionneront pas.</p>
+      <p>Le bouton jour/nuit mémorise votre choix dans le stockage local de votre navigateur. Cette valeur reste sur votre appareil et ne nous est pas transmise. Nous stockons également votre choix de consentement analytique dans le stockage local afin que les balises Google appliquent l’état sélectionné. Vous pouvez supprimer ces valeurs en effaçant les données du site dans les paramètres du navigateur, ou modifier votre choix analytique via les paramètres des cookies. JavaScript est nécessaire pour le thème, le menu mobile, le filtre de recherche, la bannière de consentement et les listes à onglets ; le contenu du guide reste lisible sans JavaScript, mais ces contrôles ne fonctionneront pas.</p>
 
       <h2 id="links">Liens tiers</h2>
       <p>Les pages de ce site renvoient à des ressources externes pour l’attribution et la lecture complémentaire, notamment le site officiel du jeu, le wiki communautaire, les pages de licence Creative Commons et la presse spécialisée. Lorsque vous suivez ces liens, les pratiques de confidentialité du site de destination s’appliquent. Nous ne sommes pas responsables du traitement de vos informations par ces sites.</p>
@@ -132,7 +274,7 @@
         <p><a href="./">Accueil</a><br><a href="https://www.anantagame.com/" target="_blank" rel="noopener">Site officiel</a><br><a href="corrections-sources">Corrections et sources</a><br><a href="corrections-sources#about">À propos du site</a><br><a href="privacy-policy">Politique de confidentialité</a><br><a href="terms-of-service">Conditions d'utilisation</a><br><a href="contact">Nous contacter</a></p>
       </div>
     </div>
-    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contact : <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Dernière mise à jour le 13 décembre 2026.</span></div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contact : <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Last updated 15 December 2026.</span></div>
   </div>
 </footer>
 <dialog class="vm" id="videoModal" aria-label="Video player">

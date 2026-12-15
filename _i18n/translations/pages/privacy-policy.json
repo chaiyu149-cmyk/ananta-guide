@@ -3,71 +3,71 @@
   "meta": {
     "en": {
       "title": "Privacy Policy — ANANTA Guide Hub",
-      "description": "How ANANTA Guide Hub handles privacy: no accounts, no tracking cookies, and a theme setting stored locally in your browser.",
+      "description": "How ANANTA Guide Hub handles privacy: no accounts, limited Google Analytics usage data, and theme and consent settings stored locally.",
       "ogTitle": "Privacy Policy — ANANTA Guide Hub",
-      "ogDescription": "No accounts or tracking cookies; only a local theme preference and basic server logs may apply.",
+      "ogDescription": "No accounts; Google Analytics 4 is used with consent where required, and theme and consent choices are stored locally.",
       "headline": "Privacy Policy"
     },
     "ja": {
       "title": "プライバシーポリシー — ANANTA Guide Hub",
-      "description": "ANANTA Guide Hubのプライバシー対応。アカウントなし、トラッキングCookieなし、テーマ設定はブラウザ内にローカル保存。",
+      "description": "ANANTA Guide Hubのプライバシー対応：アカウント不要。Google Analytics 4の利用データを制限付きで使用し、テーマと同意設定はブラウザにローカル保存します。",
       "ogTitle": "プライバシーポリシー — ANANTA Guide Hub",
-      "ogDescription": "アカウントとトラッキングCookieはなく、テーマ設定のみローカル保存します。",
+      "ogDescription": "アカウントは不要です。Google Analytics 4は必要な地域で同意後に有効化され、テーマと同意設定はローカルに保存されます。",
       "headline": "プライバシーポリシー"
     },
     "ko": {
       "title": "개인정보 처리방침 — ANANTA Guide Hub",
-      "description": "ANANTA Guide Hub의 개인정보 처리 방식: 계정 없음, 추적 쿠키 없음, 테마 설정은 브라우저에 로컬 저장.",
+      "description": "ANANTA Guide Hub 개인정보 처리 방식: 계정 없음. 제한된 Google Analytics 4 사용 데이터를 처리하며 테마 및 동의 설정은 브라우저에 로컬 저장됩니다.",
       "ogTitle": "개인정보 처리방침 — ANANTA Guide Hub",
-      "ogDescription": "계정과 추적 쿠키가 없으며 테마 설정만 로컬에 저장됩니다.",
+      "ogDescription": "계정이 없으며, 필요한 지역에서는 동의 후 Google Analytics 4가 활성화되고 테마 및 동의 설정이 로컬에 저장됩니다.",
       "headline": "개인정보 처리방침"
     },
     "de": {
       "title": "Datenschutzerklärung — ANANTA Guide Hub",
-      "description": "Datenschutz bei ANANTA Guide Hub: keine Konten, keine Tracking-Cookies und eine lokal im Browser gespeicherte Theme-Einstellung.",
+      "description": "Datenschutz bei ANANTA Guide Hub: keine Konten; begrenzte Google-Analytics-4-Nutzungsdaten; Theme- und Einwilligungseinstellungen werden lokal gespeichert.",
       "ogTitle": "Datenschutzerklärung — ANANTA Guide Hub",
-      "ogDescription": "Keine Konten oder Tracking-Cookies; nur eine lokale Theme-Einstellung und einfache Server-Logs.",
+      "ogDescription": "Keine Konten. Google Analytics 4 wird erforderlichenfalls erst nach Einwilligung aktiviert; Theme- und Einwilligungsauswahl werden lokal gespeichert.",
       "headline": "Datenschutzerklärung"
     },
     "fr": {
       "title": "Politique de confidentialité — ANANTA Guide Hub",
-      "description": "La confidentialité sur ANANTA Guide Hub : aucun compte, aucun cookie de suivi et un thème stocké localement dans votre navigateur.",
+      "description": "Confidentialité sur ANANTA Guide Hub : aucun compte ; données d’utilisation Google Analytics 4 limitées ; préférences de thème et de consentement stockées localement.",
       "ogTitle": "Politique de confidentialité — ANANTA Guide Hub",
-      "ogDescription": "Aucun compte ni cookie de suivi ; seule la préférence de thème est stockée localement.",
+      "ogDescription": "Aucun compte ; Google Analytics 4 est activé après consentement lorsque requis, et les choix de thème et de consentement sont stockés localement.",
       "headline": "Politique de confidentialité"
     },
     "es": {
       "title": "Política de privacidad — ANANTA Guide Hub",
-      "description": "Cómo gestiona la privacidad ANANTA Guide Hub: sin cuentas, sin cookies de seguimiento y con el tema guardado localmente en tu navegador.",
+      "description": "Privacidad en ANANTA Guide Hub: sin cuentas; datos limitados de uso de Google Analytics 4; el tema y el consentimiento se guardan localmente.",
       "ogTitle": "Política de privacidad — ANANTA Guide Hub",
-      "ogDescription": "Sin cuentas ni cookies de seguimiento; solo una preferencia de tema local y registros básicos del servidor.",
+      "ogDescription": "Sin cuentas; Google Analytics 4 se activa tras el consentimiento cuando corresponde, y las preferencias de tema y consentimiento se guardan localmente.",
       "headline": "Política de privacidad"
     },
     "pt-BR": {
       "title": "Política de Privacidade — ANANTA Guide Hub",
-      "description": "Como o ANANTA Guide Hub trata privacidade: sem contas, sem cookies de rastreamento e tema armazenado localmente no navegador.",
+      "description": "Privacidade no ANANTA Guide Hub: sem contas; dados limitados de uso do Google Analytics 4; tema e consentimento salvos localmente.",
       "ogTitle": "Política de Privacidade — ANANTA Guide Hub",
-      "ogDescription": "Sem contas ou cookies de rastreamento; apenas preferência de tema local e logs básicos do servidor.",
+      "ogDescription": "Sem contas; o Google Analytics 4 é ativado após consentimento quando necessário, e as escolhas de tema e consentimento ficam salvas localmente.",
       "headline": "Política de Privacidade"
     },
     "zh-Hant": {
       "title": "隱私權政策 — ANANTA Guide Hub",
-      "description": "ANANTA Guide Hub 的隱私處理方式：無帳號、無追蹤 Cookie，主題設定僅儲存在你的瀏覽器本機。",
+      "description": "ANANTA Guide Hub 的隱私處理方式：無帳號；使用有限的 Google Analytics 4 使用數據；主題與同意設定僅儲存在瀏覽器本機。",
       "ogTitle": "隱私權政策 — ANANTA Guide Hub",
-      "ogDescription": "無帳號或追蹤 Cookie；僅有本機主題偏好與基本伺服器記錄。",
+      "ogDescription": "無帳號；在需要同意的地區，Google Analytics 4 會於同意後啟用，主題與同意選擇儲存在本機。",
       "headline": "隱私權政策"
     }
   },
   "rows": [
     {
-      "en": "Site policies · Last updated 13 December 2026",
-      "ja": "サイトポリシー · 最終更新：2026年12月13日",
-      "ko": "사이트 정책 · 최종 업데이트: 2026년 12월 13일",
-      "de": "Website-Richtlinien · Zuletzt aktualisiert am 13. Dezember 2026",
-      "fr": "Politiques du site · Dernière mise à jour le 13 décembre 2026",
-      "es": "Políticas del sitio · Última actualización: 13 de diciembre de 2026",
-      "pt-BR": "Políticas do site · Última atualização em 13 de dezembro de 2026",
-      "zh-Hant": "網站政策 · 最後更新：2026 年 12 月 13 日"
+      "en": "Site policies · Last updated 15 December 2026",
+      "ja": "サイトポリシー · 最終更新：2026年12月15日",
+      "ko": "사이트 정책 · 최종 업데이트: 2026년 12월 15일",
+      "de": "Website-Richtlinien · Zuletzt aktualisiert am 15. Dezember 2026",
+      "fr": "Politiques du site · Dernière mise à jour le 15 décembre 2026",
+      "es": "Políticas del sitio · Última actualización: 15 de diciembre de 2026",
+      "pt-BR": "Políticas do site · Última atualização em 15 de dezembro de 2026",
+      "zh-Hant": "網站政策 · 最後更新：2026 年 12 月 15 日"
     },
     {
       "en": "Privacy policy",
@@ -100,24 +100,24 @@
       "zh-Hant": "無帳號"
     },
     {
-      "en": "No tracking cookies",
-      "ja": "追跡Cookieなし",
-      "ko": "추적 쿠키 없음",
-      "de": "Keine Tracking-Cookies",
-      "fr": "Aucun cookie de suivi",
-      "es": "Sin cookies de seguimiento",
-      "pt-BR": "Sem cookies de rastreamento",
-      "zh-Hant": "無追蹤 Cookie"
+      "en": "Analytics with consent",
+      "ja": "分析は同意後",
+      "ko": "동의 후 분석",
+      "de": "Analytics mit Einwilligung",
+      "fr": "Analytics après consentement",
+      "es": "Analítica con consentimiento",
+      "pt-BR": "Analytics com consentimento",
+      "zh-Hant": "分析需同意"
     },
     {
-      "en": "Local setting only",
-      "ja": "ローカル設定のみ",
-      "ko": "로컬 설정만 저장",
-      "de": "Nur lokale Einstellung",
-      "fr": "Paramètre local uniquement",
-      "es": "Solo configuración local",
-      "pt-BR": "Apenas configuração local",
-      "zh-Hant": "僅有本機設定"
+      "en": "Local settings",
+      "ja": "ローカル設定",
+      "ko": "로컬 설정",
+      "de": "Lokale Einstellungen",
+      "fr": "Paramètres locaux",
+      "es": "Configuración local",
+      "pt-BR": "Configurações locais",
+      "zh-Hant": "本機設定"
     },
     {
       "en": "Scope",
@@ -220,14 +220,14 @@
       "zh-Hant": "隱私"
     },
     {
-      "en": "Updated 13 Dec 2026",
-      "ja": "2026年12月13日更新",
-      "ko": "2026년 12월 13일 업데이트",
-      "de": "Aktualisiert am 13.12.2026",
-      "fr": "Mis à jour le 13 déc. 2026",
-      "es": "Actualizado el 13 dic 2026",
-      "pt-BR": "Atualizado em 13 dez 2026",
-      "zh-Hant": "2026 年 12 月 13 日更新"
+      "en": "Updated 15 Dec 2026",
+      "ja": "2026年12月15日更新",
+      "ko": "2026년 12월 15일 업데이트",
+      "de": "Aktualisiert am 15.12.2026",
+      "fr": "Mis à jour le 15 déc. 2026",
+      "es": "Actualizado el 15 dic 2026",
+      "pt-BR": "Atualizado em 15 de dez de 2026",
+      "zh-Hant": "2026 年 12 月 15 日更新"
     },
     {
       "en": "This privacy policy applies to <strong>anantacompass.com</strong> (ANANTA Guide Hub), an independent fan-made guide website. It does not cover third-party websites that we link to, including the official ANANTA site, the community wiki or game storefronts. Those sites have their own privacy policies.",
@@ -250,24 +250,24 @@
       "zh-Hant": "我們不會要求你在本站建立帳號、登入、訂閱或提交個人資料。網站沒有聯絡表單、電子報表單、留言區或付款功能，因此在你正常使用攻略時，我們不會收到姓名、電子郵件、付款資訊或其他識別資料。"
     },
     {
-      "en": "The site is delivered as static files. It does not run its own analytics, advertising scripts or behavioural tracking, and it does not place advertising or tracking cookies. Standard web servers may keep basic technical logs such as requested pages, browser type and approximate access times; these are used only to keep the site working and are not used to build personal profiles.",
-      "ja": "当サイトは静的ファイルとして提供されます。独自の分析、広告スクリプト、行動追跡は実行せず、広告または追跡Cookieも設置しません。標準的なウェブサーバーは、要求されたページ、ブラウザの種類、おおよそのアクセス時刻などの基本的な技術ログを保持する場合があります。これらはサイトの稼働維持にのみ使用され、個人プロファイルの構築には使用されません。",
-      "ko": "사이트는 정적 파일로 제공됩니다. 자체 분석, 광고 스크립트 또는 행동 추적을 실행하지 않으며 광고나 추적 쿠키를 배치하지 않습니다. 표준 웹 서버는 요청 페이지, 브라우저 유형, 대략적인 접속 시간 같은 기본 기술 로그를 보관할 수 있습니다. 이는 사이트 동작 유지에만 사용되며 개인 프로필 생성에 사용되지 않습니다.",
-      "de": "Die Website wird als statische Dateien ausgeliefert. Sie betreibt keine eigene Analyse, keine Werbeskripte und kein Verhaltens-Tracking und setzt keine Werbe- oder Tracking-Cookies. Standard-Webserver können einfache technische Protokolle wie aufgerufene Seiten, Browsertyp und ungefähre Zugriffszeiten speichern; diese dienen nur dem Betrieb und nicht der Erstellung von Persönlichkeitsprofilen.",
-      "fr": "Le site est livré sous forme de fichiers statiques. Il n’exécute pas ses propres analyses, scripts publicitaires ou suivi comportemental, et ne dépose pas de cookies publicitaires ou de suivi. Les serveurs web standard peuvent conserver des journaux techniques de base tels que les pages demandées, le type de navigateur et les heures d’accès approximatives ; ils servent uniquement au fonctionnement du site et non à créer des profils personnels.",
-      "es": "El sitio se entrega como archivos estáticos. No ejecuta análisis propios, scripts publicitarios ni seguimiento del comportamiento, y no instala cookies publicitarias o de seguimiento. Los servidores web estándar pueden conservar registros técnicos básicos, como páginas solicitadas, tipo de navegador y horas aproximadas de acceso; solo se usan para mantener el sitio y no para crear perfiles personales.",
-      "pt-BR": "O site é entregue como arquivos estáticos. Ele não executa análise própria, scripts de publicidade ou rastreamento comportamental, e não instala cookies de publicidade ou rastreamento. Servidores web padrão podem manter logs técnicos básicos, como páginas solicitadas, tipo de navegador e horários aproximados de acesso; eles servem apenas para manter o site funcionando e não para criar perfis pessoais.",
-      "zh-Hant": "本站以靜態檔案提供，不執行自己的分析、廣告指令碼或行為追蹤，也不會放置廣告或追蹤 Cookie。標準網頁伺服器可能保留請求頁面、瀏覽器類型與大約存取時間等基本技術記錄；這些記錄僅用於維持網站運作，不用於建立個人檔案。"
+      "en": "The site is delivered as static files and does not display third-party advertising. We use Google Analytics 4 to collect aggregated usage statistics, such as pages viewed, traffic source, device and browser type, and approximate region, so we can improve the guide. In regions where analytics storage requires consent, it is enabled only after you accept; you may decline or later change your choice with the cookie settings. Google processes analytics data under its own privacy policy. Standard web servers may also keep basic technical logs, such as requested pages, browser type and approximate access times; these are used only to keep the site working and are not used to build personal profiles. If analytics storage is denied, Google tags may still send limited cookieless usage pings where supported; these signals do not set analytics cookies. See Google’s <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">privacy policy</a>.",
+      "ja": "当サイトは静的ファイルとして提供され、第三者の広告は表示しません。ガイド改善のため、Google アナリティクス 4を使用し、閲覧ページ、流入元、デバイス・ブラウザの種類、おおよその地域などの集計された利用統計を収集します。分析用ストレージに同意が必要な地域では、同意後にのみ有効になります。拒否することや、Cookie設定から後で選択を変更することもできます。Googleは自身のプライバシーポリシーに基づいて分析データを処理します。標準的なウェブサーバーも、要求されたページ、ブラウザの種類、おおよそのアクセス時刻などの基本的な技術ログを保持する場合があります。これらはサイト稼働の維持にのみ使用され、個人プロファイルの構築には使用されません。 分析用ストレージが拒否された場合でも、対応している範囲で Cookie を使用しない限定的な利用状況 ping が送信されることがあり、これらの信号は分析 Cookie を設定しません。Google の<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">プライバシーポリシー</a>もご確認ください。",
+      "ko": "사이트는 정적 파일로 제공되며 제3자 광고를 표시하지 않습니다. 가이드 개선을 위해 Google 애널리틱스 4를 사용하여 조회한 페이지, 유입 경로, 기기 및 브라우저 유형, 대략적인 지역 등 집계된 사용 통계를 수집합니다. 분석 저장소에 동의가 필요한 지역에서는 동의한 후에만 활성화되며, 거부하거나 쿠키 설정에서 나중에 선택을 변경할 수 있습니다. Google은 자체 개인정보 처리방침에 따라 분석 데이터를 처리합니다. 표준 웹 서버도 요청 페이지, 브라우저 유형, 대략적인 접속 시간 등 기본 기술 로그를 보관할 수 있으며, 이는 사이트 운영 유지에만 사용되고 개인 프로필 생성에는 사용되지 않습니다. 분석 저장소가 거부된 경우에도 지원되는 범위에서 쿠키를 사용하지 않는 제한적인 사용 핑이 전송될 수 있으며, 이 신호는 분석 쿠키를 설정하지 않습니다. Google <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">개인정보 처리방침</a>도 확인하세요.",
+      "de": "Die Website wird als statische Dateien ausgeliefert und zeigt keine Werbung Dritter an. Wir verwenden Google Analytics 4, um aggregierte Nutzungsstatistiken wie aufgerufene Seiten, Traffic-Quelle, Geräte- und Browsertyp sowie ungefähre Region zu erfassen und den Guide zu verbessern. In Regionen, in denen Analyse-Speicher eine Einwilligung erfordert, wird er erst nach deiner Zustimmung aktiviert. Du kannst ablehnen oder deine Wahl später in den Cookie-Einstellungen ändern. Google verarbeitet Analysedaten gemäß seiner eigenen Datenschutzerklärung. Standard-Webserver können außerdem einfache technische Protokolle wie aufgerufene Seiten, Browsertyp und ungefähre Zugriffszeiten speichern; diese dienen nur dem Betrieb und nicht der Erstellung von Persönlichkeitsprofilen. Wenn der Analyse-Speicher abgelehnt wird, können Google-Tags soweit unterstützt weiterhin begrenzte cookie-lose Nutzungs-Pings senden; diese Signale setzen keine Analytics-Cookies. Siehe Googles <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Datenschutzerklärung</a>.",
+      "fr": "Le site est livré sous forme de fichiers statiques et n’affiche aucune publicité tierce. Nous utilisons Google Analytics 4 pour recueillir des statistiques d’utilisation agrégées, telles que les pages consultées, la source de trafic, le type d’appareil et de navigateur, ainsi que la région approximative, afin d’améliorer le guide. Dans les régions où le stockage analytique nécessite un consentement, il n’est activé qu’après votre acceptation. Vous pouvez refuser ou modifier ultérieurement votre choix dans les paramètres des cookies. Google traite les données analytiques conformément à sa propre politique de confidentialité. Les serveurs web standard peuvent également conserver des journaux techniques de base, tels que les pages demandées, le type de navigateur et les heures d’accès approximatives ; ils servent uniquement au fonctionnement du site et non à créer des profils personnels. Si le stockage analytique est refusé, les balises Google peuvent encore envoyer des signaux d’utilisation limités sans cookie lorsque cela est pris en charge ; ces signaux ne déposent pas de cookies Analytics. Consultez la <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">politique de confidentialité de Google</a>.",
+      "es": "El sitio se entrega como archivos estáticos y no muestra publicidad de terceros. Usamos Google Analytics 4 para recopilar estadísticas de uso agregadas, como páginas vistas, fuente de tráfico, tipo de dispositivo y navegador, y región aproximada, con el fin de mejorar la guía. En las regiones donde el almacenamiento analítico requiere consentimiento, solo se activa después de que aceptes. Puedes rechazar o cambiar más tarde tu elección en la configuración de cookies. Google procesa los datos analíticos según su propia política de privacidad. Los servidores web estándar también pueden conservar registros técnicos básicos, como páginas solicitadas, tipo de navegador y horas aproximadas de acceso; solo se usan para mantener el sitio y no para crear perfiles personales. Si se deniega el almacenamiento analítico, las etiquetas de Google pueden enviar señales de uso limitadas sin cookies cuando sea compatible; estas señales no instalan cookies de Analytics. Consulta la <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">política de privacidad de Google</a>.",
+      "pt-BR": "O site é entregue como arquivos estáticos e não exibe publicidade de terceiros. Usamos o Google Analytics 4 para coletar estatísticas de uso agregadas, como páginas visualizadas, origem do tráfego, tipo de dispositivo e navegador e região aproximada, para melhorar o guia. Nas regiões em que o armazenamento analítico exige consentimento, ele só é ativado após sua aceitação. Você pode recusar ou alterar essa escolha mais tarde nas configurações de cookies. O Google processa os dados analíticos de acordo com sua própria política de privacidade. Servidores web padrão também podem manter logs técnicos básicos, como páginas solicitadas, tipo de navegador e horários aproximados de acesso; eles servem apenas para manter o site funcionando e não para criar perfis pessoais. Se o armazenamento analítico for negado, as tags do Google ainda podem enviar pings de uso limitados sem cookies quando suportado; esses sinais não definem cookies do Analytics. Consulte a <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">política de privacidade do Google</a>.",
+      "zh-Hant": "本站以靜態檔案提供，不會顯示第三方廣告。我們使用 Google Analytics 4 收集彙整後的使用統計，例如瀏覽頁面、流量來源、裝置與瀏覽器類型，以及約略地區，以改善攻略內容。在分析儲存需要同意的地區，必須在你同意後才會啟用；你可以拒絕，或稍後透過 Cookie 設定變更選擇。Google 會依其自身的隱私權政策處理分析資料。標準網頁伺服器也可能保留請求頁面、瀏覽器類型與大約存取時間等基本技術記錄；這些記錄僅用於維持網站運作，不用於建立個人檔案。 即使拒絕分析儲存，在支援的情況下，Google 代碼仍可能傳送不使用 Cookie 的有限使用訊號；這些訊號不會寫入分析 Cookie。另請參閱 Google 的<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">隱私權政策</a>。"
     },
     {
-      "en": "The day/night theme toggle remembers your choice using your browser’s local storage. This value stays on your device and is not transmitted to us. You can clear it at any time by clearing site data in your browser settings. The site also needs JavaScript for the theme toggle, mobile menu, search filter and tabbed lists; the written guide content remains readable without it, though those controls will not function.",
-      "ja": "昼夜のテーマ切り替えは、ブラウザのローカルストレージを使って選択を記憶します。この値は端末に残り、当サイトへ送信されません。ブラウザ設定でサイトデータを消去すればいつでも削除できます。テーマ切り替え、モバイルメニュー、検索フィルター、タブ付きリストにはJavaScriptも必要です。無効でも攻略の文章は読めますが、これらの操作は機能しません。",
-      "ko": "주/야간 테마 전환은 브라우저 로컬 저장소를 사용해 선택을 기억합니다. 이 값은 기기에만 남으며 당사로 전송되지 않습니다. 브라우저 설정에서 사이트 데이터를 지우면 언제든 삭제할 수 있습니다. 테마 전환, 모바일 메뉴, 검색 필터, 탭 목록에는 JavaScript가 필요합니다. JavaScript가 없어도 가이드 본문은 읽을 수 있지만 해당 컨트롤은 작동하지 않습니다.",
-      "de": "Der Tag-/Nacht-Schalter speichert deine Auswahl im lokalen Speicher deines Browsers. Dieser Wert bleibt auf deinem Gerät und wird nicht an uns übertragen. Du kannst ihn jederzeit durch das Löschen der Website-Daten in den Browsereinstellungen entfernen. Für Theme-Schalter, mobiles Menü, Suchfilter und Tabellenlisten ist außerdem JavaScript erforderlich; die geschriebenen Guide-Inhalte bleiben auch ohne lesbar, aber diese Bedienelemente funktionieren nicht.",
-      "fr": "Le bouton jour/nuit mémorise votre choix dans le stockage local de votre navigateur. Cette valeur reste sur votre appareil et ne nous est pas transmise. Vous pouvez l’effacer à tout moment en supprimant les données du site dans les paramètres du navigateur. JavaScript est aussi nécessaire pour le thème, le menu mobile, le filtre de recherche et les listes à onglets ; le contenu textuel reste lisible sans JavaScript, mais ces contrôles ne fonctionneront pas.",
-      "es": "El selector de tema día/noche recuerda tu elección mediante el almacenamiento local del navegador. Este valor permanece en tu dispositivo y no se nos transmite. Puedes borrarlo en cualquier momento eliminando los datos del sitio en la configuración del navegador. El sitio también necesita JavaScript para el tema, el menú móvil, el filtro de búsqueda y las listas con pestañas; el contenido escrito de la guía sigue siendo legible sin él, aunque esos controles no funcionarán.",
-      "pt-BR": "O alternador de tema dia/noite lembra sua escolha usando o armazenamento local do navegador. Esse valor permanece no seu dispositivo e não é transmitido a nós. Você pode limpá-lo a qualquer momento removendo os dados do site nas configurações do navegador. O site também precisa de JavaScript para o tema, menu móvel, filtro de busca e listas em abas; o conteúdo escrito do guia permanece legível sem ele, embora esses controles não funcionem.",
-      "zh-Hant": "日間／夜間主題切換會使用瀏覽器的本機儲存記住你的選擇。此值保留在你的裝置上，不會傳送給我們。你可以隨時在瀏覽器設定中清除網站資料來移除。主題切換、行動版選單、搜尋篩選與分頁清單也需要 JavaScript；停用 JavaScript 時，攻略文字仍可閱讀，但這些控制項將無法運作。"
+      "en": "The day/night theme toggle remembers your choice using your browser’s local storage. This value stays on your device and is not transmitted to us. We also store your analytics consent choice in local storage so Google tags can apply the selected state. You can clear these values at any time by clearing site data in your browser settings, or use the cookie settings control to change your analytics choice. The site also needs JavaScript for the theme toggle, mobile menu, search filter, consent banner and tabbed lists; the written guide content remains readable without it, though those controls will not function.",
+      "ja": "昼夜のテーマ切り替えは、ブラウザのローカルストレージを使って選択を記憶します。この値は端末に残り、当サイトへ送信されません。分析の同意選択もローカルストレージに保存し、Googleタグが選択状態を適用できるようにします。ブラウザ設定でサイトデータを消去するか、Cookie設定から分析の選択を変更できます。テーマ切り替え、モバイルメニュー、検索フィルター、同意バナー、タブ付きリストにはJavaScriptが必要です。無効でも攻略の文章は読めますが、これらの操作は機能しません。",
+      "ko": "주/야간 테마 전환은 브라우저 로컬 저장소를 사용해 선택을 기억합니다. 이 값은 기기에 남으며 당사로 전송되지 않습니다. 분석 동의 선택도 로컬 저장소에 저장되어 Google 태그가 선택된 상태를 적용할 수 있습니다. 브라우저 설정에서 사이트 데이터를 삭제하거나 쿠키 설정에서 분석 선택을 변경할 수 있습니다. 테마 전환, 모바일 메뉴, 검색 필터, 동의 배너, 탭 목록에는 JavaScript가 필요하며, 비활성화해도 가이드 본문은 읽을 수 있지만 해당 컨트롤은 작동하지 않습니다.",
+      "de": "Der Tag-/Nacht-Schalter speichert deine Auswahl im lokalen Speicher deines Browsers. Dieser Wert bleibt auf deinem Gerät und wird nicht an uns übertragen. Wir speichern außerdem deine Analytics-Einwilligung im lokalen Speicher, damit die Google-Tags den gewählten Zustand anwenden können. Du kannst diese Werte über das Löschen der Website-Daten in den Browsereinstellungen entfernen oder deine Analytics-Auswahl in den Cookie-Einstellungen ändern. Für Theme-Schalter, mobiles Menü, Suchfilter, Einwilligungsbanner und Tabellenlisten ist JavaScript erforderlich; die Guide-Inhalte bleiben auch ohne lesbar, aber diese Bedienelemente funktionieren nicht.",
+      "fr": "Le bouton jour/nuit mémorise votre choix dans le stockage local de votre navigateur. Cette valeur reste sur votre appareil et ne nous est pas transmise. Nous stockons également votre choix de consentement analytique dans le stockage local afin que les balises Google appliquent l’état sélectionné. Vous pouvez supprimer ces valeurs en effaçant les données du site dans les paramètres du navigateur, ou modifier votre choix analytique via les paramètres des cookies. JavaScript est nécessaire pour le thème, le menu mobile, le filtre de recherche, la bannière de consentement et les listes à onglets ; le contenu du guide reste lisible sans JavaScript, mais ces contrôles ne fonctionneront pas.",
+      "es": "El selector de tema día/noche recuerda tu elección mediante el almacenamiento local del navegador. Este valor permanece en tu dispositivo y no se nos transmite. También guardamos tu elección de consentimiento analítico en el almacenamiento local para que las etiquetas de Google apliquen el estado seleccionado. Puedes eliminar estos valores borrando los datos del sitio en la configuración del navegador o cambiar tu elección analítica en la configuración de cookies. El sitio necesita JavaScript para el tema, el menú móvil, el filtro de búsqueda, el banner de consentimiento y las listas con pestañas; el contenido de la guía sigue siendo legible sin él, aunque esos controles no funcionarán.",
+      "pt-BR": "O alternador de tema dia/noite lembra sua escolha usando o armazenamento local do navegador. Esse valor permanece no seu dispositivo e não é transmitido a nós. Também armazenamos sua escolha de consentimento de analytics no armazenamento local para que as tags do Google apliquem o estado selecionado. Você pode remover esses valores limpando os dados do site nas configurações do navegador ou alterar sua escolha de analytics nas configurações de cookies. O site precisa de JavaScript para o tema, menu móvel, filtro de busca, banner de consentimento e listas em abas; o conteúdo do guia permanece legível sem ele, embora esses controles não funcionem.",
+      "zh-Hant": "日間／夜間主題切換會使用瀏覽器的本機儲存記住你的選擇。此值保留在你的裝置上，不會傳送給我們。我們也會將你的分析同意選擇儲存在本機儲存，讓 Google 代碼套用所選狀態。你可以在瀏覽器設定中清除網站資料，或使用 Cookie 設定控制項變更分析選擇。主題切換、行動版選單、搜尋篩選、同意橫幅與分頁清單需要 JavaScript；停用 JavaScript 時，攻略文字仍可閱讀，但這些控制項將無法運作。"
     },
     {
       "en": "Pages on this site link to external resources for attribution and further reading, including the official game site, the community wiki, Creative Commons licence pages and game press. When you follow one of those links, the destination site’s own privacy practices apply. We are not responsible for how those sites handle your information.",

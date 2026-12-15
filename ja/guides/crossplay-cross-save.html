@@ -36,6 +36,148 @@
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTAプレイヤー向けの独立したファン制作攻略・データサイト。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"クロスプレイ・クロスセーブ追跡","description":"PC、PS5、iOS、AndroidにおけるANANTAのクロスプレイ、クロスプログレッション、アカウント連携の確認済み情報と未確認事項を整理します。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"クロスプレイ・クロスセーブ追跡"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/ja/guides/crossplay-cross-save">
+  <script>
+(function () {
+  var productionHosts = ["anantacompass.com","www.anantacompass.com"];
+  if (productionHosts.indexOf(window.location.hostname) === -1) return;
+
+  var measurementId = "G-T3FESSK91Y";
+  var storageKey = "ananta_ga_consent_v1";
+  var consentRegions = ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"];
+  var copyByLocale = {"en":{"title":"Analytics preferences","body":"We use Google Analytics 4 to understand which guides and tools are useful. Where analytics storage requires consent, it stays disabled until you accept. You can change this choice at any time.","accept":"Accept analytics","decline":"Decline","settings":"Cookie settings","privacy":"Privacy policy"},"ja":{"title":"分析設定","body":"どのガイドやツールが役立つかを把握するため Google アナリティクス 4 を使用します。分析用ストレージに同意が必要な地域では、同意前は無効です。設定はいつでも変更できます。","accept":"分析を許可","decline":"拒否","settings":"Cookie設定","privacy":"プライバシーポリシー"},"ko":{"title":"분석 설정","body":"어떤 가이드와 도구가 유용한지 파악하기 위해 Google 애널리틱스 4를 사용합니다. 분석 저장소 동의가 필요한 지역에서는 동의 전까지 비활성화됩니다. 선택은 언제든 변경할 수 있습니다.","accept":"분석 허용","decline":"거부","settings":"쿠키 설정","privacy":"개인정보 처리방침"},"de":{"title":"Analytics-Einstellungen","body":"Wir verwenden Google Analytics 4, um zu verstehen, welche Anleitungen und Tools hilfreich sind. Wo Analytics-Speicher eine Einwilligung erfordert, bleibt diese bis zur Zustimmung deaktiviert. Du kannst deine Wahl jederzeit ändern.","accept":"Analytics akzeptieren","decline":"Ablehnen","settings":"Cookie-Einstellungen","privacy":"Datenschutzerklärung"},"fr":{"title":"Préférences d’analyse","body":"Nous utilisons Google Analytics 4 pour identifier les guides et outils utiles. Lorsque le stockage analytique nécessite un consentement, il reste désactivé jusqu’à votre accord. Vous pouvez modifier ce choix à tout moment.","accept":"Accepter Analytics","decline":"Refuser","settings":"Paramètres des cookies","privacy":"Politique de confidentialité"},"es":{"title":"Preferencias de análisis","body":"Usamos Google Analytics 4 para entender qué guías y herramientas son útiles. Cuando el almacenamiento analítico requiere consentimiento, permanece desactivado hasta que aceptes. Puedes cambiar esta elección en cualquier momento.","accept":"Aceptar analítica","decline":"Rechazar","settings":"Configuración de cookies","privacy":"Política de privacidad"},"pt-BR":{"title":"Preferências de análise","body":"Usamos o Google Analytics 4 para entender quais guias e ferramentas são úteis. Quando o armazenamento analítico exige consentimento, ele permanece desativado até você aceitar. Você pode mudar esta escolha a qualquer momento.","accept":"Aceitar analytics","decline":"Recusar","settings":"Configurações de cookies","privacy":"Política de Privacidade"},"zh-Hant":{"title":"分析偏好設定","body":"我們使用 Google Analytics 4 瞭解哪些攻略與工具對你有幫助。在分析儲存需要同意的地區，未取得同意前會保持停用。你可以隨時變更這項選擇。","accept":"同意分析","decline":"拒絕","settings":"Cookie 設定","privacy":"隱私權政策"}};
+  var localeCode = function gaLocaleCode(lang) {
+  const value = String(lang || 'en').toLowerCase();
+  if (value.startsWith('ja')) return 'ja';
+  if (value.startsWith('ko')) return 'ko';
+  if (value.startsWith('de')) return 'de';
+  if (value.startsWith('fr')) return 'fr';
+  if (value.startsWith('es')) return 'es';
+  if (value.startsWith('pt')) return 'pt-BR';
+  if (value.includes('hant') || value.startsWith('zh-tw') || value.startsWith('zh-hk')) return 'zh-Hant';
+  return 'en';
+}((document.documentElement && document.documentElement.lang) || 'en');
+  var copy = copyByLocale[localeCode] || copyByLocale.en;
+  var privacyDirs = { ja: '/ja', ko: '/ko', de: '/de', fr: '/fr', es: '/es', 'pt-BR': '/pt-br', 'zh-Hant': '/zh-hant' };
+
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function gtag() { window.dataLayer.push(arguments); };
+
+  function consentState(granted) {
+    return {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: granted ? 'granted' : 'denied'
+    };
+  }
+
+  var storedChoice = null;
+  try { storedChoice = window.localStorage.getItem(storageKey); } catch (error) {}
+
+  if (storedChoice === 'granted' || storedChoice === 'denied') {
+    window.gtag('consent', 'default', consentState(storedChoice === 'granted'));
+  } else {
+    window.gtag('consent', 'default', Object.assign({ region: consentRegions }, consentState(false)));
+    window.gtag('consent', 'default', consentState(true));
+  }
+
+  window.gtag('js', new Date());
+  window.gtag('config', measurementId);
+
+  var gaScript = document.createElement('script');
+  gaScript.async = true;
+  gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+  document.head.appendChild(gaScript);
+
+  function privacyUrl() {
+    return (privacyDirs[localeCode] || '') + '/privacy-policy';
+  }
+
+  function persistChoice(granted) {
+    var value = granted ? 'granted' : 'denied';
+    try { window.localStorage.setItem(storageKey, value); } catch (error) {}
+    window.gtag('consent', 'update', consentState(granted));
+  }
+
+  function removeBanner() {
+    var existing = document.getElementById('ananta-consent-banner');
+    if (existing && existing.parentNode) existing.parentNode.removeChild(existing);
+  }
+
+  function addSettingsControl() {
+    var host = document.querySelector('footer .fbot') || document.querySelector('footer');
+    if (!host || document.getElementById('ananta-cookie-settings')) return;
+
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.id = 'ananta-cookie-settings';
+    button.className = 'ananta-consent-settings';
+    button.textContent = copy.settings;
+    button.addEventListener('click', openBanner);
+    host.appendChild(button);
+  }
+
+  function openBanner() {
+    removeBanner();
+
+    var style = document.createElement('style');
+    style.textContent = [
+      '#ananta-consent-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:1000;max-width:520px;margin:0 auto;border:1px solid var(--glass-brd,rgba(150,170,255,.28));border-radius:16px;background:var(--surface-solid,#141630);color:var(--ink,#eef2ff);box-shadow:var(--shadow,0 24px 60px -28px rgba(0,0,0,.85));padding:18px}',
+      '#ananta-consent-banner h2{font-family:"Oxanium",system-ui,sans-serif;font-size:16px;line-height:1.3;margin:0 0 8px}',
+      '#ananta-consent-banner p{font-size:13px;line-height:1.65;color:var(--ink2,#c5cef2);margin:0 0 14px}',
+      '#ananta-consent-banner a{color:var(--accent,#809fff);text-decoration:underline}',
+      '#ananta-consent-banner .acb-actions{display:flex;gap:10px;flex-wrap:wrap}',
+      '#ananta-consent-banner button{min-height:38px;padding:0 15px;border-radius:8px;font:700 13px/1 "Manrope",system-ui,sans-serif;cursor:pointer}',
+      '#ananta-consent-banner .acb-accept{border:1px solid transparent;background:var(--accent,#4a7dff);color:var(--accent-ink,#fff)}',
+      '#ananta-consent-banner .acb-decline{border:1px solid var(--line2,rgba(255,255,255,.12));background:var(--chip,rgba(255,255,255,.07));color:var(--ink,#eef2ff)}',
+      '.ananta-consent-settings{border:0;background:none;color:var(--muted,#9ea9d0);font:600 12px/1.4 "Manrope",system-ui,sans-serif;text-decoration:underline;cursor:pointer;padding:4px}'
+    ].join('');
+    document.head.appendChild(style);
+
+    var banner = document.createElement('section');
+    banner.id = 'ananta-consent-banner';
+    banner.setAttribute('role', 'dialog');
+    banner.setAttribute('aria-live', 'polite');
+    banner.setAttribute('aria-label', copy.title);
+    banner.innerHTML =
+      '<h2></h2><p><span class="acb-body"></span> <a class="acb-privacy"></a></p>' +
+      '<div class="acb-actions">' +
+      '<button type="button" class="acb-accept" data-consent="granted"></button>' +
+      '<button type="button" class="acb-decline" data-consent="denied"></button>' +
+      '</div>';
+    banner.querySelector('h2').textContent = copy.title;
+    banner.querySelector('.acb-body').textContent = copy.body;
+    banner.querySelector('.acb-privacy').textContent = copy.privacy;
+    banner.querySelector('.acb-privacy').href = privacyUrl();
+    banner.querySelector('.acb-accept').textContent = copy.accept;
+    banner.querySelector('.acb-decline').textContent = copy.decline;
+    banner.addEventListener('click', function (event) {
+      var button = event.target.closest ? event.target.closest('[data-consent]') : null;
+      if (!button || !banner.contains(button)) return;
+      persistChoice(button.getAttribute('data-consent') === 'granted');
+      removeBanner();
+      addSettingsControl();
+    });
+
+    document.body.appendChild(banner);
+  }
+
+  function initConsentUi() {
+    if (storedChoice === 'granted' || storedChoice === 'denied') {
+      addSettingsControl();
+    } else {
+      openBanner();
+    }
+  }
+
+  window.anantaOpenConsentSettings = openBanner;
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initConsentUi);
+  } else {
+    initConsentUi();
+  }
+})();
+</script>
 </head>
 <body>
 <header>

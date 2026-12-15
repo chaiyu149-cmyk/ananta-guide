@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
+import { injectGoogleAnalytics } from './seo-shared.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -46,8 +47,25 @@ for (const entry of fs.readdirSync(root, { withFileTypes: true })) {
   });
 }
 
+injectAnalyticsIntoHtmlFiles(output);
+
 const htmlCount = countHtml(output);
 console.log(`\nCopied publishable site to dist/ (${htmlCount} HTML files).`);
+
+function injectAnalyticsIntoHtmlFiles(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const fullPath = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      injectAnalyticsIntoHtmlFiles(fullPath);
+      continue;
+    }
+    if (!entry.isFile() || !entry.name.endsWith('.html')) continue;
+
+    const original = fs.readFileSync(fullPath, 'utf8');
+    const updated = injectGoogleAnalytics(original);
+    if (updated !== original) fs.writeFileSync(fullPath, updated);
+  }
+}
 
 function countHtml(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).reduce((total, entry) => {
