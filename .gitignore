@@ -5,7 +5,8 @@ desktop.ini
 *.swp
 *.swo
 
-# Logs, dependencies and local translation snapshots
+# Build output, logs, dependencies and local translation snapshots
+dist/
 *.log
 node_modules/
 _i18n/backups/
