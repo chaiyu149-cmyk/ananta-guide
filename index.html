@@ -47,6 +47,23 @@
 </style>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/">
+  <script>
+(function () {
+  var productionHosts = ["anantacompass.com","www.anantacompass.com"];
+  if (productionHosts.indexOf(window.location.hostname) === -1) return;
+
+  var measurementId = "G-T3FESSK91Y";
+  var script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(measurementId);
+  document.head.appendChild(script);
+
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', measurementId);
+})();
+</script>
 </head>
 <body>
 <header>

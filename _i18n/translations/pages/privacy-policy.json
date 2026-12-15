@@ -3,71 +3,71 @@
   "meta": {
     "en": {
       "title": "Privacy Policy — ANANTA Guide Hub",
-      "description": "How ANANTA Guide Hub handles privacy: no accounts, no third-party analytics, and theme settings stored locally.",
+      "description": "How ANANTA Guide Hub handles privacy: no accounts or advertising, Google Analytics 4 usage data, and theme settings stored locally.",
       "ogTitle": "Privacy Policy — ANANTA Guide Hub",
-      "ogDescription": "No accounts or third-party analytics; the day/night preference is stored locally in your browser.",
+      "ogDescription": "No accounts or advertising; Google Analytics 4 measures aggregate usage, and the day/night preference is stored locally in your browser.",
       "headline": "Privacy Policy"
     },
     "ja": {
       "title": "プライバシーポリシー — ANANTA Guide Hub",
-      "description": "ANANTA Guide Hubのプライバシー対応：アカウント不要、第三者のアクセス解析なし。テーマ設定はブラウザにローカル保存されます。",
+      "description": "ANANTA Guide Hubのプライバシー対応：アカウント・広告なし。Google Analytics 4の利用データと、ブラウザにローカル保存されるテーマ設定について説明します。",
       "ogTitle": "プライバシーポリシー — ANANTA Guide Hub",
-      "ogDescription": "アカウントと第三者のアクセス解析はなく、昼夜の表示設定はブラウザにローカル保存されます。",
+      "ogDescription": "アカウントと広告はなく、Google Analytics 4が集計された利用状況を測定します。昼夜の表示設定はブラウザにローカル保存されます。",
       "headline": "プライバシーポリシー"
     },
     "ko": {
       "title": "개인정보 처리방침 — ANANTA Guide Hub",
-      "description": "ANANTA Guide Hub 개인정보 처리 방식: 계정 없음, 제3자 분석 없음. 테마 설정은 브라우저에 로컬 저장됩니다.",
+      "description": "ANANTA Guide Hub 개인정보 처리 방식: 계정과 광고 없음, Google Analytics 4 사용 데이터, 로컬 테마 설정.",
       "ogTitle": "개인정보 처리방침 — ANANTA Guide Hub",
-      "ogDescription": "계정과 제3자 분석이 없으며, 주/야간 설정은 브라우저에 로컬 저장됩니다.",
+      "ogDescription": "계정과 광고는 없으며, Google Analytics 4로 집계 사용량을 측정하고 주/야간 설정은 브라우저에 로컬 저장됩니다.",
       "headline": "개인정보 처리방침"
     },
     "de": {
       "title": "Datenschutzerklärung — ANANTA Guide Hub",
-      "description": "Datenschutz bei ANANTA Guide Hub: keine Konten, keine Analyse-Tools von Drittanbietern; Theme-Einstellungen werden lokal gespeichert.",
+      "description": "Datenschutz bei ANANTA Guide Hub: keine Konten oder Werbung, Google-Analytics-4-Nutzungsdaten und lokal gespeicherte Theme-Einstellungen.",
       "ogTitle": "Datenschutzerklärung — ANANTA Guide Hub",
-      "ogDescription": "Keine Konten oder Analyse-Tools von Drittanbietern; die Tag-/Nacht-Einstellung wird lokal im Browser gespeichert.",
+      "ogDescription": "Keine Konten oder Werbung; Google Analytics 4 misst die aggregierte Nutzung, und die Tag-/Nacht-Einstellung wird lokal gespeichert.",
       "headline": "Datenschutzerklärung"
     },
     "fr": {
       "title": "Politique de confidentialité — ANANTA Guide Hub",
-      "description": "Confidentialité sur ANANTA Guide Hub : aucun compte, aucun outil d’analyse tiers ; les préférences de thème sont stockées localement.",
+      "description": "Confidentialité sur ANANTA Guide Hub : aucun compte ni aucune publicité, données d’utilisation de Google Analytics 4 et préférences de thème stockées localement.",
       "ogTitle": "Politique de confidentialité — ANANTA Guide Hub",
-      "ogDescription": "Aucun compte ni outil d’analyse tiers ; le réglage jour/nuit est stocké localement dans votre navigateur.",
+      "ogDescription": "Aucun compte ni aucune publicité ; Google Analytics 4 mesure l’utilisation agrégée et le réglage jour/nuit est stocké localement.",
       "headline": "Politique de confidentialité"
     },
     "es": {
       "title": "Política de privacidad — ANANTA Guide Hub",
-      "description": "Privacidad en ANANTA Guide Hub: sin cuentas ni herramientas de análisis de terceros; los ajustes de tema se guardan localmente.",
+      "description": "Privacidad en ANANTA Guide Hub: sin cuentas ni publicidad, datos de uso de Google Analytics 4 y ajustes de tema guardados localmente.",
       "ogTitle": "Política de privacidad — ANANTA Guide Hub",
-      "ogDescription": "No hay cuentas ni análisis de terceros; la preferencia de día/noche se guarda localmente en tu navegador.",
+      "ogDescription": "Sin cuentas ni publicidad; Google Analytics 4 mide el uso agregado y la preferencia de día/noche se guarda localmente.",
       "headline": "Política de privacidad"
     },
     "pt-BR": {
       "title": "Política de Privacidade — ANANTA Guide Hub",
-      "description": "Privacidade no ANANTA Guide Hub: sem contas ou ferramentas de análise de terceiros; as configurações de tema são salvas localmente.",
+      "description": "Privacidade no ANANTA Guide Hub: sem contas ou publicidade, dados de uso do Google Analytics 4 e configurações de tema salvas localmente.",
       "ogTitle": "Política de Privacidade — ANANTA Guide Hub",
-      "ogDescription": "Não há contas nem analytics de terceiros; a preferência de dia/noite fica salva localmente no seu navegador.",
+      "ogDescription": "Sem contas ou publicidade; o Google Analytics 4 mede o uso agregado, e a preferência de dia/noite fica salva localmente.",
       "headline": "Política de Privacidade"
     },
     "zh-Hant": {
       "title": "隱私權政策 — ANANTA Guide Hub",
-      "description": "ANANTA Guide Hub 的隱私處理方式：無帳號、無第三方分析工具；主題設定僅儲存在瀏覽器本機。",
+      "description": "ANANTA Guide Hub 的隱私處理方式：無帳號或廣告、Google Analytics 4 使用資料，以及僅儲存在本機的主題設定。",
       "ogTitle": "隱私權政策 — ANANTA Guide Hub",
-      "ogDescription": "本站無帳號，也不使用第三方分析；日間／夜間偏好僅儲存在你的瀏覽器本機。",
+      "ogDescription": "本站無帳號或廣告；Google Analytics 4 會測量彙整使用情形，日間／夜間偏好僅儲存在瀏覽器本機。",
       "headline": "隱私權政策"
     }
   },
   "rows": [
     {
-      "en": "Site policies · Last updated 15 December 2026",
-      "ja": "サイトポリシー · 最終更新：2026年12月15日",
-      "ko": "사이트 정책 · 최종 업데이트: 2026년 12월 15일",
-      "de": "Website-Richtlinien · Zuletzt aktualisiert am 15. Dezember 2026",
-      "fr": "Politiques du site · Dernière mise à jour le 15 décembre 2026",
-      "es": "Políticas del sitio · Última actualización: 15 de diciembre de 2026",
-      "pt-BR": "Políticas do site · Última atualização em 15 de dezembro de 2026",
-      "zh-Hant": "網站政策 · 最後更新：2026 年 12 月 15 日"
+      "en": "Site policies · Last updated 16 December 2026",
+      "ja": "サイトポリシー · 最終更新：2026年12月16日",
+      "ko": "사이트 정책 · 최종 업데이트: 2026년 12월 16일",
+      "de": "Website-Richtlinien · Zuletzt aktualisiert am 16. Dezember 2026",
+      "fr": "Politiques du site · Dernière mise à jour le 16 décembre 2026",
+      "es": "Políticas del sitio · Última actualización: 16 de diciembre de 2026",
+      "pt-BR": "Políticas do site · Última atualização em 16 de dezembro de 2026",
+      "zh-Hant": "網站政策 · 最後更新：2026 年 12 月 16 日"
     },
     {
       "en": "Privacy policy",
@@ -100,14 +100,14 @@
       "zh-Hant": "無帳號"
     },
     {
-      "en": "No analytics",
-      "ja": "アクセス解析なし",
-      "ko": "분석 없음",
-      "de": "Keine Analysen",
-      "fr": "Aucune analyse",
-      "es": "Sin analítica",
-      "pt-BR": "Sem analytics",
-      "zh-Hant": "無分析追蹤"
+      "en": "GA4 analytics",
+      "ja": "GA4分析",
+      "ko": "GA4 분석",
+      "de": "GA4-Analysen",
+      "fr": "Analyse GA4",
+      "es": "Analítica de GA4",
+      "pt-BR": "Análise do GA4",
+      "zh-Hant": "GA4 分析"
     },
     {
       "en": "Local settings",
@@ -200,14 +200,14 @@
       "zh-Hant": "摘要"
     },
     {
-      "en": "This is a read-only static website. There are no user accounts, logins, comment forms or checkout flows. The day/night setting is stored only in your own browser.",
-      "ja": "これは読み取り専用の静的ウェブサイトです。ユーザーアカウント、ログイン、コメントフォーム、購入フローはありません。昼夜の設定はあなたのブラウザにのみ保存されます。",
-      "ko": "이 사이트는 읽기 전용 정적 웹사이트입니다. 사용자 계정, 로그인, 댓글 양식, 결제 흐름이 없습니다. 주/야간 설정은 오직 본인 브라우저에 저장됩니다.",
-      "de": "Dies ist eine schreibgeschützte statische Website. Es gibt keine Konten, Logins, Kommentarformulare oder Kaufabläufe. Die Tag-/Nacht-Einstellung wird nur in deinem eigenen Browser gespeichert.",
-      "fr": "Ce site est statique et en lecture seule. Il n’y a aucun compte, connexion, formulaire de commentaire ou parcours d’achat. Le réglage jour/nuit est stocké uniquement dans votre navigateur.",
-      "es": "Es un sitio web estático de solo lectura. No hay cuentas de usuario, inicios de sesión, formularios de comentarios ni procesos de pago. La configuración de día/noche se guarda solo en tu navegador.",
-      "pt-BR": "Este é um site estático somente leitura. Não há contas de usuário, logins, formulários de comentários ou fluxos de compra. A configuração de dia/noite fica armazenada apenas no seu navegador.",
-      "zh-Hant": "本站是唯讀靜態網站，沒有用戶帳號、登入、留言表單或結帳流程。日間／夜間設定只會儲存在你自己的瀏覽器中。"
+      "en": "This is a read-only static website. There are no user accounts, logins, comment forms or checkout flows. We use Google Analytics 4 to understand aggregate usage, and the day/night setting is stored only in your own browser.",
+      "ja": "これは読み取り専用の静的ウェブサイトです。ユーザーアカウント、ログイン、コメントフォーム、購入フローはありません。集計されたサイト利用状況を把握するためGoogle Analytics 4を使用し、昼夜の設定はあなたのブラウザにのみ保存されます。",
+      "ko": "이것은 읽기 전용 정적 웹사이트입니다. 사용자 계정, 로그인, 댓글 양식, 결제 흐름이 없습니다. 집계된 사이트 이용 현황을 파악하기 위해 Google Analytics 4를 사용하며, 주/야간 설정은 오직 본인 브라우저에 저장됩니다.",
+      "de": "Dies ist eine schreibgeschützte statische Website. Es gibt keine Konten, Logins, Kommentarformulare oder Kaufabläufe. Wir verwenden Google Analytics 4, um die Nutzung insgesamt zu verstehen; die Tag-/Nacht-Einstellung wird nur in deinem eigenen Browser gespeichert.",
+      "fr": "Ce site est statique et en lecture seule. Il n’y a aucun compte, aucune connexion, aucun formulaire de commentaire ni parcours d’achat. Nous utilisons Google Analytics 4 pour comprendre l’utilisation globale, et le réglage jour/nuit est stocké uniquement dans votre navigateur.",
+      "es": "Es un sitio web estático de solo lectura. No hay cuentas de usuario, inicios de sesión, formularios de comentarios ni procesos de pago. Usamos Google Analytics 4 para comprender el uso agregado del sitio y la preferencia de día/noche se guarda solo en tu navegador.",
+      "pt-BR": "Este é um site estático somente leitura. Não há contas de usuário, logins, formulários de comentários ou fluxos de compra. Usamos o Google Analytics 4 para entender o uso agregado do site, e a preferência de dia/noite fica salva apenas no seu navegador.",
+      "zh-Hant": "本站是唯讀靜態網站，沒有用戶帳號、登入、留言表單或結帳流程。我們使用 Google Analytics 4 瞭解彙整後的網站使用情形；日間／夜間設定只會儲存在你自己的瀏覽器中。"
     },
     {
       "en": "Privacy",
@@ -220,14 +220,14 @@
       "zh-Hant": "隱私"
     },
     {
-      "en": "Updated 15 Dec 2026",
-      "ja": "2026年12月15日更新",
-      "ko": "2026년 12월 15일 업데이트",
-      "de": "Aktualisiert am 15.12.2026",
-      "fr": "Mis à jour le 15 déc. 2026",
-      "es": "Actualizado el 15 dic 2026",
-      "pt-BR": "Atualizado em 15 de dez de 2026",
-      "zh-Hant": "2026 年 12 月 15 日更新"
+      "en": "Updated 16 Dec 2026",
+      "ja": "2026年12月16日更新",
+      "ko": "2026년 12월 16일 업데이트",
+      "de": "Aktualisiert am 16.12.2026",
+      "fr": "Mis à jour le 16 déc. 2026",
+      "es": "Actualizado el 16 dic 2026",
+      "pt-BR": "Atualizado em 16 de dez de 2026",
+      "zh-Hant": "2026 年 12 月 16 日更新"
     },
     {
       "en": "This privacy policy applies to <strong>anantacompass.com</strong> (ANANTA Guide Hub), an independent fan-made guide website. It does not cover third-party websites that we link to, including the official ANANTA site, the community wiki or game storefronts. Those sites have their own privacy policies.",
@@ -250,14 +250,14 @@
       "zh-Hant": "我們不會要求你在本站建立帳號、登入、訂閱或提交個人資料。網站沒有聯絡表單、電子報表單、留言區或付款功能，因此在你正常使用攻略時，我們不會收到姓名、電子郵件、付款資訊或其他識別資料。"
     },
     {
-      "en": "The site is delivered as static files, does not display third-party advertising, and does not currently use Google Analytics or another third-party analytics service. Our hosting and content delivery provider may keep basic technical logs—such as requested pages, IP address, browser type and approximate access times—to keep the site secure and available and diagnose errors. These logs are not used by us to build advertising profiles.",
-      "ja": "当サイトは静的ファイルとして提供され、第三者の広告を表示せず、現在は Google アナリティクスなどの第三者のアクセス解析サービスも使用していません。ホスティングおよびコンテンツ配信プロバイダーは、サイトの安全性と可用性の維持、エラーの診断のため、要求されたページ、IPアドレス、ブラウザの種類、おおよそのアクセス時刻などの基本的な技術ログを保持する場合があります。これらのログを広告プロファイルの構築に使用することはありません。",
-      "ko": "이 사이트는 정적 파일로 제공되며 제3자 광고를 표시하지 않고, 현재 Google 애널리틱스나 기타 제3자 분석 서비스를 사용하지 않습니다. 호스팅 및 콘텐츠 전송 제공업체는 사이트의 보안과 가용성 유지, 오류 진단을 위해 요청 페이지, IP 주소, 브라우저 유형, 대략적인 접속 시간 등 기본 기술 로그를 보관할 수 있습니다. 이러한 로그는 광고 프로필 생성에 사용되지 않습니다.",
-      "de": "Die Website wird als statische Dateien ausgeliefert, zeigt keine Werbung Dritter an und verwendet derzeit weder Google Analytics noch einen anderen Analysedienst Dritter. Unser Hosting- und Content-Delivery-Anbieter kann einfache technische Protokolle wie aufgerufene Seiten, IP-Adresse, Browsertyp und ungefähre Zugriffszeiten speichern, um die Sicherheit und Erreichbarkeit der Website zu gewährleisten und Fehler zu diagnostizieren. Diese Protokolle werden von uns nicht zur Erstellung von Werbeprofilen verwendet.",
-      "fr": "Le site est livré sous forme de fichiers statiques, n’affiche aucune publicité tierce et n’utilise actuellement ni Google Analytics ni aucun autre service d’analyse tiers. Notre hébergeur et fournisseur de diffusion de contenu peut conserver des journaux techniques de base, tels que les pages demandées, l’adresse IP, le type de navigateur et les heures d’accès approximatives, afin d’assurer la sécurité et la disponibilité du site et de diagnostiquer les erreurs. Ces journaux ne sont pas utilisés par nous pour créer des profils publicitaires.",
-      "es": "El sitio se entrega como archivos estáticos, no muestra publicidad de terceros y actualmente no utiliza Google Analytics ni ningún otro servicio de análisis de terceros. Nuestro proveedor de alojamiento y entrega de contenido puede conservar registros técnicos básicos, como las páginas solicitadas, la dirección IP, el tipo de navegador y las horas aproximadas de acceso, para mantener la seguridad y disponibilidad del sitio y diagnosticar errores. No utilizamos estos registros para crear perfiles publicitarios.",
-      "pt-BR": "O site é entregue como arquivos estáticos, não exibe publicidade de terceiros e atualmente não usa o Google Analytics nem qualquer outro serviço de analytics de terceiros. Nosso provedor de hospedagem e entrega de conteúdo pode manter logs técnicos básicos, como páginas solicitadas, endereço IP, tipo de navegador e horários aproximados de acesso, para manter a segurança e a disponibilidade do site e diagnosticar erros. Esses logs não são usados por nós para criar perfis de publicidade.",
-      "zh-Hant": "本站以靜態檔案提供，不會顯示第三方廣告，目前也未使用 Google Analytics 或其他第三方分析服務。我們的託管與內容傳送服務商可能保留基本技術記錄，例如請求頁面、IP 位址、瀏覽器類型與大約存取時間，以維持網站安全、可用並診斷錯誤。我們不會利用這些記錄建立廣告檔案。"
+      "en": "The site is delivered as static files and does not display third-party advertising. We use Google Analytics 4 (GA4) to measure aggregate traffic and on-site interactions. GA4 may process information such as viewed pages, referring pages, approximate location derived from IP address, browser and device details, engagement events and analytics cookies. Google may process this information under its own privacy policy. Our hosting and content delivery provider may also keep basic technical logs—such as requested pages, IP address, browser type and approximate access times—to keep the site secure and available and diagnose errors. These logs are not used by us to build advertising profiles.",
+      "ja": "当サイトは静的ファイルとして提供され、第三者の広告を表示しません。集計されたトラフィックとサイト内の操作を測定するためGoogle Analytics 4（GA4）を使用します。GA4は、閲覧したページ、参照元ページ、IPアドレスから推定されるおおよその位置、ブラウザとデバイスの情報、エンゲージメントイベント、分析Cookieなどの情報を処理する場合があります。Googleは自身のプライバシーポリシーに基づいてこれらの情報を処理することがあります。また、ホスティングおよびコンテンツ配信プロバイダーは、サイトの安全性と可用性の維持、エラー診断のため、要求されたページ、IPアドレス、ブラウザの種類、おおよそのアクセス時刻などの基本的な技術ログを保持する場合があります。これらのログを広告プロファイルの構築に使用することはありません。",
+      "ko": "이 사이트는 정적 파일로 제공되며 제3자 광고를 표시하지 않습니다. 집계된 트래픽과 사이트 내 상호작용을 측정하기 위해 Google Analytics 4(GA4)를 사용합니다. GA4는 조회한 페이지, 유입 페이지, IP 주소에서 파생된 대략적인 위치, 브라우저 및 기기 정보, 참여 이벤트, 분석 쿠키 등의 정보를 처리할 수 있습니다. Google은 자체 개인정보 처리방침에 따라 이 정보를 처리할 수 있습니다. 호스팅 및 콘텐츠 전송 제공업체는 사이트의 보안과 가용성 유지, 오류 진단을 위해 요청 페이지, IP 주소, 브라우저 유형, 대략적인 접속 시간 등 기본 기술 로그를 추가로 보관할 수 있습니다. 이러한 로그는 광고 프로필 생성에 사용되지 않습니다.",
+      "de": "Die Website wird als statische Dateien ausgeliefert und zeigt keine Werbung Dritter an. Wir verwenden Google Analytics 4 (GA4), um aggregierten Traffic und Interaktionen auf der Website zu messen. GA4 kann Informationen wie aufgerufene Seiten, Verweis-URLs, den aus der IP-Adresse abgeleiteten ungefähren Standort, Browser- und Gerätedetails, Engagement-Ereignisse und Analyse-Cookies verarbeiten. Google kann diese Informationen gemäß seiner eigenen Datenschutzerklärung verarbeiten. Unser Hosting- und Content-Delivery-Anbieter kann außerdem einfache technische Protokolle wie angeforderte Seiten, IP-Adresse, Browsertyp und ungefähre Zugriffszeiten speichern, um die Sicherheit und Erreichbarkeit der Website zu gewährleisten und Fehler zu diagnostizieren. Diese Protokolle werden von uns nicht zur Erstellung von Werbeprofilen verwendet.",
+      "fr": "Le site est livré sous forme de fichiers statiques et n’affiche aucune publicité tierce. Nous utilisons Google Analytics 4 (GA4) pour mesurer le trafic agrégé et les interactions sur le site. GA4 peut traiter des informations telles que les pages consultées, les pages de provenance, la localisation approximative dérivée de l’adresse IP, les détails du navigateur et de l’appareil, les événements d’engagement et les cookies d’analyse. Google peut traiter ces informations selon sa propre politique de confidentialité. Notre hébergeur et fournisseur de diffusion de contenu peut également conserver des journaux techniques de base, tels que les pages demandées, l’adresse IP, le type de navigateur et les heures d’accès approximatives, afin d’assurer la sécurité et la disponibilité du site et de diagnostiquer les erreurs. Ces journaux ne sont pas utilisés par nous pour créer des profils publicitaires.",
+      "es": "El sitio se entrega como archivos estáticos y no muestra publicidad de terceros. Utilizamos Google Analytics 4 (GA4) para medir el tráfico agregado y las interacciones en el sitio. GA4 puede procesar información como las páginas vistas, las páginas de referencia, la ubicación aproximada derivada de la dirección IP, los detalles del navegador y del dispositivo, los eventos de interacción y las cookies de análisis. Google puede procesar esta información bajo su propia política de privacidad. Nuestro proveedor de alojamiento y entrega de contenido también puede conservar registros técnicos básicos, como las páginas solicitadas, la dirección IP, el tipo de navegador y las horas aproximadas de acceso, para mantener la seguridad y disponibilidad del sitio y diagnosticar errores. No utilizamos estos registros para crear perfiles publicitarios.",
+      "pt-BR": "O site é entregue como arquivos estáticos e não exibe publicidade de terceiros. Usamos o Google Analytics 4 (GA4) para medir o tráfego agregado e as interações no site. O GA4 pode processar informações como páginas visualizadas, páginas de origem, localização aproximada derivada do endereço IP, detalhes do navegador e do dispositivo, eventos de engajamento e cookies de análise. O Google pode processar essas informações de acordo com sua própria política de privacidade. Nosso provedor de hospedagem e entrega de conteúdo também pode manter logs técnicos básicos, como páginas solicitadas, endereço IP, tipo de navegador e horários aproximados de acesso, para manter a segurança e a disponibilidade do site e diagnosticar erros. Esses logs não são usados por nós para criar perfis de publicidade.",
+      "zh-Hant": "本站以靜態檔案提供，不會顯示第三方廣告。我們使用 Google Analytics 4（GA4）測量彙整後的流量與站內互動。GA4 可能處理的資訊包括瀏覽頁面、來源頁面、由 IP 位址推估的約略位置、瀏覽器與裝置資訊、參與事件及分析 Cookie。Google 可能依其自身的隱私權政策處理這些資訊。我們的託管與內容傳送服務商也可能保留基本技術記錄，例如請求頁面、IP 位址、瀏覽器類型與大約存取時間，以維持網站安全、可用並診斷錯誤。我們不會利用這些記錄建立廣告檔案。"
     },
     {
       "en": "The day/night theme toggle remembers your choice using your browser’s local storage. This value stays on your device and is not transmitted to us. You can clear it at any time by clearing site data in your browser settings. The site needs JavaScript for the theme toggle, mobile menu, search filter and tabbed lists; the written guide content remains readable without it, though those controls will not function.",

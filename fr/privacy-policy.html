@@ -10,11 +10,11 @@
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/android-chrome-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="../assets/android-chrome-512.png">
-<meta name="description" content="Confidentialité sur ANANTA Guide Hub : aucun compte, aucun outil d’analyse tiers ; les préférences de thème sont stockées localement.">
+<meta name="description" content="Confidentialité sur ANANTA Guide Hub : aucun compte ni aucune publicité, données d’utilisation de Google Analytics 4 et préférences de thème stockées localement.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Politique de confidentialité — ANANTA Guide Hub">
-<meta property="og:description" content="Aucun compte ni outil d’analyse tiers ; le réglage jour/nuit est stocké localement dans votre navigateur.">
+<meta property="og:description" content="Aucun compte ni aucune publicité ; Google Analytics 4 mesure l’utilisation agrégée et le réglage jour/nuit est stocké localement.">
 <meta property="og:image" content="https://anantacompass.com/assets/kv.webp">
 <link rel="canonical" href="https://anantacompass.com/fr/privacy-policy">
 <link rel="alternate" hreflang="en" href="https://anantacompass.com/privacy-policy">
@@ -33,9 +33,26 @@
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/base.css?v=20261215-img-fix-7">
 <link rel="stylesheet" href="../css/i18n.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Site indépendant de guides et de base de données créé par des fans pour les joueurs d'ANANTA.","inLanguage":"fr","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"WebPage","name":"Politique de confidentialité","description":"Confidentialité sur ANANTA Guide Hub : aucun compte, aucun outil d’analyse tiers ; les préférences de thème sont stockées localement.","headline":"Politique de confidentialité","inLanguage":"fr"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Site indépendant de guides et de base de données créé par des fans pour les joueurs d'ANANTA.","inLanguage":"fr","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"WebPage","name":"Politique de confidentialité","description":"Confidentialité sur ANANTA Guide Hub : aucun compte ni aucune publicité, données d’utilisation de Google Analytics 4 et préférences de thème stockées localement.","headline":"Politique de confidentialité","inLanguage":"fr"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/fr/privacy-policy">
+  <script>
+(function () {
+  var productionHosts = ["anantacompass.com","www.anantacompass.com"];
+  if (productionHosts.indexOf(window.location.hostname) === -1) return;
+
+  var measurementId = "G-T3FESSK91Y";
+  var script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(measurementId);
+  document.head.appendChild(script);
+
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', measurementId);
+})();
+</script>
 </head>
 <body>
 <header>
@@ -67,10 +84,10 @@
 <section class="pagehead">
   <div class="wrap">
     <nav class="crumb"><a href="./">Accueil</a><span>›</span><span>Politique de confidentialité</span></nav>
-    <div class="kicker">Politiques du site · Dernière mise à jour le 15 décembre 2026</div>
+    <div class="kicker">Politiques du site · Dernière mise à jour le 16 décembre 2026</div>
     <h1>Politique de confidentialité</h1>
     <p class="lede">Une explication simple de ce que ce site statique stocke ou non, et de la manière de nous contacter sur la confidentialité.</p>
-    <div class="chips"><span class="chip2 hi">Aucun compte</span><span class="chip2">Aucune analyse</span><span class="chip2">Paramètres locaux</span></div>
+    <div class="chips"><span class="chip2 hi">Aucun compte</span><span class="chip2">Analyse GA4</span><span class="chip2">Paramètres locaux</span></div>
   </div>
 </section>
 
@@ -86,17 +103,17 @@
         <a href="#changes">Modifications</a>
         <a href="#contact">Contact</a>
       </div></div>
-      <div class="card"><h4>Résumé</h4><p style="font-size:13px;line-height:1.7;color:var(--ink2);margin:0">Ce site est statique et en lecture seule. Il n’y a aucun compte, connexion, formulaire de commentaire ou parcours d’achat. Le réglage jour/nuit est stocké uniquement dans votre navigateur.</p></div>
+      <div class="card"><h4>Résumé</h4><p style="font-size:13px;line-height:1.7;color:var(--ink2);margin:0">Ce site est statique et en lecture seule. Il n’y a aucun compte, aucune connexion, aucun formulaire de commentaire ni parcours d’achat. Nous utilisons Google Analytics 4 pour comprendre l’utilisation globale, et le réglage jour/nuit est stocké uniquement dans votre navigateur.</p></div>
     </aside>
     <article class="prose">
-      <div class="artmeta"><span class="chip2 hi">Politique</span><span class="chip2">Confidentialité</span><span class="when">Mis à jour le 15 déc. 2026</span></div>
+      <div class="artmeta"><span class="chip2 hi">Politique</span><span class="chip2">Confidentialité</span><span class="when">Mis à jour le 16 déc. 2026</span></div>
 
       <h2 id="scope">Champ d’application</h2>
       <p>La présente politique s’applique à <strong>anantacompass.com</strong> (ANANTA Guide Hub), un site de guide indépendant réalisé par des fans. Elle ne couvre pas les sites tiers vers lesquels nous créons des liens, notamment le site officiel d’ANANTA, le wiki communautaire ou les boutiques de jeux. Ces sites ont leurs propres politiques.</p>
 
       <h2 id="collect">Informations que nous collectons</h2>
       <p>Nous ne vous demandons pas de créer de compte, de vous connecter, de vous abonner ou de soumettre des informations personnelles. Le site n’a ni formulaire de contact, ni formulaire de newsletter, ni section de commentaires, ni fonction de paiement. Nous ne recevons donc pas de noms, d’adresses e-mail, d’informations de paiement ou d’autres données identifiantes lors de l’utilisation normale du guide.</p>
-      <p>Le site est livré sous forme de fichiers statiques, n’affiche aucune publicité tierce et n’utilise actuellement ni Google Analytics ni aucun autre service d’analyse tiers. Notre hébergeur et fournisseur de diffusion de contenu peut conserver des journaux techniques de base, tels que les pages demandées, l’adresse IP, le type de navigateur et les heures d’accès approximatives, afin d’assurer la sécurité et la disponibilité du site et de diagnostiquer les erreurs. Ces journaux ne sont pas utilisés par nous pour créer des profils publicitaires.</p>
+      <p>Le site est livré sous forme de fichiers statiques et n’affiche aucune publicité tierce. Nous utilisons Google Analytics 4 (GA4) pour mesurer le trafic agrégé et les interactions sur le site. GA4 peut traiter des informations telles que les pages consultées, les pages de provenance, la localisation approximative dérivée de l’adresse IP, les détails du navigateur et de l’appareil, les événements d’engagement et les cookies d’analyse. Google peut traiter ces informations selon sa propre politique de confidentialité. Notre hébergeur et fournisseur de diffusion de contenu peut également conserver des journaux techniques de base, tels que les pages demandées, l’adresse IP, le type de navigateur et les heures d’accès approximatives, afin d’assurer la sécurité et la disponibilité du site et de diagnostiquer les erreurs. Ces journaux ne sont pas utilisés par nous pour créer des profils publicitaires.</p>
 
       <h2 id="local">Stockage local sur l’appareil</h2>
       <p>Le bouton jour/nuit mémorise votre choix dans le stockage local de votre navigateur. Cette valeur reste sur votre appareil et ne nous est pas transmise. Vous pouvez la supprimer à tout moment en effaçant les données du site dans les paramètres du navigateur. JavaScript est nécessaire pour le thème, le menu mobile, le filtre de recherche et les listes à onglets ; le contenu du guide reste lisible sans JavaScript, mais ces contrôles ne fonctionneront pas.</p>
@@ -132,7 +149,7 @@
         <p><a href="./">Accueil</a><br><a href="https://www.anantagame.com/" target="_blank" rel="noopener">Site officiel</a><br><a href="corrections-sources">Corrections et sources</a><br><a href="corrections-sources#about">À propos du site</a><br><a href="privacy-policy">Politique de confidentialité</a><br><a href="terms-of-service">Conditions d'utilisation</a><br><a href="contact">Nous contacter</a></p>
       </div>
     </div>
-    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contact : <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Last updated 15 December 2026.</span></div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contact : <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Last updated 16 December 2026.</span></div>
   </div>
 </footer>
 <dialog class="vm" id="videoModal" aria-label="Video player">

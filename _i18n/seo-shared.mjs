@@ -7,6 +7,9 @@ import path from 'node:path';
 export const SITE_BRAND = 'ANANTA Guide Hub';
 export const SITE_URL = 'https://anantacompass.com';
 export const SITE_LOGO = `${SITE_URL}/assets/logo.png`;
+export const GA_MEASUREMENT_ID = 'G-T3FESSK91Y';
+
+const GA_PRODUCTION_HOSTS = ['anantacompass.com', 'www.anantacompass.com'];
 
 export function cleanPagePathname(pathname) {
   let next = String(pathname || '');
@@ -355,8 +358,41 @@ export function normalizeCopyrightBrand(html) {
   return html.replace(/(©\s*\d{4}\s*)ANANTA[^<]*/gi, `$1${SITE_BRAND}`);
 }
 
+export function googleAnalyticsSnippet(measurementId = GA_MEASUREMENT_ID) {
+  if (!measurementId) return '';
+
+  return `<script>
+(function () {
+  var productionHosts = ${JSON.stringify(GA_PRODUCTION_HOSTS)};
+  if (productionHosts.indexOf(window.location.hostname) === -1) return;
+
+  var measurementId = ${JSON.stringify(measurementId)};
+  var script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(measurementId);
+  document.head.appendChild(script);
+
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', measurementId);
+})();
+</script>`;
+}
+
+export function injectGoogleAnalytics(html, measurementId = GA_MEASUREMENT_ID) {
+  if (!measurementId || /googletagmanager\.com\/gtag\/js/.test(html)) return html;
+
+  const snippet = googleAnalyticsSnippet(measurementId);
+  if (/<\/head>/i.test(html)) {
+    return html.replace(/<\/head>/i, `  ${snippet}\n</head>`);
+  }
+  return `${snippet}\n${html}`;
+}
+
 export function applySeoHead(html, canonicalUrl = '') {
   let next = normalizeCopyrightBrand(ensureOgSiteName(normalizeBrandTitleTags(html)));
   if (canonicalUrl) next = ensureMetaTag(next, 'property', 'og:url', canonicalUrl);
+  next = injectGoogleAnalytics(next);
   return next;
 }

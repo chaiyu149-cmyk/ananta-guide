@@ -10,11 +10,11 @@
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/android-chrome-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="../assets/android-chrome-512.png">
-<meta name="description" content="ANANTA Guide Hub 개인정보 처리 방식: 계정 없음, 제3자 분석 없음. 테마 설정은 브라우저에 로컬 저장됩니다.">
+<meta name="description" content="ANANTA Guide Hub 개인정보 처리 방식: 계정과 광고 없음, Google Analytics 4 사용 데이터, 로컬 테마 설정.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:title" content="개인정보 처리방침 — ANANTA Guide Hub">
-<meta property="og:description" content="계정과 제3자 분석이 없으며, 주/야간 설정은 브라우저에 로컬 저장됩니다.">
+<meta property="og:description" content="계정과 광고는 없으며, Google Analytics 4로 집계 사용량을 측정하고 주/야간 설정은 브라우저에 로컬 저장됩니다.">
 <meta property="og:image" content="https://anantacompass.com/assets/kv.webp">
 <link rel="canonical" href="https://anantacompass.com/ko/privacy-policy">
 <link rel="alternate" hreflang="en" href="https://anantacompass.com/privacy-policy">
@@ -33,9 +33,26 @@
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/base.css?v=20261215-img-fix-7">
 <link rel="stylesheet" href="../css/i18n.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTA 플레이어를 위한 독립 팬 제작 가이드 및 데이터베이스.","inLanguage":"ko","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"WebPage","name":"개인정보 처리방침","description":"ANANTA Guide Hub 개인정보 처리 방식: 계정 없음, 제3자 분석 없음. 테마 설정은 브라우저에 로컬 저장됩니다.","headline":"개인정보 처리방침","inLanguage":"ko"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTA 플레이어를 위한 독립 팬 제작 가이드 및 데이터베이스.","inLanguage":"ko","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"WebPage","name":"개인정보 처리방침","description":"ANANTA Guide Hub 개인정보 처리 방식: 계정과 광고 없음, Google Analytics 4 사용 데이터, 로컬 테마 설정.","headline":"개인정보 처리방침","inLanguage":"ko"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/ko/privacy-policy">
+  <script>
+(function () {
+  var productionHosts = ["anantacompass.com","www.anantacompass.com"];
+  if (productionHosts.indexOf(window.location.hostname) === -1) return;
+
+  var measurementId = "G-T3FESSK91Y";
+  var script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(measurementId);
+  document.head.appendChild(script);
+
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', measurementId);
+})();
+</script>
 </head>
 <body>
 <header>
@@ -67,10 +84,10 @@
 <section class="pagehead">
   <div class="wrap">
     <nav class="crumb"><a href="./">홈</a><span>›</span><span>개인정보 처리방침</span></nav>
-    <div class="kicker">사이트 정책 · 최종 업데이트: 2026년 12월 15일</div>
+    <div class="kicker">사이트 정책 · 최종 업데이트: 2026년 12월 16일</div>
     <h1>개인정보 처리방침</h1>
     <p class="lede">이 정적 가이드 사이트가 무엇을 저장하고 저장하지 않는지, 개인정보 문의 방법을 쉽게 설명합니다.</p>
-    <div class="chips"><span class="chip2 hi">계정 없음</span><span class="chip2">분석 없음</span><span class="chip2">로컬 설정</span></div>
+    <div class="chips"><span class="chip2 hi">계정 없음</span><span class="chip2">GA4 분석</span><span class="chip2">로컬 설정</span></div>
   </div>
 </section>
 
@@ -86,17 +103,17 @@
         <a href="#changes">변경 사항</a>
         <a href="#contact">Contact</a>
       </div></div>
-      <div class="card"><h4>요약</h4><p style="font-size:13px;line-height:1.7;color:var(--ink2);margin:0">이 사이트는 읽기 전용 정적 웹사이트입니다. 사용자 계정, 로그인, 댓글 양식, 결제 흐름이 없습니다. 주/야간 설정은 오직 본인 브라우저에 저장됩니다.</p></div>
+      <div class="card"><h4>요약</h4><p style="font-size:13px;line-height:1.7;color:var(--ink2);margin:0">이것은 읽기 전용 정적 웹사이트입니다. 사용자 계정, 로그인, 댓글 양식, 결제 흐름이 없습니다. 집계된 사이트 이용 현황을 파악하기 위해 Google Analytics 4를 사용하며, 주/야간 설정은 오직 본인 브라우저에 저장됩니다.</p></div>
     </aside>
     <article class="prose">
-      <div class="artmeta"><span class="chip2 hi">정책</span><span class="chip2">개인정보</span><span class="when">2026년 12월 15일 업데이트</span></div>
+      <div class="artmeta"><span class="chip2 hi">정책</span><span class="chip2">개인정보</span><span class="when">2026년 12월 16일 업데이트</span></div>
 
       <h2 id="scope">적용 범위</h2>
       <p>이 개인정보 처리방침은 독립 팬 제작 가이드 사이트인 <strong>anantacompass.com</strong>(ANANTA 가이드 Hub)에 적용됩니다. 링크된 ANANTA 공식 사이트, 커뮤니티 위키, 게임 스토어 등 제3자 웹사이트에는 적용되지 않으며, 해당 사이트에는 자체 개인정보 정책이 있습니다.</p>
 
       <h2 id="collect">수집하는 정보</h2>
       <p>이 사이트에서 계정 생성, 로그인, 구독 또는 개인정보 제출을 요청하지 않습니다. 문의 양식, 뉴스레터 양식, 댓글 섹션, 결제 기능이 없습니다. 따라서 가이드를 정상적으로 사용하는 과정에서 이름, 이메일 주소, 결제 정보나 기타 식별 정보를 받지 않습니다.</p>
-      <p>이 사이트는 정적 파일로 제공되며 제3자 광고를 표시하지 않고, 현재 Google 애널리틱스나 기타 제3자 분석 서비스를 사용하지 않습니다. 호스팅 및 콘텐츠 전송 제공업체는 사이트의 보안과 가용성 유지, 오류 진단을 위해 요청 페이지, IP 주소, 브라우저 유형, 대략적인 접속 시간 등 기본 기술 로그를 보관할 수 있습니다. 이러한 로그는 광고 프로필 생성에 사용되지 않습니다.</p>
+      <p>이 사이트는 정적 파일로 제공되며 제3자 광고를 표시하지 않습니다. 집계된 트래픽과 사이트 내 상호작용을 측정하기 위해 Google Analytics 4(GA4)를 사용합니다. GA4는 조회한 페이지, 유입 페이지, IP 주소에서 파생된 대략적인 위치, 브라우저 및 기기 정보, 참여 이벤트, 분석 쿠키 등의 정보를 처리할 수 있습니다. Google은 자체 개인정보 처리방침에 따라 이 정보를 처리할 수 있습니다. 호스팅 및 콘텐츠 전송 제공업체는 사이트의 보안과 가용성 유지, 오류 진단을 위해 요청 페이지, IP 주소, 브라우저 유형, 대략적인 접속 시간 등 기본 기술 로그를 추가로 보관할 수 있습니다. 이러한 로그는 광고 프로필 생성에 사용되지 않습니다.</p>
 
       <h2 id="local">기기 로컬 저장소</h2>
       <p>주/야간 테마 전환은 브라우저 로컬 저장소를 사용해 선택을 기억합니다. 이 값은 기기에 남으며 당사로 전송되지 않습니다. 브라우저 설정에서 사이트 데이터를 삭제하면 언제든 지울 수 있습니다. 테마 전환, 모바일 메뉴, 검색 필터, 탭 목록에는 JavaScript가 필요하며, 비활성화해도 가이드 본문은 읽을 수 있지만 해당 컨트롤은 작동하지 않습니다.</p>
@@ -132,7 +149,7 @@
         <p><a href="./">홈</a><br><a href="https://www.anantagame.com/" target="_blank" rel="noopener">공식 웹사이트</a><br><a href="corrections-sources">수정 및 출처</a><br><a href="corrections-sources#about">사이트 소개</a><br><a href="privacy-policy">개인정보 처리방침</a><br><a href="terms-of-service">서비스 약관</a><br><a href="contact">문의하기</a></p>
       </div>
     </div>
-    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>문의: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Last updated 15 December 2026.</span></div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>문의: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Last updated 16 December 2026.</span></div>
   </div>
 </footer>
 <dialog class="vm" id="videoModal" aria-label="Video player">

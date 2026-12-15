@@ -10,11 +10,11 @@
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/android-chrome-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="assets/android-chrome-512.png">
-<meta name="description" content="How ANANTA Guide Hub handles privacy: no accounts, no third-party analytics, and theme settings stored locally.">
+<meta name="description" content="How ANANTA Guide Hub handles privacy: no accounts or advertising, Google Analytics 4 usage data, and theme settings stored locally.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Privacy Policy — ANANTA Guide Hub">
-<meta property="og:description" content="No accounts or third-party analytics; the day/night preference is stored locally in your browser.">
+<meta property="og:description" content="No accounts or advertising; Google Analytics 4 measures aggregate usage, and the day/night preference is stored locally in your browser.">
 <meta property="og:image" content="https://anantacompass.com/assets/kv.webp">
 <link rel="canonical" href="https://anantacompass.com/privacy-policy">
 <link rel="alternate" hreflang="en" href="https://anantacompass.com/privacy-policy">
@@ -33,9 +33,26 @@
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=20261215-img-fix-7">
 <link rel="stylesheet" href="./css/i18n.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Independent fan-made guide and database for ANANTA players.","inLanguage":"en","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"WebPage","name":"Privacy Policy","description":"How ANANTA Guide Hub handles privacy: no accounts, no third-party analytics, and theme settings stored locally.","headline":"Privacy Policy","inLanguage":"en"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Independent fan-made guide and database for ANANTA players.","inLanguage":"en","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"WebPage","name":"Privacy Policy","description":"How ANANTA Guide Hub handles privacy: no accounts or advertising, Google Analytics 4 usage data, and theme settings stored locally.","headline":"Privacy Policy","inLanguage":"en"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/privacy-policy">
+  <script>
+(function () {
+  var productionHosts = ["anantacompass.com","www.anantacompass.com"];
+  if (productionHosts.indexOf(window.location.hostname) === -1) return;
+
+  var measurementId = "G-T3FESSK91Y";
+  var script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(measurementId);
+  document.head.appendChild(script);
+
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', measurementId);
+})();
+</script>
 </head>
 <body>
 <header>
@@ -67,10 +84,10 @@
 <section class="pagehead">
   <div class="wrap">
     <nav class="crumb"><a href="./">Home</a><span>›</span><span>Privacy policy</span></nav>
-    <div class="kicker">Site policies · Last updated 15 December 2026</div>
+    <div class="kicker">Site policies · Last updated 16 December 2026</div>
     <h1>Privacy policy</h1>
     <p class="lede">A plain-language explanation of what this static guide site stores, what it does not, and how to contact us about privacy.</p>
-    <div class="chips"><span class="chip2 hi">No accounts</span><span class="chip2">No analytics</span><span class="chip2">Local settings</span></div>
+    <div class="chips"><span class="chip2 hi">No accounts</span><span class="chip2">GA4 analytics</span><span class="chip2">Local settings</span></div>
   </div>
 </section>
 
@@ -86,17 +103,17 @@
         <a href="#changes">Changes</a>
         <a href="#contact">Contact</a>
       </div></div>
-      <div class="card"><h4>Summary</h4><p style="font-size:13px;line-height:1.7;color:var(--ink2);margin:0">This is a read-only static website. There are no user accounts, logins, comment forms or checkout flows. The day/night setting is stored only in your own browser.</p></div>
+      <div class="card"><h4>Summary</h4><p style="font-size:13px;line-height:1.7;color:var(--ink2);margin:0">This is a read-only static website. There are no user accounts, logins, comment forms or checkout flows. We use Google Analytics 4 to understand aggregate usage, and the day/night setting is stored only in your own browser.</p></div>
     </aside>
     <article class="prose">
-      <div class="artmeta"><span class="chip2 hi">Policy</span><span class="chip2">Privacy</span><span class="when">Updated 15 Dec 2026</span></div>
+      <div class="artmeta"><span class="chip2 hi">Policy</span><span class="chip2">Privacy</span><span class="when">Updated 16 Dec 2026</span></div>
 
       <h2 id="scope">Scope</h2>
       <p>This privacy policy applies to <strong>anantacompass.com</strong> (ANANTA Guide Hub), an independent fan-made guide website. It does not cover third-party websites that we link to, including the official ANANTA site, the community wiki or game storefronts. Those sites have their own privacy policies.</p>
 
       <h2 id="collect">Information we collect</h2>
       <p>We do not ask you to create an account, sign in, subscribe or submit personal details through this site. There are no contact forms, newsletter forms, comment sections or payment features on the site. We therefore do not receive names, email addresses, payment information or other identifying details from you through normal use of the guide.</p>
-      <p>The site is delivered as static files, does not display third-party advertising, and does not currently use Google Analytics or another third-party analytics service. Our hosting and content delivery provider may keep basic technical logs—such as requested pages, IP address, browser type and approximate access times—to keep the site secure and available and diagnose errors. These logs are not used by us to build advertising profiles.</p>
+      <p>The site is delivered as static files and does not display third-party advertising. We use Google Analytics 4 (GA4) to measure aggregate traffic and on-site interactions. GA4 may process information such as viewed pages, referring pages, approximate location derived from IP address, browser and device details, engagement events and analytics cookies. Google may process this information under its own privacy policy. Our hosting and content delivery provider may also keep basic technical logs—such as requested pages, IP address, browser type and approximate access times—to keep the site secure and available and diagnose errors. These logs are not used by us to build advertising profiles.</p>
 
       <h2 id="local">Local device storage</h2>
       <p>The day/night theme toggle remembers your choice using your browser’s local storage. This value stays on your device and is not transmitted to us. You can clear it at any time by clearing site data in your browser settings. The site needs JavaScript for the theme toggle, mobile menu, search filter and tabbed lists; the written guide content remains readable without it, though those controls will not function.</p>
@@ -132,7 +149,7 @@
         <p><a href="./">Home</a><br><a href="https://www.anantagame.com/" target="_blank" rel="noopener">Official website</a><br><a href="corrections-sources">Corrections &amp; sources</a><br><a href="corrections-sources#about">About this site</a><br><a href="privacy-policy">Privacy policy</a><br><a href="terms-of-service">Terms of service</a><br><a href="contact">Contact us</a></p>
       </div>
     </div>
-    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contact: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Last updated 15 December 2026.</span></div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contact: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Last updated 16 December 2026.</span></div>
   </div>
 </footer>
 <dialog class="vm" id="videoModal" aria-label="Video player">

@@ -10,11 +10,11 @@
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/android-chrome-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="../assets/android-chrome-512.png">
-<meta name="description" content="ANANTA Guide Hubのプライバシー対応：アカウント不要、第三者のアクセス解析なし。テーマ設定はブラウザにローカル保存されます。">
+<meta name="description" content="ANANTA Guide Hubのプライバシー対応：アカウント・広告なし。Google Analytics 4の利用データと、ブラウザにローカル保存されるテーマ設定について説明します。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:title" content="プライバシーポリシー — ANANTA Guide Hub">
-<meta property="og:description" content="アカウントと第三者のアクセス解析はなく、昼夜の表示設定はブラウザにローカル保存されます。">
+<meta property="og:description" content="アカウントと広告はなく、Google Analytics 4が集計された利用状況を測定します。昼夜の表示設定はブラウザにローカル保存されます。">
 <meta property="og:image" content="https://anantacompass.com/assets/kv.webp">
 <link rel="canonical" href="https://anantacompass.com/ja/privacy-policy">
 <link rel="alternate" hreflang="en" href="https://anantacompass.com/privacy-policy">
@@ -33,9 +33,26 @@
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/base.css?v=20261215-img-fix-7">
 <link rel="stylesheet" href="../css/i18n.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTAプレイヤー向けの独立したファン制作攻略・データサイト。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"WebPage","name":"プライバシーポリシー","description":"ANANTA Guide Hubのプライバシー対応：アカウント不要、第三者のアクセス解析なし。テーマ設定はブラウザにローカル保存されます。","headline":"プライバシーポリシー","inLanguage":"ja"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTAプレイヤー向けの独立したファン制作攻略・データサイト。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"WebPage","name":"プライバシーポリシー","description":"ANANTA Guide Hubのプライバシー対応：アカウント・広告なし。Google Analytics 4の利用データと、ブラウザにローカル保存されるテーマ設定について説明します。","headline":"プライバシーポリシー","inLanguage":"ja"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/ja/privacy-policy">
+  <script>
+(function () {
+  var productionHosts = ["anantacompass.com","www.anantacompass.com"];
+  if (productionHosts.indexOf(window.location.hostname) === -1) return;
+
+  var measurementId = "G-T3FESSK91Y";
+  var script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(measurementId);
+  document.head.appendChild(script);
+
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', measurementId);
+})();
+</script>
 </head>
 <body>
 <header>
@@ -67,10 +84,10 @@
 <section class="pagehead">
   <div class="wrap">
     <nav class="crumb"><a href="./">ホーム</a><span>›</span><span>プライバシーポリシー</span></nav>
-    <div class="kicker">サイトポリシー · 最終更新：2026年12月15日</div>
+    <div class="kicker">サイトポリシー · 最終更新：2026年12月16日</div>
     <h1>プライバシーポリシー</h1>
     <p class="lede">この静的ガイドサイトが保存するもの・しないもの、プライバシーについての連絡方法をわかりやすく説明します。</p>
-    <div class="chips"><span class="chip2 hi">アカウント不要</span><span class="chip2">アクセス解析なし</span><span class="chip2">ローカル設定</span></div>
+    <div class="chips"><span class="chip2 hi">アカウント不要</span><span class="chip2">GA4分析</span><span class="chip2">ローカル設定</span></div>
   </div>
 </section>
 
@@ -86,17 +103,17 @@
         <a href="#changes">変更</a>
         <a href="#contact">Contact</a>
       </div></div>
-      <div class="card"><h4>まとめ</h4><p style="font-size:13px;line-height:1.7;color:var(--ink2);margin:0">これは読み取り専用の静的ウェブサイトです。ユーザーアカウント、ログイン、コメントフォーム、購入フローはありません。昼夜の設定はあなたのブラウザにのみ保存されます。</p></div>
+      <div class="card"><h4>まとめ</h4><p style="font-size:13px;line-height:1.7;color:var(--ink2);margin:0">これは読み取り専用の静的ウェブサイトです。ユーザーアカウント、ログイン、コメントフォーム、購入フローはありません。集計されたサイト利用状況を把握するためGoogle Analytics 4を使用し、昼夜の設定はあなたのブラウザにのみ保存されます。</p></div>
     </aside>
     <article class="prose">
-      <div class="artmeta"><span class="chip2 hi">ポリシー</span><span class="chip2">プライバシー</span><span class="when">2026年12月15日更新</span></div>
+      <div class="artmeta"><span class="chip2 hi">ポリシー</span><span class="chip2">プライバシー</span><span class="when">2026年12月16日更新</span></div>
 
       <h2 id="scope">適用範囲</h2>
       <p>このプライバシーポリシーは、独立したファン制作ガイドサイトである<strong>anantacompass.com</strong>（ANANTA ガイド Hub）に適用されます。リンク先のANANTA公式サイト、コミュニティWiki、ゲームストアなどの第三者サイトには適用されません。それらのサイトには独自のプライバシーポリシーがあります。</p>
 
       <h2 id="collect">収集する情報</h2>
       <p>当サイトでアカウント作成、ログイン、購読、個人情報の送信を求めることはありません。お問い合わせフォーム、ニュースレターフォーム、コメント欄、支払い機能もありません。そのため、ガイドの通常利用によって氏名、メールアドレス、支払い情報、その他の識別情報を受け取ることはありません。</p>
-      <p>当サイトは静的ファイルとして提供され、第三者の広告を表示せず、現在は Google アナリティクスなどの第三者のアクセス解析サービスも使用していません。ホスティングおよびコンテンツ配信プロバイダーは、サイトの安全性と可用性の維持、エラーの診断のため、要求されたページ、IPアドレス、ブラウザの種類、おおよそのアクセス時刻などの基本的な技術ログを保持する場合があります。これらのログを広告プロファイルの構築に使用することはありません。</p>
+      <p>当サイトは静的ファイルとして提供され、第三者の広告を表示しません。集計されたトラフィックとサイト内の操作を測定するためGoogle Analytics 4（GA4）を使用します。GA4は、閲覧したページ、参照元ページ、IPアドレスから推定されるおおよその位置、ブラウザとデバイスの情報、エンゲージメントイベント、分析Cookieなどの情報を処理する場合があります。Googleは自身のプライバシーポリシーに基づいてこれらの情報を処理することがあります。また、ホスティングおよびコンテンツ配信プロバイダーは、サイトの安全性と可用性の維持、エラー診断のため、要求されたページ、IPアドレス、ブラウザの種類、おおよそのアクセス時刻などの基本的な技術ログを保持する場合があります。これらのログを広告プロファイルの構築に使用することはありません。</p>
 
       <h2 id="local">端末内ローカル保存</h2>
       <p>昼夜のテーマ切り替えは、ブラウザのローカルストレージを使って選択を記憶します。この値は端末に残り、当サイトへ送信されません。ブラウザ設定でサイトデータを消去すると、いつでも削除できます。テーマ切り替え、モバイルメニュー、検索フィルター、タブ付きリストにはJavaScriptが必要です。JavaScriptが無効でも攻略の文章は読めますが、これらの操作は機能しません。</p>
@@ -132,7 +149,7 @@
         <p><a href="./">ホーム</a><br><a href="https://www.anantagame.com/" target="_blank" rel="noopener">公式サイト</a><br><a href="corrections-sources">修正と情報源</a><br><a href="corrections-sources#about">このサイトについて</a><br><a href="privacy-policy">プライバシーポリシー</a><br><a href="terms-of-service">利用規約</a><br><a href="contact">お問い合わせ</a></p>
       </div>
     </div>
-    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>お問い合わせ： <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Last updated 15 December 2026.</span></div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>お問い合わせ： <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Last updated 16 December 2026.</span></div>
   </div>
 </footer>
 <dialog class="vm" id="videoModal" aria-label="Video player">
