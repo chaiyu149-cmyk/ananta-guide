@@ -1,0 +1,553 @@
+{
+  "source": "guides.html",
+  "meta": {
+    "en": {
+      "title": "Guides — ANANTA Guide Hub",
+      "description": "Independent ANANTA guides for release status, platforms, accounts, systems, PC requirements, pre-registration and terminology.",
+      "ogTitle": "ANANTA Guides",
+      "ogDescription": "Answer-first guides for release, platforms, accounts, systems, PC setup and terminology.",
+      "headline": "ANANTA Guides"
+    },
+    "ja": {
+      "title": "攻略ガイド一覧 — ANANTA Guide Hub",
+      "description": "リリース状況、プラットフォーム、アカウント、システム、PC要件、事前登録、用語を扱う独立したANANTA攻略ガイド。",
+      "ogTitle": "ANANTA攻略ガイド",
+      "ogDescription": "リリース、プラットフォーム、アカウント、システム、PC設定、用語をすばやく確認。",
+      "headline": "ANANTA攻略ガイド"
+    },
+    "ko": {
+      "title": "가이드 모음 — ANANTA Guide Hub",
+      "description": "출시 상태, 플랫폼, 계정, 시스템, PC 사양, 사전 등록과 용어를 다루는 독립 ANANTA 가이드.",
+      "ogTitle": "ANANTA 가이드",
+      "ogDescription": "출시, 플랫폼, 계정, 시스템, PC 설정, 용어를 빠르게 확인하세요.",
+      "headline": "ANANTA 가이드"
+    },
+    "de": {
+      "title": "Guides — ANANTA Guide Hub",
+      "description": "Unabhängige ANANTA-Guides zu Release-Status, Plattformen, Konten, Systemen, PC-Anforderungen, Vorregistrierung und Begriffen.",
+      "ogTitle": "ANANTA Guides",
+      "ogDescription": "Antwortorientierte Guides zu Release, Plattformen, Konten, Systemen, PC-Setup und Begriffen.",
+      "headline": "ANANTA Guides"
+    },
+    "fr": {
+      "title": "Guides — ANANTA Guide Hub",
+      "description": "Guides ANANTA indépendants sur la sortie, les plateformes, les comptes, les systèmes, la config PC, la préinscription et la terminologie.",
+      "ogTitle": "Guides ANANTA",
+      "ogDescription": "Des guides directs sur la sortie, les plateformes, les comptes, les systèmes, le PC et les termes du jeu.",
+      "headline": "Guides ANANTA"
+    },
+    "es": {
+      "title": "Guías — ANANTA Guide Hub",
+      "description": "Guías independientes de ANANTA sobre lanzamiento, plataformas, cuentas, sistemas, requisitos de PC, preregistro y terminología.",
+      "ogTitle": "Guías de ANANTA",
+      "ogDescription": "Guías directas sobre lanzamiento, plataformas, cuentas, sistemas, configuración de PC y terminología.",
+      "headline": "Guías de ANANTA"
+    },
+    "pt-BR": {
+      "title": "Guias — ANANTA Guide Hub",
+      "description": "Guias independentes de ANANTA sobre lançamento, plataformas, contas, sistemas, requisitos de PC, pré-registro e terminologia.",
+      "ogTitle": "Guias do ANANTA",
+      "ogDescription": "Guias diretos sobre lançamento, plataformas, contas, sistemas, PC e terminologia.",
+      "headline": "Guias do ANANTA"
+    },
+    "zh-Hant": {
+      "title": "攻略總覽 — ANANTA Guide Hub",
+      "description": "獨立 ANANTA 攻略，涵蓋上市狀態、平台、帳號、系統、PC 配備、預先註冊與術語。",
+      "ogTitle": "ANANTA 攻略總覽",
+      "ogDescription": "優先提供答案的上市、平台、帳號、系統、PC 設定與術語攻略。",
+      "headline": "ANANTA 攻略總覽"
+    }
+  },
+  "rows": [
+    {
+      "en": "Guide library · 11 guides",
+      "ja": "ガイドライブラリ · 11本",
+      "ko": "가이드 라이브러리 · 11개",
+      "de": "Guide-Bibliothek · 11 Guides",
+      "fr": "Bibliothèque de guides · 11 guides",
+      "es": "Biblioteca de guías · 11 guías",
+      "pt-BR": "Biblioteca de guias · 11 guias",
+      "zh-Hant": "攻略庫 · 11 篇"
+    },
+    {
+      "en": "ANANTA Guides",
+      "ja": "ANANTA攻略ガイド",
+      "ko": "ANANTA 가이드",
+      "de": "ANANTA Guides",
+      "fr": "Guides ANANTA",
+      "es": "Guías de ANANTA",
+      "pt-BR": "Guias do ANANTA",
+      "zh-Hant": "ANANTA 攻略總覽"
+    },
+    {
+      "en": "Answer-first guides for the questions players ask before ANANTA launches: release status, platforms, accounts, systems, PC setup and the words the game uses.",
+      "ja": "ANANTAのリリース前にプレイヤーが抱く疑問に先に答えるガイド集。リリース状況、プラットフォーム、アカウント、システム、PC設定、ゲーム用語を扱います。",
+      "ko": "ANANTA 출시 전 플레이어가 묻는 질문에 먼저 답하는 가이드입니다. 출시 상태, 플랫폼, 계정, 시스템, PC 설정과 게임 용어를 다룹니다.",
+      "de": "Antwortorientierte Guides zu den wichtigsten Fragen vor dem ANANTA-Launch: Status, Plattformen, Konten, Systeme, PC-Setup und Begriffe.",
+      "fr": "Des guides qui répondent d’abord aux questions avant la sortie d’ANANTA : statut, plateformes, comptes, systèmes, configuration PC et vocabulaire du jeu.",
+      "es": "Guías centradas en respuestas para las dudas previas al lanzamiento de ANANTA: estado, plataformas, cuentas, sistemas, configuración de PC y vocabulario.",
+      "pt-BR": "Guias diretos para as dúvidas antes do lançamento do ANANTA: status, plataformas, contas, sistemas, configuração de PC e termos do jogo.",
+      "zh-Hant": "針對 ANANTA 上市前常見問題優先提供答案，涵蓋上市狀態、平台、帳號、系統、PC 設定與遊戲術語。"
+    },
+    {
+      "en": "11 guides",
+      "ja": "11本のガイド",
+      "ko": "가이드 11개",
+      "de": "11 Guides",
+      "fr": "11 guides",
+      "es": "11 guías",
+      "pt-BR": "11 guias",
+      "zh-Hant": "11 篇攻略"
+    },
+    {
+      "en": "Written independently",
+      "ja": "独立制作",
+      "ko": "독립 제작",
+      "de": "Unabhängig erstellt",
+      "fr": "Rédaction indépendante",
+      "es": "Redacción independiente",
+      "pt-BR": "Produção independente",
+      "zh-Hant": "獨立撰寫"
+    },
+    {
+      "en": "Updated as facts change",
+      "ja": "事実の変化に合わせて更新",
+      "ko": "사실 변경 시 업데이트",
+      "de": "Aktualisiert bei neuen Fakten",
+      "fr": "Mis à jour selon les faits",
+      "es": "Actualizado cuando cambian los hechos",
+      "pt-BR": "Atualizado conforme os fatos mudam",
+      "zh-Hant": "隨事實更新"
+    },
+    {
+      "en": "Start here if you have two minutes",
+      "ja": "2分だけならここから",
+      "ko": "2분만 있다면 여기서 시작",
+      "de": "Starte hier, wenn du zwei Minuten hast",
+      "fr": "Commencez ici si vous avez deux minutes",
+      "es": "Empieza aquí si tienes dos minutos",
+      "pt-BR": "Comece aqui se tiver dois minutos",
+      "zh-Hant": "只有兩分鐘就從這裡開始"
+    },
+    {
+      "en": "Read the <a href=\"guides/release-date-platforms.html\">release and platform tracker</a>, then the <a href=\"guides/beginner-guide.html\">beginner guide</a>. Those two cover most first questions.",
+      "ja": "まず<a href=\"guides/release-date-platforms.html\">リリース日とプラットフォーム追跡</a>、次に<a href=\"guides/beginner-guide.html\">初心者ガイド</a>を読んでください。最初の疑問の多くをカバーしています。",
+      "ko": "<a href=\"guides/release-date-platforms.html\">출시일 및 플랫폼 추적</a>을 읽은 뒤 <a href=\"guides/beginner-guide.html\">초보자 가이드</a>를 보세요. 첫 질문 대부분을 다룹니다.",
+      "de": "Lies den <a href=\"guides/release-date-platforms.html\">Release- und Plattform-Tracker</a> und danach den <a href=\"guides/beginner-guide.html\">Einsteiger-Guide</a>. Damit sind die meisten ersten Fragen abgedeckt.",
+      "fr": "Lisez le <a href=\"guides/release-date-platforms.html\">suivi de la date de sortie et des plateformes</a>, puis le <a href=\"guides/beginner-guide.html\">guide débutant</a>. Ces deux pages couvrent la plupart des premières questions.",
+      "es": "Lee el <a href=\"guides/release-date-platforms.html\">seguimiento de fecha y plataformas</a> y después la <a href=\"guides/beginner-guide.html\">guía para principiantes</a>. Cubren la mayoría de dudas iniciales.",
+      "pt-BR": "Leia o <a href=\"guides/release-date-platforms.html\">rastreador de data e plataformas</a> e depois o <a href=\"guides/beginner-guide.html\">guia para iniciantes</a>. Eles cobrem a maioria das primeiras dúvidas.",
+      "zh-Hant": "先閱讀<a href=\"guides/release-date-platforms.html\">上市日期與平台追蹤</a>，再看<a href=\"guides/beginner-guide.html\">新手指南</a>；這兩篇可涵蓋多數入門問題。"
+    },
+    {
+      "en": "Release &amp; platform",
+      "ja": "リリースとプラットフォーム",
+      "ko": "출시 및 플랫폼",
+      "de": "Release & Plattformen",
+      "fr": "Sortie et plateformes",
+      "es": "Lanzamiento y plataformas",
+      "pt-BR": "Lançamento e plataformas",
+      "zh-Hant": "上市與平台"
+    },
+    {
+      "en": "Dates, stores and platform decisions",
+      "ja": "日程、ストア、プラットフォーム選択",
+      "ko": "일정, 스토어, 플랫폼 선택",
+      "de": "Termine, Stores und Plattformentscheidungen",
+      "fr": "Dates, boutiques et choix de plateforme",
+      "es": "Fechas, tiendas y decisiones de plataforma",
+      "pt-BR": "Datas, lojas e escolhas de plataforma",
+      "zh-Hant": "日期、商店與平台選擇"
+    },
+    {
+      "en": "Getting started",
+      "ja": "始め方",
+      "ko": "시작하기",
+      "de": "Erste Schritte",
+      "fr": "Premiers pas",
+      "es": "Primeros pasos",
+      "pt-BR": "Primeiros passos",
+      "zh-Hant": "入門"
+    },
+    {
+      "en": "Your first hours and your account",
+      "ja": "最初の数時間とアカウント",
+      "ko": "첫 시간과 계정",
+      "de": "Die ersten Stunden und dein Konto",
+      "fr": "Vos premières heures et votre compte",
+      "es": "Tus primeras horas y tu cuenta",
+      "pt-BR": "Suas primeiras horas e sua conta",
+      "zh-Hant": "開局數小時與帳號"
+    },
+    {
+      "en": "Systems",
+      "ja": "システム",
+      "ko": "시스템",
+      "de": "Systeme",
+      "fr": "Systèmes",
+      "es": "Sistemas",
+      "pt-BR": "Sistemas",
+      "zh-Hant": "系統"
+    },
+    {
+      "en": "How combat, progression and the city work",
+      "ja": "戦闘、成長、都市の仕組み",
+      "ko": "전투, 성장, 도시 작동 방식",
+      "de": "Wie Kampf, Fortschritt und Stadt funktionieren",
+      "fr": "Fonctionnement du combat, de la progression et de la ville",
+      "es": "Cómo funcionan el combate, la progresión y la ciudad",
+      "pt-BR": "Como funcionam combate, progressão e cidade",
+      "zh-Hant": "戰鬥、成長與城市運作方式"
+    },
+    {
+      "en": "Performance &amp; reference",
+      "ja": "性能とリファレンス",
+      "ko": "성능 및 참고 자료",
+      "de": "Performance & Referenz",
+      "fr": "Performance et référence",
+      "es": "Rendimiento y referencia",
+      "pt-BR": "Desempenho e referência",
+      "zh-Hant": "效能與參考資料"
+    },
+    {
+      "en": "Hardware checks and quick answers",
+      "ja": "ハードウェア確認とクイック回答",
+      "ko": "하드웨어 점검과 빠른 답변",
+      "de": "Hardware-Prüfungen und schnelle Antworten",
+      "fr": "Vérifications matérielles et réponses rapides",
+      "es": "Comprobaciones de hardware y respuestas rápidas",
+      "pt-BR": "Verificações de hardware e respostas rápidas",
+      "zh-Hant": "硬體檢查與快速解答"
+    },
+    {
+      "en": "Official status",
+      "ja": "公式状況",
+      "ko": "공식 상태",
+      "de": "Offizieller Status",
+      "fr": "Statut officiel",
+      "es": "Estado oficial",
+      "pt-BR": "Status oficial",
+      "zh-Hant": "官方狀態"
+    },
+    {
+      "en": "Release date and platforms",
+      "ja": "リリース日と対応プラットフォーム",
+      "ko": "출시일 및 지원 플랫폼",
+      "de": "Release-Termin und Plattformen",
+      "fr": "Date de sortie et plateformes",
+      "es": "Fecha de lanzamiento y plataformas",
+      "pt-BR": "Data de lançamento e plataformas",
+      "zh-Hant": "上市日期與平台"
+    },
+    {
+      "en": "The confirmed global date, four platforms and what is still open.",
+      "ja": "確定したグローバル日程、4つのプラットフォーム、未確定事項。",
+      "ko": "확정된 글로벌 날짜, 4개 플랫폼과 남은 질문.",
+      "de": "Der bestätigte globale Termin, vier Plattformen und offene Fragen.",
+      "fr": "Date mondiale confirmée, quatre plateformes et points encore ouverts.",
+      "es": "Fecha global confirmada, cuatro plataformas y dudas pendientes.",
+      "pt-BR": "Data global confirmada, quatro plataformas e o que ainda está em aberto.",
+      "zh-Hant": "已確認的全球日期、四個平台與尚未公布的事項。"
+    },
+    {
+      "en": "Platform choice",
+      "ja": "プラットフォーム選択",
+      "ko": "플랫폼 선택",
+      "de": "Plattformwahl",
+      "fr": "Choix de plateforme",
+      "es": "Elección de plataforma",
+      "pt-BR": "Escolha de plataforma",
+      "zh-Hant": "平台選擇"
+    },
+    {
+      "en": "Crossplay and cross-save tracker",
+      "ja": "クロスプレイ・クロスセーブ追跡",
+      "ko": "크로스플레이 및 크로스세이브 추적",
+      "de": "Crossplay- und Cross-Save-Tracker",
+      "fr": "Suivi cross-play et cross-save",
+      "es": "Seguimiento de crossplay y guardado cruzado",
+      "pt-BR": "Rastreador de crossplay e cross-save",
+      "zh-Hant": "跨平台連線與進度互通追蹤"
+    },
+    {
+      "en": "What is known about linking accounts and shared progress.",
+      "ja": "アカウント連携と進行状況共有の現時点。",
+      "ko": "계정 연동과 진행도 공유에 대해 알려진 내용.",
+      "de": "Was zu Kontoverknüpfung und gemeinsamem Fortschritt bekannt ist.",
+      "fr": "Ce qui est connu sur la liaison des comptes et la progression partagée.",
+      "es": "Qué se sabe sobre vincular cuentas y compartir progreso.",
+      "pt-BR": "O que se sabe sobre vínculo de contas e progresso compartilhado.",
+      "zh-Hant": "帳號連動與進度共享的已知資訊。"
+    },
+    {
+      "en": "Tests and demos",
+      "ja": "テストとデモ",
+      "ko": "테스트 및 시연",
+      "de": "Tests und Demos",
+      "fr": "Tests et démos",
+      "es": "Pruebas y demos",
+      "pt-BR": "Testes e demos",
+      "zh-Hant": "測試與試玩"
+    },
+    {
+      "en": "Beta and playtest tracker",
+      "ja": "βテスト＆プレイテスト追跡",
+      "ko": "베타 및 플레이테스트 추적",
+      "de": "Beta- und Playtest-Tracker",
+      "fr": "Suivi des bêtas et tests jouables",
+      "es": "Seguimiento de beta y pruebas",
+      "pt-BR": "Rastreador de beta e playtests",
+      "zh-Hant": "Beta 與試玩測試追蹤"
+    },
+    {
+      "en": "TGS, Gamescom and the Shanghai playtest, separated from rumours.",
+      "ja": "TGS、Gamescom、上海プレイテストをうわさと区別して整理。",
+      "ko": "TGS, Gamescom, 상하이 플레이테스트를 루머와 분리해 정리.",
+      "de": "TGS, Gamescom und Shanghai-Test, getrennt von Gerüchten.",
+      "fr": "TGS, gamescom et test de Shanghai, distincts des rumeurs.",
+      "es": "TGS, Gamescom y prueba de Shanghái, separados de rumores.",
+      "pt-BR": "TGS, Gamescom e teste de Xangai, separados de rumores.",
+      "zh-Hant": "區分 TGS、Gamescom、上海試玩與傳聞。"
+    },
+    {
+      "en": "Beginner guide: before day one",
+      "ja": "初心者ガイド：リリース初日までに",
+      "ko": "초보자 가이드: 출시일 전 준비",
+      "de": "Einsteiger-Guide: vor Tag eins",
+      "fr": "Guide débutant : avant le premier jour",
+      "es": "Guía para principiantes: antes del primer día",
+      "pt-BR": "Guia para iniciantes: antes do primeiro dia",
+      "zh-Hant": "新手指南：上市前先了解"
+    },
+    {
+      "en": "Movement, combat, jobs and a first-session checklist.",
+      "ja": "移動、戦闘、仕事、最初のセッションのチェックリスト。",
+      "ko": "이동, 전투, 직업과 첫 플레이 체크리스트.",
+      "de": "Bewegung, Kampf, Berufe und eine Checkliste für die erste Sitzung.",
+      "fr": "Déplacement, combat, métiers et check-list de première session.",
+      "es": "Movimiento, combate, trabajos y lista para la primera sesión.",
+      "pt-BR": "Movimento, combate, empregos e checklist inicial.",
+      "zh-Hant": "移動、戰鬥、職業與首次遊玩清單。"
+    },
+    {
+      "en": "Account planning",
+      "ja": "アカウント計画",
+      "ko": "계정 계획",
+      "de": "Kontoplanung",
+      "fr": "Planification du compte",
+      "es": "Planificación de cuenta",
+      "pt-BR": "Planejamento de conta",
+      "zh-Hant": "帳號規劃"
+    },
+    {
+      "en": "Reroll and account reset guide",
+      "ja": "リセマラとアカウントリセットガイド",
+      "ko": "리세마라 및 계정 초기화 가이드",
+      "de": "Reroll- und Account-Reset-Guide",
+      "fr": "Guide reroll et réinitialisation de compte",
+      "es": "Guía de reroll y reinicio de cuenta",
+      "pt-BR": "Guia de reroll e reset de conta",
+      "zh-Hant": "首抽重刷與帳號重置指南"
+    },
+    {
+      "en": "Why a pull-based reset does not apply to this game.",
+      "ja": "ガチャ前提のリセットが通用しない理由。",
+      "ko": "뽑기 기반 초기화가 이 게임에 적용되지 않는 이유.",
+      "de": "Warum ein pull-basierter Reset hier nicht passt.",
+      "fr": "Pourquoi la réinitialisation basée sur les tirages ne s’applique pas.",
+      "es": "Por qué no aplica un reinicio basado en tiradas.",
+      "pt-BR": "Por que um reset baseado em pulls não se aplica.",
+      "zh-Hant": "為何基於抽卡的重刷不適用於本作。"
+    },
+    {
+      "en": "Before launch",
+      "ja": "リリース前",
+      "ko": "출시 전",
+      "de": "Vor dem Launch",
+      "fr": "Avant le lancement",
+      "es": "Antes del lanzamiento",
+      "pt-BR": "Antes do lançamento",
+      "zh-Hant": "上市前"
+    },
+    {
+      "en": "Pre-registration guide",
+      "ja": "事前登録ガイド",
+      "ko": "사전 등록 가이드",
+      "de": "Vorregistrierungs-Guide",
+      "fr": "Guide de préinscription",
+      "es": "Guía de preregistro",
+      "pt-BR": "Guia de pré-registro",
+      "zh-Hant": "預先註冊指南"
+    },
+    {
+      "en": "Where to register, reward tiers and account safety.",
+      "ja": "登録先、報酬ティア、アカウント安全。",
+      "ko": "등록처, 보상 단계, 계정 보안.",
+      "de": "Registrierungsorte, Belohnungsstufen und Kontosicherheit.",
+      "fr": "Où s’inscrire, paliers de récompenses et sécurité du compte.",
+      "es": "Dónde registrarse, niveles de recompensa y seguridad.",
+      "pt-BR": "Onde registrar, metas de recompensa e segurança da conta.",
+      "zh-Hant": "註冊管道、獎勵門檻與帳號安全。"
+    },
+    {
+      "en": "Combat, traversal, city",
+      "ja": "戦闘、移動、都市",
+      "ko": "전투, 이동, 도시",
+      "de": "Kampf, Fortbewegung, Stadt",
+      "fr": "Combat, déplacement, ville",
+      "es": "Combate, desplazamiento, ciudad",
+      "pt-BR": "Combate, locomoção, cidade",
+      "zh-Hant": "戰鬥、移動、城市"
+    },
+    {
+      "en": "Core systems guide",
+      "ja": "コアシステムガイド",
+      "ko": "핵심 시스템 가이드",
+      "de": "Core-Systems-Guide",
+      "fr": "Guide des systèmes principaux",
+      "es": "Guía de sistemas principales",
+      "pt-BR": "Guia dos sistemas principais",
+      "zh-Hant": "核心系統指南"
+    },
+    {
+      "en": "The connected loop of traversal, combat and city life.",
+      "ja": "移動、戦闘、都市生活がつながる循環。",
+      "ko": "이동, 전투, 도시 생활이 이어지는 순환.",
+      "de": "Der verbundene Kreislauf aus Fortbewegung, Kampf und Stadtleben.",
+      "fr": "La boucle connectée du déplacement, du combat et de la vie urbaine.",
+      "es": "El ciclo conectado de desplazamiento, combate y vida urbana.",
+      "pt-BR": "O ciclo conectado de locomoção, combate e vida urbana.",
+      "zh-Hant": "移動、戰鬥與城市生活相連的循環。"
+    },
+    {
+      "en": "Spending tracker",
+      "ja": "課金トラッカー",
+      "ko": "과금 추적",
+      "de": "Ausgaben-Tracker",
+      "fr": "Suivi des dépenses",
+      "es": "Seguimiento de gasto",
+      "pt-BR": "Rastreador de gastos",
+      "zh-Hant": "消費追蹤"
+    },
+    {
+      "en": "Gacha and monetization tracker",
+      "ja": "ガチャ＆マネタイズ追跡",
+      "ko": "가챠 및 수익화 추적",
+      "de": "Gacha- & Monetarisierungs-Tracker",
+      "fr": "Suivi du gacha et de la monétisation",
+      "es": "Seguimiento de gacha y monetización",
+      "pt-BR": "Rastreador de gacha e monetização",
+      "zh-Hant": "抽卡與營運付費追蹤"
+    },
+    {
+      "en": "No character gacha — and what paid extras still mean.",
+      "ja": "キャラガチャはなし。それでも存在する有料要素とは。",
+      "ko": "캐릭터 가챠 없음 — 그래도 있는 유료 요소의 의미.",
+      "de": "Kein Charakter-Gacha — und was bezahlte Extras bedeuten.",
+      "fr": "Pas de gacha de personnages — et ce que signifient les extras payants.",
+      "es": "Sin gacha de personajes, y qué significan los extras de pago.",
+      "pt-BR": "Sem gacha de personagens — e o que os extras pagos significam.",
+      "zh-Hant": "沒有角色抽卡；仍有的付費項目代表什麼。"
+    },
+    {
+      "en": "Roster progression",
+      "ja": "仲間キャラの成長",
+      "ko": "로스터 성장",
+      "de": "Kaderfortschritt",
+      "fr": "Progression de l’équipe",
+      "es": "Progresión de la plantilla",
+      "pt-BR": "Progressão do elenco",
+      "zh-Hant": "隊伍成長"
+    },
+    {
+      "en": "How characters join your crew",
+      "ja": "キャラクターが仲間になる方法",
+      "ko": "캐릭터가 크루에 합류하는 방식",
+      "de": "Wie Charaktere der Crew beitreten",
+      "fr": "Comment les personnages rejoignent l’équipe",
+      "es": "Cómo se unen los personajes al equipo",
+      "pt-BR": "Como os personagens entram para a equipe",
+      "zh-Hant": "角色如何加入隊伍"
+    },
+    {
+      "en": "How characters join and when you can switch.",
+      "ja": "加入方法と切り替え可能になるタイミング。",
+      "ko": "캐릭터 합류 방식과 교체 가능 시점.",
+      "de": "Wie Charaktere beitreten und wann du wechseln kannst.",
+      "fr": "Comment les personnages rejoignent l’équipe et quand changer.",
+      "es": "Cómo se unen y cuándo puedes cambiar de personaje.",
+      "pt-BR": "Como os personagens entram e quando você pode trocar.",
+      "zh-Hant": "角色加入方式與可切換時機。"
+    },
+    {
+      "en": "Hardware check",
+      "ja": "ハードウェア確認",
+      "ko": "하드웨어 점검",
+      "de": "Hardware-Prüfung",
+      "fr": "Vérification matérielle",
+      "es": "Comprobación de hardware",
+      "pt-BR": "Verificação de hardware",
+      "zh-Hant": "硬體檢查"
+    },
+    {
+      "en": "PC requirements and settings",
+      "ja": "PC必要スペックと設定",
+      "ko": "PC 사양 및 설정",
+      "de": "PC-Anforderungen und Einstellungen",
+      "fr": "Configuration PC et réglages",
+      "es": "Requisitos de PC y ajustes",
+      "pt-BR": "Requisitos de PC e configurações",
+      "zh-Hant": "PC 配備需求與設定"
+    },
+    {
+      "en": "TapTap reference specs, Steam status and launch preparation.",
+      "ja": "TapTap参考スペック、Steam状況、リリース準備。",
+      "ko": "TapTap 참고 사양, Steam 상태, 출시 준비.",
+      "de": "TapTap-Referenzwerte, Steam-Status und Launch-Vorbereitung.",
+      "fr": "Specs de référence TapTap, statut Steam et préparation au lancement.",
+      "es": "Especificaciones de TapTap, estado de Steam y preparación.",
+      "pt-BR": "Specs de referência da TapTap, status da Steam e preparação.",
+      "zh-Hant": "TapTap 參考規格、Steam 狀態與上市準備。"
+    },
+    {
+      "en": "Chaos, Espers, factions",
+      "ja": "カオス、エスパー、組織",
+      "ko": "카오스, 에스퍼, 세력",
+      "de": "Chaos, Espers, Fraktionen",
+      "fr": "Chaos, Espers, factions",
+      "es": "Chaos, Espers, facciones",
+      "pt-BR": "Chaos, Espers, facções",
+      "zh-Hant": "混厄、異能者、陣營"
+    },
+    {
+      "en": "Terminology and glossary",
+      "ja": "用語とグロッサリー",
+      "ko": "용어 및 용어집",
+      "de": "Begriffe und Glossar",
+      "fr": "Terminologie et glossaire",
+      "es": "Terminología y glosario",
+      "pt-BR": "Terminologia e glossário",
+      "zh-Hant": "術語與詞彙表"
+    },
+    {
+      "en": "Short definitions for Chaos, Espers, factions and jobs.",
+      "ja": "カオス、エスパー、組織、仕事の簡潔な定義。",
+      "ko": "카오스, 에스퍼, 세력, 직업에 대한 짧은 정의.",
+      "de": "Kurze Definitionen zu Chaos, Espers, Fraktionen und Berufen.",
+      "fr": "Définitions courtes sur Chaos, Espers, factions et métiers.",
+      "es": "Definiciones breves de Chaos, Espers, facciones y trabajos.",
+      "pt-BR": "Definições curtas de Chaos, Espers, facções e empregos.",
+      "zh-Hant": "混厄、異能者、陣營與職業的簡短定義。"
+    },
+    {
+      "en": "Read guide ↗",
+      "ja": "ガイドを読む ↗",
+      "ko": "가이드 읽기 ↗",
+      "de": "Guide lesen ↗",
+      "fr": "Lire le guide ↗",
+      "es": "Leer guía ↗",
+      "pt-BR": "Ler guia ↗",
+      "zh-Hant": "閱讀攻略 ↗"
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "source": "corrections-sources.html",
+  "meta": {
+    "en": {
+      "title": "Corrections & Sources — ANANTA Guide Hub",
+      "description": "Licensed sources, credits and correction policy for ANANTA Guide Hub: CC BY-SA 3.0 wiki attribution and contact details.",
+      "ogTitle": "Corrections & Sources — ANANTA Guide Hub",
+      "ogDescription": "Source hierarchy, licensing, status labels and how to report corrections.",
+      "headline": "Corrections & Sources"
+    },
+    "ja": {
+      "title": "修正と情報源 — ANANTA Guide Hub",
+      "description": "ANANTA Guide Hubのライセンス付き情報源、クレジット、修正方針。CC BY-SA 3.0のWiki帰属表示と連絡先を含みます。",
+      "ogTitle": "修正と情報源 — ANANTA Guide Hub",
+      "ogDescription": "情報源の優先順位、ライセンス、ステータス表示、修正報告方法。",
+      "headline": "修正と情報源"
+    },
+    "ko": {
+      "title": "수정 및 출처 — ANANTA Guide Hub",
+      "description": "ANANTA Guide Hub의 라이선스 출처, 크레딧, 수정 정책: CC BY-SA 3.0 위키 저작자 표시와 연락처.",
+      "ogTitle": "수정 및 출처 — ANANTA Guide Hub",
+      "ogDescription": "출처 우선순위, 라이선스, 상태 라벨, 수정 제보 방법.",
+      "headline": "수정 및 출처"
+    },
+    "de": {
+      "title": "Korrekturen & Quellen — ANANTA Guide Hub",
+      "description": "Lizenzierte Quellen, Credits und Korrekturrichtlinie für ANANTA Guide Hub: CC BY-SA 3.0-Wiki-Nennung und Kontakt.",
+      "ogTitle": "Korrekturen & Quellen — ANANTA Guide Hub",
+      "ogDescription": "Quellenhierarchie, Lizenzen, Statuslabels und Korrekturwege.",
+      "headline": "Korrekturen & Quellen"
+    },
+    "fr": {
+      "title": "Corrections et sources — ANANTA Guide Hub",
+      "description": "Sources sous licence, crédits et politique de correction d’ANANTA Guide Hub : attribution CC BY-SA 3.0 du wiki et contact.",
+      "ogTitle": "Corrections et sources — ANANTA Guide Hub",
+      "ogDescription": "Hiérarchie des sources, licences, labels de statut et signalement des corrections.",
+      "headline": "Corrections et sources"
+    },
+    "es": {
+      "title": "Correcciones y fuentes — ANANTA Guide Hub",
+      "description": "Fuentes con licencia, créditos y política de corrección de ANANTA Guide Hub: atribución CC BY-SA 3.0 al wiki y contacto.",
+      "ogTitle": "Correcciones y fuentes — ANANTA Guide Hub",
+      "ogDescription": "Jerarquía de fuentes, licencias, etiquetas de estado y cómo informar correcciones.",
+      "headline": "Correcciones y fuentes"
+    },
+    "pt-BR": {
+      "title": "Correções e fontes — ANANTA Guide Hub",
+      "description": "Fontes licenciadas, créditos e política de correção do ANANTA Guide Hub: atribuição CC BY-SA 3.0 da wiki e contato.",
+      "ogTitle": "Correções e fontes — ANANTA Guide Hub",
+      "ogDescription": "Hierarquia de fontes, licenças, selos de status e como enviar correções.",
+      "headline": "Correções e fontes"
+    },
+    "zh-Hant": {
+      "title": "修正與來源 — ANANTA Guide Hub",
+      "description": "ANANTA Guide Hub 的授權來源、署名與修正政策，包含 CC BY-SA 3.0 Wiki 署名及聯絡方式。",
+      "ogTitle": "修正與來源 — ANANTA Guide Hub",
+      "ogDescription": "來源層級、授權、狀態標籤與修正回報方式。",
+      "headline": "修正與來源"
+    }
+  },
+  "rows": [
+    {
+      "en": "Editorial policy · Licensed sources and corrections",
+      "ja": "編集方針 · ライセンス情報源と修正",
+      "ko": "편집 정책 · 라이선스 출처와 수정",
+      "de": "Redaktionsrichtlinie · Lizenzierte Quellen und Korrekturen",
+      "fr": "Politique éditoriale · Sources sous licence et corrections",
+      "es": "Política editorial · Fuentes con licencia y correcciones",
+      "pt-BR": "Política editorial · Fontes licenciadas e correções",
+      "zh-Hant": "編輯政策 · 授權來源與修正"
+    },
+    {
+      "en": "Corrections & sources",
+      "ja": "修正と情報源",
+      "ko": "수정 및 출처",
+      "de": "Korrekturen & Quellen",
+      "fr": "Corrections et sources",
+      "es": "Correcciones y fuentes",
+      "pt-BR": "Correções e fontes",
+      "zh-Hant": "修正與來源"
+    },
+    {
+      "en": "This is the only page that explains where our information comes from, how reliable it is, and how to report a correction. Individual pages stay short and readable.",
+      "ja": "情報の出所、信頼性、修正の報告方法をまとめた唯一のページです。各ページは短く読みやすさを保ちます。",
+      "ko": "정보 출처, 신뢰도, 수정 제보 방법을 설명하는 유일한 페이지입니다. 개별 페이지는 짧고 읽기 쉽게 유지합니다.",
+      "de": "Dies ist die einzige Seite, die Herkunft, Verlässlichkeit und Korrekturwege erklärt. Die einzelnen Seiten bleiben kurz und lesbar.",
+      "fr": "C’est la seule page expliquant l’origine des informations, leur fiabilité et la manière de signaler une correction. Les pages restent courtes et lisibles.",
+      "es": "Esta es la única página que explica de dónde procede la información, su fiabilidad y cómo informar de una corrección. Las páginas individuales se mantienen breves y legibles.",
+      "pt-BR": "Esta é a única página que explica a origem das informações, sua confiabilidade e como enviar uma correção. As páginas individuais permanecem curtas e legíveis.",
+      "zh-Hant": "本頁統一說明資訊來源、可靠程度與修正回報方式，讓各頁面保持簡短易讀。"
+    },
+    {
+      "en": "Licensing",
+      "ja": "ライセンス",
+      "ko": "라이선스",
+      "de": "Lizenzierung",
+      "fr": "Licences",
+      "es": "Licencias",
+      "pt-BR": "Licenciamento",
+      "zh-Hant": "授權"
+    },
+    {
+      "en": "Credits",
+      "ja": "クレジット",
+      "ko": "크레딧",
+      "de": "Credits",
+      "fr": "Crédits",
+      "es": "Créditos",
+      "pt-BR": "Créditos",
+      "zh-Hant": "署名"
+    },
+    {
+      "en": "Corrections",
+      "ja": "修正",
+      "ko": "수정",
+      "de": "Korrekturen",
+      "fr": "Corrections",
+      "es": "Correcciones",
+      "pt-BR": "Correções",
+      "zh-Hant": "修正"
+    },
+    {
+      "en": "Where information comes from",
+      "ja": "情報の出所",
+      "ko": "정보 출처",
+      "de": "Woher die Informationen stammen",
+      "fr": "Origine des informations",
+      "es": "De dónde procede la información",
+      "pt-BR": "De onde vêm as informações",
+      "zh-Hant": "資訊來源"
+    },
+    {
+      "en": "Content can go out of date",
+      "ja": "情報は古くなる可能性があります",
+      "ko": "내용이 오래될 수 있음",
+      "de": "Inhalte können veralten",
+      "fr": "Le contenu peut devenir obsolète",
+      "es": "El contenido puede quedar desactualizado",
+      "pt-BR": "O conteúdo pode ficar desatualizado",
+      "zh-Hant": "內容可能過時"
+    },
+    {
+      "en": "Tools are still in development",
+      "ja": "ツールは開発中です",
+      "ko": "도구는 아직 개발 중",
+      "de": "Tools befinden sich noch in Entwicklung",
+      "fr": "Les outils sont encore en développement",
+      "es": "Las herramientas aún están en desarrollo",
+      "pt-BR": "As ferramentas ainda estão em desenvolvimento",
+      "zh-Hant": "工具仍在開發中"
+    },
+    {
+      "en": "Status labels",
+      "ja": "ステータス表示",
+      "ko": "상태 라벨",
+      "de": "Statuslabels",
+      "fr": "Labels de statut",
+      "es": "Etiquetas de estado",
+      "pt-BR": "Selos de status",
+      "zh-Hant": "狀態標籤"
+    },
+    {
+      "en": "Licensed source",
+      "ja": "ライセンス付き情報源",
+      "ko": "라이선스 출처",
+      "de": "Lizenzierte Quelle",
+      "fr": "Source sous licence",
+      "es": "Fuente con licencia",
+      "pt-BR": "Fonte licenciada",
+      "zh-Hant": "授權來源"
+    },
+    {
+      "en": "Game artwork",
+      "ja": "ゲームのアートワーク",
+      "ko": "게임 아트워크",
+      "de": "Spielgrafiken",
+      "fr": "Illustrations du jeu",
+      "es": "Arte del juego",
+      "pt-BR": "Arte do jogo",
+      "zh-Hant": "遊戲美術素材"
+    },
+    {
+      "en": "Short version",
+      "ja": "短いまとめ",
+      "ko": "짧은 요약",
+      "de": "Kurzfassung",
+      "fr": "Version courte",
+      "es": "Versión corta",
+      "pt-BR": "Resumo curto",
+      "zh-Hant": "簡短說明"
+    },
+    {
+      "en": "Facts and descriptions adapted from the community Ananta Wiki are credited to CC BY-SA 3.0. Artwork and trademarks belong to their owners. Send corrections by email.",
+      "ja": "コミュニティのAnanta Wikiから脚色した事実と説明はCC BY-SA 3.0でクレジットしています。アートワークと商標は各権利者に帰属します。修正はメールでお送りください。",
+      "ko": "커뮤니티 Ananta Wiki에서 각색한 사실과 설명은 CC BY-SA 3.0으로 표기합니다. 아트워크와 상표는 각 소유자에게 있습니다. 수정은 이메일로 보내주세요.",
+      "de": "Aus dem Community-Wiki „Ananta Wiki“ übernommene Fakten und Beschreibungen werden unter CC BY-SA 3.0 genannt. Grafiken und Marken gehören ihren Eigentümern. Korrekturen per E-Mail.",
+      "fr": "Les faits et descriptions adaptés de l’Ananta Wiki communautaire sont crédités en CC BY-SA 3.0. Les illustrations et marques appartiennent à leurs propriétaires. Envoyez vos corrections par e-mail.",
+      "es": "Los hechos y descripciones adaptados del Ananta Wiki comunitario se atribuyen bajo CC BY-SA 3.0. El arte y las marcas pertenecen a sus propietarios. Envía correcciones por correo.",
+      "pt-BR": "Fatos e descrições adaptados da Ananta Wiki comunitária são creditados em CC BY-SA 3.0. Arte e marcas pertencem aos seus donos. Envie correções por e-mail.",
+      "zh-Hant": "改編自社群 Ananta Wiki 的事實與描述以 CC BY-SA 3.0 署名；美術素材與商標歸各自所有者所有。修正請透過電子郵件回報。"
+    },
+    {
+      "en": "Policy",
+      "ja": "方針",
+      "ko": "정책",
+      "de": "Richtlinie",
+      "fr": "Politique",
+      "es": "Política",
+      "pt-BR": "Política",
+      "zh-Hant": "政策"
+    },
+    {
+      "en": "Editorial",
+      "ja": "編集",
+      "ko": "편집",
+      "de": "Redaktion",
+      "fr": "Éditorial",
+      "es": "Editorial",
+      "pt-BR": "Editorial",
+      "zh-Hant": "編輯"
+    },
+    {
+      "en": "Updated 13 Dec 2026",
+      "ja": "2026年12月13日更新",
+      "ko": "2026년 12월 13일 업데이트",
+      "de": "Aktualisiert am 13.12.2026",
+      "fr": "Mis à jour le 13 déc. 2026",
+      "es": "Actualizado el 13 dic 2026",
+      "pt-BR": "Atualizado em 13 dez 2026",
+      "zh-Hant": "2026 年 12 月 13 日更新"
+    },
+    {
+      "en": "Everything you read here is a compilation of public information: official announcements, trailers and storefront pages, reporting and interviews from game media, and our own notes and analysis. We keep the source notes together on this page rather than repeating them under every article, so the guides stay short and readable. Reliability is marked on each page with a status label, explained below.",
+      "ja": "ここにあるすべては、公式発表、トレイラー、ストアページ、ゲームメディアの報道やインタビュー、当サイト独自のメモと分析といった公開情報をまとめたものです。各記事を短く読みやすく保つため、出所メモは各記事ではなくこのページにまとめています。信頼性は各ページのステータスラベルで示し、下で説明します。",
+      "ko": "이곳의 모든 내용은 공개 정보를 모은 것입니다: 공식 발표, 트레일러, 스토어 페이지, 게임 매체의 보도와 인터뷰, 그리고 자체 메모와 분석. 각 글마다 출처를 반복하지 않고 이 페이지에 모아 가이드를 짧고 읽기 쉽게 유지합니다. 신뢰도는 각 페이지의 상태 라벨로 표시하며 아래에 설명합니다.",
+      "de": "Alles hier ist eine Zusammenstellung öffentlicher Informationen: offizielle Ankündigungen, Trailer und Store-Seiten, Berichte und Interviews der Spielepresse sowie eigene Notizen und Analysen. Die Quellennachweise stehen gebündelt auf dieser Seite, damit die Guides kurz und lesbar bleiben. Die Verlässlichkeit kennzeichnet ein Statuslabel, das unten erklärt wird.",
+      "fr": "Tout ce que vous lisez ici compile des informations publiques : annonces officielles, bandes-annonces et pages de boutique, reportages et interviews de la presse spécialisée, ainsi que nos propres notes et analyses. Les sources sont regroupées sur cette page plutôt que répétées sous chaque article, afin de garder des guides courts et lisibles. La fiabilité est indiquée par un label de statut expliqué ci-dessous.",
+      "es": "Todo lo que lees aquí es una recopilación de información pública: anuncios oficiales, tráilers y páginas de tiendas, reportajes y entrevistas de medios de juegos, además de notas y análisis propios. Mantenemos las fuentes reunidas en esta página en lugar de repetirlas en cada artículo para que las guías sean breves y legibles. La fiabilidad se marca en cada página con una etiqueta de estado, explicada más abajo.",
+      "pt-BR": "Tudo o que você lê aqui é uma compilação de informações públicas: anúncios oficiais, trailers e páginas de lojas, reportagens e entrevistas da imprensa de jogos, além de nossas próprias notas e análises. Mantemos as fontes reunidas nesta página em vez de repeti-las em cada artigo, para que os guias permaneçam curtos e legíveis. A confiabilidade é marcada em cada página com um selo de status, explicado abaixo.",
+      "zh-Hant": "本站內容皆為公開資訊的整理，包括官方公告、預告片與商店頁面、遊戲媒體報導與訪談，以及我們自己的筆記和分析。為保持攻略簡短易讀，來源備註統一集中在本頁，而不在每篇文章下重複。各頁會以狀態標籤標示可靠程度，說明如下。"
+    },
+    {
+      "en": "Where a detail exists only in community discussion, the page says so instead of presenting it as confirmed. Nothing on this site is an official statement.",
+      "ja": "コミュニティの議論にしかない詳細については、確定情報のように見せず、その旨を明記します。当サイトの内容は公式声明ではありません。",
+      "ko": "커뮤니티 논의에만 있는 세부사항은 확정된 것처럼 제시하지 않고 그 사실을 명시합니다. 이 사이트의 내용은 공식 성명이 아닙니다.",
+      "de": "Existiert ein Detail nur in Community-Diskussionen, wird das auf der Seite gesagt, statt es als bestätigt darzustellen. Nichts auf dieser Seite ist eine offizielle Stellungnahme.",
+      "fr": "Lorsqu’un détail n’existe que dans des discussions communautaires, la page l’indique au lieu de le présenter comme confirmé. Rien sur ce site ne constitue une déclaration officielle.",
+      "es": "Cuando un detalle solo existe en debates comunitarios, la página lo indica en lugar de presentarlo como confirmado. Nada de este sitio es una declaración oficial.",
+      "pt-BR": "Quando um detalhe existe apenas em discussões da comunidade, a página informa isso em vez de apresentá-lo como confirmado. Nada neste site é uma declaração oficial.",
+      "zh-Hant": "若某項細節僅見於社群討論，頁面會明確說明，而不會將其呈現為已確認事實。本站內容皆非官方聲明。"
+    },
+    {
+      "en": "We work to keep this site accurate and current, but ANANTA is still changing in the run-up to its 15 January 2027 launch and after it. When you read a page, some of what it says may already be out of date, incomplete or wrong. Treat this site as a practical guide, not a guarantee, and check official sources before making an important decision.",
+      "ja": "正確で最新の状態を保つよう努めていますが、ANANTAは2027年1月15日のリリース前後で変化し続けます。ページを読む時点で、内容がすでに古い、不完全、または誤っている可能性があります。実用的なガイドとして利用し、保証とはみなさず、重要な判断の前には公式情報を確認してください。",
+      "ko": "정확하고 최신 상태를 유지하려 노력하지만 ANANTA는 2027년 1월 15일 출시를 앞두고, 그리고 출시 이후에도 계속 변합니다. 페이지를 읽는 시점에 일부 내용이 이미 오래되었거나 불완전하거나 틀렸을 수 있습니다. 이 사이트를 보장이 아닌 실용적인 가이드로 여기고 중요한 결정 전에 공식 출처를 확인하세요.",
+      "de": "Wir bemühen uns um Genauigkeit und Aktualität, doch ANANTA verändert sich vor der Veröffentlichung am 15. Januar 2027 und danach weiter. Manche Angaben können beim Lesen bereits veraltet, unvollständig oder falsch sein. Betrachte die Seite als praktische Orientierung, nicht als Garantie, und prüfe vor wichtigen Entscheidungen offizielle Quellen.",
+      "fr": "Nous nous efforçons de garder ce site exact et à jour, mais ANANTA continue d’évoluer avant sa sortie du 15 janvier 2027 et après. Certaines informations peuvent déjà être obsolètes, incomplètes ou erronées. Considérez ce site comme un guide pratique, non comme une garantie, et vérifiez les sources officielles avant une décision importante.",
+      "es": "Trabajamos para que el sitio sea preciso y actual, pero ANANTA sigue cambiando antes y después de su lanzamiento del 15 de enero de 2027. Al leer una página, parte de su contenido puede estar desactualizado, incompleto o incorrecto. Trata este sitio como una guía práctica, no como una garantía, y consulta fuentes oficiales antes de tomar una decisión importante.",
+      "pt-BR": "Trabalhamos para manter o site preciso e atual, mas o ANANTA continua mudando antes e depois do lançamento em 15 de janeiro de 2027. Ao ler uma página, parte do conteúdo pode estar desatualizado, incompleto ou incorreto. Use o site como um guia prático, não como garantia, e verifique fontes oficiais antes de uma decisão importante.",
+      "zh-Hant": "我們致力保持網站正確且最新，但 ANANTA 在 2027 年 1 月 15 日上市前後仍會持續變化。你閱讀頁面時，部分內容可能已經過時、不完整或有誤。請將本站視為實用指南而非保證；進行重要決定前，請查證官方來源。"
+    },
+    {
+      "en": "Found something that looks wrong? <a href=\"#correct\">Tell us</a> and we will review it.",
+      "ja": "誤りと思われる箇所を見つけましたか？<a href=\"#correct\">お知らせください</a>。確認します。",
+      "ko": "잘못된 부분을 발견하셨나요? <a href=\"#correct\">알려주세요</a>. 검토하겠습니다.",
+      "de": "Etwas scheint falsch? <a href=\"#correct\">Sag uns Bescheid</a>, wir prüfen es.",
+      "fr": "Un élément vous semble incorrect ? <a href=\"#correct\">Signalez-le-nous</a>, nous l’examinerons.",
+      "es": "¿Encontraste algo que parece incorrecto? <a href=\"#correct\">Avísanos</a> y lo revisaremos.",
+      "pt-BR": "Encontrou algo que parece errado? <a href=\"#correct\">Avise-nos</a> e analisaremos.",
+      "zh-Hant": "發現疑似錯誤？<a href=\"#correct\">告訴我們</a>，我們會審核。"
+    },
+    {
+      "en": "The interactive map is a planned feature and is still being built. It may be unavailable, incomplete, or change without notice. The two city pages and the area overview are the working reference until it is ready.",
+      "ja": "インタラクティブマップは予定されている機能で、現在も構築中です。利用できない、不完全、または予告なく変更される可能性があります。完成までは2つの都市ページとエリア概要を参照してください。",
+      "ko": "인터랙티브 지도는 계획된 기능이며 아직 제작 중입니다. 이용할 수 없거나 불완전하거나 예고 없이 변경될 수 있습니다. 완성 전까지 두 도시 페이지와 구역 개요가 실제 참고 자료입니다.",
+      "de": "Die interaktive Karte ist ein geplantes Feature und befindet sich noch im Aufbau. Sie kann nicht verfügbar oder unvollständig sein oder sich ohne Ankündigung ändern. Bis zur Fertigstellung dienen die beiden Stadtseiten und die Gebietsübersicht als Referenz.",
+      "fr": "La carte interactive est une fonctionnalité prévue et encore en construction. Elle peut être indisponible, incomplète ou changer sans préavis. Les deux pages de ville et la vue d’ensemble des zones servent de référence en attendant.",
+      "es": "El mapa interactivo es una función planificada y aún está en construcción. Puede no estar disponible, estar incompleto o cambiar sin aviso. Hasta que esté listo, las dos páginas de ciudades y el resumen de zonas son la referencia útil.",
+      "pt-BR": "O mapa interativo é um recurso planejado e ainda está em construção. Pode ficar indisponível, incompleto ou mudar sem aviso. Até ficar pronto, as duas páginas de cidades e a visão geral das áreas são a referência de trabalho.",
+      "zh-Hant": "互動地圖是規劃中的功能，目前仍在建置，可能無法使用、內容不完整或無預警變更。在地圖完成前，請以兩個城市頁面與區域總覽作為可用參考。"
+    },
+    {
+      "en": "Article text on this site is written for ANANTA Guide Hub. Where facts and descriptions were drawn from the community <strong>Ananta Wiki on Fandom</strong>, the material is paraphrased and credited below. The wiki publishes its text under the <strong>Creative Commons Attribution-ShareAlike 3.0</strong> licence.",
+      "ja": "当サイトの記事本文はANANTA Guide Hub向けに執筆されています。事実や説明をコミュニティの<strong>Ananta Wiki on Fandom</strong>から引用した場合は、言い換えたうえで以下にクレジットを記載します。同Wikiのテキストは<strong>Creative Commons Attribution-ShareAlike 3.0</strong>ライセンスで公開されています。",
+      "ko": "이 사이트의 글은 ANANTA Guide Hub를 위해 작성되었습니다. 사실과 설명을 커뮤니티 <strong>Ananta Wiki on Fandom</strong>에서 가져온 경우, 재서술하고 아래에 출처를 표기합니다. 해당 위키는 텍스트를 <strong>Creative Commons Attribution-ShareAlike 3.0</strong> 라이선스로 공개합니다.",
+      "de": "Die Artikeltexte dieser Seite wurden für ANANTA Guide Hub verfasst. Wo Fakten und Beschreibungen aus dem Community-Wiki <strong>Ananta Wiki on Fandom</strong> stammen, sind sie umformuliert und unten genannt. Das Wiki veröffentlicht seine Texte unter der Lizenz <strong>Creative Commons Attribution-ShareAlike 3.0</strong>.",
+      "fr": "Les textes de ce site sont rédigés pour ANANTA Guide Hub. Lorsque des faits et descriptions proviennent de l’<strong>Ananta Wiki on Fandom</strong> communautaire, ils sont reformulés et crédités ci-dessous. Le wiki publie ses textes sous licence <strong>Creative Commons Attribution-ShareAlike 3.0</strong>.",
+      "es": "Los textos de los artículos se han escrito para ANANTA Guide Hub. Cuando los hechos y descripciones proceden del <strong>Ananta Wiki on Fandom</strong> comunitario, el material se parafrasea y se atribuye más abajo. El wiki publica su texto bajo la licencia <strong>Creative Commons Attribution-ShareAlike 3.0</strong>.",
+      "pt-BR": "Os textos dos artigos foram escritos para o ANANTA Guide Hub. Quando fatos e descrições foram extraídos da <strong>Ananta Wiki on Fandom</strong> comunitária, o material é parafraseado e creditado abaixo. A wiki publica seus textos sob a licença <strong>Creative Commons Attribution-ShareAlike 3.0</strong>.",
+      "zh-Hant": "本站文章為 ANANTA Guide Hub 撰寫。若事實與描述取自社群 <strong>Ananta Wiki on Fandom</strong>，我們會改寫並在下方署名。該 Wiki 以 <strong>Creative Commons Attribution-ShareAlike 3.0</strong> 授權發布文字。"
+    },
+    {
+      "en": "Attribution",
+      "ja": "帰属表示",
+      "ko": "저작자 표시",
+      "de": "Quellennennung",
+      "fr": "Attribution",
+      "es": "Atribución",
+      "pt-BR": "Atribuição",
+      "zh-Hant": "署名"
+    },
+    {
+      "en": "Source: <a href=\"https://ananta.fandom.com/wiki/Ananta_Wiki\" target=\"_blank\" rel=\"noopener\">Ananta Wiki</a> — text available under <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>. Adapted and paraphrased for this guide.",
+      "ja": "出典：<a href=\"https://ananta.fandom.com/wiki/Ananta_Wiki\" target=\"_blank\" rel=\"noopener\">Ananta Wiki</a> — テキストは<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>で利用可能。本ガイド向けに改編・言い換えています。",
+      "ko": "출처: <a href=\"https://ananta.fandom.com/wiki/Ananta_Wiki\" target=\"_blank\" rel=\"noopener\">Ananta Wiki</a> — 텍스트는 <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>에 따라 제공됩니다. 이 가이드에 맞게 각색하고 재서술했습니다.",
+      "de": "Quelle: <a href=\"https://ananta.fandom.com/wiki/Ananta_Wiki\" target=\"_blank\" rel=\"noopener\">Ananta Wiki</a> — Text verfügbar unter <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>. Für diesen Guide angepasst und umformuliert.",
+      "fr": "Source : <a href=\"https://ananta.fandom.com/wiki/Ananta_Wiki\" target=\"_blank\" rel=\"noopener\">Ananta Wiki</a> — texte disponible sous <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>. Adapté et reformulé pour ce guide.",
+      "es": "Fuente: <a href=\"https://ananta.fandom.com/wiki/Ananta_Wiki\" target=\"_blank\" rel=\"noopener\">Ananta Wiki</a> — texto disponible bajo <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>. Adaptado y parafraseado para esta guía.",
+      "pt-BR": "Fonte: <a href=\"https://ananta.fandom.com/wiki/Ananta_Wiki\" target=\"_blank\" rel=\"noopener\">Ananta Wiki</a> — texto disponível em <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>. Adaptado e parafraseado para este guia.",
+      "zh-Hant": "來源：<a href=\"https://ananta.fandom.com/wiki/Ananta_Wiki\" target=\"_blank\" rel=\"noopener\">Ananta Wiki</a>；文字以 <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a> 提供，並為本攻略改編與改寫。"
+    },
+    {
+      "en": "Release dates, platforms, developer and publisher details come from first-party material: the <a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">official ANANTA site</a>, NetEase Games announcements, official store listings and public event material. Where a detail exists only in community discussion — for example district nicknames or theories about a gang’s motive — the page says so in the text instead of presenting it as confirmed.",
+      "ja": "リリース日、プラットフォーム、開発元・パブリッシャー情報は、<a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">ANANTA公式サイト</a>、NetEase Gamesの発表、公式ストア情報、公開イベント資料といったファーストパーティー資料に基づきます。地区の俗称やギャングの動機に関する考察など、コミュニティの議論にしかない情報は、確定したかのように示さず本文でその旨を明記します。",
+      "ko": "출시일, 플랫폼, 개발사 및 퍼블리셔 정보는 <a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">ANANTA 공식 사이트</a>, NetEase Games 발표, 공식 스토어 목록, 공개 이벤트 자료 등 자사 자료에서 가져옵니다. 구역 별명이나 갱단 동기에 관한 이론처럼 커뮤니티 논의에만 있는 내용은 확정된 것처럼 제시하지 않고 본문에 명시합니다.",
+      "de": "Release-Termine, Plattformen sowie Entwickler- und Publisherangaben stammen aus Erstanbieter-Material: der <a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">offiziellen ANANTA-Website</a>, NetEase-Games-Ankündigungen, offiziellen Store-Einträgen und öffentlichen Eventmaterialien. Details, die nur aus Community-Diskussionen stammen — etwa Spitznamen von Vierteln oder Theorien zu Gangmotiven — werden im Text als solche gekennzeichnet.",
+      "fr": "Les dates de sortie, plateformes, informations sur le développeur et l’éditeur proviennent de sources officielles : le <a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">site officiel d’ANANTA</a>, les annonces de NetEase Games, les fiches officielles des boutiques et les supports d’événements publics. Un détail issu uniquement de discussions communautaires — surnoms de quartiers ou théories sur le motif d’un gang, par exemple — est signalé comme tel dans le texte.",
+      "es": "Las fechas de lanzamiento, plataformas, datos del desarrollador y editor proceden de material oficial: el <a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">sitio oficial de ANANTA</a>, anuncios de NetEase Games, fichas oficiales de tiendas y material público de eventos. Si un detalle solo existe en debates comunitarios —por ejemplo apodos de distritos o teorías sobre el motivo de una banda—, la página lo indica en el texto en lugar de presentarlo como confirmado.",
+      "pt-BR": "Datas de lançamento, plataformas, detalhes da desenvolvedora e publicadora vêm de material oficial: o <a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">site oficial do ANANTA</a>, anúncios da NetEase Games, listagens oficiais em lojas e materiais públicos de eventos. Quando um detalhe existe apenas em discussões da comunidade — como apelidos de distritos ou teorias sobre o motivo de uma gangue —, a página informa isso no texto em vez de apresentá-lo como confirmado.",
+      "zh-Hant": "上市日期、平台、開發商與發行商資訊來自第一方資料：<a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">ANANTA 官方網站</a>、NetEase Games 公告、官方商店頁面與公開活動資料。若細節僅見於社群討論（例如區域暱稱或幫派動機推測），內文會明確標示，而不會呈現為已確認事實。"
+    },
+    {
+      "en": "Game screenshots, key art and character illustrations remain the property of NetEase Games and Naked Rain. They appear here as descriptive visual reference for an unofficial guide, and we make no claim to a reuse licence for them. All trademarks belong to their respective owners.",
+      "ja": "ゲームのスクリーンショット、キービジュアル、キャラクターイラストはNetEase GamesとNaked Rainの所有物です。非公式ガイドの説明的な視覚参照として表示しており、再利用ライセンスを主張するものではありません。すべての商標は各所有者に帰属します。",
+      "ko": "게임 스크린샷, 키 아트, 캐릭터 일러스트는 NetEase Games와 Naked Rain의 자산입니다. 비공식 가이드의 설명용 시각 자료로 사용하며 재사용 라이선스를 주장하지 않습니다. 모든 상표는 각 소유자에게 있습니다.",
+      "de": "Screenshots, Key Art und Charakterillustrationen bleiben Eigentum von NetEase Games und Naked Rain. Sie dienen hier als beschreibende Bildreferenz für einen inoffiziellen Guide; wir beanspruchen keine Weiterverwendungslizenz. Alle Marken gehören ihren jeweiligen Eigentümern.",
+      "fr": "Les captures d’écran, illustrations principales et portraits de personnages restent la propriété de NetEase Games et Naked Rain. Ils apparaissent ici comme référence visuelle descriptive pour un guide non officiel, sans aucune licence de réutilisation de notre part. Toutes les marques appartiennent à leurs propriétaires respectifs.",
+      "es": "Las capturas, el arte principal y las ilustraciones de personajes siguen siendo propiedad de NetEase Games y Naked Rain. Aparecen como referencia visual descriptiva para una guía no oficial, y no afirmamos tener licencia de reutilización. Todas las marcas pertenecen a sus respectivos propietarios.",
+      "pt-BR": "Capturas de tela, key art e ilustrações de personagens continuam propriedade da NetEase Games e da Naked Rain. Elas aparecem aqui como referência visual descritiva para um guia não oficial, e não reivindicamos licença de reutilização. Todas as marcas pertencem aos seus respectivos donos.",
+      "zh-Hant": "遊戲截圖、主視覺與角色插圖仍為 NetEase Games 與 Naked Rain 的財產。它們在此作為非官方攻略的描述性視覺參考，我們不主張擁有再利用授權。所有商標均屬其各自所有者。"
+    },
+    {
+      "en": "How status labels work",
+      "ja": "ステータスラベルの仕組み",
+      "ko": "상태 라벨 작동 방식",
+      "de": "So funktionieren Statuslabels",
+      "fr": "Comprendre les labels de statut",
+      "es": "Cómo funcionan las etiquetas de estado",
+      "pt-BR": "Como funcionam os selos de status",
+      "zh-Hant": "狀態標籤的運作方式"
+    },
+    {
+      "en": "<strong>Confirmed</strong> — stated in current official material.",
+      "ja": "<strong>確認済み</strong> — 現在の公式資料に記載されています。",
+      "ko": "<strong>확인됨</strong> — 현재 공식 자료에 명시된 내용입니다.",
+      "de": "<strong>Bestätigt</strong> — in aktuellem offiziellem Material genannt.",
+      "fr": "<strong>Confirmé</strong> — indiqué dans les documents officiels actuels.",
+      "es": "<strong>Confirmado</strong> — indicado en material oficial actual.",
+      "pt-BR": "<strong>Confirmado</strong> — declarado no material oficial atual.",
+      "zh-Hant": "<strong>已確認</strong>：見於現行官方資料。"
+    },
+    {
+      "en": "<strong>Announced</strong> — shown in official trailers or earlier profiles, but not on the current six-character page.",
+      "ja": "<strong>発表済み</strong> — 公式トレイラーや以前のプロフィールに登場したが、現在の6キャラクターページにはないもの。",
+      "ko": "<strong>발표됨</strong> — 공식 트레일러나 이전 프로필에 공개되었지만 현재 6인 캐릭터 페이지에는 없는 경우.",
+      "de": "<strong>Angekündigt</strong> — in offiziellen Trailern oder früheren Profilen gezeigt, aber nicht auf der aktuellen Sechs-Charaktere-Seite.",
+      "fr": "<strong>Annoncé</strong> — montré dans des bandes-annonces officielles ou d’anciens profils, mais absent de la page actuelle des six personnages.",
+      "es": "<strong>Anunciado</strong> — mostrado en tráilers oficiales o fichas anteriores, pero no en la página actual de seis personajes.",
+      "pt-BR": "<strong>Anunciado</strong> — mostrado em trailers oficiais ou perfis anteriores, mas não na página atual de seis personagens.",
+      "zh-Hant": "<strong>已公布</strong>：曾出現於官方預告或早期資料，但不在現行六名角色頁面中。"
+    },
+    {
+      "en": "<strong>Unconfirmed</strong> — named in press or community coverage without an official profile. No playable status is implied.",
+      "ja": "<strong>未確認</strong> — 報道やコミュニティで名前が挙がっているが公式プロフィールがないもの。プレイアブル状態を意味しません。",
+      "ko": "<strong>미확인</strong> — 보도나 커뮤니티에서 이름이 언급되었지만 공식 프로필이 없는 경우. 플레이 가능 상태를 의미하지 않습니다.",
+      "de": "<strong>Unbestätigt</strong> — in Presse oder Community-Berichten genannt, ohne offizielles Profil. Ein spielbarer Status ist damit nicht verbunden.",
+      "fr": "<strong>Non confirmé</strong> — nommé dans la presse ou la communauté sans profil officiel. N’implique pas un statut de personnage jouable.",
+      "es": "<strong>Sin confirmar</strong> — mencionado en prensa o cobertura comunitaria sin ficha oficial. No implica que sea jugable.",
+      "pt-BR": "<strong>Não confirmado</strong> — nomeado na imprensa ou cobertura comunitária sem perfil oficial. Não implica status jogável.",
+      "zh-Hant": "<strong>未確認</strong>：僅見於媒體或社群報導，尚無官方資料；不代表已確認可遊玩。"
+    },
+    {
+      "en": "<strong>Community theory</strong> — an interpretation of trailers, clearly marked as speculation.",
+      "ja": "<strong>コミュニティの考察</strong> — トレイラーの解釈であり、推測と明確に表示されます。",
+      "ko": "<strong>커뮤니티 이론</strong> — 트레일러에 대한 해석이며 추측으로 명확히 표시됩니다.",
+      "de": "<strong>Community-Theorie</strong> — eine Interpretation von Trailern, klar als Spekulation gekennzeichnet.",
+      "fr": "<strong>Théorie communautaire</strong> — une interprétation de bandes-annonces, clairement signalée comme spéculation.",
+      "es": "<strong>Teoría comunitaria</strong> — interpretación de los tráilers, marcada claramente como especulación.",
+      "pt-BR": "<strong>Teoria da comunidade</strong> — interpretação dos trailers, claramente marcada como especulação.",
+      "zh-Hant": "<strong>社群推測</strong>：對預告內容的解讀，會明確標示為推測。"
+    },
+    {
+      "en": "Nothing on this site is intended as an official statement of future content. Pre-release information changes, and the labels are updated when it does.",
+      "ja": "当サイトの内容は将来のコンテンツに関する公式声明ではありません。リリース前の情報は変化するため、変更に合わせてラベルも更新します。",
+      "ko": "이 사이트의 내용은 향후 콘텐츠에 대한 공식 성명이 아닙니다. 출시 전 정보는 변경되며 라벨도 함께 업데이트됩니다.",
+      "de": "Nichts auf dieser Seite ist als offizielle Aussage zu zukünftigen Inhalten gedacht. Vorabinformationen ändern sich; die Labels werden entsprechend aktualisiert.",
+      "fr": "Aucun élément de ce site ne constitue une déclaration officielle sur le contenu à venir. Les informations de préversion changent, et les labels sont mis à jour en conséquence.",
+      "es": "Nada de este sitio pretende ser una declaración oficial sobre contenido futuro. La información previa al lanzamiento cambia, y las etiquetas se actualizan cuando ocurre.",
+      "pt-BR": "Nada neste site pretende ser uma declaração oficial sobre conteúdo futuro. As informações de pré-lançamento mudam, e os selos são atualizados quando isso ocorre.",
+      "zh-Hant": "本站內容皆非未來內容的官方聲明。上市前資訊可能變動，標籤也會隨之更新。"
+    },
+    {
+      "en": "If a date, name or status label is wrong, send the correction with a link to a supporting source. We review the material and update the affected page.",
+      "ja": "日付、名前、ステータスラベルに誤りがある場合は、裏付けとなる情報源へのリンクとともに修正を送ってください。内容を確認し、該当ページを更新します。",
+      "ko": "날짜, 이름 또는 상태 라벨이 잘못된 경우 근거 출처 링크와 함께 수정 내용을 보내주세요. 자료를 검토하고 영향을 받는 페이지를 업데이트합니다.",
+      "de": "Wenn Datum, Name oder Statuslabel falsch sind, sende die Korrektur mit einem Link zur belegenden Quelle. Wir prüfen das Material und aktualisieren die betroffene Seite.",
+      "fr": "Si une date, un nom ou un label de statut est incorrect, envoyez la correction avec un lien vers une source justificative. Nous examinons les éléments et mettons à jour la page concernée.",
+      "es": "Si una fecha, nombre o etiqueta de estado es incorrecta, envía la corrección con un enlace a una fuente de apoyo. Revisamos el material y actualizamos la página afectada.",
+      "pt-BR": "Se uma data, nome ou selo de status estiver errado, envie a correção com um link para uma fonte de apoio. Analisamos o material e atualizamos a página afetada.",
+      "zh-Hant": "若日期、名稱或狀態標籤有誤，請附上可佐證的來源連結並回報修正。我們會審核資料並更新受影響頁面。"
+    },
+    {
+      "en": "Email your correction to <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
+      "ja": "修正は<a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>までメールしてください。",
+      "ko": "수정 내용은 <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>으로 이메일을 보내주세요.",
+      "de": "Sende deine Korrektur per E-Mail an <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
+      "fr": "Envoyez votre correction par e-mail à <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
+      "es": "Envía tu corrección por correo a <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
+      "pt-BR": "Envie sua correção por e-mail para <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
+      "zh-Hant": "請將修正內容以電子郵件寄至 <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>。"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="night">
+<head>
+<meta charset="UTF-8">
+<meta name="site-root" content="../">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa interativo de ANANTA — ANANTA Guide Hub</title>
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon.png">
+<link rel="icon" type="image/x-icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/android-chrome-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="../assets/android-chrome-512.png">
+<meta name="description" content="Mapa interativo planejado de ANANTA: categorias de marcadores, troca entre Nova City e Chongxiao, pins compartilháveis e informações confirmadas.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mapa interativo de ANANTA — ANANTA Guide Hub">
+<meta property="og:description" content="Recursos planejados e informações confirmadas sobre Nova City e Chongxiao.">
+<meta property="og:image" content="https://anantacompass.com/assets/kv.webp">
+<link rel="canonical" href="https://anantacompass.com/pt-br/world.html">
+<link rel="alternate" hreflang="en" href="https://anantacompass.com/world.html">
+<link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/world.html">
+<link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/world.html">
+<link rel="alternate" hreflang="de" href="https://anantacompass.com/de/world.html">
+<link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/world.html">
+<link rel="alternate" hreflang="es" href="https://anantacompass.com/es/world.html">
+<link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/world.html">
+<link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/world.html">
+<link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/world.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/world.html">
+<link rel="alternate" hreflang="x-default" href="https://anantacompass.com/world.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/base.css?v=20261215-home-search5">
+<link rel="stylesheet" href="../css/i18n.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Site independente de guias e banco de dados criado por fãs para jogadores de ANANTA.","inLanguage":"pt-BR","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"CollectionPage","name":"Mapa interativo de ANANTA","description":"Mapa interativo planejado de ANANTA: categorias de marcadores, troca entre Nova City e Chongxiao, pins compartilháveis e informações confirmadas.","headline":"Mapa interativo de ANANTA","inLanguage":"pt-BR"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
+  <meta property="og:site_name" content="ANANTA Guide Hub">
+  <meta property="og:url" content="https://anantacompass.com/pt-br/world.html">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Início do ANANTA Guide Hub">
+      <span class="mark"><img width="128" height="128" src="../assets/logo.png" alt=""></span>
+      <span class="brand-txt">ANANTA<small>Guide Hub · Terminal de campo</small></span>
+    </a>
+    <button class="menubtn" id="menuBtn" aria-label="Alternar menu">☰</button>
+    <nav id="nav">
+      <a href="guides.html">Guias</a>
+      <a href="characters.html">Personagens e facções</a>
+      <a href="world.html">Mapa interativo</a>
+      <a href="vehicles.html">Veículos</a>
+      <a href="weapons.html">Armas</a>
+      <a href="tools.html">Ferramentas</a>
+      <a href="news.html">Notícias</a>
+    </nav>
+    <div class="htools">
+      <div id="langSwitcher" class="lang-switch"><details><summary>Português (Brasil)</summary><div class="lang-list"><a href="../world.html" hreflang="en">English</a><a href="../ja/world.html" hreflang="ja">日本語</a><a href="../ko/world.html" hreflang="ko">한국어</a><a href="../de/world.html" hreflang="de">Deutsch</a><a href="../fr/world.html" hreflang="fr">Français</a><a href="../es/world.html" hreflang="es">Español</a><a href="world.html" hreflang="pt-BR" aria-current="page">Português (Brasil)</a><a href="../zh-hant/world.html" hreflang="zh-TW">繁體中文</a></div></details></div>
+      <button class="tbtn" id="themeBtn" aria-label="Mudar para o modo diurno" title="Mudar para o modo diurno">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="pagehead">
+  <div class="wrap">
+    <nav class="crumb"><a href="index.html">Início</a><span>›</span><span>Mapa interativo</span></nav>
+    <div class="kicker">Ferramentas · Status antes do lançamento</div>
+    <h1>Mapa interativo de ANANTA</h1>
+    <p class="lede"><b style="color:var(--accent)">O mapa interativo está planejado para depois do lançamento.</b></p>
+    <div class="chips"><span class="chip2 hi">Recurso planejado</span><span class="chip2">2 cidades</span><span class="chip2">Marcadores compartilháveis</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap article">
+    <article class="prose">
+      <div class="artmeta"><span class="chip2 hi">Status do mapa</span><span class="chip2">Pré-lançamento</span><span class="when">Atualizado em 13 de dez. de 2026</span></div>
+      <div class="qbox"><h3>O mapa já está no ar?</h3><p><strong>Não.</strong> O mapa interativo é uma ferramenta planejada para depois do lançamento de ANANTA em <strong>15 de janeiro de 2027</strong>. Nada nesta página é um mapa funcional no ar; as seções abaixo descrevem os recursos planejados e indicam informações confirmadas das cidades.</p></div>
+
+      <h2 id="plan">O que o mapa incluirá</h2>
+      <p>Quando o jogo for lançado e os layouts forem verificados, o mapa permitirá filtrar marcadores, alternar entre cidades e compartilhar qualquer local com um clique.</p>
+      <div class="systems">
+        <div class="sys rv"><div class="ico">01</div><h3>Categorias de marcadores</h3><p>Filtre por tipo: veículos, armas, itens colecionáveis, lojas, eventos e mais. Cada categoria terá uma camada própria para manter a rota legível.</p></div>
+        <div class="sys rv"><div class="ico">02</div><h3>Troca de cidade</h3><p>Alterne entre <a class="inline" href="cities/nova-city.html">Nova City</a> e <a class="inline" href="cities/chongxiao.html">Chongxiao</a> na mesma tela, sem perder filtros ou posição.</p></div>
+        <div class="sys rv"><div class="ico">03</div><h3>Compartilhe qualquer marcador</h3><p>Copie um link para um marcador específico e envie o local exato a um amigo — um item, vendedor ou evento, sem precisar de captura.</p></div>
+      </div>
+      <p>Até lá, use esta página para conhecer os recursos planejados e ler tudo o que se sabe sobre cada cidade.</p>
+
+      <h2 id="before">Antes do mapa: as duas cidades</h2>
+      <p>Até a ferramenta entrar no ar, a melhor preparação é ler o que já foi confirmado. Cada página reúne áreas oficiais, pontos e transporte, com fontes na página de correções e fontes.</p>
+      <p>Nova City é a densa cidade costeira de lançamento, com as áreas <strong>Downtown</strong> e <strong>Veluxity Zone</strong> citadas oficialmente. Chongxiao é a segunda metrópole inspirada na China, com <strong>Mingpu District</strong>, <strong>Weilan Lake</strong> e <strong>Longqi Village</strong>.</p>
+    </article>
+    <aside class="aside">
+      <div class="card"><h4>Nesta página</h4><div class="toc">
+        <a href="#plan">O que o mapa incluirá</a><a href="#before">Before the map</a><a href="#cities">Explore as cidades</a><a href="#areas">Visão rápida das áreas</a><a href="#faq-preview">Perguntas frequentes do mapa</a>
+      </div></div>
+      <div class="card"><h4>Páginas das cidades</h4><div class="minichars">
+        <a href="cities/nova-city.html"><span><b>Nova City</b><small>Downtown · Veluxity Zone</small></span></a>
+        <a href="cities/chongxiao.html"><span><b>Chongxiao</b><small>Mingpu · Weilan · Longqi</small></span></a>
+      </div></div>
+      <div class="card"><h4>No lançamento</h4><p style="font-size:12.5px;color:var(--ink2);line-height:1.65">15 de janeiro de 2027 · Duas cidades · Dia e noite · Exploração livre.</p></div>
+    </aside>
+  </div>
+</section>
+
+<section id="cities" style="background:var(--bg2);border-block:1px solid var(--line2)">
+  <div class="wrap">
+    <div class="sec-head rv"><div>
+      <h2><span class="num">01</span>Explore as cidades</h2>
+      <p>Use o alternador de dia/noite no cabeçalho para mudar a atmosfera dos cartões e de todo o guia.</p>
+    </div></div>
+    <div class="cities">
+      <a class="city rv" href="cities/nova-city.html"><img width="1400" height="788" src="../assets/city-nova.webp" alt="Nova City skyline across the water" loading="lazy"><div class="city-txt"><div class="kicker">Local A · Jogável no lançamento</div><h3>Nova City</h3><p>Uma metrópole moderna e densa de torres de vidro e ruas de bairro — a face brilhante e inquieta do cenário e a primeira cidade explorada.</p><div class="areas"><span>Downtown</span><span>Veluxity Zone</span><span>Ciclo completo de dia e noite</span></div></div></a>
+      <a class="city rv" href="cities/chongxiao.html"><img width="1400" height="687" src="../assets/city-chongxiao-wide.webp" alt="Chongxiao lake and skyline" loading="lazy"><div class="city-txt"><div class="kicker">Local B · Segunda metrópole</div><h3>Chongxiao</h3><p>Orla, colinas verdes e ruas antigas convivem com a cidade moderna — um ritmo totalmente diferente e cenário das suas três áreas oficiais.</p><div class="areas"><span>Mingpu District</span><span>Weilan Lake</span><span>Longqi Village</span></div></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="areas" style="background:var(--bg2);border-block:1px solid var(--line2)">
+  <div class="wrap">
+    <div class="sec-head rv"><div>
+      <h2><span class="num">02</span>Visão rápida das áreas</h2>
+      <p>As cinco áreas nomeadas oficialmente. Toque em um cartão para ver a descrição completa na página da cidade.</p>
+    </div></div>
+    <div class="areagrid">
+      <a class="area rv" href="cities/nova-city.html#official-areas"><img width="1400" height="789" src="../assets/area-downtown.webp" alt="Downtown, Nova City" loading="lazy"><div class="area-txt"><span class="chip2 hi">Nova City</span><h3>Downtown</h3><p>Um centro claro e caminhável cheio de pontos para encontrar pessoas, comer e observar, onde até o visitante de primeira viagem é tratado como regular.</p></div></a>
+      <a class="area rv" href="cities/nova-city.html#official-areas"><img width="1400" height="788" src="../assets/area-veluxity.webp" alt="Veluxity Zone, Nova City" loading="lazy"><div class="area-txt"><span class="chip2 hi">Nova City</span><h3>Veluxity Zone</h3><p>O lado mais selvagem de Nova City. Corridas de rua e clubes de luta substituem as ruas de compras organizadas — feito para quem prefere arriscar.</p></div></a>
+      <a class="area rv" href="cities/chongxiao.html#official-areas"><img width="1400" height="789" src="../assets/area-mingpu.webp" alt="Mingpu District, Chongxiao" loading="lazy"><div class="area-txt"><span class="chip2 hi">Chongxiao</span><h3>Mingpu District</h3><p>Torres de vidro e vielas antigas de tijolo compartilham a orla, com a Lingjing Supervisory Agency ao lado de empresas de tecnologia de ponta.</p></div></a>
+      <a class="area rv" href="cities/chongxiao.html#official-areas"><img width="1400" height="788" src="../assets/area-weilan.webp" alt="Weilan Lake, Chongxiao" loading="lazy"><div class="area-txt"><span class="chip2 hi">Chongxiao</span><h3>Weilan Lake</h3><p>Uma pérola do mapa de Lingyun: colinas, água do lago e o reflexo do pagode Bachong. A paisagem atrai multidões, mas as lendas do lago permanecem.</p></div></a>
+      <a class="area rv" href="cities/chongxiao.html#official-areas"><img width="1400" height="788" src="../assets/area-longqi.webp" alt="Longqi Village, Chongxiao" loading="lazy"><div class="area-txt"><span class="chip2 hi">Chongxiao</span><h3>Longqi Village</h3><p>Paredes brancas e telhados escuros preservam hábitos antigos — uma fuga tranquila ligada ao templo onde Wei Yinglong cuida das crianças.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="faq-preview">
+  <div class="wrap">
+    <div class="sec-head rv"><div>
+      <h2><span class="num">03</span>Perguntas frequentes do mapa</h2>
+      <p>Respostas curtas antes de a ferramenta existir.</p>
+    </div></div>
+    <div class="answers">
+      <div class="ans rv"><h3>Quando o mapa chega?</h3><p>Está planejada para depois do lançamento. Nenhuma data foi anunciada para a ferramenta; trate-a como projeto pós-lançamento, não recurso de dia um.</p></div>
+      <div class="ans rv"><h3>As duas cidades estarão no mapa?</h3><p>Esse é o plano: Nova City e Chongxiao em uma interface, com troca de cidade e os mesmos filtros de marcadores.</p></div>
+      <div class="ans rv"><h3>Posso compartilhar um local?</h3><p>Sim — compartilhar um link direto para qualquer marcador é um recurso planejado. Até lá, linke a página da cidade relevante e descreva o ponto.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>Sobre este site</h4>
+        <p>O ANANTA Guia Hub é um site de guias independente feito por fãs. Não somos afiliados, endossados ou patrocinados pela NetEase ou Naked Rain. ANANTA e materiais relacionados são marcas ou direitos autorais de seus respectivos proprietários.</p>
+      </div>
+      <div>
+        <h4>Explorar</h4>
+        <p><a href="guides.html">Guias</a><br><a href="characters.html">Personagens e facções</a><br><a href="world.html">Mapa interativo</a><br><a href="videos.html">Vídeos oficiais</a><br><a href="vehicles.html">Veículos</a><br><a href="weapons.html">Armas</a><br><a href="news.html">Últimas notícias</a><br><a href="index.html#faq">Perguntas frequentes</a></p>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <p><a href="index.html">Início</a><br><a href="https://www.anantagame.com/" target="_blank" rel="noopener">Site oficial</a><br><a href="corrections-sources.html">Correções e fontes</a><br><a href="corrections-sources.html#about">Sobre este site</a><br><a href="privacy-policy.html">Política de privacidade</a><br><a href="terms-of-service.html">Termos de serviço</a><br><a href="contact.html">Fale conosco</a></p>
+      </div>
+    </div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contato: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Última atualização em 13 de dezembro de 2026.</span></div>
+  </div>
+</footer>
+<dialog class="vm" id="videoModal" aria-label="Video player">
+  <div class="vm-frame" data-vm-frame></div>
+  <div class="vm-info">
+    <div class="vm-meta"><p class="vm-title" data-vm-title></p><p class="vm-channel" data-vm-channel></p></div>
+    <a class="vm-watch" data-vm-watch href="https://www.youtube.com/" target="_blank" rel="noopener">Ver no YouTube ↗</a>
+    <button type="button" class="vm-close" data-vm-close aria-label="Close video">×</button>
+  </div>
+</dialog>
+<script src="../js/i18n/home.pt-BR.js"></script>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/search-index.js"></script>
+<script src="../js/search.js?v=20261215-home-search5"></script>
+</body>
+</html>

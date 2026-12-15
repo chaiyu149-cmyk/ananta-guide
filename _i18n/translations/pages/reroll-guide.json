@@ -1,0 +1,303 @@
+{
+  "source": "guides/reroll-guide.html",
+  "meta": {
+    "en": {
+      "title": "Reroll and account reset guide — ANANTA Guide Hub",
+      "description": "ANANTA has no character gacha, so classic rerolling does not apply. Plan region, login, account linking and launch-day progression instead.",
+      "ogTitle": "Reroll and account reset guide",
+      "ogDescription": "What is confirmed, what remains unknown, and a safer pre-launch account checklist.",
+      "headline": "Reroll and account reset guide"
+    },
+    "ja": {
+      "title": "ANANTA リセマラとアカウントリセットガイド",
+      "description": "ANANTAにはキャラクターガチャがないため、従来のリセマラは当てはまりません。代わりに地域、ログイン、連携、開始後の進行を計画しましょう。",
+      "ogTitle": "リセマラとアカウントリセットガイド",
+      "ogDescription": "確認済み情報、未確認事項、安全な発売前アカウント準備。",
+      "headline": "リセマラとアカウントリセットガイド"
+    },
+    "ko": {
+      "title": "ANANTA 리세마라 및 계정 초기화 가이드",
+      "description": "ANANTA에는 캐릭터 가챠가 없어 전통적인 리세마라가 적용되지 않습니다. 대신 지역, 로그인, 연동과 출시 후 진행을 계획하세요.",
+      "ogTitle": "리세마라 및 계정 초기화 가이드",
+      "ogDescription": "확인된 내용, 미확인 사항, 안전한 출시 전 계정 체크리스트.",
+      "headline": "리세마라 및 계정 초기화 가이드"
+    },
+    "de": {
+      "title": "Reroll- und Account-Reset-Guide — ANANTA Guide Hub",
+      "description": "ANANTA hat kein Charakter-Gacha, daher entfällt klassisches Rerolling. Plane stattdessen Region, Login, Verknüpfungen und den Launch-Fortschritt.",
+      "ogTitle": "Reroll- und Account-Reset-Guide",
+      "ogDescription": "Was bestätigt ist, was offen bleibt und eine sichere Account-Checkliste.",
+      "headline": "Reroll- und Account-Reset-Guide"
+    },
+    "fr": {
+      "title": "Guide du reroll et de réinitialisation de compte — ANANTA Guide Hub",
+      "description": "ANANTA n’a pas de gacha de personnages : le reroll classique ne s’applique pas. Préparez plutôt la région, la connexion, les liaisons et la progression.",
+      "ogTitle": "Guide du reroll et de réinitialisation",
+      "ogDescription": "Ce qui est confirmé, ce qui reste inconnu et une liste de préparation du compte.",
+      "headline": "Guide du reroll et de réinitialisation de compte"
+    },
+    "es": {
+      "title": "Guía de reroll y reinicio de cuenta — ANANTA Guide Hub",
+      "description": "ANANTA no tiene gacha de personajes, así que el reroll clásico no aplica. Planifica región, inicio de sesión, vinculación y progreso de lanzamiento.",
+      "ogTitle": "Guía de reroll y reinicio de cuenta",
+      "ogDescription": "Qué está confirmado, qué falta por saber y una lista segura para la cuenta.",
+      "headline": "Guía de reroll y reinicio de cuenta"
+    },
+    "pt-BR": {
+      "title": "Guia de reroll e redefinição de conta — ANANTA Guide Hub",
+      "description": "ANANTA não tem gacha de personagens, então o reroll clássico não se aplica. Planeje região, login, vínculos e progressão no lançamento.",
+      "ogTitle": "Guia de reroll e redefinição de conta",
+      "ogDescription": "O que foi confirmado, o que permanece desconhecido e um checklist seguro da conta.",
+      "headline": "Guia de reroll e redefinição de conta"
+    },
+    "zh-Hant": {
+      "title": "ANANTA 首抽重刷與帳號重置指南",
+      "description": "ANANTA 沒有角色抽卡，因此傳統首抽重刷並不適用；應改為規劃地區、登入、帳號綁定與開局進度。",
+      "ogTitle": "首抽重刷與帳號重置指南",
+      "ogDescription": "已確認與未確認事項，以及較安全的上市前帳號準備清單。",
+      "headline": "首抽重刷與帳號重置指南"
+    }
+  },
+  "rows": [
+    {
+      "en": "Account · Reroll planning",
+      "ja": "アカウント · リセマラ計画",
+      "ko": "계정 · 리세마라 계획",
+      "de": "Account · Reroll-Planung",
+      "fr": "Compte · Planification du reroll",
+      "es": "Cuenta · Planificación de reroll",
+      "pt-BR": "Conta · Planejamento de reroll",
+      "zh-Hant": "帳號 · 首抽規劃"
+    },
+    {
+      "en": "ANANTA Reroll and account reset guide",
+      "ja": "ANANTA リセマラとアカウントリセットガイド",
+      "ko": "ANANTA 리세마라 및 계정 초기화 가이드",
+      "de": "ANANTA Reroll- und Account-Reset-Guide",
+      "fr": "ANANTA : guide du reroll et de réinitialisation de compte",
+      "es": "ANANTA: guía de reroll y reinicio de cuenta",
+      "pt-BR": "ANANTA: guia de reroll e redefinição de conta",
+      "zh-Hant": "ANANTA 首抽重刷與帳號重置指南"
+    },
+    {
+      "en": "Classic rerolling depends on a character gacha. ANANTA has announced no character gacha, so the useful question is not “which pull did I get” but “how do I set up my account cleanly”.",
+      "ja": "従来のリセマラはキャラクターガチャに依存します。ANANTAはキャラクターガチャがないと発表しているため、重要な問いは「どのキャラを引いたか」ではなく「アカウントをきれいに準備する方法」です。",
+      "ko": "전통적인 리세마라는 캐릭터 가챠에 의존합니다. ANANTA는 캐릭터 가챠가 없다고 발표했으므로, 유용한 질문은 “어떤 뽑기를 얻었나”가 아니라 “계정을 깔끔하게 설정하는 방법”입니다.",
+      "de": "Klassisches Rerolling hängt von einem Charakter-Gacha ab. ANANTA hat kein Charakter-Gacha angekündigt; daher lautet die nützliche Frage nicht „Welchen Pull hatte ich?“, sondern „Wie richte ich meinen Account sauber ein?“.",
+      "fr": "Le reroll classique dépend d’un gacha de personnages. ANANTA a annoncé l’absence de gacha de personnages : la question utile n’est donc pas « quel tirage ai-je obtenu ? », mais « comment configurer mon compte proprement ? ».",
+      "es": "El reroll clásico depende de un gacha de personajes. ANANTA ha anunciado que no hay gacha de personajes, así que la pregunta útil no es «qué pull conseguí», sino «cómo configuro mi cuenta correctamente».",
+      "pt-BR": "O reroll clássico depende de um gacha de personagens. ANANTA anunciou que não há gacha de personagens; a pergunta útil não é “qual pull eu tirei”, mas “como configuro minha conta corretamente”.",
+      "zh-Hant": "傳統首抽重刷依賴角色抽卡。ANANTA 已宣布沒有角色抽卡，因此真正有用的問題不是「我抽到了什麼」，而是「如何把帳號乾淨地設定好」。"
+    },
+    {
+      "en": "No character gacha",
+      "ja": "キャラクターガチャなし",
+      "ko": "캐릭터 가챠 없음",
+      "de": "Kein Charakter-Gacha",
+      "fr": "Aucun gacha de personnages",
+      "es": "Sin gacha de personajes",
+      "pt-BR": "Sem gacha de personagens",
+      "zh-Hant": "無角色抽卡"
+    },
+    {
+      "en": "Unconfirmed mechanics",
+      "ja": "未確認の仕組み",
+      "ko": "미확인 메커니즘",
+      "de": "Unbestätigte Mechaniken",
+      "fr": "Mécaniques non confirmées",
+      "es": "Mecánicas sin confirmar",
+      "pt-BR": "Mecânicas não confirmadas",
+      "zh-Hant": "機制尚未確認"
+    },
+    {
+      "en": "There is no announced character banner to reroll. Plan your starting account instead: use the correct region, link it early, and check how characters actually unlock at launch.",
+      "ja": "リセマラ対象のキャラクターバナーは発表されていません。代わりに、正しい地域の選択、早めの連携、発売時のキャラクター解放方法の確認といった開始アカウント計画を立てましょう。",
+      "ko": "리세마라할 캐릭터 배너는 발표되지 않았습니다. 대신 올바른 지역 사용, 이른 연동, 출시 시 실제 캐릭터 해금 방식 확인으로 시작 계정을 계획하세요.",
+      "de": "Es gibt kein angekündigtes Charakterbanner für Rerolls. Plane stattdessen das Startkonto: richtige Region, früh verknüpfen und zum Launch prüfen, wie Figuren wirklich freigeschaltet werden.",
+      "fr": "Aucune bannière de personnages sur laquelle reroll n’est annoncée. Préparez plutôt votre compte de départ : bonne région, liaison anticipée et vérification des déblocages au lancement.",
+      "es": "No hay ningún banner de personajes anunciado para reroll. Planifica tu cuenta inicial: usa la región correcta, vincúlala pronto y comprueba cómo se desbloquean los personajes en el lanzamiento.",
+      "pt-BR": "Não há banner de personagens anunciado para reroll. Em vez disso, planeje a conta inicial: use a região correta, vincule cedo e verifique como os personagens são liberados no lançamento.",
+      "zh-Hant": "目前沒有公布可供首抽重刷的角色卡池。請改為規劃起始帳號：選擇正確地區、提早綁定，並在上市時確認角色實際解鎖方式。"
+    },
+    {
+      "en": "Short answer",
+      "ja": "短い回答",
+      "ko": "짧은 답변",
+      "de": "Kurzantwort",
+      "fr": "Réponse courte",
+      "es": "Respuesta corta",
+      "pt-BR": "Resposta curta",
+      "zh-Hant": "簡短答案"
+    },
+    {
+      "en": "What is confirmed and what is not",
+      "ja": "確認済みのことと未確認のこと",
+      "ko": "확인된 내용과 그렇지 않은 내용",
+      "de": "Was bestätigt ist und was nicht",
+      "fr": "Ce qui est confirmé et ce qui ne l’est pas",
+      "es": "Qué está confirmado y qué no",
+      "pt-BR": "O que é confirmado e o que não é",
+      "zh-Hant": "已確認與未確認內容"
+    },
+    {
+      "en": "A pre-launch account plan",
+      "ja": "発売前のアカウント計画",
+      "ko": "출시 전 계정 계획",
+      "de": "Ein Account-Plan vor dem Launch",
+      "fr": "Un plan de compte avant le lancement",
+      "es": "Un plan de cuenta previo al lanzamiento",
+      "pt-BR": "Um plano de conta antes do lançamento",
+      "zh-Hant": "上市前帳號規劃"
+    },
+    {
+      "en": "If you still want to restart",
+      "ja": "それでもリスタートしたい場合",
+      "ko": "그래도 다시 시작하고 싶다면",
+      "de": "Wenn du trotzdem neu beginnen möchtest",
+      "fr": "Si vous voulez quand même recommencer",
+      "es": "Si aun así quieres reiniciar",
+      "pt-BR": "Se você ainda quiser recomeçar",
+      "zh-Hant": "如果仍想重新開始"
+    },
+    {
+      "en": "<strong>Traditional rerolling probably does not apply.</strong> NetEase has stated that ANANTA does not use a gacha to obtain characters; playable cast members are unlocked through play. Without pulls, there is no opening roll to repeat.",
+      "ja": "<strong>従来のリセマラはおそらく適用されません。</strong>NetEaseはANANTAでキャラクター取得にガチャを使わないと表明しており、操作可能な登場人物はプレイで解放されます。引く行為がなければ、繰り返す初回結果も存在しません。",
+      "ko": "<strong>전통적인 리세마라는 적용되지 않을 가능성이 높습니다.</strong> NetEase는 ANANTA가 캐릭터 획득에 가챠를 사용하지 않으며 플레이 가능한 인물은 게임 플레이로 해금된다고 밝혔습니다. 뽑기가 없으면 반복할 첫 결과도 없습니다.",
+      "de": "<strong>Klassisches Rerolling ist wahrscheinlich nicht anwendbar.</strong> NetEase hat erklärt, dass ANANTA kein Gacha zur Charakterbeschaffung nutzt; spielbare Figuren werden durch Spielen freigeschaltet. Ohne Pulls gibt es keine Anfangsziehung zum Wiederholen.",
+      "fr": "<strong>Le reroll traditionnel ne s’applique probablement pas.</strong> NetEase a indiqué qu’ANANTA n’utilisait pas de gacha pour obtenir les personnages ; les personnages jouables se débloquent en jouant. Sans tirages, il n’y a pas de tirage initial à répéter.",
+      "es": "<strong>Es probable que el reroll tradicional no aplique.</strong> NetEase ha declarado que ANANTA no usa gacha para obtener personajes; los miembros jugables se desbloquean jugando. Sin pulls, no hay una tirada inicial que repetir.",
+      "pt-BR": "<strong>O reroll tradicional provavelmente não se aplica.</strong> A NetEase declarou que ANANTA não usa gacha para obter personagens; o elenco jogável é liberado pelo gameplay. Sem pulls, não há sorteio inicial para repetir.",
+      "zh-Hant": "<strong>傳統首抽重刷大概率不適用。</strong>網易已表示 ANANTA 不使用抽卡取得角色，可遊玩角色會透過遊玩解鎖。沒有抽卡，就沒有可反覆刷的開局抽選結果。"
+    },
+    {
+      "en": "What could still change",
+      "ja": "今後変わる可能性がある点",
+      "ko": "달라질 수 있는 부분",
+      "de": "Was sich noch ändern könnte",
+      "fr": "Ce qui pourrait encore changer",
+      "es": "Lo que aún podría cambiar",
+      "pt-BR": "O que ainda pode mudar",
+      "zh-Hant": "仍可能變化的部分"
+    },
+    {
+      "en": "Account rewards, pre-registration milestones or limited cosmetics may still differ by region or channel. Those are account-level differences, not gacha pulls.",
+      "ja": "アカウント報酬、事前登録の達成報酬、限定コスメは地域やチャネルで異なる可能性があります。ただし、これらはガチャではなくアカウント単位の違いです。",
+      "ko": "계정 보상, 사전등록 달성 보상, 한정 꾸미기 아이템은 지역이나 채널에 따라 다를 수 있습니다. 이는 가챠가 아니라 계정 단위 차이입니다.",
+      "de": "Account-Belohnungen, Vorregistrierungs-Meilensteine oder limitierte Kosmetik können je Region oder Kanal variieren. Das sind Unterschiede auf Account-Ebene, keine Gacha-Pulls.",
+      "fr": "Les récompenses de compte, les paliers de préinscription ou les cosmétiques limités peuvent différer selon la région ou le canal. Ce sont des différences au niveau du compte, pas des tirages.",
+      "es": "Las recompensas de cuenta, los hitos de preregistro o los cosméticos limitados pueden variar por región o canal. Son diferencias a nivel de cuenta, no pulls de gacha.",
+      "pt-BR": "Recompensas de conta, metas de pré-registro ou cosméticos limitados podem variar por região ou canal. São diferenças no nível da conta, não pulls de gacha.",
+      "zh-Hant": "帳號獎勵、預先註冊里程碑或限定外觀仍可能因地區或通路而異；這些是帳號層級差異，不是抽卡結果。"
+    },
+    {
+      "en": "<strong>Confirmed:</strong> no character gacha; monetisation described around cosmetics such as clothing and vehicles.",
+      "ja": "<strong>確認済み：</strong>キャラクターガチャはなく、マネタイズは衣類や乗り物などのコスメを中心に説明されています。",
+      "ko": "<strong>확인됨:</strong> 캐릭터 가챠는 없으며, 수익화는 의상과 탈것 같은 꾸미기 중심으로 설명됩니다.",
+      "de": "<strong>Bestätigt:</strong> kein Charakter-Gacha; Monetarisierung rund um Kosmetik wie Kleidung und Fahrzeuge.",
+      "fr": "<strong>Confirmé :</strong> absence de gacha de personnages ; monétisation décrite autour de cosmétiques comme les vêtements et les véhicules.",
+      "es": "<strong>Confirmado:</strong> no hay gacha de personajes; la monetización se describe en torno a cosméticos como ropa y vehículos.",
+      "pt-BR": "<strong>Confirmado:</strong> sem gacha de personagens; monetização centrada em cosméticos como roupas e veículos.",
+      "zh-Hant": "<strong>已確認：</strong>沒有角色抽卡；付費內容以服裝、載具等外觀為主。"
+    },
+    {
+      "en": "<strong>Confirmed:</strong> characters arrive through story, side content and affinity-style interactions.",
+      "ja": "<strong>確認済み：</strong>キャラクターは物語、サイドコンテンツ、親密度型の交流を通じて加入します。",
+      "ko": "<strong>확인됨:</strong> 캐릭터는 스토리, 서브 콘텐츠, 호감도 방식의 상호작용을 통해 합류합니다.",
+      "de": "<strong>Bestätigt:</strong> Figuren kommen über Geschichte, Nebeninhalte und affinitätsbasierte Interaktionen dazu.",
+      "fr": "<strong>Confirmé :</strong> les personnages arrivent via l’histoire, le contenu secondaire et des interactions de type affinité.",
+      "es": "<strong>Confirmado:</strong> los personajes llegan por la historia, el contenido secundario e interacciones de afinidad.",
+      "pt-BR": "<strong>Confirmado:</strong> os personagens chegam por história, conteúdo secundário e interações de afinidade.",
+      "zh-Hant": "<strong>已確認：</strong>角色會透過劇情、支線內容與好感型互動加入。"
+    },
+    {
+      "en": "<strong>Not confirmed:</strong> whether any launch resource can be spent to speed up progression, and how account deletion or server transfer will work.",
+      "ja": "<strong>未確認：</strong>発売時のリソースで進行短縮を購入できるか、アカウント削除やサーバー移転がどう機能するかは不明です。",
+      "ko": "<strong>미확인:</strong> 출시 재화로 성장 속도를 높일 수 있는지, 계정 삭제나 서버 이전이 어떻게 작동할지는 알려지지 않았습니다.",
+      "de": "<strong>Nicht bestätigt:</strong> ob sich zum Launch Ressourcen zur Beschleunigung des Fortschritts einsetzen lassen und wie Kontolöschung oder Servertransfer funktionieren.",
+      "fr": "<strong>Non confirmé :</strong> si une ressource de lancement peut accélérer la progression, et comment fonctionneront suppression de compte et transfert de serveur.",
+      "es": "<strong>Sin confirmar:</strong> si algún recurso de lanzamiento puede acelerar la progresión, y cómo funcionarán la eliminación de cuenta o la transferencia de servidor.",
+      "pt-BR": "<strong>Não confirmado:</strong> se algum recurso de lançamento pode acelerar a progressão e como funcionarão exclusão de conta ou transferência de servidor.",
+      "zh-Hant": "<strong>未確認：</strong>是否有上市資源可用來加速成長，以及帳號刪除或伺服器轉移如何運作。"
+    },
+    {
+      "en": "Register on the official site and pick the region you will actually play in.",
+      "ja": "公式サイトで登録し、実際にプレイする地域を選択してください。",
+      "ko": "공식 사이트에 등록하고 실제로 플레이할 지역을 선택하세요.",
+      "de": "Registriere dich auf der offiziellen Seite und wähle die Region, in der du wirklich spielen wirst.",
+      "fr": "Inscrivez-vous sur le site officiel et choisissez la région où vous jouerez réellement.",
+      "es": "Regístrate en el sitio oficial y elige la región donde jugarás realmente.",
+      "pt-BR": "Registre-se no site oficial e escolha a região onde realmente jogará.",
+      "zh-Hant": "在官網註冊，並選擇你實際會遊玩的地區。"
+    },
+    {
+      "en": "Use one email for the launcher and store accounts you intend to keep.",
+      "ja": "今後も使うランチャーとストアのアカウントには、同じメールアドレスを使用してください。",
+      "ko": "계속 사용할 런처와 스토어 계정에 하나의 이메일을 사용하세요.",
+      "de": "Verwende eine E-Mail für Launcher- und Store-Konten, die du behalten möchtest.",
+      "fr": "Utilisez une seule adresse e-mail pour les comptes du lanceur et de la boutique que vous comptez conserver.",
+      "es": "Usa un correo para el launcher y las cuentas de tienda que tengas intención de conservar.",
+      "pt-BR": "Use um e-mail para o launcher e as contas de loja que pretende manter.",
+      "zh-Hant": "預計長期保留的啟動器與商店帳號，請使用同一組電子郵件。"
+    },
+    {
+      "en": "Record your account ID somewhere safe before launch day.",
+      "ja": "発売日前にアカウントIDを安全な場所に記録してください。",
+      "ko": "출시일 전에 계정 ID를 안전한 곳에 기록하세요.",
+      "de": "Notiere deine Account-ID vor dem Launch an einem sicheren Ort.",
+      "fr": "Notez votre identifiant de compte dans un endroit sûr avant le jour du lancement.",
+      "es": "Anota tu ID de cuenta en un lugar seguro antes del día de lanzamiento.",
+      "pt-BR": "Anote seu ID de conta em um local seguro antes do lançamento.",
+      "zh-Hant": "上市日前將帳號 ID 記錄在安全的地方。"
+    },
+    {
+      "en": "Wait for the cross-save statement before linking a console account.",
+      "ja": "コンソールアカウントを連携する前に、クロスセーブに関する公式発表を待ってください。",
+      "ko": "콘솔 계정을 연동하기 전에 크로스세이브 발표를 기다리세요.",
+      "de": "Warte vor der Verknüpfung eines Konsolenkontos die Cross-Save-Erklärung ab.",
+      "fr": "Attendez la déclaration sur la sauvegarde croisée avant de lier un compte console.",
+      "es": "Espera al comunicado sobre guardado cruzado antes de vincular una cuenta de consola.",
+      "pt-BR": "Aguarde o comunicado sobre cross-save antes de vincular uma conta de console.",
+      "zh-Hant": "綁定主機帳號前，先等待跨平台進度互通的官方說明。"
+    },
+    {
+      "en": "At launch, play the opening story before deciding that a character is “bad” — jobs and affinity may change access.",
+      "ja": "発売時には、キャラクターを「弱い」と判断する前にオープニングを進めてください。ジョブや親密度によって加入や成長が変わる可能性があります。",
+      "ko": "출시 때는 캐릭터가 “나쁘다”고 판단하기 전에 오프닝 스토리를 플레이하세요. 직업과 호감도가 접근 방식을 바꿀 수 있습니다.",
+      "de": "Spiele zum Launch erst die Eröffnungsgeschichte, bevor du eine Figur als „schlecht“ einstufst – Jobs und Affinität können den Zugang verändern.",
+      "fr": "Au lancement, jouez l’histoire d’ouverture avant de juger un personnage « mauvais » : les métiers et l’affinité peuvent modifier l’accès.",
+      "es": "En el lanzamiento, juega la historia inicial antes de decidir que un personaje es «malo»; los trabajos y la afinidad pueden cambiar el acceso.",
+      "pt-BR": "No lançamento, jogue a história de abertura antes de decidir que um personagem é “ruim”; empregos e afinidade podem mudar o acesso.",
+      "zh-Hant": "上市時，先玩過開局劇情，再判斷角色是否「不好用」；職業與好感機制可能改變取得或培養方式。"
+    },
+    {
+      "en": "Once the game is live, a “reset” may mean deleting progress or creating a fresh account on a different server. Because transfer rules are unannounced, do not assume you can move rewards between accounts later. Check the final account policy in the launcher before you create multiple accounts.",
+      "ja": "サービス開始後の「リセット」は、進行データの削除や別サーバーでの新規アカウント作成を意味する可能性があります。移行ルールは未発表のため、後からアカウント間で報酬を移せるとは想定しないでください。複数アカウントを作る前に、ランチャーの最終的なアカウントポリシーを確認しましょう。",
+      "ko": "게임이 열린 뒤 “초기화”는 진행 데이터 삭제나 다른 서버의 새 계정 생성을 의미할 수 있습니다. 이전 규칙이 발표되지 않았으므로 나중에 계정 간 보상을 옮길 수 있다고 가정하지 마세요. 여러 계정을 만들기 전 런처의 최종 계정 정책을 확인하세요.",
+      "de": "Sobald das Spiel live ist, kann „Reset“ das Löschen von Fortschritt oder einen neuen Account auf einem anderen Server bedeuten. Da Transferregeln unangekündigt sind, solltest du nicht davon ausgehen, Belohnungen später zwischen Accounts zu verschieben. Prüfe die finale Account-Richtlinie im Launcher, bevor du mehrere Accounts erstellst.",
+      "fr": "Une fois le jeu en ligne, une « réinitialisation » peut signifier supprimer sa progression ou créer un nouveau compte sur un autre serveur. Les règles de transfert n’étant pas annoncées, ne supposez pas pouvoir déplacer des récompenses entre comptes. Vérifiez la politique de compte finale du lanceur avant de créer plusieurs comptes.",
+      "es": "Cuando el juego esté activo, un «reinicio» puede significar borrar el progreso o crear una cuenta nueva en otro servidor. Como las reglas de transferencia no se han anunciado, no asumas que podrás mover recompensas entre cuentas. Revisa la política final de cuentas en el launcher antes de crear varias.",
+      "pt-BR": "Quando o jogo estiver no ar, um “reset” pode significar apagar o progresso ou criar uma conta nova em outro servidor. Como as regras de transferência não foram anunciadas, não presuma que será possível mover recompensas entre contas. Verifique a política final de contas no launcher antes de criar várias contas.",
+      "zh-Hant": "遊戲上線後，「重置」可能代表刪除進度，或在不同伺服器建立新帳號。由於轉移規則尚未公布，不要假設日後能在帳號間移動獎勵。建立多個帳號前，請查看啟動器中的最終帳號政策。"
+    },
+    {
+      "en": "Caution",
+      "ja": "注意",
+      "ko": "주의",
+      "de": "Vorsicht",
+      "fr": "Attention",
+      "es": "Precaución",
+      "pt-BR": "Cuidado",
+      "zh-Hant": "警告"
+    },
+    {
+      "en": "Buying or trading accounts is outside official support and risks losing progress. Nothing in the announced systems requires it.",
+      "ja": "アカウントの購入や売買は公式サポートの対象外で、進行データを失うリスクがあります。発表されたシステム上、その必要はありません。",
+      "ko": "계정 구매나 거래는 공식 지원 대상이 아니며 진행 데이터를 잃을 위험이 있습니다. 발표된 시스템 중 이를 요구하는 것은 없습니다.",
+      "de": "Der Kauf oder Handel von Accounts liegt außerhalb des offiziellen Supports und birgt das Risiko eines Fortschrittsverlusts. Keines der angekündigten Systeme erfordert das.",
+      "fr": "L’achat ou l’échange de comptes échappe au support officiel et risque de faire perdre la progression. Aucun système annoncé ne l’exige.",
+      "es": "Comprar o intercambiar cuentas queda fuera del soporte oficial y arriesga la pérdida del progreso. Nada de lo anunciado lo requiere.",
+      "pt-BR": "Comprar ou negociar contas está fora do suporte oficial e traz risco de perder o progresso. Nenhum sistema anunciado exige isso.",
+      "zh-Hant": "購買或交易帳號不在官方支援範圍內，並有失去進度的風險；已公布的系統中沒有任何機制要求這麼做。"
+    }
+  ]
+}

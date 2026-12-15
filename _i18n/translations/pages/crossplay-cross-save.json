@@ -1,0 +1,373 @@
+{
+  "source": "guides/crossplay-cross-save.html",
+  "meta": {
+    "en": {
+      "title": "Crossplay and cross-save tracker — ANANTA Guide Hub",
+      "description": "What is and is not confirmed about ANANTA crossplay, cross-progression and account linking across PC, PS5, iOS and Android.",
+      "ogTitle": "Crossplay and cross-save tracker — ANANTA Guide Hub",
+      "ogDescription": "Platform facts, unresolved cross-save questions and how to choose a main platform before launch.",
+      "headline": "Crossplay and cross-save tracker"
+    },
+    "ja": {
+      "title": "ANANTA クロスプレイ・クロスセーブ追跡",
+      "description": "PC、PS5、iOS、AndroidにおけるANANTAのクロスプレイ、クロスプログレッション、アカウント連携の確認済み情報と未確認事項を整理します。",
+      "ogTitle": "ANANTA クロスプレイ・クロスセーブ追跡",
+      "ogDescription": "プラットフォームの事実、未解決のセーブ連携、メイン環境の選び方。",
+      "headline": "クロスプレイ・クロスセーブ追跡"
+    },
+    "ko": {
+      "title": "ANANTA 크로스플레이 및 크로스세이브 추적",
+      "description": "PC, PS5, iOS, Android의 ANANTA 크로스플레이, 크로스 프로그레션, 계정 연동에 대해 확인된 내용과 미확인 사항을 정리합니다.",
+      "ogTitle": "ANANTA 크로스플레이 및 크로스세이브 추적",
+      "ogDescription": "플랫폼 사실, 해결되지 않은 세이브 연동 문제, 주 플랫폼 선택 방법.",
+      "headline": "크로스플레이 및 크로스세이브 추적"
+    },
+    "de": {
+      "title": "Crossplay- und Cross-Save-Tracker — ANANTA Guide Hub",
+      "description": "Was zu Crossplay, Cross-Progression und Kontoverknüpfung von ANANTA auf PC, PS5, iOS und Android bestätigt ist — und was nicht.",
+      "ogTitle": "Crossplay- und Cross-Save-Tracker — ANANTA Guide Hub",
+      "ogDescription": "Plattform-Fakten, offene Fragen zum Spielstand und die Wahl der Hauptplattform.",
+      "headline": "Crossplay- und Cross-Save-Tracker"
+    },
+    "fr": {
+      "title": "Suivi du cross-play et de la sauvegarde croisée — ANANTA Guide Hub",
+      "description": "Ce qui est confirmé ou non concernant le cross-play, la progression croisée et la liaison de comptes d’ANANTA sur PC, PS5, iOS et Android.",
+      "ogTitle": "Suivi cross-play et cross-save — ANANTA Guide Hub",
+      "ogDescription": "Faits sur les plateformes, questions en suspens et choix d’une plateforme principale.",
+      "headline": "Suivi du cross-play et de la sauvegarde croisée"
+    },
+    "es": {
+      "title": "Seguimiento de crossplay y guardado cruzado — ANANTA Guide Hub",
+      "description": "Qué se confirma y qué no sobre el juego cruzado, la progresión cruzada y la vinculación de cuentas de ANANTA en PC, PS5, iOS y Android.",
+      "ogTitle": "Crossplay y cross-save de ANANTA",
+      "ogDescription": "Datos de plataformas, dudas sobre guardado compartido y cómo elegir plataforma principal.",
+      "headline": "Seguimiento de crossplay y guardado cruzado"
+    },
+    "pt-BR": {
+      "title": "Rastreador de crossplay e cross-save — ANANTA Guide Hub",
+      "description": "O que foi ou não confirmado sobre crossplay, progressão cruzada e vínculo de contas do ANANTA entre PC, PS5, iOS e Android.",
+      "ogTitle": "Crossplay e cross-save do ANANTA",
+      "ogDescription": "Fatos sobre plataformas, dúvidas sobre salvamento compartilhado e como escolher a plataforma principal.",
+      "headline": "Rastreador de crossplay e cross-save"
+    },
+    "zh-Hant": {
+      "title": "ANANTA 跨平台連線與進度互通追蹤",
+      "description": "整理 ANANTA 在 PC、PS5、iOS、Android 上的跨平台連線、跨平台進度與帳號連動，哪些已確認、哪些尚未公布。",
+      "ogTitle": "ANANTA 跨平台與進度互通追蹤",
+      "ogDescription": "平台事實、尚未確認的存檔互通問題，以及上市前如何選擇主要平台。",
+      "headline": "跨平台連線與進度互通追蹤"
+    }
+  },
+  "rows": [
+    {
+      "en": "Crossplay and cross-save tracker",
+      "ja": "クロスプレイ・クロスセーブ追跡",
+      "ko": "크로스플레이 및 크로스세이브 추적",
+      "de": "Crossplay- und Cross-Save-Tracker",
+      "fr": "Suivi du cross-play et de la sauvegarde croisée",
+      "es": "Seguimiento de crossplay y guardado cruzado",
+      "pt-BR": "Rastreador de crossplay e cross-save",
+      "zh-Hant": "跨平台連線與進度互通追蹤"
+    },
+    {
+      "en": "Platform tracker · Crossplay & save",
+      "ja": "プラットフォーム追跡 · クロスプレイとセーブ",
+      "ko": "플랫폼 추적 · 크로스플레이 및 저장",
+      "de": "Plattform-Tracker · Crossplay & Spielstand",
+      "fr": "Suivi des plateformes · Cross-play et sauvegarde",
+      "es": "Seguimiento de plataformas · Juego y guardado",
+      "pt-BR": "Rastreador de plataformas · Crossplay e save",
+      "zh-Hant": "平台追蹤 · 連線與存檔"
+    },
+    {
+      "en": "ANANTA Crossplay and cross-save tracker",
+      "ja": "ANANTA クロスプレイ・クロスセーブ追跡",
+      "ko": "ANANTA 크로스플레이 및 크로스세이브 추적",
+      "de": "ANANTA Crossplay- und Cross-Save-Tracker",
+      "fr": "Suivi ANANTA du cross-play et de la sauvegarde croisée",
+      "es": "Seguimiento de crossplay y guardado cruzado de ANANTA",
+      "pt-BR": "Rastreador de crossplay e cross-save do ANANTA",
+      "zh-Hant": "ANANTA 跨平台連線與進度互通追蹤"
+    },
+    {
+      "en": "ANANTA is coming to PC, PS5, iOS and Android with a planned global release. Crossplay and cross-save are the most consequential unknowns for choosing where to play.",
+      "ja": "ANANTAはPC、PS5、iOS、Androidでのグローバルリリースを予定しています。どの環境で遊ぶかを選ぶ上で、クロスプレイとクロスセーブは最も影響の大きい未確認要素です。",
+      "ko": "ANANTA는 PC, PS5, iOS, Android로 글로벌 출시될 예정입니다. 크로스플레이와 크로스세이브는 플레이 환경 선택에 가장 큰 영향을 주는 미확인 요소입니다.",
+      "de": "ANANTA soll weltweit für PC, PS5, iOS und Android erscheinen. Crossplay und Cross-Save sind die wichtigsten offenen Fragen bei der Wahl der Plattform.",
+      "fr": "ANANTA doit sortir mondialement sur PC, PS5, iOS et Android. Le cross-play et la sauvegarde croisée sont les inconnues les plus importantes pour choisir où jouer.",
+      "es": "ANANTA llegará a PC, PS5, iOS y Android en un lanzamiento global previsto. El crossplay y el guardado cruzado son las incógnitas con mayor impacto al elegir dónde jugar.",
+      "pt-BR": "ANANTA chegará a PC, PS5, iOS e Android em lançamento global planejado. Crossplay e cross-save são as incógnitas mais importantes ao escolher onde jogar.",
+      "zh-Hant": "ANANTA 預計全球登陸 PC、PS5、iOS 與 Android。跨平台連線與進度互通，是選擇遊玩平台時影響最大的未知數。"
+    },
+    {
+      "en": "4 platforms",
+      "ja": "4プラットフォーム",
+      "ko": "4개 플랫폼",
+      "de": "4 Plattformen",
+      "fr": "4 plateformes",
+      "es": "4 plataformas",
+      "pt-BR": "4 plataformas",
+      "zh-Hant": "4 個平台"
+    },
+    {
+      "en": "Account linking TBA",
+      "ja": "アカウント連携は後日発表",
+      "ko": "계정 연동 추후 발표",
+      "de": "Kontoverknüpfung offen",
+      "fr": "Liaison de comptes à confirmer",
+      "es": "Vinculación de cuentas por anunciar",
+      "pt-BR": "Vínculo de contas a anunciar",
+      "zh-Hant": "帳號連動待公布"
+    },
+    {
+      "en": "Crossplay unconfirmed",
+      "ja": "クロスプレイは未確認",
+      "ko": "크로스플레이 미확인",
+      "de": "Crossplay unbestätigt",
+      "fr": "Cross-play non confirmé",
+      "es": "Crossplay sin confirmar",
+      "pt-BR": "Crossplay não confirmado",
+      "zh-Hant": "跨平台連線未確認"
+    },
+    {
+      "en": "Four platforms are confirmed. Full crossplay and cross-save have not been officially confirmed, so choose your main platform based on the version you will actually play most.",
+      "ja": "4つのプラットフォームは確定しています。完全なクロスプレイやクロスセーブは公式に確認されていないため、実際に最も多く遊ぶバージョンを基準にメイン環境を選んでください。",
+      "ko": "4개 플랫폼이 확인되었습니다. 완전한 크로스플레이와 크로스세이브는 공식 확인되지 않았으므로 실제로 가장 많이 플레이할 버전을 기준으로 주 플랫폼을 선택하세요.",
+      "de": "Vier Plattformen sind bestätigt. Vollständiges Crossplay und Cross-Save sind nicht offiziell bestätigt. Wähle die Hauptplattform nach der Version, die du wirklich am meisten spielst.",
+      "fr": "Quatre plateformes sont confirmées. Le cross-play complet et la sauvegarde croisée n’ont pas été confirmés officiellement : choisissez votre plateforme principale selon la version que vous utiliserez le plus.",
+      "es": "Hay cuatro plataformas confirmadas. El crossplay completo y el guardado cruzado no se han confirmado oficialmente, así que elige tu plataforma principal según la versión que realmente jugarás más.",
+      "pt-BR": "Quatro plataformas estão confirmadas. Crossplay completo e cross-save não foram confirmados oficialmente; escolha a plataforma principal pela versão que você realmente usará mais.",
+      "zh-Hant": "已確認四個平台。完整跨平台連線與進度互通尚未獲官方確認，因此請依你實際最常遊玩的版本選擇主要平台。"
+    },
+    {
+      "en": "What is confirmed",
+      "ja": "確認済みの情報",
+      "ko": "확인된 내용",
+      "de": "Was bestätigt ist",
+      "fr": "Ce qui est confirmé",
+      "es": "Qué está confirmado",
+      "pt-BR": "O que está confirmado",
+      "zh-Hant": "已確認事項"
+    },
+    {
+      "en": "What is not confirmed",
+      "ja": "未確認の情報",
+      "ko": "확인되지 않은 내용",
+      "de": "Was nicht bestätigt ist",
+      "fr": "Ce qui ne l’est pas",
+      "es": "Qué no está confirmado",
+      "pt-BR": "O que não está confirmado",
+      "zh-Hant": "尚未確認事項"
+    },
+    {
+      "en": "How to choose a platform now",
+      "ja": "今プラットフォームを選ぶ方法",
+      "ko": "지금 플랫폼을 선택하는 방법",
+      "de": "So wählst du jetzt eine Plattform",
+      "fr": "Comment choisir une plateforme maintenant",
+      "es": "Cómo elegir plataforma ahora",
+      "pt-BR": "Como escolher uma plataforma agora",
+      "zh-Hant": "現在如何選擇平台"
+    },
+    {
+      "en": "Before launch day",
+      "ja": "リリース当日までに",
+      "ko": "출시일 전에",
+      "de": "Vor dem Launch-Tag",
+      "fr": "Avant le jour du lancement",
+      "es": "Antes del día de lanzamiento",
+      "pt-BR": "Antes do dia do lançamento",
+      "zh-Hant": "上市日前準備"
+    },
+    {
+      "en": "PC requirements and settings",
+      "ja": "PC必要スペックと設定",
+      "ko": "PC 사양 및 설정",
+      "de": "PC-Anforderungen und Einstellungen",
+      "fr": "Configuration PC et réglages",
+      "es": "Requisitos de PC y ajustes",
+      "pt-BR": "Requisitos de PC e configurações",
+      "zh-Hant": "PC 配備需求與設定"
+    },
+    {
+      "en": "Hardware check",
+      "ja": "ハードウェア確認",
+      "ko": "하드웨어 점검",
+      "de": "Hardware-Prüfung",
+      "fr": "Vérification du matériel",
+      "es": "Comprobación de hardware",
+      "pt-BR": "Verificação de hardware",
+      "zh-Hant": "硬體檢查"
+    },
+    {
+      "en": "Reroll and account reset guide",
+      "ja": "リセマラとアカウントリセットガイド",
+      "ko": "리세마라 및 계정 초기화 가이드",
+      "de": "Reroll- und Account-Reset-Guide",
+      "fr": "Guide du reroll et de réinitialisation de compte",
+      "es": "Guía de reroll y reinicio de cuenta",
+      "pt-BR": "Guia de reroll e redefinição de conta",
+      "zh-Hant": "首抽重刷與帳號重置指南"
+    },
+    {
+      "en": "Account planning",
+      "ja": "アカウント計画",
+      "ko": "계정 계획",
+      "de": "Kontoplanung",
+      "fr": "Planification du compte",
+      "es": "Planificación de cuenta",
+      "pt-BR": "Planejamento de conta",
+      "zh-Hant": "帳號規劃"
+    },
+    {
+      "en": "Platforms",
+      "ja": "プラットフォーム",
+      "ko": "플랫폼",
+      "de": "Plattformen",
+      "fr": "Plateformes",
+      "es": "Plataformas",
+      "pt-BR": "Plataformas",
+      "zh-Hant": "平台"
+    },
+    {
+      "en": "The launch platform list is <strong>PC, PlayStation 5, iOS and Android</strong>. A simultaneous global release is planned for 15 January 2027. The game is free-to-play, and the official site accepts pre-registrations.",
+      "ja": "リリース時のプラットフォームは<strong>PC、PlayStation 5、iOS、Android</strong>です。2027年1月15日の同時グローバルリリースが予定されています。基本プレイ無料で、公式サイトでは事前登録を受け付けています。",
+      "ko": "출시 플랫폼은 <strong>PC, PlayStation 5, iOS, Android</strong>입니다. 2027년 1월 15일 동시 글로벌 출시가 계획되어 있습니다. 게임은 무료이며 공식 사이트에서 사전 등록을 받고 있습니다.",
+      "de": "Die Launch-Plattformen sind <strong>PC, PlayStation 5, iOS und Android</strong>. Eine gleichzeitige globale Veröffentlichung ist für den 15. Januar 2027 geplant. Das Spiel ist kostenlos, Vorregistrierungen werden auf der offiziellen Website angenommen.",
+      "fr": "Les plateformes de lancement sont <strong>PC, PlayStation 5, iOS et Android</strong>. Une sortie mondiale simultanée est prévue le 15 janvier 2027. Le jeu est free-to-play et le site officiel accepte les préinscriptions.",
+      "es": "Las plataformas de lanzamiento son <strong>PC, PlayStation 5, iOS y Android</strong>. Se prevé un lanzamiento global simultáneo el 15 de enero de 2027. El juego es gratuito y el sitio oficial acepta preregistros.",
+      "pt-BR": "As plataformas de lançamento são <strong>PC, PlayStation 5, iOS e Android</strong>. Um lançamento global simultâneo está planejado para 15 de janeiro de 2027. O jogo é gratuito e o site oficial aceita pré-registros.",
+      "zh-Hant": "上市平台為<strong>PC、PlayStation 5、iOS 與 Android</strong>，預計2027年1月15日全球同步推出。遊戲採免費遊玩，官方網站已開放預先註冊。"
+    },
+    {
+      "en": "Mobile versions are expected to support controllers to some degree, and PC has a long history of controller-compatible play in this genre, but exact mapping and support statements are still pending.",
+      "ja": "モバイル版でもある程度のコントローラー対応が予想され、PCではこのジャンルでコントローラー対応の実績がありますが、具体的なボタン割り当てや対応範囲の発表はまだです。",
+      "ko": "모바일 버전도 일정 수준의 컨트롤러 지원이 예상되고, PC는 이 장르에서 컨트롤러 지원 역사가 길지만 정확한 매핑과 지원 범위 발표는 아직 없습니다.",
+      "de": "Von den Mobilversionen wird eine gewisse Controller-Unterstützung erwartet, und auf dem PC ist Controller-Spiel in diesem Genre verbreitet; genaue Belegung und Support-Aussagen stehen aber noch aus.",
+      "fr": "Les versions mobiles devraient prendre en charge les manettes dans une certaine mesure, et le PC a une longue histoire de jeu à la manette dans ce genre, mais les mappings et déclarations de compatibilité exacts restent en attente.",
+      "es": "Se espera que las versiones móviles admitan mandos hasta cierto punto, y en PC el juego con mando tiene larga tradición en este género, pero aún faltan asignaciones y declaraciones exactas de compatibilidad.",
+      "pt-BR": "Espera-se que as versões mobile suportem controles em certa medida, e o PC tem longo histórico de jogo com controle nesse gênero, mas o mapeamento exato e as declarações de suporte ainda estão pendentes.",
+      "zh-Hant": "行動版預期會有一定程度的手把支援，PC 上此類型也常有手把遊玩傳統，但具體按鍵對應與支援範圍仍待官方說明。"
+    },
+    {
+      "en": "Whether PC and console players share the same server or matchmaking pool.",
+      "ja": "PCとコンソールのプレイヤーが同じサーバーやマッチメイキングプールを共有するか。",
+      "ko": "PC와 콘솔 플레이어가 같은 서버 또는 매치메이킹 풀을 공유하는지.",
+      "de": "Ob PC- und Konsolenspieler dieselben Server oder Matchmaking-Pools teilen.",
+      "fr": "Si les joueurs PC et console partagent les mêmes serveurs ou pools de matchmaking.",
+      "es": "Si los jugadores de PC y consola comparten servidor o grupo de emparejamiento.",
+      "pt-BR": "Se jogadores de PC e console compartilham o mesmo servidor ou pool de matchmaking.",
+      "zh-Hant": "PC 與主機玩家是否共用相同伺服器或配對池。"
+    },
+    {
+      "en": "Whether progress transfers between mobile, PC and PS5.",
+      "ja": "モバイル、PC、PS5の間で進行状況を移行できるか。",
+      "ko": "모바일, PC, PS5 간 진행도가 이전되는지.",
+      "de": "Ob Fortschritt zwischen Mobilgerät, PC und PS5 übertragen wird.",
+      "fr": "Si la progression est transférable entre mobile, PC et PS5.",
+      "es": "Si el progreso se transfiere entre móvil, PC y PS5.",
+      "pt-BR": "Se o progresso é transferido entre mobile, PC e PS5.",
+      "zh-Hant": "行動裝置、PC 與 PS5 之間是否可轉移進度。"
+    },
+    {
+      "en": "Whether cosmetics and purchased items follow the account across platforms.",
+      "ja": "コスメティックや購入アイテムがプラットフォームを越えてアカウントに紐づくか。",
+      "ko": "꾸미기 아이템과 구매 상품이 플랫폼을 넘어 계정을 따라가는지.",
+      "de": "Ob Kosmetika und gekaufte Gegenstände dem Konto plattformübergreifend folgen.",
+      "fr": "Si les cosmétiques et objets achetés suivent le compte entre les plateformes.",
+      "es": "Si los cosméticos y objetos comprados siguen a la cuenta entre plataformas.",
+      "pt-BR": "Se cosméticos e itens comprados acompanham a conta entre plataformas.",
+      "zh-Hant": "造型與購買道具是否可跨平台跟隨帳號。"
+    },
+    {
+      "en": "Region locks and store-specific restrictions.",
+      "ja": "リージョンロックやストア固有の制限。",
+      "ko": "지역 잠금 및 스토어별 제한.",
+      "de": "Regionssperren und storespezifische Einschränkungen.",
+      "fr": "Verrouillage régional et restrictions propres à chaque boutique.",
+      "es": "Bloqueos regionales y restricciones específicas de cada tienda.",
+      "pt-BR": "Bloqueios regionais e restrições específicas de cada loja.",
+      "zh-Hant": "地區鎖定與各商店專屬限制。"
+    },
+    {
+      "en": "Do not rely on rumours",
+      "ja": "うわさを信用しない",
+      "ko": "루머에 의존하지 마세요",
+      "de": "Verlass dich nicht auf Gerüchte",
+      "fr": "Ne vous fiez pas aux rumeurs",
+      "es": "No dependas de rumores",
+      "pt-BR": "Não confie em rumores",
+      "zh-Hant": "不要依賴傳聞"
+    },
+    {
+      "en": "Community claims about cross-save are common before launch. None should be treated as a feature until the official store page or launcher says so.",
+      "ja": "リリース前にはクロスセーブに関するコミュニティの主張がよく見られます。公式ストアページやランチャーが明記するまで、機能として扱うべきではありません。",
+      "ko": "출시 전 크로스세이브에 대한 커뮤니티 주장이 자주 나옵니다. 공식 스토어 페이지나 런처가 명시하기 전까지 기능으로 간주해서는 안 됩니다.",
+      "de": "Vor dem Launch gibt es viele Community-Behauptungen zu Cross-Save. Keine sollte als Funktion gelten, solange Store-Seite oder Launcher sie nicht bestätigen.",
+      "fr": "Les affirmations communautaires sur la sauvegarde croisée sont fréquentes avant la sortie. Aucune ne doit être considérée comme une fonctionnalité tant que la boutique ou le lanceur officiel ne l’indique pas.",
+      "es": "Antes del lanzamiento son comunes las afirmaciones comunitarias sobre guardado cruzado. Ninguna debe tratarse como función hasta que la tienda o el launcher oficial lo indiquen.",
+      "pt-BR": "Afirmações da comunidade sobre cross-save são comuns antes do lançamento. Nenhuma deve ser tratada como recurso até a página oficial da loja ou o launcher confirmar.",
+      "zh-Hant": "上市前常見社群對進度互通的說法；在官方商店頁或啟動器明確說明前，都不應將其視為已確定功能。"
+    },
+    {
+      "en": "Choose by control and session length. If you want the fullest visual experience and long sessions, PC or PS5 is the natural pick. If short, frequent sessions matter more, mobile wins — provided your device is supported.",
+      "ja": "操作方法と1回のプレイ時間で選びましょう。最高の映像体験と長時間プレイを求めるならPCまたはPS5が自然な選択です。短く頻繁なプレイが重要なら、対応端末であることを前提にモバイルが優れています。",
+      "ko": "조작 방식과 플레이 세션 길이로 선택하세요. 최상의 시각 경험과 긴 세션을 원한다면 PC나 PS5가 자연스럽습니다. 짧고 잦은 세션이 더 중요하다면 지원 기기라는 전제하에 모바일이 유리합니다.",
+      "de": "Wähle nach Steuerung und Sitzungslänge. Wer maximale Grafik und lange Sessions will, landet natürlich bei PC oder PS5. Sind kurze, häufige Runden wichtiger, gewinnt Mobil — sofern das Gerät unterstützt wird.",
+      "fr": "Choisissez selon les contrôles et la durée des sessions. Pour une expérience visuelle maximale et de longues sessions, PC ou PS5 sont naturels. Si des sessions courtes et fréquentes comptent davantage, le mobile l’emporte, à condition que l’appareil soit pris en charge.",
+      "es": "Elige por el control y la duración de las sesiones. Si quieres la experiencia visual más completa y sesiones largas, PC o PS5 son la opción natural. Si importan más las sesiones cortas y frecuentes, gana el móvil, siempre que tu dispositivo sea compatible.",
+      "pt-BR": "Escolha pelos controles e pela duração das sessões. Se quiser a experiência visual mais completa e sessões longas, PC ou PS5 são a escolha natural. Se sessões curtas e frequentes importam mais, o mobile vence, desde que seu dispositivo seja compatível.",
+      "zh-Hant": "依操作方式與單次遊玩長度選擇。若追求最完整畫面體驗與長時間遊玩，PC 或 PS5 是自然選擇；若更重視短時間、高頻率遊玩，且裝置受支援，行動版更合適。"
+    },
+    {
+      "en": "If cross-save is confirmed later, the decision becomes softer. If it is not, moving means starting again, so the safest choice is the platform you will use consistently.",
+      "ja": "後からクロスセーブが確認されれば選択の制約は小さくなります。対応しない場合、移行先では最初からやり直すことになるため、安定して使い続けられるプラットフォームを選ぶのが安全です。",
+      "ko": "나중에 크로스세이브가 확인되면 선택 부담이 줄어듭니다. 지원되지 않는다면 이동 시 다시 시작해야 하므로 꾸준히 사용할 플랫폼을 선택하는 것이 가장 안전합니다.",
+      "de": "Wird Cross-Save später bestätigt, wird die Entscheidung flexibler. Wenn nicht, bedeutet ein Wechsel einen Neustart; daher ist die Plattform am sichersten, die du dauerhaft nutzt.",
+      "fr": "Si la sauvegarde croisée est confirmée plus tard, la décision devient moins contraignante. Sinon, changer de plateforme signifie recommencer : le choix le plus sûr reste celle que vous utiliserez régulièrement.",
+      "es": "Si el guardado cruzado se confirma más tarde, la decisión será más flexible. Si no, cambiar implica empezar de nuevo; la opción más segura es la plataforma que usarás de forma constante.",
+      "pt-BR": "Se o cross-save for confirmado depois, a decisão fica mais flexível. Se não for, mudar significa recomeçar; a escolha mais segura é a plataforma que você usará de forma consistente.",
+      "zh-Hant": "若日後確認支援進度互通，選擇壓力會降低；若不支援，轉換平台可能需要重新開始。因此最安全的是選擇你會持續使用的平台。"
+    },
+    {
+      "en": "Create the account with the email you will keep long-term.",
+      "ja": "長期的に使い続けるメールアドレスでアカウントを作成する。",
+      "ko": "장기간 유지할 이메일로 계정을 만드세요.",
+      "de": "Erstelle das Konto mit einer E-Mail, die du langfristig behältst.",
+      "fr": "Créez le compte avec l’e-mail que vous conserverez longtemps.",
+      "es": "Crea la cuenta con un correo que vayas a conservar a largo plazo.",
+      "pt-BR": "Crie a conta com um e-mail que você manterá a longo prazo.",
+      "zh-Hant": "使用會長期保留的電子郵件建立帳號。"
+    },
+    {
+      "en": "Check the official FAQ for a cross-progression statement in December.",
+      "ja": "12月中のクロスプログレッションに関する公式FAQの記述を確認する。",
+      "ko": "12월에 공식 FAQ의 크로스 프로그레션 안내를 확인하세요.",
+      "de": "Prüfe im Dezember die offiziellen FAQ auf eine Aussage zu Cross-Progression.",
+      "fr": "Vérifiez en décembre la FAQ officielle pour une déclaration sur la progression croisée.",
+      "es": "Revisa en diciembre las preguntas frecuentes oficiales por si hay un comunicado sobre progresión cruzada.",
+      "pt-BR": "Confira o FAQ oficial em dezembro para uma declaração sobre progressão cruzada.",
+      "zh-Hant": "12月查看官方 FAQ 是否出現跨平台進度說明。"
+    },
+    {
+      "en": "Confirm your region on each storefront — pre-registration rewards may be regional.",
+      "ja": "各ストアで地域を確認する。事前登録報酬は地域限定の場合があります。",
+      "ko": "각 스토어에서 지역을 확인하세요. 사전 등록 보상은 지역별로 다를 수 있습니다.",
+      "de": "Bestätige deine Region in jedem Store — Vorregistrierungsbelohnungen können regional sein.",
+      "fr": "Confirmez votre région sur chaque boutique : les récompenses de préinscription peuvent être régionales.",
+      "es": "Confirma tu región en cada tienda: las recompensas de preregistro pueden ser regionales.",
+      "pt-BR": "Confirme sua região em cada loja — recompensas de pré-registro podem ser regionais.",
+      "zh-Hant": "在各商店確認所在地區；預先註冊獎勵可能有地區差異。"
+    },
+    {
+      "en": "Decide whether you need controller support on mobile before buying hardware.",
+      "ja": "周辺機器を買う前に、モバイルでコントローラー対応が必要か決める。",
+      "ko": "하드웨어를 구매하기 전 모바일 컨트롤러 지원이 필요한지 결정하세요.",
+      "de": "Entscheide vor dem Hardwarekauf, ob du Controller-Unterstützung auf dem Handy brauchst.",
+      "fr": "Décidez si vous avez besoin de la prise en charge d’une manette sur mobile avant d’acheter du matériel.",
+      "es": "Decide si necesitas compatibilidad con mando en el móvil antes de comprar hardware.",
+      "pt-BR": "Decida se precisa de suporte a controle no mobile antes de comprar hardware.",
+      "zh-Hant": "購買硬體前，先決定是否需要行動裝置手把支援。"
+    }
+  ]
+}

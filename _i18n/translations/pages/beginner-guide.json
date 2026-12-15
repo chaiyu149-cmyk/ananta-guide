@@ -1,0 +1,423 @@
+{
+  "source": "guides/beginner-guide.html",
+  "meta": {
+    "en": {
+      "title": "Beginner guide: before day one — ANANTA Guide Hub",
+      "description": "The movement, combat, jobs, city systems and first-session checklist worth understanding before starting ANANTA in Nova City.",
+      "ogTitle": "ANANTA beginner guide: before day one",
+      "ogDescription": "A practical first-hour overview of traversal, combat, jobs, city life and the opening checklist.",
+      "headline": "Beginner guide: before day one"
+    },
+    "ja": {
+      "title": "ANANTA初心者ガイド：リリース初日までに知りたいこと",
+      "description": "新啓で始める前に理解しておきたい移動、戦闘、仕事、都市システム、最初のセッションのチェックリストを解説します。",
+      "ogTitle": "ANANTA初心者ガイド：リリース初日までに",
+      "ogDescription": "移動、戦闘、仕事、都市生活、序盤チェックリストを実践的に解説。",
+      "headline": "初心者ガイド：リリース初日までに"
+    },
+    "ko": {
+      "title": "ANANTA 초보자 가이드: 출시일 전 알아야 할 것",
+      "description": "신계에서 시작하기 전 이해할 이동, 전투, 직업, 도시 시스템과 첫 플레이 체크리스트를 정리했습니다.",
+      "ogTitle": "ANANTA 초보자 가이드: 출시일 전 준비",
+      "ogDescription": "이동, 전투, 직업, 도시 생활과 초반 체크리스트를 실용적으로 안내합니다.",
+      "headline": "초보자 가이드: 출시일 전 준비"
+    },
+    "de": {
+      "title": "Einsteiger-Guide: vor Tag eins — ANANTA Guide Hub",
+      "description": "Bewegung, Kampf, Berufe, Stadtsysteme und eine Checkliste für die erste Spielsitzung in Nova City.",
+      "ogTitle": "ANANTA Einsteiger-Guide: vor Tag eins",
+      "ogDescription": "Ein praktischer Überblick über Fortbewegung, Kampf, Berufe, Stadtleben und die erste Checkliste.",
+      "headline": "Einsteiger-Guide: vor Tag eins"
+    },
+    "fr": {
+      "title": "Guide débutant : avant le premier jour — ANANTA Guide Hub",
+      "description": "Déplacement, combat, métiers, systèmes urbains et check-list de première session avant de commencer à Nova City.",
+      "ogTitle": "Guide débutant ANANTA : avant le premier jour",
+      "ogDescription": "Un aperçu pratique du mouvement, du combat, des métiers, de la vie urbaine et de la check-list d’ouverture.",
+      "headline": "Guide débutant : avant le premier jour"
+    },
+    "es": {
+      "title": "Guía para principiantes: antes del primer día — ANANTA Guide Hub",
+      "description": "Movimiento, combate, trabajos, sistemas urbanos y una lista para la primera sesión antes de empezar en Nova City.",
+      "ogTitle": "Guía para principiantes de ANANTA",
+      "ogDescription": "Un resumen práctico de desplazamiento, combate, trabajos, vida urbana y la lista inicial.",
+      "headline": "Guía para principiantes: antes del primer día"
+    },
+    "pt-BR": {
+      "title": "Guia para iniciantes: antes do primeiro dia — ANANTA Guide Hub",
+      "description": "Locomoção, combate, empregos, sistemas da cidade e um checklist para a primeira sessão antes de começar em Nova City.",
+      "ogTitle": "Guia para iniciantes do ANANTA",
+      "ogDescription": "Uma visão prática de movimento, combate, empregos, vida urbana e checklist inicial.",
+      "headline": "Guia para iniciantes: antes do primeiro dia"
+    },
+    "zh-Hant": {
+      "title": "ANANTA 新手指南：上市前先了解 — ANANTA Guide Hub",
+      "description": "在新啟開始前，先了解移動、戰鬥、職業、城市系統，以及首次遊玩檢查清單。",
+      "ogTitle": "ANANTA 新手指南：上市前先了解",
+      "ogDescription": "實用整理移動、戰鬥、職業、城市生活與開局檢查清單。",
+      "headline": "新手指南：上市前先了解"
+    }
+  },
+  "rows": [
+    {
+      "en": "Beginner guide: before day one",
+      "ja": "初心者ガイド：リリース初日までに",
+      "ko": "초보자 가이드: 출시일 전 준비",
+      "de": "Einsteiger-Guide: vor Tag eins",
+      "fr": "Guide débutant : avant le premier jour",
+      "es": "Guía para principiantes: antes del primer día",
+      "pt-BR": "Guia para iniciantes: antes do primeiro dia",
+      "zh-Hant": "新手指南：上市前先了解"
+    },
+    {
+      "en": "Getting started · Day-one prep",
+      "ja": "始め方 · リリース初日の準備",
+      "ko": "시작하기 · 출시일 준비",
+      "de": "Erste Schritte · Vorbereitung auf Tag eins",
+      "fr": "Premiers pas · Préparation au lancement",
+      "es": "Primeros pasos · Preparación inicial",
+      "pt-BR": "Primeiros passos · Preparação para o dia um",
+      "zh-Hant": "入門 · 上市前準備"
+    },
+    {
+      "en": "ANANTA Beginner guide: before day one",
+      "ja": "ANANTA初心者ガイド：リリース初日までに",
+      "ko": "ANANTA 초보자 가이드: 출시일 전 준비",
+      "de": "ANANTA Einsteiger-Guide: vor Tag eins",
+      "fr": "Guide débutant ANANTA : avant le premier jour",
+      "es": "Guía para principiantes de ANANTA: antes del primer día",
+      "pt-BR": "Guia para iniciantes do ANANTA: antes do primeiro dia",
+      "zh-Hant": "ANANTA 新手指南：上市前先了解"
+    },
+    {
+      "en": "ANANTA is an urban open-world RPG built around movement, improvised combat and city jobs. These are the ideas worth understanding before your first session in Nova City.",
+      "ja": "ANANTAは移動、その場の物を使う戦闘、都市の仕事を軸にした都市型オープンワールドRPGです。新啓での最初のプレイ前に理解しておきたい考え方をまとめました。",
+      "ko": "ANANTA는 이동, 즉흥적인 전투, 도시 직업을 중심으로 한 도시 오픈월드 RPG입니다. 신계에서 첫 플레이 전 이해할 개념을 정리했습니다.",
+      "de": "ANANTA ist ein urbanes Open-World-RPG rund um Bewegung, improvisierten Kampf und Stadtjobs. Diese Ideen solltest du vor deiner ersten Sitzung in Nova City verstehen.",
+      "fr": "ANANTA est un RPG urbain en monde ouvert construit autour du déplacement, du combat improvisé et des métiers urbains. Voici les notions à comprendre avant votre première session à Nova City.",
+      "es": "ANANTA es un RPG urbano de mundo abierto basado en el movimiento, el combate improvisado y los trabajos de la ciudad. Estas son las ideas que conviene entender antes de tu primera sesión en Nova City.",
+      "pt-BR": "ANANTA é um RPG urbano de mundo aberto baseado em movimento, combate improvisado e empregos na cidade. Estas são as ideias que vale entender antes da primeira sessão em Nova City.",
+      "zh-Hant": "ANANTA 是圍繞移動、即興戰鬥與城市職業構建的都市開放世界 RPG。以下是在新啟展開首次遊玩前值得理解的概念。"
+    },
+    {
+      "en": "Start here",
+      "ja": "ここから始める",
+      "ko": "여기서 시작",
+      "de": "Hier starten",
+      "fr": "Commencez ici",
+      "es": "Empieza aquí",
+      "pt-BR": "Comece aqui",
+      "zh-Hant": "從這裡開始"
+    },
+    {
+      "en": "6 core topics",
+      "ja": "6つの重要トピック",
+      "ko": "6가지 핵심 주제",
+      "de": "6 Kernthemen",
+      "fr": "6 sujets clés",
+      "es": "6 temas clave",
+      "pt-BR": "6 tópicos principais",
+      "zh-Hant": "6 個核心主題"
+    },
+    {
+      "en": "Learn the traversal verbs first, then the shared combat loop, then the job system that levels individual characters. City activities are not filler — they are how some characters grow.",
+      "ja": "まず移動アクションを覚え、次に共通の戦闘の流れ、その後にキャラクター個人を成長させる仕事システムを理解しましょう。都市の活動は水増しではなく、一部キャラクターの成長手段です。",
+      "ko": "먼저 이동 동작을 익히고 공통 전투 흐름을 이해한 뒤 개별 캐릭터를 성장시키는 직업 시스템을 보세요. 도시 활동은 채우기용이 아니라 일부 캐릭터의 성장 방식입니다.",
+      "de": "Lerne zuerst die Fortbewegungsaktionen, dann den gemeinsamen Kampfablauf und danach das Berufssystem, das einzelne Charaktere levelt. Stadtaktivitäten sind kein Füllmaterial, sondern der Wachstumsweg mancher Figuren.",
+      "fr": "Apprenez d’abord les actions de déplacement, puis la boucle de combat commune, enfin le système de métiers qui fait monter chaque personnage. Les activités urbaines ne sont pas du remplissage : elles font progresser certains personnages.",
+      "es": "Aprende primero las acciones de desplazamiento, luego el ciclo de combate compartido y después el sistema de trabajos que sube de nivel a cada personaje. Las actividades de la ciudad no son relleno: son la forma de crecer de algunos personajes.",
+      "pt-BR": "Aprenda primeiro os verbos de locomoção, depois o ciclo de combate compartilhado e, por fim, o sistema de empregos que nivela cada personagem. As atividades da cidade não são enchimento: são o crescimento de alguns personagens.",
+      "zh-Hant": "先熟悉移動操作，再理解共通戰鬥循環，最後了解讓個別角色升級的職業系統。城市活動不是填充內容，而是部分角色的成長方式。"
+    },
+    {
+      "en": "What kind of game this is",
+      "ja": "どんなゲームか",
+      "ko": "이 게임의 정체",
+      "de": "Was für ein Spiel das ist",
+      "fr": "Quel type de jeu c’est",
+      "es": "Qué tipo de juego es",
+      "pt-BR": "Que tipo de jogo é este",
+      "zh-Hant": "這是什麼類型的遊戲"
+    },
+    {
+      "en": "Movement comes first",
+      "ja": "まず移動を覚える",
+      "ko": "이동이 우선",
+      "de": "Bewegung zuerst",
+      "fr": "Le déplacement d’abord",
+      "es": "El movimiento primero",
+      "pt-BR": "Movimento primeiro",
+      "zh-Hant": "移動優先"
+    },
+    {
+      "en": "The shared combat foundation",
+      "ja": "共通の戦闘の基礎",
+      "ko": "공통 전투 기초",
+      "de": "Die gemeinsame Kampfgrundlage",
+      "fr": "La base de combat commune",
+      "es": "La base de combate compartida",
+      "pt-BR": "A base de combate compartilhada",
+      "zh-Hant": "共通戰鬥基礎"
+    },
+    {
+      "en": "Jobs are progression",
+      "ja": "仕事は成長そのもの",
+      "ko": "직업이 곧 성장",
+      "de": "Berufe sind Fortschritt",
+      "fr": "Les métiers sont la progression",
+      "es": "Los trabajos son progresión",
+      "pt-BR": "Empregos são progressão",
+      "zh-Hant": "職業就是成長"
+    },
+    {
+      "en": "The city is a system, not a backdrop",
+      "ja": "都市は背景ではなくシステム",
+      "ko": "도시는 배경이 아니라 시스템",
+      "de": "Die Stadt ist ein System, keine Kulisse",
+      "fr": "La ville est un système, pas un décor",
+      "es": "La ciudad es un sistema, no un decorado",
+      "pt-BR": "A cidade é um sistema, não um cenário",
+      "zh-Hant": "城市是系統，不是背景"
+    },
+    {
+      "en": "A simple first-session checklist",
+      "ja": "最初のセッションの簡単なチェックリスト",
+      "ko": "간단한 첫 플레이 체크리스트",
+      "de": "Einfache Checkliste für die erste Sitzung",
+      "fr": "Check-list simple de première session",
+      "es": "Una lista simple para la primera sesión",
+      "pt-BR": "Um checklist simples para a primeira sessão",
+      "zh-Hant": "首次遊玩簡易清單"
+    },
+    {
+      "en": "How characters join your crew",
+      "ja": "キャラクターが仲間になる方法",
+      "ko": "캐릭터가 합류하는 방식",
+      "de": "Wie Charaktere der Crew beitreten",
+      "fr": "Comment les personnages rejoignent l’équipe",
+      "es": "Cómo se unen los personajes al equipo",
+      "pt-BR": "Como os personagens entram para a equipe",
+      "zh-Hant": "角色如何加入隊伍"
+    },
+    {
+      "en": "Roster progression",
+      "ja": "仲間キャラの成長",
+      "ko": "로스터 성장",
+      "de": "Kaderfortschritt",
+      "fr": "Progression de l’équipe",
+      "es": "Progresión de la plantilla",
+      "pt-BR": "Progressão do elenco",
+      "zh-Hant": "隊伍成長"
+    },
+    {
+      "en": "Getting started",
+      "ja": "始め方",
+      "ko": "시작하기",
+      "de": "Erste Schritte",
+      "fr": "Premiers pas",
+      "es": "Primeros pasos",
+      "pt-BR": "Primeiros passos",
+      "zh-Hant": "入門"
+    },
+    {
+      "en": "Play Game Overview Trailer",
+      "ja": "ゲーム概要トレイラーを再生",
+      "ko": "게임 개요 트레일러 재생",
+      "de": "Game-Overview-Trailer abspielen",
+      "fr": "Lire la bande-annonce de présentation",
+      "es": "Reproducir el tráiler de descripción",
+      "pt-BR": "Reproduzir trailer de visão geral",
+      "zh-Hant": "播放遊戲概覽預告片"
+    },
+    {
+      "en": "Official game overview trailer · 8 Dec 2026 · ",
+      "ja": "公式ゲーム概要トレイラー · 2026年12月8日 · ",
+      "ko": "공식 게임 개요 트레일러 · 2026년 12월 8일 · ",
+      "de": "Offizieller Game-Overview-Trailer · 8. Dez. 2026 · ",
+      "fr": "Bande-annonce de présentation officielle · 8 déc. 2026 · ",
+      "es": "Tráiler oficial de descripción · 8 dic. 2026 · ",
+      "pt-BR": "Trailer oficial de visão geral · 8 de dez. de 2026 · ",
+      "zh-Hant": "官方遊戲概覽預告片 · 2026年12月8日 · "
+    },
+    {
+      "en": "You play a Captain leading an ACD task force in Nova City, a dense city where supernatural incidents called Chaos sit alongside ordinary life. The tone mixes action, comedy and everyday city simulation rather than a single linear campaign.",
+      "ja": "プレイヤーは新啓でACD特務部隊を率いるキャプテンです。新啓は、カオスと呼ばれる超常事件が日常と隣り合わせの密集した都市です。一本道のキャンペーンだけでなく、アクション、コメディ、日常的な都市シミュレーションが混ざり合っています。",
+      "ko": "플레이어는 신계에서 ACD 특수 부대를 이끄는 캡틴입니다. 신계는 카오스라는 초자연 사건이 일상과 공존하는 밀집 도시입니다. 하나의 선형 캠페인보다 액션, 코미디, 일상 도시 시뮬레이션이 섞인 톤을 가지고 있습니다.",
+      "de": "Du spielst einen Captain, der eine ACD-Einsatztruppe in Nova City anführt — einer dichten Stadt, in der übernatürliche Chaos-Vorfälle neben dem Alltag existieren. Der Ton mischt Action, Komödie und alltägliche Stadtsimulation statt einer einzigen linearen Kampagne.",
+      "fr": "Vous incarnez un Captain à la tête d’une force d’intervention de l’ACD à Nova City, une ville dense où des incidents surnaturels appelés Chaos côtoient la vie ordinaire. Le ton mélange action, comédie et simulation urbaine quotidienne plutôt qu’une unique campagne linéaire.",
+      "es": "Juegas como un Captain que lidera un grupo de tareas de ACD en Nova City, una ciudad densa donde incidentes sobrenaturales llamados Chaos conviven con la vida cotidiana. El tono mezcla acción, comedia y simulación urbana diaria en lugar de una sola campaña lineal.",
+      "pt-BR": "Você joga como um Captain liderando uma força-tarefa da ACD em Nova City, uma cidade densa onde incidentes sobrenaturais chamados Chaos convivem com a vida comum. O tom mistura ação, comédia e simulação urbana cotidiana, em vez de uma única campanha linear.",
+      "zh-Hant": "你將扮演在新啟領導 ACD 特遣隊的隊長；這座高密度城市中，被稱為混厄的超常事件與日常生活並存。作品風格混合動作、喜劇與日常城市模擬，而非單一線性戰役。"
+    },
+    {
+      "en": "That mix matters: time spent wandering, talking to citizens or taking a job is part of the design, not a detour from it.",
+      "ja": "この混合が重要です。街を歩き回り、市民と話し、仕事をする時間は、寄り道ではなくデザインの一部です。",
+      "ko": "이 조합이 중요합니다. 배회하고 시민과 대화하고 일하는 시간은 우회가 아니라 설계의 일부입니다.",
+      "de": "Diese Mischung ist wichtig: Zeit zum Umherstreifen, für Gespräche mit Bürgern oder Jobs ist Teil des Designs und kein Umweg davon.",
+      "fr": "Ce mélange compte : le temps passé à flâner, parler aux citoyens ou exercer un métier fait partie de la conception, pas un détour.",
+      "es": "Esta mezcla importa: el tiempo dedicado a pasear, hablar con ciudadanos o hacer un trabajo es parte del diseño, no una desviación.",
+      "pt-BR": "Essa mistura importa: o tempo vagando, conversando com cidadãos ou fazendo um emprego é parte do design, não um desvio.",
+      "zh-Hant": "這種混合很重要：閒逛、與市民交談或工作的時間都是設計的一部分，而不是偏離主線。"
+    },
+    {
+      "en": "The city is built vertically. Parkour, wall movement and the Captain’s Chaos-based swinging are the headline systems, backed by cars, taxis, buses, helicopters and public transport.",
+      "ja": "都市は立体的に作られています。パルクール、壁移動、キャプテンのカオスを使ったスイングが代表的なシステムで、車、タクシー、バス、ヘリコプター、公共交通機関も利用できます。",
+      "ko": "도시는 수직으로 설계되었습니다. 파쿠르, 벽 이동, 캡틴의 카오스 기반 스윙이 대표 시스템이며 자동차, 택시, 버스, 헬리콥터, 대중교통이 뒷받침합니다.",
+      "de": "Die Stadt ist vertikal gebaut. Parkour, Wandbewegung und das Chaos-Schwingen des Captains sind die wichtigsten Systeme, ergänzt durch Autos, Taxis, Busse, Hubschrauber und öffentliche Verkehrsmittel.",
+      "fr": "La ville est construite en hauteur. Le parkour, les déplacements sur les murs et le balancement basé sur le Chaos du Captain sont les systèmes phares, soutenus par les voitures, taxis, bus, hélicoptères et transports publics.",
+      "es": "La ciudad está construida en vertical. El parkour, el movimiento por muros y el balanceo basado en Chaos del Captain son los sistemas principales, respaldados por coches, taxis, autobuses, helicópteros y transporte público.",
+      "pt-BR": "A cidade é construída na vertical. Parkour, movimento em paredes e o balanço baseado em Chaos do Captain são os sistemas principais, apoiados por carros, táxis, ônibus, helicópteros e transporte público.",
+      "zh-Hant": "城市採垂直設計。跑酷、牆面移動，以及隊長利用混厄能力擺盪是主打系統，並有汽車、計程車、公車、直升機與大眾運輸作為輔助。"
+    },
+    {
+      "en": "Use rooftops and vertical routes to cut across districts.",
+      "ja": "屋上や立体ルートを使って地区を短縮移動する。",
+      "ko": "옥상과 수직 경로로 구역을 가로지르세요.",
+      "de": "Nutze Dächer und vertikale Routen, um Bezirke abzukürzen.",
+      "fr": "Utilisez les toits et parcours verticaux pour traverser les quartiers plus vite.",
+      "es": "Usa tejados y rutas verticales para atravesar distritos.",
+      "pt-BR": "Use telhados e rotas verticais para encurtar caminho entre distritos.",
+      "zh-Hant": "利用屋頂與垂直路線快速穿越各區。"
+    },
+    {
+      "en": "Expect character-specific movement — the Captain swings, Taffy rides a small bike.",
+      "ja": "キャラクター固有の移動手段があります。キャプテンはスイングし、タフィーは小型バイクに乗ります。",
+      "ko": "캐릭터별 이동 방식이 있습니다. 캡틴은 스윙하고 타피는 소형 바이크를 탑니다.",
+      "de": "Rechne mit charakter­spezifischer Fortbewegung: Der Captain schwingt, Taffy fährt ein kleines Bike.",
+      "fr": "Attendez-vous à des déplacements propres aux personnages : le Captain se balance, Taffy conduit une petite moto.",
+      "es": "Habrá movimientos específicos por personaje: el Captain se balancea y Taffy conduce una pequeña moto.",
+      "pt-BR": "Espere locomoção específica por personagem: o Captain balança, Taffy pilota uma pequena moto.",
+      "zh-Hant": "各角色有專屬移動方式：隊長可以擺盪，塔菲則騎乘小型載具。"
+    },
+    {
+      "en": "Learn the camera and brake timing early; most open-world frustration comes from ignoring traversal control.",
+      "ja": "カメラ操作とブレーキのタイミングを早めに覚えましょう。オープンワールドのストレスの多くは移動操作の無視から生まれます。",
+      "ko": "카메라와 제동 타이밍을 일찍 익히세요. 오픈월드의 대부분 불편함은 이동 조작을 무시할 때 생깁니다.",
+      "de": "Lerne Kamera und Bremszeitpunkt früh; viel Open-World-Frust entsteht durch vernachlässigte Bewegungssteuerung.",
+      "fr": "Apprenez tôt la caméra et le timing de freinage ; beaucoup de frustration en monde ouvert vient de contrôles de déplacement négligés.",
+      "es": "Aprende pronto la cámara y el momento de frenar; gran parte de la frustración en mundo abierto viene de ignorar el control de movimiento.",
+      "pt-BR": "Aprenda cedo a câmera e o timing de freio; a maior frustração em mundo aberto vem de ignorar o controle de locomoção.",
+      "zh-Hant": "盡早熟悉鏡頭與煞車時機；多數開放世界挫折都來自忽略移動操作。"
+    },
+    {
+      "en": "Combat is close-range and prop-heavy, with a Jackie Chan-style approach: dodges, blocks, parries, counters and environmental objects. Weapons can be picked up from the street rather than only pulled from a menu.",
+      "ja": "戦闘は近距離中心で小道具を多用し、ジャッキー・チェン風の回避、ガード、パリィ、カウンター、環境オブジェクトを使います。武器はメニューから選ぶだけでなく、街で拾うこともできます。",
+      "ko": "전투는 근접 중심이고 소품을 많이 쓰며 성룡 스타일의 회피, 방어, 패링, 반격, 환경 오브젝트를 활용합니다. 무기는 메뉴에서 꺼낼 뿐 아니라 거리에서 주울 수도 있습니다.",
+      "de": "Kämpfe sind nahkampf- und requisitenlastig im Jackie-Chan-Stil: Ausweichen, Blocken, Parieren, Konter und Objekte der Umgebung. Waffen lassen sich auf der Straße aufheben, nicht nur aus einem Menü wählen.",
+      "fr": "Le combat est rapproché et riche en objets, dans un style Jackie Chan : esquives, blocages, parades, contres et objets environnementaux. Les armes se ramassent dans la rue plutôt que de sortir uniquement d’un menu.",
+      "es": "El combate es cercano y usa muchos objetos, al estilo Jackie Chan: esquivas, bloqueos, parries, contraataques y objetos del entorno. Las armas pueden recogerse en la calle, no solo seleccionarse en un menú.",
+      "pt-BR": "O combate é de curta distância e usa muitos objetos, em estilo Jackie Chan: esquivas, bloqueios, aparos, contra-ataques e itens do ambiente. Armas podem ser pegas na rua, em vez de apenas selecionadas no menu.",
+      "zh-Hant": "戰鬥以近距離與場景道具為核心，採成龍式風格：閃避、格擋、彈反、反擊並利用環境物品。武器可以從街頭拾取，而不只是從選單取出。"
+    },
+    {
+      "en": "Each character adds a signature layer on top of that base — Chaos liquid for the Captain, high-speed melee for Taffy, police work for Richie, hacking support for Seymour.",
+      "ja": "この基礎の上に各キャラクターの持ち味が重なります。キャプテンのカオス液状能力、タフィーの高速近接、リキの警察業務、セモアのハッキング支援です。",
+      "ko": "이 기본 위에 캐릭터별 특징이 더해집니다. 캡틴의 카오스 액체 능력, 타피의 고속 근접, 리키의 경찰 업무, 세이머의 해킹 지원입니다.",
+      "de": "Darauf setzt jeder Charakter eine Signatur: Chaos-Flüssigkeit beim Captain, Hochgeschwindigkeits-Nahkampf bei Taffy, Polizeiarbeit bei Richie und Hacking-Unterstützung bei Seymour.",
+      "fr": "Chaque personnage ajoute une couche signature : liquide Chaos pour le Captain, mêlée rapide pour Taffy, travail policier pour Richie, soutien piratage pour Seymour.",
+      "es": "Cada personaje añade una capa distintiva: líquido Chaos para el Captain, cuerpo a cuerpo veloz para Taffy, trabajo policial para Richie y apoyo de hackeo para Seymour.",
+      "pt-BR": "Cada personagem adiciona uma camada própria: líquido Chaos para o Captain, combate corpo a corpo veloz para Taffy, trabalho policial para Richie e suporte de hacking para Seymour.",
+      "zh-Hant": "每名角色都會在這個基礎上疊加專屬特色：隊長的混厄液態能力、塔菲的高速近戰、里希的警察工作，以及賽默的駭客支援。"
+    },
+    {
+      "en": "Characters grow in different ways. Taffy levels through deliveries for Cat Express; Richie progresses by doing police tasks such as ticketing and arrests. Fighting Chaos and living in the city also count toward development.",
+      "ja": "キャラクターの成長方法は異なります。タフィーはCat Expressの配達でレベルが上がり、リキは切符切りや逮捕などの警察任務で成長します。カオスと戦うことや都市で生活することも育成につながります。",
+      "ko": "캐릭터는 각기 다른 방식으로 성장합니다. 타피는 Cat Express 배달로 레벨이 오르고 리키는 티켓 발부와 체포 같은 경찰 업무로 성장합니다. 카오스와 싸우고 도시에서 생활하는 것도 개발에 포함됩니다.",
+      "de": "Charaktere wachsen unterschiedlich. Taffy levelt durch Lieferungen für Cat Express; Richie durch Polizeiaufgaben wie Strafzettel und Festnahmen. Chaos-Kämpfe und Stadtleben zählen ebenfalls zur Entwicklung.",
+      "fr": "Les personnages progressent différemment. Taffy monte en niveau via des livraisons pour Cat Express ; Richie progresse avec des tâches policières comme les contraventions et arrestations. Combattre le Chaos et vivre en ville contribuent aussi au développement.",
+      "es": "Los personajes crecen de formas distintas. Taffy sube de nivel con repartos para Cat Express; Richie progresa con tareas policiales como multas y arrestos. Combatir el Chaos y vivir la ciudad también cuenta para el desarrollo.",
+      "pt-BR": "Os personagens evoluem de formas diferentes. Taffy nivela com entregas para a Cat Express; Richie progride em tarefas policiais como multas e prisões. Lutar contra o Chaos e viver na cidade também conta para o desenvolvimento.",
+      "zh-Hant": "角色的成長方式不同。塔菲透過為藍貓物流送貨升級；里希則透過開單、逮捕等警察任務成長。對抗混厄與城市生活也會計入角色培養。"
+    },
+    {
+      "en": "Beginner mistake",
+      "ja": "初心者の誤解",
+      "ko": "초보자 실수",
+      "de": "Anfängerfehler",
+      "fr": "Erreur de débutant",
+      "es": "Error de principiante",
+      "pt-BR": "Erro de iniciante",
+      "zh-Hant": "新手常見誤區"
+    },
+    {
+      "en": "Treating city jobs as busywork. For several characters they are the intended leveling route.",
+      "ja": "都市の仕事を単なる雑用として扱うこと。一部キャラクターにとって、本来のレベル上げルートです。",
+      "ko": "도시 직업을 잡일로만 여기는 것. 일부 캐릭터에게는 의도된 레벨업 경로입니다.",
+      "de": "Stadtjobs als Beschäftigungstherapie abzutun. Für mehrere Charaktere sind sie der vorgesehene Levelweg.",
+      "fr": "Considérer les métiers urbains comme des tâches inutiles. Pour plusieurs personnages, c’est la voie de montée en niveau prévue.",
+      "es": "Tratar los trabajos de la ciudad como tareas inútiles. Para varios personajes son la ruta de subida de nivel prevista.",
+      "pt-BR": "Tratar os empregos da cidade como tarefas vazias. Para vários personagens, eles são a rota de level pretendida.",
+      "zh-Hant": "把城市職業視為無意義雜務。對部分角色而言，這正是設計中的升級路線。"
+    },
+    {
+      "en": "NPCs follow daily routines, you can pet animals, take photos with citizens and visit places such as cinemas and cafés. Aileen’s Dream Garden and Ringo’s pudding runs are examples of social spaces tied to characters.",
+      "ja": "NPCには日常の生活リズムがあり、動物をなで、市民と写真を撮り、映画館やカフェなどを訪れられます。AileenのDream GardenやRingoのプリン目当ての移動は、キャラクターに紐づく交流空間の例です。",
+      "ko": "NPC는 일과를 따르고 동물을 쓰다듬고 시민과 사진을 찍으며 영화관과 카페 같은 장소를 방문할 수 있습니다. Aileen의 Dream Garden과 Ringo의 푸딩 방문은 캐릭터와 연결된 사교 공간의 예입니다.",
+      "de": "NPCs haben Tagesabläufe, du kannst Tiere streicheln, Fotos mit Bürgern machen und Orte wie Kinos und Cafés besuchen. Aileens Dream Garden und Ringos Pudding-Läufe sind Beispiele für charakterbezogene soziale Orte.",
+      "fr": "Les PNJ suivent des routines quotidiennes ; on peut caresser des animaux, se photographier avec des citoyens et visiter cinémas et cafés. Le Dream Garden d’Aileen et les courses au pudding de Ringo sont des exemples d’espaces sociaux liés aux personnages.",
+      "es": "Los PNJ siguen rutinas diarias; puedes acariciar animales, hacer fotos con ciudadanos y visitar cines y cafés. El Dream Garden de Aileen y las salidas por pudding de Ringo son ejemplos de espacios sociales vinculados a personajes.",
+      "pt-BR": "NPCs seguem rotinas diárias; você pode acariciar animais, tirar fotos com cidadãos e visitar cinemas e cafés. O Dream Garden de Aileen e as idas de Ringo atrás de pudding são exemplos de espaços sociais ligados aos personagens.",
+      "zh-Hant": "NPC 有日常作息，你可以撫摸動物、與市民合影，並造訪電影院、咖啡廳等場所。愛琳的夢花園，以及林檎為布丁跑店的行程，都是與角色連動的社交空間範例。"
+    },
+    {
+      "en": "If a character is missing from your current crew, check whether they are at a routine location before assuming a bug.",
+      "ja": "現在のチームにキャラクターがいない場合、バグと考える前に生活ルーティンの場所にいるか確認してください。",
+      "ko": "현재 크루에 캐릭터가 없다면 버그로 단정하기 전 일과상의 위치에 있는지 확인하세요.",
+      "de": "Wenn ein Charakter in deiner aktuellen Crew fehlt, prüfe erst seinen Routineort, bevor du einen Bug annimmst.",
+      "fr": "Si un personnage manque dans votre équipe actuelle, vérifiez son lieu de routine avant de conclure à un bug.",
+      "es": "Si falta un personaje en tu equipo actual, comprueba si está en una ubicación de rutina antes de asumir que es un error.",
+      "pt-BR": "Se um personagem faltar na equipe atual, verifique se está em um local de rotina antes de assumir que é um bug.",
+      "zh-Hant": "若目前隊伍中缺少某個角色，先檢查其是否位於作息地點，不要直接認定是 Bug。"
+    },
+    {
+      "en": "Finish the opening story beat and unlock free movement.",
+      "ja": "オープニングの物語を終え、自由移動を解放する。",
+      "ko": "초반 스토리를 마치고 자유 이동을 해금하세요.",
+      "de": "Schließe den Eröffnungsabschnitt ab und schalte freie Bewegung frei.",
+      "fr": "Terminez la séquence d’ouverture et débloquez le mouvement libre.",
+      "es": "Termina el tramo inicial de la historia y desbloquea el movimiento libre.",
+      "pt-BR": "Conclua o trecho inicial da história e desbloqueie a locomoção livre.",
+      "zh-Hant": "完成開局劇情段落並解鎖自由移動。"
+    },
+    {
+      "en": "Practise one parkour route and one vehicle route between districts.",
+      "ja": "地区間のパルクールルートと車両ルートを1つずつ練習する。",
+      "ko": "구역 사이의 파쿠르 경로와 차량 경로를 하나씩 연습하세요.",
+      "de": "Übe eine Parkour-Route und eine Fahrzeugroute zwischen Bezirken.",
+      "fr": "Entraînez-vous sur un parcours de parkour et un trajet en véhicule entre les quartiers.",
+      "es": "Practica una ruta de parkour y una ruta en vehículo entre distritos.",
+      "pt-BR": "Pratique uma rota de parkour e uma rota de veículo entre distritos.",
+      "zh-Hant": "練習一條跨區跑酷路線與一條載具路線。"
+    },
+    {
+      "en": "Learn dodge, guard and pick-up weapon controls.",
+      "ja": "回避、ガード、武器拾いの操作を覚える。",
+      "ko": "회피, 방어, 무기 줍기 조작을 익히세요.",
+      "de": "Lerne Ausweichen, Blocken und das Aufheben von Waffen.",
+      "fr": "Apprenez les commandes d’esquive, de garde et de ramassage d’arme.",
+      "es": "Aprende los controles de esquiva, guardia y recogida de armas.",
+      "pt-BR": "Aprenda os controles de esquiva, defesa e coleta de armas.",
+      "zh-Hant": "熟悉閃避、格擋與拾取武器的操作。"
+    },
+    {
+      "en": "Do one job with the character you want to level.",
+      "ja": "レベルを上げたいキャラクターで仕事を1つ行う。",
+      "ko": "레벨을 올리고 싶은 캐릭터로 직업 활동을 하나 하세요.",
+      "de": "Erledige einen Job mit dem Charakter, den du leveln willst.",
+      "fr": "Faites un métier avec le personnage que vous voulez faire monter.",
+      "es": "Haz un trabajo con el personaje que quieras subir de nivel.",
+      "pt-BR": "Faça um emprego com o personagem que quer nivelar.",
+      "zh-Hant": "使用想升級的角色完成一次職業活動。"
+    },
+    {
+      "en": "Open the map and mark a café, a transit hub and a Chaos incident hotspot.",
+      "ja": "マップを開き、カフェ、交通ハブ、カオス事件の多発地点をマークする。",
+      "ko": "지도를 열고 카페, 환승 허브, 카오스 사건 발생 지역을 표시하세요.",
+      "de": "Öffne die Karte und markiere ein Café, einen Verkehrsknotenpunkt und einen Chaos-Hotspot.",
+      "fr": "Ouvrez la carte et marquez un café, un pôle de transport et un point d’incidents Chaos.",
+      "es": "Abre el mapa y marca una cafetería, un centro de transporte y una zona de incidentes de Chaos.",
+      "pt-BR": "Abra o mapa e marque um café, um centro de transporte e uma área de incidentes de Chaos.",
+      "zh-Hant": "打開地圖，標記一間咖啡廳、一個交通樞紐與一個混厄事件熱點。"
+    }
+  ]
+}

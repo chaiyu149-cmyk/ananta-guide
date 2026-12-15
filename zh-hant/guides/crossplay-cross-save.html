@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="night">
+<head>
+<meta charset="UTF-8">
+<meta name="site-root" content="../../">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANANTA 跨平台連線與進度互通追蹤 — ANANTA Guide Hub</title>
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon.png">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/android-chrome-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="../../assets/android-chrome-512.png">
+<meta name="description" content="整理 ANANTA 在 PC、PS5、iOS、Android 上的跨平台連線、跨平台進度與帳號連動，哪些已確認、哪些尚未公布。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ANANTA 跨平台與進度互通追蹤 — ANANTA Guide Hub">
+<meta property="og:description" content="平台事實、尚未確認的存檔互通問題，以及上市前如何選擇主要平台。">
+<meta property="og:image" content="https://anantacompass.com/assets/kv.webp">
+<link rel="canonical" href="https://anantacompass.com/zh-hant/guides/crossplay-cross-save.html">
+<link rel="alternate" hreflang="en" href="https://anantacompass.com/guides/crossplay-cross-save.html">
+<link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/guides/crossplay-cross-save.html">
+<link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/guides/crossplay-cross-save.html">
+<link rel="alternate" hreflang="de" href="https://anantacompass.com/de/guides/crossplay-cross-save.html">
+<link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/guides/crossplay-cross-save.html">
+<link rel="alternate" hreflang="es" href="https://anantacompass.com/es/guides/crossplay-cross-save.html">
+<link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/guides/crossplay-cross-save.html">
+<link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/guides/crossplay-cross-save.html">
+<link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/guides/crossplay-cross-save.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/guides/crossplay-cross-save.html">
+<link rel="alternate" hreflang="x-default" href="https://anantacompass.com/guides/crossplay-cross-save.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/base.css?v=20261215-home-search5">
+<link rel="stylesheet" href="../../css/i18n.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"由粉絲製作的獨立 ANANTA 玩家攻略與資料網站。","inLanguage":"zh-Hant","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"跨平台連線與進度互通追蹤","description":"整理 ANANTA 在 PC、PS5、iOS、Android 上的跨平台連線、跨平台進度與帳號連動，哪些已確認、哪些尚未公布。","inLanguage":"zh-Hant","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"跨平台連線與進度互通追蹤"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
+  <meta property="og:site_name" content="ANANTA Guide Hub">
+  <meta property="og:url" content="https://anantacompass.com/zh-hant/guides/crossplay-cross-save.html">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="../index.html" aria-label="ANANTA Guide Hub 首頁">
+      <span class="mark"><img width="128" height="128" src="../../assets/logo.png" alt=""></span>
+      <span class="brand-txt">ANANTA<small>攻略中心 · 現場終端</small></span>
+    </a>
+    <button class="menubtn" id="menuBtn" aria-label="切換選單">☰</button>
+    <nav id="nav">
+      <a href="../guides.html">攻略</a>
+      <a href="../characters.html">角色與陣營</a>
+      <a href="../world.html">互動地圖</a>
+      <a href="../vehicles.html">載具</a>
+      <a href="../weapons.html">武器</a>
+      <a href="../tools.html">工具</a>
+      <a href="../news.html">新聞</a>
+    </nav>
+    <div class="htools">
+      <div id="langSwitcher" class="lang-switch"><details><summary>繁體中文</summary><div class="lang-list"><a href="../../guides/crossplay-cross-save.html" hreflang="en">English</a><a href="../../ja/guides/crossplay-cross-save.html" hreflang="ja">日本語</a><a href="../../ko/guides/crossplay-cross-save.html" hreflang="ko">한국어</a><a href="../../de/guides/crossplay-cross-save.html" hreflang="de">Deutsch</a><a href="../../fr/guides/crossplay-cross-save.html" hreflang="fr">Français</a><a href="../../es/guides/crossplay-cross-save.html" hreflang="es">Español</a><a href="../../pt-br/guides/crossplay-cross-save.html" hreflang="pt-BR">Português (Brasil)</a><a href="crossplay-cross-save.html" hreflang="zh-TW" aria-current="page">繁體中文</a></div></details></div>
+      <button class="tbtn" id="themeBtn" aria-label="切換為日間模式" title="切換為日間模式">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="pagehead">
+  <div class="wrap">
+    <nav class="crumb"><a href="../index.html">首頁</a><span>›</span><a href="../guides.html">攻略</a><span>›</span><span>跨平台連線與進度互通追蹤</span></nav>
+    <div class="kicker">平台追蹤 · 連線與存檔</div>
+    <h1>ANANTA 跨平台連線與進度互通追蹤</h1>
+    <p class="lede">ANANTA 預計全球登陸 PC、PS5、iOS 與 Android。跨平台連線與進度互通，是選擇遊玩平台時影響最大的未知數。</p>
+    <div class="chips"><span class="chip2 hi">4 個平台</span><span class="chip2">帳號連動待公布</span><span class="chip2 warn">跨平台連線未確認</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap article">
+    <aside class="aside">
+      <div class="card"><h4>快速答案</h4><p style="font-size:13px;line-height:1.7;color:var(--ink2);margin:0">已確認四個平台。完整跨平台連線與進度互通尚未獲官方確認，因此請依你實際最常遊玩的版本選擇主要平台。</p></div>
+      <div class="card"><h4>本頁目錄</h4><div class="toc"><a href="#confirmed">已確認事項</a><a href="#unknown">尚未確認事項</a><a href="#choose">現在如何選擇平台</a><a href="#checklist">上市日前準備</a></div></div>
+      <div class="card"><h4>更多本站內容</h4><div class="minichars"><a href="release-date-platforms.html"><span><b>上市日期與平台</b><small>官方狀態</small></span></a><a href="pc-requirements.html"><span><b>PC 配備需求與設定</b><small>硬體檢查</small></span></a><a href="reroll-guide.html"><span><b>首抽重刷與帳號重置指南</b><small>帳號規劃</small></span></a></div></div>
+    </aside>
+    <article class="prose">
+      <div class="artmeta"><span class="chip2 hi">攻略</span><span class="chip2">平台</span><span class="when">更新於 2026年12月13日</span></div>
+      <h2 id="confirmed">已確認事項</h2>
+
+<p>上市平台為<strong>PC、PlayStation 5、iOS 與 Android</strong>，預計2027年1月15日全球同步推出。遊戲採免費遊玩，官方網站已開放預先註冊。</p>
+<p>行動版預期會有一定程度的手把支援，PC 上此類型也常有手把遊玩傳統，但具體按鍵對應與支援範圍仍待官方說明。</p>
+<h2 id="unknown">尚未確認事項</h2>
+
+<ul>
+<li>PC 與主機玩家是否共用相同伺服器或配對池。</li>
+<li>行動裝置、PC 與 PS5 之間是否可轉移進度。</li>
+<li>造型與購買道具是否可跨平台跟隨帳號。</li>
+<li>地區鎖定與各商店專屬限制。</li>
+</ul>
+<div class="note warn"><span class="ntitle">不要依賴傳聞</span>上市前常見社群對進度互通的說法；在官方商店頁或啟動器明確說明前，都不應將其視為已確定功能。</div>
+<h2 id="choose">現在如何選擇平台</h2>
+
+<p>依操作方式與單次遊玩長度選擇。若追求最完整畫面體驗與長時間遊玩，PC 或 PS5 是自然選擇；若更重視短時間、高頻率遊玩，且裝置受支援，行動版更合適。</p>
+<p>若日後確認支援進度互通，選擇壓力會降低；若不支援，轉換平台可能需要重新開始。因此最安全的是選擇你會持續使用的平台。</p>
+<h2 id="checklist">上市日前準備</h2>
+
+<ol>
+<li>使用會長期保留的電子郵件建立帳號。</li>
+<li>12月查看官方 FAQ 是否出現跨平台進度說明。</li>
+<li>在各商店確認所在地區；預先註冊獎勵可能有地區差異。</li>
+<li>購買硬體前，先決定是否需要行動裝置手把支援。</li>
+</ol>
+    </article>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>關於本站</h4>
+        <p>ANANTA 攻略 Hub 是由玩家建立的獨立攻略網站，與 NetEase 或 Naked Rain 無隸屬、認可或贊助關係。ANANTA 及相關素材的商標與著作權均歸各自權利人所有。</p>
+      </div>
+      <div>
+        <h4>探索</h4>
+        <p><a href="../guides.html">攻略</a><br><a href="../characters.html">角色與陣營</a><br><a href="../world.html">互動地圖</a><br><a href="../videos.html">官方影片</a><br><a href="../vehicles.html">載具</a><br><a href="../weapons.html">武器</a><br><a href="../news.html">最新消息</a><br><a href="../index.html#faq">常見問題</a></p>
+      </div>
+      <div>
+        <h4>網站</h4>
+        <p><a href="../index.html">首頁</a><br><a href="https://www.anantagame.com/" target="_blank" rel="noopener">官方網站</a><br><a href="../corrections-sources.html">更正與來源</a><br><a href="../corrections-sources.html#about">關於本站</a><br><a href="../privacy-policy.html">隱私權政策</a><br><a href="../terms-of-service.html">服務條款</a><br><a href="../contact.html">聯絡我們</a></p>
+      </div>
+    </div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>聯絡： <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · 最後更新：2026年12月13日。</span></div>
+  </div>
+</footer>
+<dialog class="vm" id="videoModal" aria-label="Video player">
+  <div class="vm-frame" data-vm-frame></div>
+  <div class="vm-info">
+    <div class="vm-meta"><p class="vm-title" data-vm-title></p><p class="vm-channel" data-vm-channel></p></div>
+    <a class="vm-watch" data-vm-watch href="https://www.youtube.com/" target="_blank" rel="noopener">在 YouTube 觀看 ↗</a>
+    <button type="button" class="vm-close" data-vm-close aria-label="Close video">×</button>
+  </div>
+</dialog>
+<script src="../../js/i18n/home.zh-Hant.js"></script>
+<script src="../../js/data.js"></script>
+<script src="../../js/main.js"></script>
+<script src="../../js/search-index.js"></script>
+<script src="../../js/search.js?v=20261215-home-search5"></script>
+</body>
+</html>

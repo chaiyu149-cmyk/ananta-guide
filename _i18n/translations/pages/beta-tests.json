@@ -1,0 +1,283 @@
+{
+  "source": "guides/beta-tests.html",
+  "meta": {
+    "en": {
+      "title": "Beta and playtest tracker — ANANTA Guide Hub",
+      "description": "Confirmed ANANTA demos and playtests, including TGS 2025, Gamescom 2026 and the Shanghai in-person test, separated from global open-beta rumours.",
+      "ogTitle": "Beta and playtest tracker — ANANTA Guide Hub",
+      "ogDescription": "A factual tracker of ANANTA playable events and the status of any global beta.",
+      "headline": "Beta and playtest tracker"
+    },
+    "ja": {
+      "title": "ANANTA βテスト・プレイテスト追跡 — 東京ゲームショウ、Gamescom、上海",
+      "description": "TGS 2025、Gamescom 2026、上海の対面プレイテストなど、確認済みのANANTA試遊情報とグローバルβのうわさを区別して整理します。",
+      "ogTitle": "ANANTA βテスト・プレイテスト追跡",
+      "ogDescription": "ANANTAの試遊イベントとグローバルβの状況を事実ベースで追跡します。",
+      "headline": "βテストとプレイテストの追跡"
+    },
+    "ko": {
+      "title": "ANANTA 베타 및 플레이테스트 추적 — TGS, Gamescom, 상하이",
+      "description": "TGS 2025, Gamescom 2026, 상하이 오프라인 테스트 등 확인된 ANANTA 시연 정보와 글로벌 공개 베타 루머를 구분해 정리합니다.",
+      "ogTitle": "ANANTA 베타 및 플레이테스트 추적",
+      "ogDescription": "ANANTA 플레이 가능 이벤트와 글로벌 베타 상태를 사실 기반으로 추적합니다.",
+      "headline": "베타 및 플레이테스트 추적"
+    },
+    "de": {
+      "title": "Beta- und Playtest-Tracker — ANANTA Guide Hub",
+      "description": "Bestätigte ANANTA-Demos und Spieltests wie TGS 2025, Gamescom 2026 und der Vor-Ort-Test in Shanghai, getrennt von Gerüchten um eine globale offene Beta.",
+      "ogTitle": "Beta- und Playtest-Tracker — ANANTA Guide Hub",
+      "ogDescription": "Ein sachlicher Tracker zu spielbaren ANANTA-Events und dem Status einer globalen Beta.",
+      "headline": "Beta- und Playtest-Tracker"
+    },
+    "fr": {
+      "title": "Suivi des bêtas et tests jouables — ANANTA Guide Hub",
+      "description": "Démos et tests ANANTA confirmés, dont le TGS 2025, la gamescom 2026 et le test en présentiel de Shanghai, distincts des rumeurs de bêta ouverte mondiale.",
+      "ogTitle": "Suivi des bêtas et tests jouables — ANANTA Guide Hub",
+      "ogDescription": "Un suivi factuel des événements jouables d’ANANTA et du statut d’une bêta mondiale.",
+      "headline": "Suivi des bêtas et tests jouables"
+    },
+    "es": {
+      "title": "Seguimiento de beta y pruebas — ANANTA Guide Hub",
+      "description": "Demos y pruebas confirmadas de ANANTA, incluidas TGS 2025, Gamescom 2026 y la prueba presencial de Shanghái, separadas de rumores sobre una beta abierta global.",
+      "ogTitle": "Seguimiento de beta y pruebas — ANANTA Guide Hub",
+      "ogDescription": "Un seguimiento factual de los eventos jugables de ANANTA y del estado de una beta global.",
+      "headline": "Seguimiento de beta y pruebas"
+    },
+    "pt-BR": {
+      "title": "Rastreador de beta e playtests — ANANTA Guide Hub",
+      "description": "Demos e testes confirmados de ANANTA, incluindo TGS 2025, Gamescom 2026 e o teste presencial de Xangai, separados de rumores sobre um beta aberto global.",
+      "ogTitle": "Rastreador de beta e playtests — ANANTA Guide Hub",
+      "ogDescription": "Acompanhamento factual de eventos jogáveis de ANANTA e do status de um beta global.",
+      "headline": "Rastreador de beta e playtests"
+    },
+    "zh-Hant": {
+      "title": "ANANTA Beta 與試玩測試追蹤 — 東京電玩展、Gamescom、上海",
+      "description": "整理 TGS 2025、Gamescom 2026 與上海實體試玩等已確認的 ANANTA 試玩資訊，並與全球公測傳聞區分。",
+      "ogTitle": "ANANTA Beta 與試玩測試追蹤",
+      "ogDescription": "以事實區分 ANANTA 可遊玩活動與全球 Beta 傳聞。",
+      "headline": "Beta 與試玩測試追蹤"
+    }
+  },
+  "rows": [
+    {
+      "en": "Tests · Playtest tracker",
+      "ja": "テスト · プレイテスト追跡",
+      "ko": "테스트 · 플레이테스트 추적",
+      "de": "Tests · Playtest-Tracker",
+      "fr": "Tests · Suivi des sessions",
+      "es": "Pruebas · Seguimiento de playtests",
+      "pt-BR": "Testes · Rastreador de playtests",
+      "zh-Hant": "測試 · 試玩追蹤"
+    },
+    {
+      "en": "ANANTA Beta and playtest tracker",
+      "ja": "ANANTA βテスト＆プレイテスト追跡",
+      "ko": "ANANTA 베타 및 플레이테스트 추적",
+      "de": "ANANTA Beta- und Playtest-Tracker",
+      "fr": "Suivi des bêtas et tests jouables ANANTA",
+      "es": "Seguimiento de beta y pruebas de ANANTA",
+      "pt-BR": "Rastreador de beta e playtests do ANANTA",
+      "zh-Hant": "ANANTA Beta 與試玩測試追蹤"
+    },
+    {
+      "en": "ANANTA has been playable at public events and in a small in-person test. This tracker separates confirmed demos from rumours about a global open beta.",
+      "ja": "ANANTAは一般イベントや小規模な対面テストでプレイ可能になってきました。このページでは確認済みのデモと、グローバルオープンβに関するうわさを区別します。",
+      "ko": "ANANTA는 공개 행사와 소규모 오프라인 테스트에서 플레이할 수 있었습니다. 이 추적기는 확인된 시연과 글로벌 공개 베타 루머를 구분합니다.",
+      "de": "ANANTA war auf öffentlichen Veranstaltungen und in einem kleinen Vor-Ort-Test spielbar. Dieser Tracker trennt bestätigte Demos von Gerüchten um eine globale offene Beta.",
+      "fr": "ANANTA a été jouable lors d’événements publics et d’un petit test en présentiel. Ce suivi distingue les démos confirmées des rumeurs de bêta ouverte mondiale.",
+      "es": "ANANTA se ha podido jugar en eventos públicos y en una pequeña prueba presencial. Este seguimiento separa las demos confirmadas de los rumores sobre una beta abierta global.",
+      "pt-BR": "ANANTA foi jogável em eventos públicos e em um pequeno teste presencial. Este rastreador separa demos confirmadas de rumores sobre um beta aberto global.",
+      "zh-Hant": "ANANTA 曾在公開活動與小型實體測試中開放遊玩。本頁將已確認的試玩版本與全球公測傳聞分開整理。"
+    },
+    {
+      "en": "No global beta announced",
+      "ja": "グローバルβは未発表",
+      "ko": "글로벌 베타 미발표",
+      "de": "Keine globale Beta angekündigt",
+      "fr": "Aucune bêta mondiale annoncée",
+      "es": "No se ha anunciado una beta global",
+      "pt-BR": "Nenhum beta global anunciado",
+      "zh-Hant": "尚未宣布全球 Beta"
+    },
+    {
+      "en": "Confirmed playable builds: Tokyo Game Show 2025, Gamescom 2026 and a Shanghai in-person playtest on 8–9 January 2027. No global open beta date has been announced.",
+      "ja": "プレイ可能だったことが確認されているのは、東京ゲームショウ2025、Gamescom 2026、2027年1月8～9日の上海対面プレイテストです。グローバルオープンβの日程は発表されていません。",
+      "ko": "확인된 플레이 가능 빌드는 도쿄 게임 쇼 2025, Gamescom 2026, 2027년 1월 8~9일 상하이 오프라인 플레이테스트입니다. 글로벌 공개 베타 날짜는 발표되지 않았습니다.",
+      "de": "Bestätigte spielbare Builds: Tokyo Game Show 2025, Gamescom 2026 und ein Vor-Ort-Spieltest in Shanghai am 8.–9. Januar 2027. Ein Termin für eine globale offene Beta wurde nicht genannt.",
+      "fr": "Versions jouables confirmées : Tokyo Game Show 2025, gamescom 2026 et test en présentiel de Shanghai les 8 et 9 janvier 2027. Aucune date de bêta ouverte mondiale n’a été annoncée.",
+      "es": "Builds jugables confirmadas: Tokyo Game Show 2025, Gamescom 2026 y prueba presencial de Shanghái el 8 y 9 de enero de 2027. No se ha anunciado una fecha de beta abierta global.",
+      "pt-BR": "Builds jogáveis confirmadas: Tokyo Game Show 2025, Gamescom 2026 e teste presencial de Xangai em 8–9 de janeiro de 2027. Nenhuma data de beta aberto global foi anunciada.",
+      "zh-Hant": "已確認可遊玩版本包括2025年東京電玩展、Gamescom 2026，以及2027年1月8日至9日的上海實體試玩。官方尚未宣布全球公測日期。"
+    },
+    {
+      "en": "Tokyo Game Show 2025",
+      "ja": "東京ゲームショウ2025",
+      "ko": "도쿄 게임 쇼 2025",
+      "de": "Tokyo Game Show 2025",
+      "fr": "Tokyo Game Show 2025",
+      "es": "Tokyo Game Show 2025",
+      "pt-BR": "Tokyo Game Show 2025",
+      "zh-Hant": "2025 東京電玩展"
+    },
+    {
+      "en": "Gamescom 2026",
+      "ja": "Gamescom 2026",
+      "ko": "Gamescom 2026",
+      "de": "Gamescom 2026",
+      "fr": "gamescom 2026",
+      "es": "Gamescom 2026",
+      "pt-BR": "Gamescom 2026",
+      "zh-Hant": "Gamescom 2026"
+    },
+    {
+      "en": "Shanghai in-person playtest",
+      "ja": "上海の対面プレイテスト",
+      "ko": "상하이 오프라인 플레이테스트",
+      "de": "Vor-Ort-Spieltest in Shanghai",
+      "fr": "Test en présentiel de Shanghai",
+      "es": "Prueba presencial de Shanghái",
+      "pt-BR": "Playtest presencial de Xangai",
+      "zh-Hant": "上海實體試玩"
+    },
+    {
+      "en": "Is there a global open beta?",
+      "ja": "グローバルオープンβはありますか？",
+      "ko": "글로벌 공개 베타가 있나요?",
+      "de": "Gibt es eine globale offene Beta?",
+      "fr": "Y aura-t-il une bêta ouverte mondiale ?",
+      "es": "¿Habrá una beta abierta global?",
+      "pt-BR": "Haverá um beta aberto global?",
+      "zh-Hant": "會有全球公測嗎？"
+    },
+    {
+      "en": "How to follow future tests",
+      "ja": "今後のテスト情報の追い方",
+      "ko": "향후 테스트 소식을 따르는 방법",
+      "de": "So folgst du künftigen Tests",
+      "fr": "Suivre les prochains tests",
+      "es": "Cómo seguir futuras pruebas",
+      "pt-BR": "Como acompanhar testes futuros",
+      "zh-Hant": "如何追蹤後續測試"
+    },
+    {
+      "en": "Beginner guide: before day one",
+      "ja": "新規プレイヤーガイド：リリース初日までに",
+      "ko": "초보자 가이드: 출시일 전 준비",
+      "de": "Einsteiger-Guide: vor Tag eins",
+      "fr": "Guide débutant : avant le premier jour",
+      "es": "Guía para principiantes: antes del primer día",
+      "pt-BR": "Guia para iniciantes: antes do primeiro dia",
+      "zh-Hant": "新手指南：上市前先了解"
+    },
+    {
+      "en": "Getting started",
+      "ja": "始め方",
+      "ko": "시작하기",
+      "de": "Erste Schritte",
+      "fr": "Premiers pas",
+      "es": "Primeros pasos",
+      "pt-BR": "Primeiros passos",
+      "zh-Hant": "入門"
+    },
+    {
+      "en": "The first widely reported playable build ran at TGS in September 2025 on PC. It offered a Story Mode built around a car chase and an Exploration Mode for free roaming across Nova City. Attendees who completed the demo received a limited 3D commemorative card.",
+      "ja": "広く報道された最初のプレイアブルビルドは、2025年9月のTGSでPC向けに出展されました。カーチェイスを軸にしたストーリーモードと、新啓を自由に巡れる探索モードが用意され、デモをクリアした来場者には限定3D記念カードが配布されました。",
+      "ko": "널리 보도된 첫 플레이 가능 빌드는 2025년 9월 TGS에서 PC로 운영되었습니다. 자동차 추격을 중심으로 한 스토리 모드와 신계를 자유롭게 돌아다니는 탐험 모드가 제공되었고, 시연을 완료한 참관객에게는 한정 3D 기념 카드가 지급되었습니다.",
+      "de": "Der erste breit berichtete spielbare Build lief im September 2025 auf der TGS auf dem PC. Er bot einen Story-Modus rund um eine Verfolgungsjagd und einen Erkundungsmodus zum freien Umherstreifen in Nova City. Besucher, die die Demo abschlossen, erhielten eine limitierte 3D-Gedenkkarte.",
+      "fr": "La première version jouable largement relayée était présentée sur PC au TGS en septembre 2025. Elle proposait un mode Histoire construit autour d’une course-poursuite et un mode Exploration pour parcourir librement Nova City. Les visiteurs ayant terminé la démo recevaient une carte commémorative 3D limitée.",
+      "es": "La primera build jugable ampliamente reportada funcionó en PC en el TGS de septiembre de 2025. Ofrecía un modo Historia centrado en una persecución de coches y un modo Exploración para recorrer Nova City libremente. Los asistentes que completaron la demo recibieron una tarjeta conmemorativa 3D limitada.",
+      "pt-BR": "A primeira build jogável amplamente relatada rodou no PC na TGS de setembro de 2025. Ela oferecia um modo História centrado em uma perseguição de carros e um modo Exploração para vagar livremente por Nova City. Os participantes que concluíram a demo receberam um cartão comemorativo 3D limitado.",
+      "zh-Hant": "首個被廣泛報導的可遊玩版本於2025年9月 TGS 以 PC 形式展出，包含以飛車追逐為核心的故事模式，以及可在新啟自由探索的探索模式；完成試玩的參觀者可獲得限量3D紀念卡。"
+    },
+    {
+      "en": "ANANTA returned at Gamescom 2026 with a new presentation and the January 2027 date. Coverage describes a playable slice featuring Nova City missions and additional cast members. This was the first public build after a long silence.",
+      "ja": "ANANTAはGamescom 2026に戻り、新しいプレゼンテーションと2027年1月の日程を発表しました。報道では新啓のミッションと追加キャラクターを含む試遊範囲が紹介され、長い沈黙の後で初めての公開ビルドとなりました。",
+      "ko": "ANANTA는 Gamescom 2026에서 새로운 발표와 2027년 1월 날짜와 함께 돌아왔습니다. 보도에 따르면 신계 임무와 추가 캐릭터가 포함된 플레이 가능 구간이 있었으며, 긴 침묵 이후 첫 공개 빌드였습니다.",
+      "de": "ANANTA kehrte zur Gamescom 2026 mit einer neuen Präsentation und dem Termin im Januar 2027 zurück. Berichte beschreiben einen spielbaren Ausschnitt mit Nova-City-Missionen und weiteren Figuren. Es war der erste öffentliche Build nach einer langen Pause.",
+      "fr": "ANANTA est revenu à la gamescom 2026 avec une nouvelle présentation et la date de janvier 2027. La couverture décrit une portion jouable avec des missions à Nova City et des personnages supplémentaires. C’était la première version publique après une longue période de silence.",
+      "es": "ANANTA regresó en Gamescom 2026 con una nueva presentación y la fecha de enero de 2027. La cobertura describe un fragmento jugable con misiones en Nova City y personajes adicionales. Fue la primera build pública tras un largo silencio.",
+      "pt-BR": "ANANTA retornou na Gamescom 2026 com uma nova apresentação e a data de janeiro de 2027. A cobertura descreve um trecho jogável com missões em Nova City e personagens adicionais. Foi a primeira build pública após um longo silêncio.",
+      "zh-Hant": "ANANTA 於 Gamescom 2026 帶著新發表與2027年1月日期回歸。報導描述試玩內容包含新啟任務與更多角色；這是長期沉寂後首個公開版本。"
+    },
+    {
+      "en": "Registration for an offline playtest in Shanghai opened in December 2026 and runs until 18 December. The test itself is scheduled for <strong>8–9 January 2027</strong>, immediately before launch. Registration windows and attendance rules are region-specific.",
+      "ja": "上海でのオフラインプレイテストの登録は2026年12月に開始され、12月18日までです。テスト自体はリリース直前の<strong>2027年1月8～9日</strong>に予定されています。登録期間と参加ルールは地域ごとに異なります。",
+      "ko": "상하이 오프라인 플레이테스트 등록은 2026년 12월에 열려 12월 18일까지 진행됩니다. 테스트 자체는 출시 직전인 <strong>2027년 1월 8~9일</strong>로 예정되어 있습니다. 등록 기간과 참석 규칙은 지역별로 다릅니다.",
+      "de": "Die Registrierung für einen Offline-Spieltest in Shanghai öffnete im Dezember 2026 und läuft bis zum 18. Dezember. Der Test selbst ist für den <strong>8.–9. Januar 2027</strong> unmittelbar vor dem Launch geplant. Registrierungsfenster und Teilnahmeregeln sind regionsspezifisch.",
+      "fr": "Les inscriptions à un test hors ligne à Shanghai ont ouvert en décembre 2026 et courent jusqu’au 18 décembre. Le test est prévu les <strong>8 et 9 janvier 2027</strong>, juste avant le lancement. Les fenêtres d’inscription et règles de présence dépendent de la région.",
+      "es": "El registro para una prueba sin conexión en Shanghái se abrió en diciembre de 2026 y dura hasta el 18 de diciembre. La prueba está programada para el <strong>8 y 9 de enero de 2027</strong>, justo antes del lanzamiento. Los plazos y normas de asistencia dependen de la región.",
+      "pt-BR": "As inscrições para um playtest offline em Xangai abriram em dezembro de 2026 e vão até 18 de dezembro. O teste está marcado para <strong>8–9 de janeiro de 2027</strong>, imediatamente antes do lançamento. Prazos e regras de presença variam por região.",
+      "zh-Hant": "上海線下試玩測試於2026年12月開放報名，至12月18日截止；測試本身預計在上市前夕的<strong>2027年1月8日至9日</strong>舉行。報名時間與出席規則因地區而異。"
+    },
+    {
+      "en": "Interpretation",
+      "ja": "解釈",
+      "ko": "해석",
+      "de": "Einordnung",
+      "fr": "Interprétation",
+      "es": "Interpretación",
+      "pt-BR": "Interpretação",
+      "zh-Hant": "解讀"
+    },
+    {
+      "en": "A small, late, in-person test is not the same as a global beta. It is better read as final polish and bug collection.",
+      "ja": "小規模で時期の遅い対面テストは、グローバルβとは異なります。最終調整とバグ収集として捉える方が自然です。",
+      "ko": "소규모의 늦은 오프라인 테스트는 글로벌 베타와 같지 않습니다. 마지막 다듬기와 버그 수집에 가깝습니다.",
+      "de": "Ein kleiner, später Vor-Ort-Test ist nicht dasselbe wie eine globale Beta. Er ist eher als letzter Feinschliff und Fehlersammlung zu verstehen.",
+      "fr": "Un petit test en présentiel tardif n’équivaut pas à une bêta mondiale. Il faut plutôt y voir une phase de finition et de collecte de bugs.",
+      "es": "Una prueba presencial pequeña y tardía no es lo mismo que una beta global. Conviene leerla como pulido final y recopilación de errores.",
+      "pt-BR": "Um teste presencial pequeno e tardio não é o mesmo que um beta global. É melhor entendê-lo como polimento final e coleta de bugs.",
+      "zh-Hant": "小型且時間較晚的實體測試不等同全球 Beta，較適合視為最終打磨與問題收集。"
+    },
+    {
+      "en": "No global open beta has been officially announced. Given the January 2027 date and the nature of the Shanghai test, a large worldwide test before launch looks unlikely — but the only reliable answer will come from the official channels.",
+      "ja": "グローバルオープンβは正式に発表されていません。2027年1月の日程と上海テストの性質を考えると、リリース前の大規模な世界テストは可能性が低そうですが、確実な答えは公式チャンネルだけが持っています。",
+      "ko": "글로벌 공개 베타는 공식 발표되지 않았습니다. 2027년 1월 일정과 상하이 테스트의 성격을 고려하면 출시 전 대규모 전 세계 테스트는 가능성이 낮아 보이지만, 신뢰할 수 있는 답은 공식 채널에서 나올 것입니다.",
+      "de": "Eine globale offene Beta wurde nicht offiziell angekündigt. Angesichts des Termins im Januar 2027 und der Art des Shanghai-Tests erscheint ein großer weltweiter Test vor dem Launch unwahrscheinlich — die einzige verlässliche Antwort kommen jedoch von den offiziellen Kanälen.",
+      "fr": "Aucune bêta ouverte mondiale n’a été annoncée officiellement. Au vu de la date de janvier 2027 et de la nature du test de Shanghai, un grand test mondial avant le lancement semble improbable ; seule la réponse des canaux officiels sera fiable.",
+      "es": "No se ha anunciado oficialmente una beta abierta global. Por la fecha de enero de 2027 y la naturaleza de la prueba de Shanghái, una gran prueba mundial antes del lanzamiento parece poco probable, pero la única respuesta fiable llegará de los canales oficiales.",
+      "pt-BR": "Nenhum beta aberto global foi anunciado oficialmente. Considerando a data de janeiro de 2027 e a natureza do teste de Xangai, um grande teste mundial antes do lançamento parece improvável, mas a única resposta confiável virá dos canais oficiais.",
+      "zh-Hant": "官方尚未宣布全球公測。考量2027年1月日期與上海測試性質，上市前展開大型全球測試的可能性不高；但唯一可靠答案仍以官方頻道為準。"
+    },
+    {
+      "en": "Watch the official site and verified social accounts.",
+      "ja": "公式サイトと認証済みソーシャルアカウントを確認する。",
+      "ko": "공식 사이트와 인증된 소셜 계정을 확인하세요.",
+      "de": "Behalte die offizielle Website und verifizierte Social-Accounts im Blick.",
+      "fr": "Surveillez le site officiel et les comptes sociaux vérifiés.",
+      "es": "Vigila el sitio oficial y las cuentas sociales verificadas.",
+      "pt-BR": "Acompanhe o site oficial e as contas sociais verificadas.",
+      "zh-Hant": "關注官方網站與已驗證的社群帳號。"
+    },
+    {
+      "en": "Check the storefront listing for your region.",
+      "ja": "地域のストアページを確認する。",
+      "ko": "해당 지역의 스토어 페이지를 확인하세요.",
+      "de": "Prüfe den Store-Eintrag deiner Region.",
+      "fr": "Consultez la fiche de boutique de votre région.",
+      "es": "Revisa la ficha de la tienda de tu región.",
+      "pt-BR": "Confira a página da loja na sua região.",
+      "zh-Hant": "查看所在地區的商店頁面。"
+    },
+    {
+      "en": "Read the eligibility rules: many tests are PC-only or region-locked.",
+      "ja": "参加条件を確認する。多くのテストはPC限定または地域制限があります。",
+      "ko": "자격 규칙을 읽으세요. 많은 테스트는 PC 전용이거나 지역 제한이 있습니다.",
+      "de": "Lies die Teilnahmeregeln: Viele Tests sind auf den PC beschränkt oder regionsgesperrt.",
+      "fr": "Lisez les règles d’éligibilité : beaucoup de tests sont réservés au PC ou verrouillés par région.",
+      "es": "Lee las normas de elegibilidad: muchas pruebas son solo para PC o tienen bloqueo regional.",
+      "pt-BR": "Leia as regras de elegibilidade: muitos testes são apenas para PC ou têm bloqueio regional.",
+      "zh-Hant": "閱讀資格規則；許多測試僅限 PC 或有地區限制。"
+    },
+    {
+      "en": "Never pay for a test slot or download an unverified client.",
+      "ja": "テスト枠の購入や、未検証のクライアントダウンロードはしないでください。",
+      "ko": "테스트 자리를 돈으로 사거나 검증되지 않은 클라이언트를 다운로드하지 마세요.",
+      "de": "Zahle niemals für einen Testplatz und lade keinen nicht verifizierten Client herunter.",
+      "fr": "Ne payez jamais pour une place de test et ne téléchargez pas de client non vérifié.",
+      "es": "Nunca pagues por un lugar en una prueba ni descargues un cliente no verificado.",
+      "pt-BR": "Nunca pague por uma vaga de teste nem baixe um cliente não verificado.",
+      "zh-Hant": "絕不要付費購買測試名額，也不要下載未驗證的客戶端。"
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "source": "terms-of-service.html",
+  "meta": {
+    "en": {
+      "title": "Terms of Service — ANANTA Guide Hub",
+      "description": "Terms for using ANANTA Guide Hub, an independent fan-made guide: permitted use, information accuracy, credits and disclaimers.",
+      "ogTitle": "Terms of Service — ANANTA Guide Hub",
+      "ogDescription": "Permitted personal use, pre-release accuracy limits, attribution, external links and liability disclaimer.",
+      "headline": "Terms of Service"
+    },
+    "ja": {
+      "title": "利用規約 — ANANTA Guide Hub",
+      "description": "独立したファン制作ガイドであるANANTA Guide Hubの利用条件。利用可能な範囲、情報の正確性、クレジット、免責事項を含みます。",
+      "ogTitle": "利用規約 — ANANTA Guide Hub",
+      "ogDescription": "個人的な利用、リリース前情報の限界、帰属表示、外部リンク、責任制限。",
+      "headline": "利用規約"
+    },
+    "ko": {
+      "title": "이용약관 — ANANTA Guide Hub",
+      "description": "독립 팬 제작 가이드 ANANTA Guide Hub 이용 약관: 허용되는 사용, 정보 정확성, 출처 표기, 면책 조항.",
+      "ogTitle": "이용약관 — ANANTA Guide Hub",
+      "ogDescription": "개인 정보 목적 사용, 출시 전 정보의 한계, 저작자 표시, 외부 링크, 책임 제한.",
+      "headline": "이용약관"
+    },
+    "de": {
+      "title": "Nutzungsbedingungen — ANANTA Guide Hub",
+      "description": "Bedingungen für die Nutzung von ANANTA Guide Hub, einem unabhängigen Fan-Guide: erlaubte Nutzung, Richtigkeit, Credits und Haftungsausschlüsse.",
+      "ogTitle": "Nutzungsbedingungen — ANANTA Guide Hub",
+      "ogDescription": "Erlaubte persönliche Nutzung, Grenzen von Vorabinformationen, Quellen, externe Links und Haftungsausschluss.",
+      "headline": "Nutzungsbedingungen"
+    },
+    "fr": {
+      "title": "Conditions d’utilisation — ANANTA Guide Hub",
+      "description": "Conditions d’utilisation d’ANANTA Guide Hub, guide de fan indépendant : usage autorisé, exactitude, crédits et avertissements.",
+      "ogTitle": "Conditions d’utilisation — ANANTA Guide Hub",
+      "ogDescription": "Usage personnel autorisé, limites des informations de préversion, attribution, liens externes et exclusion de responsabilité.",
+      "headline": "Conditions d’utilisation"
+    },
+    "es": {
+      "title": "Términos del servicio — ANANTA Guide Hub",
+      "description": "Términos de uso de ANANTA Guide Hub, una guía de fans independiente: uso permitido, exactitud de la información, créditos y exenciones.",
+      "ogTitle": "Términos del servicio — ANANTA Guide Hub",
+      "ogDescription": "Uso personal permitido, límites de la información previa al lanzamiento, atribución, enlaces externos y exención de responsabilidad.",
+      "headline": "Términos del servicio"
+    },
+    "pt-BR": {
+      "title": "Termos de Serviço — ANANTA Guide Hub",
+      "description": "Termos de uso do ANANTA Guide Hub, um guia de fãs independente: uso permitido, precisão das informações, créditos e isenções.",
+      "ogTitle": "Termos de Serviço — ANANTA Guide Hub",
+      "ogDescription": "Uso pessoal permitido, limites das informações de pré-lançamento, atribuição, links externos e isenção de responsabilidade.",
+      "headline": "Termos de Serviço"
+    },
+    "zh-Hant": {
+      "title": "服務條款 — ANANTA Guide Hub",
+      "description": "使用獨立粉絲攻略 ANANTA Guide Hub 的條款，包括允許用途、資訊正確性、署名與免責聲明。",
+      "ogTitle": "服務條款 — ANANTA Guide Hub",
+      "ogDescription": "允許的個人用途、上市前資訊限制、署名、外部連結與責任限制。",
+      "headline": "服務條款"
+    }
+  },
+  "rows": [
+    {
+      "en": "Site policies · Last updated 13 December 2026",
+      "ja": "サイトポリシー · 最終更新：2026年12月13日",
+      "ko": "사이트 정책 · 최종 업데이트: 2026년 12월 13일",
+      "de": "Website-Richtlinien · Zuletzt aktualisiert am 13. Dezember 2026",
+      "fr": "Politiques du site · Dernière mise à jour le 13 décembre 2026",
+      "es": "Políticas del sitio · Última actualización: 13 de diciembre de 2026",
+      "pt-BR": "Políticas do site · Última atualização em 13 de dezembro de 2026",
+      "zh-Hant": "網站政策 · 最後更新：2026 年 12 月 13 日"
+    },
+    {
+      "en": "Terms of service",
+      "ja": "利用規約",
+      "ko": "이용약관",
+      "de": "Nutzungsbedingungen",
+      "fr": "Conditions d’utilisation",
+      "es": "Términos del servicio",
+      "pt-BR": "Termos de Serviço",
+      "zh-Hant": "服務條款"
+    },
+    {
+      "en": "The ground rules for using this independent, fan-made ANANTA guide: what the content is, what it is not, and how to use it.",
+      "ja": "この独立したファン制作ANANTAガイドを利用するための基本ルール。コンテンツの性質、範囲、利用方法を説明します。",
+      "ko": "이 독립 팬 제작 ANANTA 가이드를 사용하기 위한 기본 규칙: 콘텐츠의 성격, 한계, 사용 방법.",
+      "de": "Die Grundregeln für die Nutzung dieses unabhängigen Fan-Guides: was die Inhalte sind, was sie nicht sind und wie du sie nutzen kannst.",
+      "fr": "Les règles de base pour utiliser ce guide ANANTA indépendant réalisé par des fans : nature des contenus, limites et usage.",
+      "es": "Las reglas básicas para usar esta guía de ANANTA hecha por fans: qué es su contenido, qué no es y cómo usarlo.",
+      "pt-BR": "As regras básicas para usar este guia de ANANTA independente feito por fãs: o que o conteúdo é, o que não é e como usá-lo.",
+      "zh-Hant": "使用這個獨立粉絲製作 ANANTA 攻略的基本規則：內容性質、非官方範圍與使用方式。"
+    },
+    {
+      "en": "Fan project",
+      "ja": "ファンプロジェクト",
+      "ko": "팬 프로젝트",
+      "de": "Fanprojekt",
+      "fr": "Projet de fan",
+      "es": "Proyecto de fans",
+      "pt-BR": "Projeto de fãs",
+      "zh-Hant": "粉絲專案"
+    },
+    {
+      "en": "Informational use",
+      "ja": "情報提供目的",
+      "ko": "정보 제공 목적",
+      "de": "Informatorische Nutzung",
+      "fr": "Usage informatif",
+      "es": "Uso informativo",
+      "pt-BR": "Uso informativo",
+      "zh-Hant": "資訊用途"
+    },
+    {
+      "en": "No affiliation",
+      "ja": "非提携",
+      "ko": "제휴 없음",
+      "de": "Keine Verbindung",
+      "fr": "Aucune affiliation",
+      "es": "Sin afiliación",
+      "pt-BR": "Sem afiliação",
+      "zh-Hant": "無官方關聯"
+    },
+    {
+      "en": "Acceptance",
+      "ja": "同意",
+      "ko": "동의",
+      "de": "Zustimmung",
+      "fr": "Acceptation",
+      "es": "Aceptación",
+      "pt-BR": "Aceitação",
+      "zh-Hant": "接受條款"
+    },
+    {
+      "en": "Nature of the site",
+      "ja": "サイトの性質",
+      "ko": "사이트의 성격",
+      "de": "Art der Website",
+      "fr": "Nature du site",
+      "es": "Naturaleza del sitio",
+      "pt-BR": "Natureza do site",
+      "zh-Hant": "網站性質"
+    },
+    {
+      "en": "Permitted use",
+      "ja": "許可される利用",
+      "ko": "허용되는 사용",
+      "de": "Erlaubte Nutzung",
+      "fr": "Usage autorisé",
+      "es": "Uso permitido",
+      "pt-BR": "Uso permitido",
+      "zh-Hant": "允許的用途"
+    },
+    {
+      "en": "Accuracy of information",
+      "ja": "情報の正確性",
+      "ko": "정보 정확성",
+      "de": "Richtigkeit der Informationen",
+      "fr": "Exactitude des informations",
+      "es": "Exactitud de la información",
+      "pt-BR": "Precisão das informações",
+      "zh-Hant": "資訊正確性"
+    },
+    {
+      "en": "Content and credits",
+      "ja": "コンテンツとクレジット",
+      "ko": "콘텐츠와 출처 표기",
+      "de": "Inhalte und Credits",
+      "fr": "Contenu et crédits",
+      "es": "Contenido y créditos",
+      "pt-BR": "Conteúdo e créditos",
+      "zh-Hant": "內容與署名"
+    },
+    {
+      "en": "External links",
+      "ja": "外部リンク",
+      "ko": "외부 링크",
+      "de": "Externe Links",
+      "fr": "Liens externes",
+      "es": "Enlaces externos",
+      "pt-BR": "Links externos",
+      "zh-Hant": "外部連結"
+    },
+    {
+      "en": "Limitation of liability",
+      "ja": "責任の制限",
+      "ko": "책임 제한",
+      "de": "Haftungsbeschränkung",
+      "fr": "Limitation de responsabilité",
+      "es": "Limitación de responsabilidad",
+      "pt-BR": "Limitação de responsabilidade",
+      "zh-Hant": "責任限制"
+    },
+    {
+      "en": "Changes",
+      "ja": "変更",
+      "ko": "변경 사항",
+      "de": "Änderungen",
+      "fr": "Modifications",
+      "es": "Cambios",
+      "pt-BR": "Alterações",
+      "zh-Hant": "條款變更"
+    },
+    {
+      "en": "Changes to these terms",
+      "ja": "本規約の変更",
+      "ko": "본 약관의 변경",
+      "de": "Änderungen dieser Bedingungen",
+      "fr": "Modifications des présentes conditions",
+      "es": "Cambios en estos términos",
+      "pt-BR": "Alterações nestes termos",
+      "zh-Hant": "本條款的變更"
+    },
+    {
+      "en": "In short",
+      "ja": "要約",
+      "ko": "간단히",
+      "de": "Kurz gesagt",
+      "fr": "En bref",
+      "es": "En resumen",
+      "pt-BR": "Em resumo",
+      "zh-Hant": "簡言之"
+    },
+    {
+      "en": "Use the guide for personal, informational purposes. It is unofficial, may change before launch, and is not a substitute for official game information.",
+      "ja": "このガイドは個人的な情報目的で利用してください。非公式であり、リリース前に変更される可能性があり、公式ゲーム情報の代わりにはなりません。",
+      "ko": "이 가이드는 개인적인 정보 목적으로 사용하세요. 비공식이며 출시 전 변경될 수 있고, 공식 게임 정보를 대체하지 않습니다.",
+      "de": "Nutze den Guide für persönliche, informatorische Zwecke. Er ist inoffiziell, kann sich vor dem Launch ändern und ersetzt keine offiziellen Spielinformationen.",
+      "fr": "Utilisez ce guide à des fins personnelles et informatives. Il est non officiel, peut changer avant la sortie et ne remplace pas les informations officielles.",
+      "es": "Usa la guía con fines personales e informativos. No es oficial, puede cambiar antes del lanzamiento y no sustituye la información oficial del juego.",
+      "pt-BR": "Use o guia para fins pessoais e informativos. Ele não é oficial, pode mudar antes do lançamento e não substitui as informações oficiais do jogo.",
+      "zh-Hant": "請將本攻略用於個人資訊參考。本站為非官方內容，上市前可能變動，不能取代官方遊戲資訊。"
+    },
+    {
+      "en": "Terms",
+      "ja": "規約",
+      "ko": "약관",
+      "de": "Bedingungen",
+      "fr": "Conditions",
+      "es": "Términos",
+      "pt-BR": "Termos",
+      "zh-Hant": "條款"
+    },
+    {
+      "en": "Updated 13 Dec 2026",
+      "ja": "2026年12月13日更新",
+      "ko": "2026년 12월 13일 업데이트",
+      "de": "Aktualisiert am 13.12.2026",
+      "fr": "Mis à jour le 13 déc. 2026",
+      "es": "Actualizado el 13 dic 2026",
+      "pt-BR": "Atualizado em 13 dez 2026",
+      "zh-Hant": "2026 年 12 月 13 日更新"
+    },
+    {
+      "en": "By browsing ANANTA Guide Hub you agree to these terms. If you do not agree, please do not use the site. The terms apply to every page on this domain, including the guides, character and city profiles, news articles and policy pages.",
+      "ja": "ANANTA Guide Hubを閲覧することで、これらの規約に同意したものとみなされます。同意しない場合はサイトを使用しないでください。規約は、攻略、キャラクター・都市プロフィール、ニュース記事、ポリシーページを含む当ドメインのすべてのページに適用されます。",
+      "ko": "ANANTA Guide Hub를 탐색하면 이 약관에 동의하는 것으로 간주됩니다. 동의하지 않으면 사이트를 사용하지 마세요. 이 약관은 가이드, 캐릭터 및 도시 프로필, 뉴스 기사, 정책 페이지를 포함해 이 도메인의 모든 페이지에 적용됩니다.",
+      "de": "Durch das Durchsuchen von ANANTA Guide Hub stimmst du diesen Bedingungen zu. Wenn du nicht einverstanden bist, nutze die Website bitte nicht. Die Bedingungen gelten für jede Seite dieser Domain, einschließlich Guides, Charakter- und Stadtprofilen, Newsartikeln und Richtlinien.",
+      "fr": "En parcourant ANANTA Guide Hub, vous acceptez ces conditions. Si vous n’êtes pas d’accord, veuillez ne pas utiliser le site. Les conditions s’appliquent à chaque page de ce domaine, y compris les guides, profils de personnages et de villes, articles d’actualité et pages de politiques.",
+      "es": "Al navegar por ANANTA Guide Hub aceptas estos términos. Si no estás de acuerdo, no uses el sitio. Los términos se aplican a todas las páginas de este dominio, incluidas guías, perfiles de personajes y ciudades, noticias y páginas de políticas.",
+      "pt-BR": "Ao navegar pelo ANANTA Guide Hub, você concorda com estes termos. Se não concordar, não use o site. Os termos se aplicam a todas as páginas deste domínio, incluindo guias, perfis de personagens e cidades, notícias e páginas de políticas.",
+      "zh-Hant": "瀏覽 ANANTA Guide Hub 即表示你同意這些條款；若不同意，請勿使用本站。條款適用於本網域的每個頁面，包括攻略、角色與城市資料、新聞文章及政策頁面。"
+    },
+    {
+      "en": "This is an independent, fan-made information project. It is not operated by, endorsed by, or affiliated with NetEase Games or Naked Rain. ANANTA and related names, logos and artwork belong to their respective owners. Nothing on this site should be read as an official announcement, service agreement or commercial offer.",
+      "ja": "これは独立したファン制作の情報プロジェクトです。NetEase GamesまたはNaked Rainによる運営、承認、提携はありません。ANANTAおよび関連する名称、ロゴ、アートワークは各所有者に帰属します。当サイトの内容を公式発表、サービス契約、商業的提供として解釈しないでください。",
+      "ko": "이 사이트는 독립 팬 제작 정보 프로젝트입니다. NetEase Games나 Naked Rain이 운영, 보증 또는 제휴하지 않았습니다. ANANTA 및 관련 이름, 로고, 아트워크는 각 소유자에게 있습니다. 이 사이트의 내용을 공식 발표, 서비스 계약 또는 상업적 제안으로 해석해서는 안 됩니다.",
+      "de": "Dies ist ein unabhängiges, von Fans erstelltes Informationsprojekt. Es wird nicht von NetEase Games oder Naked Rain betrieben, unterstützt oder ist mit ihnen verbunden. ANANTA sowie zugehörige Namen, Logos und Grafiken gehören ihren jeweiligen Eigentümern. Nichts auf dieser Seite ist als offizielle Ankündigung, Dienstleistungsvereinbarung oder kommerzielles Angebot zu verstehen.",
+      "fr": "Il s’agit d’un projet d’information indépendant réalisé par des fans. Il n’est pas exploité, approuvé par NetEase Games ou Naked Rain, ni affilié à eux. ANANTA ainsi que les noms, logos et illustrations associés appartiennent à leurs propriétaires respectifs. Aucun élément du site ne doit être lu comme une annonce officielle, un accord de service ou une offre commerciale.",
+      "es": "Este es un proyecto informativo independiente creado por fans. NetEase Games y Naked Rain no lo operan, respaldan ni están afiliadas a él. ANANTA y los nombres, logotipos e ilustraciones relacionados pertenecen a sus respectivos propietarios. Nada del sitio debe interpretarse como un anuncio oficial, acuerdo de servicio u oferta comercial.",
+      "pt-BR": "Este é um projeto de informação independente feito por fãs. Não é operado, endossado ou afiliado à NetEase Games ou à Naked Rain. ANANTA e nomes, logotipos e artes relacionados pertencem aos seus respectivos donos. Nada neste site deve ser interpretado como anúncio oficial, acordo de serviço ou oferta comercial.",
+      "zh-Hant": "本站是獨立的粉絲資訊專案，並非由 NetEase Games 或 Naked Rain 營運、認可或與其關聯。ANANTA 及相關名稱、標誌與美術素材均屬其各自所有者。本站任何內容都不應被視為官方公告、服務協議或商業要約。"
+    },
+    {
+      "en": "You may read, link to and reference this guide for personal, informational use. You may quote short passages with a link back to the source page. You may not copy entire articles, republish the site as your own, or present its content as official material. Automated scraping that disrupts the availability of the site is not permitted.",
+      "ja": "個人的な情報目的で、このガイドを閲覧、リンク、参照できます。出典ページへのリンクを付けた短い引用は可能です。記事全体のコピー、サイトを自分のものとして再公開すること、内容を公式資料として提示することはできません。サイトの利用を妨げる自動スクレイピングは禁止します。",
+      "ko": "개인적인 정보 목적으로 이 가이드를 읽고 링크하고 참고할 수 있습니다. 원본 페이지 링크와 함께 짧은 구절을 인용할 수 있습니다. 전체 글을 복사하거나 사이트를 본인의 것으로 재게시하거나 콘텐츠를 공식 자료로 제시할 수 없습니다. 사이트 가용성을 방해하는 자동 스크래핑은 허용되지 않습니다.",
+      "de": "Du darfst den Guide für persönliche, informatorische Zwecke lesen, verlinken und darauf verweisen. Kurze Zitate mit Link zur Quellseite sind erlaubt. Du darfst keine ganzen Artikel kopieren, die Website nicht als eigene veröffentlichen und ihre Inhalte nicht als offizielles Material ausgeben. Automatisiertes Scraping, das die Verfügbarkeit der Website beeinträchtigt, ist nicht erlaubt.",
+      "fr": "Vous pouvez lire, partager par lien et référencer ce guide à des fins personnelles et informatives. Vous pouvez citer de courts passages avec un lien vers la page source. Vous ne pouvez pas copier l’intégralité des articles, republier le site comme le vôtre ni présenter son contenu comme un matériel officiel. Le scraping automatisé qui perturbe la disponibilité du site est interdit.",
+      "es": "Puedes leer, enlazar y referenciar esta guía para uso personal e informativo. Puedes citar pasajes breves con un enlace a la página original. No puedes copiar artículos completos, republicar el sitio como propio ni presentar su contenido como material oficial. No se permite el raspado automatizado que afecte la disponibilidad del sitio.",
+      "pt-BR": "Você pode ler, vincular e referenciar este guia para uso pessoal e informativo. Pode citar trechos curtos com link para a página de origem. Não pode copiar artigos inteiros, republicar o site como seu ou apresentar seu conteúdo como material oficial. Scraping automatizado que prejudique a disponibilidade do site não é permitido.",
+      "zh-Hant": "你可以為個人資訊用途閱讀、連結及引用本攻略，並可在連回來源頁面的前提下引用簡短段落。不得複製整篇文章、將本站重新發布為自己的內容，或將本站內容呈現為官方資料。禁止以影響網站可用性的方式進行自動化抓取。"
+    },
+    {
+      "en": "ANANTA has not launched at the time of writing. Dates, platform lists, character details and system descriptions can change before release. We aim to keep pages accurate and to label rumours clearly, but we cannot guarantee that every detail is complete or final. Always check official channels before making a purchase or account decision.",
+      "ja": "執筆時点でANANTAはまだリリースされていません。日程、プラットフォーム一覧、キャラクター情報、システム説明はリリース前に変更される可能性があります。正確さの維持と噂の明確な表示に努めますが、すべての詳細が完全または最終版であると保証できません。購入やアカウントに関する決定の前には、必ず公式チャンネルを確認してください。",
+      "ko": "작성 시점에 ANANTA는 출시되지 않았습니다. 날짜, 플랫폼 목록, 캐릭터 세부 정보, 시스템 설명은 출시 전 변경될 수 있습니다. 페이지를 정확하게 유지하고 소문을 명확히 표시하려 노력하지만 모든 세부사항이 완전하거나 최종적이라고 보장할 수 없습니다. 구매 또는 계정 결정 전에 항상 공식 채널을 확인하세요.",
+      "de": "Zum Zeitpunkt der Erstellung ist ANANTA noch nicht erschienen. Termine, Plattformlisten, Charakterdetails und Systembeschreibungen können sich vor der Veröffentlichung ändern. Wir bemühen uns um Genauigkeit und klare Kennzeichnung von Gerüchten, können aber nicht garantieren, dass jedes Detail vollständig oder final ist. Prüfe vor Kauf- oder Kontoentscheidungen immer offizielle Kanäle.",
+      "fr": "Au moment de la rédaction, ANANTA n’est pas encore sorti. Les dates, listes de plateformes, détails sur les personnages et descriptions des systèmes peuvent changer avant la sortie. Nous cherchons à maintenir des pages exactes et à identifier clairement les rumeurs, mais ne garantissons pas que chaque détail soit complet ou définitif. Vérifiez toujours les canaux officiels avant une décision d’achat ou de compte.",
+      "es": "En el momento de redactar esto, ANANTA aún no se ha lanzado. Las fechas, listas de plataformas, detalles de personajes y descripciones de sistemas pueden cambiar antes del lanzamiento. Buscamos mantener las páginas precisas y etiquetar claramente los rumores, pero no podemos garantizar que cada detalle esté completo o sea final. Consulta siempre los canales oficiales antes de decidir una compra o una cuenta.",
+      "pt-BR": "No momento da redação, o ANANTA ainda não foi lançado. Datas, listas de plataformas, detalhes de personagens e descrições de sistemas podem mudar antes do lançamento. Buscamos manter as páginas precisas e rotular rumores com clareza, mas não garantimos que todos os detalhes estejam completos ou finais. Sempre verifique os canais oficiais antes de decisões de compra ou conta.",
+      "zh-Hant": "撰寫本文時 ANANTA 尚未上市。日期、平台清單、角色細節與系統說明都可能在發售前變動。我們力求頁面正確並清楚標示傳聞，但無法保證每項細節都完整或定案。進行購買或帳號決策前，請務必查證官方管道。"
+    },
+    {
+      "en": "Most guide text is written for this site. Material adapted from the community Ananta Wiki is credited on the <a href=\"corrections-sources.html\">Corrections &amp; Sources</a> page under CC BY-SA 3.0. Game art and screenshots remain the property of their owners and are used here for descriptive reference in an unofficial guide. If you believe a credit is missing, write to us and we will review it.",
+      "ja": "攻略テキストの多くは当サイト向けに執筆されています。コミュニティのAnanta Wikiから改編した資料は、<a href=\"corrections-sources.html\">修正と情報源</a>ページでCC BY-SA 3.0に基づきクレジットしています。ゲームのアートとスクリーンショットは各所有者の財産であり、非公式ガイドの説明的参照として使用しています。クレジットの漏れがあると思われる場合はご連絡ください。確認します。",
+      "ko": "대부분의 가이드 텍스트는 이 사이트를 위해 작성되었습니다. 커뮤니티 Ananta Wiki에서 각색한 자료는 <a href=\"corrections-sources.html\">수정 및 출처</a> 페이지에서 CC BY-SA 3.0으로 표기합니다. 게임 아트와 스크린샷은 각 소유자의 자산이며 비공식 가이드의 설명용 참고 자료로 사용됩니다. 누락된 출처 표기가 있다고 판단되면 연락해 주세요. 검토하겠습니다.",
+      "de": "Die meisten Guide-Texte wurden für diese Website verfasst. Aus dem Community-Wiki „Ananta Wiki“ angepasstes Material wird auf der Seite <a href=\"corrections-sources.html\">Korrekturen &amp; Quellen</a> unter CC BY-SA 3.0 genannt. Spielgrafiken und Screenshots bleiben Eigentum ihrer Besitzer und dienen hier als beschreibende Referenz in einem inoffiziellen Guide. Wenn ein Nachweis zu fehlen scheint, schreib uns; wir prüfen es.",
+      "fr": "La plupart des textes sont rédigés pour ce site. Les éléments adaptés de l’Ananta Wiki communautaire sont crédités sur la page <a href=\"corrections-sources.html\">Corrections et sources</a> en CC BY-SA 3.0. Les illustrations et captures d’écran restent la propriété de leurs propriétaires et servent de référence descriptive dans un guide non officiel. Si un crédit vous semble manquant, écrivez-nous et nous l’examinerons.",
+      "es": "La mayoría del texto de las guías se ha escrito para este sitio. El material adaptado del Ananta Wiki comunitario se atribuye en la página de <a href=\"corrections-sources.html\">Correcciones y fuentes</a> bajo CC BY-SA 3.0. El arte y las capturas del juego siguen siendo propiedad de sus dueños y se usan como referencia descriptiva en una guía no oficial. Si crees que falta una atribución, escríbenos y la revisaremos.",
+      "pt-BR": "A maior parte do texto dos guias foi escrita para este site. Material adaptado da Ananta Wiki comunitária é creditado na página de <a href=\"corrections-sources.html\">Correções e fontes</a> sob CC BY-SA 3.0. Arte e capturas do jogo continuam propriedade de seus donos e são usadas como referência descritiva em um guia não oficial. Se acreditar que um crédito está ausente, escreva para nós e analisaremos.",
+      "zh-Hant": "多數攻略文字為本站撰寫；改編自社群 Ananta Wiki 的內容已在<a href=\"corrections-sources.html\">修正與來源</a>頁面以 CC BY-SA 3.0 署名。遊戲美術與截圖仍為其所有者的財產，僅作為非官方攻略的描述性參考。若你認為有遺漏署名，請來信，我們會審核。"
+    },
+    {
+      "en": "Links to third-party sites are provided for attribution and convenience. We do not control those sites and are not responsible for their content, availability or privacy practices. Following an external link is at your own discretion.",
+      "ja": "第三者サイトへのリンクは、帰属表示と利便性のために提供しています。当サイトはそれらのサイトを管理しておらず、内容、可用性、プライバシー慣行に責任を負いません。外部リンクの利用は自己の判断で行ってください。",
+      "ko": "제3자 사이트 링크는 출처 표기와 편의를 위해 제공됩니다. 저희는 해당 사이트를 통제하지 않으며 콘텐츠, 가용성 또는 개인정보 처리 방식에 책임지지 않습니다. 외부 링크 이동은 본인의 판단에 따른 것입니다.",
+      "de": "Links zu Drittseiten dienen der Quellenangabe und Bequemlichkeit. Wir kontrollieren diese Sites nicht und sind nicht für Inhalte, Verfügbarkeit oder Datenschutzpraktiken verantwortlich. Das Folgen eines externen Links erfolgt nach eigenem Ermessen.",
+      "fr": "Les liens vers des sites tiers sont fournis pour l’attribution et la commodité. Nous ne contrôlons pas ces sites et ne sommes pas responsables de leur contenu, de leur disponibilité ou de leurs pratiques de confidentialité. Vous suivez un lien externe à votre propre discrétion.",
+      "es": "Los enlaces a sitios de terceros se ofrecen por atribución y comodidad. No controlamos esos sitios y no somos responsables de su contenido, disponibilidad ni prácticas de privacidad. Seguir un enlace externo es decisión tuya.",
+      "pt-BR": "Links para sites de terceiros são fornecidos para atribuição e conveniência. Não controlamos esses sites e não somos responsáveis por seu conteúdo, disponibilidade ou práticas de privacidade. Seguir um link externo é por sua conta e critério.",
+      "zh-Hant": "第三方網站連結僅用於署名與方便參考。我們無法控制這些網站，也不對其內容、可用性或隱私做法負責。是否前往外部連結由你自行判斷。"
+    },
+    {
+      "en": "The site is provided \"as is\" without warranties of any kind. To the extent permitted by law, we are not liable for losses arising from reliance on pre-release information, from the use of linked third-party sites, or from interruptions to the site. You remain responsible for your own account and platform choices.",
+      "ja": "当サイトはいかなる種類の保証もなく「現状のまま」提供されます。法律で認められる範囲において、リリース前情報への依存、リンク先の第三者サイトの利用、またはサイトの停止によって生じた損失について責任を負いません。アカウントとプラットフォームの選択については、引き続き利用者自身が責任を負います。",
+      "ko": "이 사이트는 어떠한 보증도 없이 \"있는 그대로\" 제공됩니다. 법이 허용하는 범위에서 출시 전 정보에 대한 의존, 연결된 제3자 사이트 사용 또는 사이트 중단으로 발생한 손실에 책임지지 않습니다. 계정과 플랫폼 선택에 대한 책임은 사용자 본인에게 있습니다.",
+      "de": "Die Website wird „wie besehen“ ohne jegliche Gewährleistung bereitgestellt. Im gesetzlich zulässigen Umfang haften wir nicht für Verluste durch Vertrauen auf Vorabinformationen, durch die Nutzung verlinkter Drittseiten oder durch Unterbrechungen der Website. Du bleibst für deine eigenen Konto- und Plattformentscheidungen verantwortlich.",
+      "fr": "Le site est fourni « tel quel », sans garantie d’aucune sorte. Dans la mesure permise par la loi, nous ne sommes pas responsables des pertes résultant de la confiance accordée aux informations de préversion, de l’utilisation de sites tiers liés ou d’interruptions du site. Vous restez responsable de vos choix de compte et de plateforme.",
+      "es": "El sitio se proporciona \"tal cual\", sin garantías de ningún tipo. En la medida permitida por la ley, no somos responsables de pérdidas derivadas de confiar en información previa al lanzamiento, del uso de sitios de terceros enlazados o de interrupciones del sitio. Sigues siendo responsable de tus propias decisiones de cuenta y plataforma.",
+      "pt-BR": "O site é fornecido \"no estado em que se encontra\", sem garantias de qualquer tipo. Na medida permitida por lei, não nos responsabilizamos por perdas decorrentes da confiança em informações de pré-lançamento, do uso de sites de terceiros vinculados ou de interrupções do site. Você permanece responsável por suas próprias escolhas de conta e plataforma.",
+      "zh-Hant": "本站按「現況」提供，不附任何形式的保證。在法律允許範圍內，我們不對依賴上市前資訊、使用連結的第三方網站，或網站中斷所造成的損失承擔責任。你的帳號與平台選擇仍由你自行負責。"
+    },
+    {
+      "en": "We may revise these terms as the site grows. The revised version applies from the date shown at the top of this page. Continued use of the site after a change means you accept the updated terms.",
+      "ja": "サイトの成長に伴い、これらの規約を改定することがあります。改定版はこのページ上部に表示された日付から適用されます。変更後もサイトを使い続けることで、更新後の規約に同意したものとみなされます。",
+      "ko": "사이트가 성장함에 따라 이 약관을 개정할 수 있습니다. 개정 버전은 이 페이지 상단에 표시된 날짜부터 적용됩니다. 변경 후 사이트를 계속 사용하면 업데이트된 약관에 동의한 것으로 간주됩니다.",
+      "de": "Wir können diese Bedingungen mit der Weiterentwicklung der Website überarbeiten. Die überarbeitete Version gilt ab dem oben auf dieser Seite angezeigten Datum. Die weitere Nutzung nach einer Änderung bedeutet, dass du die aktualisierten Bedingungen akzeptierst.",
+      "fr": "Nous pouvons réviser ces conditions au fil de l’évolution du site. La version révisée s’applique à compter de la date affichée en haut de cette page. Continuer à utiliser le site après une modification vaut acceptation des conditions mises à jour.",
+      "es": "Podemos revisar estos términos a medida que crezca el sitio. La versión revisada se aplica desde la fecha mostrada arriba. El uso continuado del sitio después de un cambio significa que aceptas los términos actualizados.",
+      "pt-BR": "Podemos revisar estes termos conforme o site crescer. A versão revisada passa a valer a partir da data mostrada no topo desta página. O uso continuado do site após uma alteração significa que você aceita os termos atualizados.",
+      "zh-Hant": "隨著網站發展，我們可能修訂這些條款。修訂版本自本頁頂端顯示的日期起生效；變更後繼續使用網站，即表示你接受更新後的條款。"
+    },
+    {
+      "en": "Questions about these terms can be sent to <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
+      "ja": "これらの規約に関する質問は<a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>までお送りください。",
+      "ko": "이 약관에 대한 질문은 <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>으로 보내주세요.",
+      "de": "Fragen zu diesen Bedingungen können an <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a> gesendet werden.",
+      "fr": "Les questions sur ces conditions peuvent être envoyées à <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
+      "es": "Las preguntas sobre estos términos pueden enviarse a <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
+      "pt-BR": "Dúvidas sobre estes termos podem ser enviadas para <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
+      "zh-Hant": "對這些條款有任何問題，可寄信至 <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>。"
+    }
+  ]
+}

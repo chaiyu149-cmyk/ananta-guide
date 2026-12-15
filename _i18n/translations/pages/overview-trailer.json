@@ -1,0 +1,89 @@
+{
+  "source": "news/overview-trailer.html",
+  "meta": {
+    "en": {
+      "title": "Overview trailer reveals the female Captain — ANANTA Guide Hub",
+      "description": "A new overview trailer appeared in early December 2026, showing the female version of the Captain and resetting the final pre-launch news cycle.",
+      "ogTitle": "Overview trailer reveals the female Captain",
+      "ogDescription": "The trailer broadly presents Nova City, its cast and Chaos incidents, and was published after an earlier leak.",
+      "headline": "Overview trailer reveals the female Captain"
+    },
+    "ja": {
+      "title": "概要トレイラーで女性キャプテンが公開 — ANANTA Guide Hub",
+      "description": "2026年12月初旬に新しい概要トレイラーが登場し、女性版キャプテンが映し出され、発売前最後の情報が活発化しました。",
+      "ogTitle": "概要トレイラーで女性キャプテンを公開",
+      "ogDescription": "新啓、登場人物、Chaos事件を幅広く紹介し、早期リーク後に正式公開されました。",
+      "headline": "概要トレイラーで女性キャプテンが公開"
+    },
+    "ko": {
+      "title": "개요 트레일러에서 여성 캡틴 공개 — ANANTA Guide Hub",
+      "description": "2026년 12월 초 새로운 개요 트레일러가 등장해 여성 버전 캡틴을 보여 주며 출시 전 마지막 정보 흐름을 이어갔습니다.",
+      "ogTitle": "개요 트레일러, 여성 캡틴 공개",
+      "ogDescription": "신계, 캐스트, Chaos 사건을 폭넓게 보여 주며 앞선 유출 이후 공식 공개되었습니다.",
+      "headline": "개요 트레일러에서 여성 캡틴 공개"
+    },
+    "de": {
+      "title": "Übersichtstrailer zeigt den weiblichen Captain — ANANTA Guide Hub",
+      "description": "Anfang Dezember 2026 erschien ein neuer Übersichtstrailer, der die weibliche Version des Captains zeigte und die letzte Nachrichtenphase vor dem Launch einleitete.",
+      "ogTitle": "Übersichtstrailer zeigt den weiblichen Captain",
+      "ogDescription": "Der Trailer zeigt breit Nova City, Figuren und Chaos-Vorfälle und wurde nach einem früheren Leak offiziell veröffentlicht.",
+      "headline": "Übersichtstrailer zeigt den weiblichen Captain"
+    },
+    "fr": {
+      "title": "La bande-annonce générale révèle la Captain féminine — ANANTA Guide Hub",
+      "description": "Une nouvelle bande-annonce générale est apparue début décembre 2026, montrant la version féminine de la Captain et relançant le cycle d’actualités avant la sortie.",
+      "ogTitle": "La bande-annonce générale révèle la Captain féminine",
+      "ogDescription": "La vidéo présente largement Nova City, ses personnages et les incidents Chaos, après une fuite précoce.",
+      "headline": "La bande-annonce générale révèle la Captain féminine"
+    },
+    "es": {
+      "title": "El tráiler general revela a la Captain femenina — ANANTA Guide Hub",
+      "description": "A principios de diciembre de 2026 apareció un nuevo tráiler general que mostraba la versión femenina de Captain y reactivaba el ciclo final de noticias antes del lanzamiento.",
+      "ogTitle": "El tráiler general revela a la Captain femenina",
+      "ogDescription": "El vídeo muestra Nova City, su reparto y los incidentes Chaos, y se publicó oficialmente tras una filtración.",
+      "headline": "El tráiler general revela a la Captain femenina"
+    },
+    "pt-BR": {
+      "title": "Trailer geral revela a Captain feminina — ANANTA Guide Hub",
+      "description": "Um novo trailer geral apareceu no início de dezembro de 2026, mostrando a versão feminina de Captain e movimentando o último ciclo de notícias antes do lançamento.",
+      "ogTitle": "Trailer geral revela a Captain feminina",
+      "ogDescription": "O vídeo apresenta Nova City, o elenco e incidentes Chaos, e foi publicado oficialmente após um vazamento.",
+      "headline": "Trailer geral revela a Captain feminina"
+    },
+    "zh-Hant": {
+      "title": "概覽預告揭露女性隊長 — ANANTA Guide Hub",
+      "description": "2026 年 12 月初出現全新概覽預告，展示女性版隊長，也帶動上市前最後一波消息。",
+      "ogTitle": "概覽預告揭露女性隊長",
+      "ogDescription": "預告廣泛呈現新啟、角色與混厄事件，並在先前外流後正式發布。",
+      "headline": "概覽預告揭露女性隊長"
+    }
+  },
+  "rows": [
+    {"en": "News · 08 December 2026", "ja": "ニュース · 2026年12月8日", "ko": "뉴스 · 2026년 12월 8일", "de": "News · 08. Dezember 2026", "fr": "Actualités · 8 décembre 2026", "es": "Noticias · 8 de diciembre de 2026", "pt-BR": "Notícias · 8 de dezembro de 2026", "zh-Hant": "新聞 · 2026 年 12 月 8 日"},
+    {"en": "ANANTA Overview trailer reveals the female Captain", "ja": "ANANTA概要トレイラーで女性キャプテンが公開", "ko": "ANANTA 개요 트레일러에서 여성 캡틴 공개", "de": "ANANTA Übersichtstrailer zeigt den weiblichen Captain", "fr": "ANANTA : la bande-annonce générale révèle la Captain féminine", "es": "ANANTA: el tráiler general revela a la Captain femenina", "pt-BR": "ANANTA: trailer geral revela a Captain feminina", "zh-Hant": "ANANTA 概覽預告揭露女性隊長"},
+    {"en": "Overview trailer reveals the female Captain", "ja": "概要トレイラーで女性キャプテンが公開", "ko": "개요 트레일러에서 여성 캡틴 공개", "de": "Übersichtstrailer zeigt den weiblichen Captain", "fr": "La bande-annonce générale révèle la Captain féminine", "es": "El tráiler general revela a la Captain femenina", "pt-BR": "Trailer geral revela a Captain feminina", "zh-Hant": "概覽預告揭露女性隊長"},
+    {"en": "A new overview trailer appeared in early December 2026, showing the female version of the Captain and resetting the final pre-launch news cycle.", "ja": "2026年12月初旬に新しい概要トレイラーが登場し、女性版キャプテンが映され、発売前最後の情報サイクルが改めて動き出しました。", "ko": "2026년 12월 초 새로운 개요 트레일러가 등장해 여성 버전 캡틴을 보여 주며 출시 전 마지막 뉴스 흐름을 재개했습니다.", "de": "Anfang Dezember 2026 erschien ein neuer Übersichtstrailer, der die weibliche Version des Captains zeigte und die letzte Nachrichtenphase vor dem Launch neu prägte.", "fr": "Une nouvelle bande-annonce générale est apparue début décembre 2026, montrant la version féminine de la Captain et relançant le dernier cycle d’actualités avant la sortie.", "es": "A principios de diciembre de 2026 apareció un nuevo tráiler general que mostraba la versión femenina de Captain y reactivaba el último ciclo informativo antes del lanzamiento.", "pt-BR": "No início de dezembro de 2026, um novo trailer geral apareceu mostrando a versão feminina de Captain e reiniciando o último ciclo de notícias antes do lançamento.", "zh-Hant": "2026 年 12 月初出現全新概覽預告，展示女性版隊長，也重啟了上市前最後一輪消息週期。"},
+    {"en": "Female Captain", "ja": "女性キャプテン", "ko": "여성 캡틴", "de": "Weiblicher Captain", "fr": "Captain féminine", "es": "Captain femenina", "pt-BR": "Captain feminina", "zh-Hant": "女性隊長"},
+    {"en": "Overview trailer", "ja": "概要トレイラー", "ko": "개요 트레일러", "de": "Übersichtstrailer", "fr": "Bande-annonce générale", "es": "Tráiler general", "pt-BR": "Trailer geral", "zh-Hant": "概覽預告"},
+    {"en": "Late leak, then official", "ja": "早期リーク後に正式公開", "ko": "유출 후 공식 공개", "de": "Erst Leak, dann offiziell", "fr": "Fuite puis publication officielle", "es": "Filtración y luego publicación oficial", "pt-BR": "Vazamento e depois oficial", "zh-Hant": "先外流、後正式發布"},
+    {"en": "The December 2026 overview trailer confirmed the female Captain. It was posted officially after an online leak, and coincided with the Shanghai playtest recruitment.", "ja": "2026年12月の概要トレイラーは女性キャプテンを確認しました。オンラインリーク後に正式投稿され、上海プレイテスト募集と同じタイミングでした。", "ko": "2026년 12월 개요 트레일러는 여성 캡틴을 확인했습니다. 온라인 유출 후 공식 게시되었고 상하이 플레이테스트 모집과 같은 시기에 나왔습니다.", "de": "Der Übersichtstrailer vom Dezember 2026 bestätigte den weiblichen Captain. Er wurde nach einem Online-Leak offiziell veröffentlicht und fiel mit der Rekrutierung für den Shanghai-Playtest zusammen.", "fr": "La bande-annonce générale de décembre 2026 a confirmé la Captain féminine. Publiée officiellement après une fuite en ligne, elle coïncidait avec le recrutement du playtest de Shanghai.", "es": "El tráiler general de diciembre de 2026 confirmó a la Captain femenina. Se publicó oficialmente tras una filtración en internet y coincidió con la convocatoria de la prueba de Shanghái.", "pt-BR": "O trailer geral de dezembro de 2026 confirmou a Captain feminina. Foi publicado oficialmente após um vazamento online e coincidiu com o recrutamento do playtest de Xangai.", "zh-Hant": "2026 年 12 月的概覽預告確認了女性隊長。影片在網路外流後由官方正式發布，時間與上海試玩招募相同。"},
+    {"en": "What the trailer showed", "ja": "トレイラーの内容", "ko": "트레일러 내용", "de": "Was der Trailer zeigte", "fr": "Ce que montrait la bande-annonce", "es": "Qué mostró el tráiler", "pt-BR": "O que o trailer mostrou", "zh-Hant": "預告展示內容"},
+    {"en": "Why the timing mattered", "ja": "タイミングの重要性", "ko": "시점이 중요했던 이유", "de": "Warum der Zeitpunkt zählte", "fr": "Pourquoi le calendrier comptait", "es": "Por qué importó el momento", "pt-BR": "Por que o momento importou", "zh-Hant": "時間點為何重要"},
+    {"en": "What changes for players", "ja": "プレイヤーへの変化", "ko": "플레이어에게 달라지는 점", "de": "Was sich für Spieler ändert", "fr": "Ce qui change pour les joueurs", "es": "Qué cambia para los jugadores", "pt-BR": "O que muda para os jogadores", "zh-Hant": "對玩家的意義"},
+    {"en": "Shanghai in-person playtest registration opens for 8–9 January 2027", "ja": "2027年1月8～9日の上海対面プレイテスト参加登録が開始", "ko": "2027년 1월 8~9일 상하이 대면 플레이테스트 등록 시작", "de": "Anmeldung zum Playtest in Shanghai für den 8.–9. Januar 2027 geöffnet", "fr": "Inscriptions au playtest de Shanghai des 8 et 9 janvier 2027 ouvertes", "es": "Abre el registro para la prueba presencial de Shanghái del 8 al 9 de enero de 2027", "pt-BR": "Inscrições abertas para o playtest presencial de Xangai em 8 e 9 de janeiro de 2027", "zh-Hant": "上海線下試玩會開放報名，場次為 2027 年 1 月 8 至 9 日"},
+    {"en": "Playtest", "ja": "プレイテスト", "ko": "플레이테스트", "de": "Playtest", "fr": "Playtest", "es": "Prueba", "pt-BR": "Teste", "zh-Hant": "試玩"},
+    {"en": "Six characters now profiled on the official site", "ja": "公式サイトに6人のキャラクタープロフィールが公開", "ko": "공식 사이트에 여섯 캐릭터 프로필 공개", "de": "Sechs Charaktere jetzt mit Profil auf der offiziellen Seite", "fr": "Six personnages désormais présentés sur le site officiel", "es": "Seis personajes ya tienen perfil en el sitio oficial", "pt-BR": "Seis personagens agora têm perfil no site oficial", "zh-Hant": "官網已列出六名角色資料"},
+    {"en": "Roster", "ja": "キャラクター", "ko": "명단", "de": "Kader", "fr": "Personnages", "es": "Reparto", "pt-BR": "Elenco", "zh-Hant": "角色名單"},
+    {"en": "Global launch officially set for 15 January 2027", "ja": "グローバルリリースは2027年1月15日に正式決定", "ko": "글로벌 출시일 2027년 1월 15일로 공식 확정", "de": "Globaler Release offiziell auf den 15. Januar 2027 terminiert", "fr": "La sortie mondiale officiellement fixée au 15 janvier 2027", "es": "Lanzamiento global fijado oficialmente para el 15 de enero de 2027", "pt-BR": "Lançamento global marcado oficialmente para 15 de janeiro de 2027", "zh-Hant": "全球上市日正式定為 2027 年 1 月 15 日"},
+    {"en": "Release", "ja": "リリース", "ko": "출시", "de": "Release", "fr": "Sortie", "es": "Lanzamiento", "pt-BR": "Lançamento", "zh-Hant": "上市"},
+    {"en": "Beginner guide: before day one", "ja": "初心者ガイド：発売初日までに", "ko": "초보자 가이드: 출시 전 준비", "de": "Einsteiger-Guide: Vor dem ersten Tag", "fr": "Guide du débutant : avant le premier jour", "es": "Guía para principiantes: antes del primer día", "pt-BR": "Guia para iniciantes: antes do primeiro dia", "zh-Hant": "新手攻略：上市前準備"},
+    {"en": "Getting started", "ja": "はじめに", "ko": "시작하기", "de": "Erste Schritte", "fr": "Pour commencer", "es": "Primeros pasos", "pt-BR": "Começando", "zh-Hant": "新手上路"},
+    {"en": "Trailer", "ja": "トレイラー", "ko": "트레일러", "de": "Trailer", "fr": "Bande-annonce", "es": "Tráiler", "pt-BR": "Trailer", "zh-Hant": "預告"},
+    {"en": "Updated 08 Dec 2026", "ja": "2026年12月8日更新", "ko": "2026년 12월 8일 업데이트", "de": "Aktualisiert am 08.12.2026", "fr": "Mis à jour le 8 déc. 2026", "es": "Actualizado el 8 dic 2026", "pt-BR": "Atualizado em 8 dez 2026", "zh-Hant": "2026 年 12 月 8 日更新"},
+    {"en": "The overview material presents a broad look at Nova City, its cast and its Chaos incidents. The most discussed reveal is the female version of the Captain, who had been confirmed in earlier interviews but had not been shown as prominently in the refreshed promotional material.", "ja": "概要資料は新啓、登場人物、Chaos事件を幅広く映し出します。最も議論を集めたのは女性版キャプテンで、以前のインタビューでは確認されていたものの、更新後の販促資料では大きく描かれていませんでした。", "ko": "개요 영상은 신계, 캐스트, Chaos 사건을 폭넓게 보여 줍니다. 가장 많은 논의를 모은 공개는 여성 버전 캡틴으로, 이전 인터뷰에서 확인되었지만 새 홍보 자료에서는 두드러지게 등장하지 않았습니다.", "de": "Das Übersichtsmaterial zeigt breit gefächert Nova City, seine Figuren und Chaos-Vorfälle. Am meisten diskutiert wird die weibliche Version des Captains, die in früheren Interviews bestätigt, im erneuerten Werbematerial aber nicht so prominent gezeigt worden war.", "fr": "La vidéo générale présente largement Nova City, ses personnages et ses incidents Chaos. La révélation la plus discutée est la version féminine de la Captain, confirmée lors d’entretiens antérieurs mais peu visible dans les supports promotionnels renouvelés.", "es": "El material general muestra una visión amplia de Nova City, su reparto y sus incidentes Chaos. La revelación más comentada es la versión femenina de Captain, confirmada en entrevistas anteriores pero no mostrada de forma tan destacada en el material promocional renovado.", "pt-BR": "O material geral apresenta um amplo olhar sobre Nova City, seu elenco e seus incidentes Chaos. A revelação mais discutida é a versão feminina de Captain, confirmada em entrevistas anteriores, mas pouco exibida no material promocional renovado.", "zh-Hant": "概覽素材廣泛呈現新啟、登場角色與混厄事件。討論度最高的是女性版隊長；她先前已在訪談中獲得確認，但在更新後的宣傳素材中未被顯著展示。"},
+    {"en": "The trailer appeared after an early leak and was then published officially. Alongside the Shanghai playtest registration, it gave the community a final substantial update before the January 2027 release.", "ja": "トレイラーは早期リークの後に登場し、その後正式公開されました。上海プレイテスト登録とともに、2027年1月のリリース前にコミュニティへ最後の大きな更新を提供しました。", "ko": "트레일러는 이른 유출 이후 등장했고 이어 공식 게시되었습니다. 상하이 플레이테스트 등록과 함께 2027년 1월 출시 전 커뮤니티에 마지막 대규모 업데이트를 제공했습니다.", "de": "Der Trailer erschien nach einem frühen Leak und wurde anschließend offiziell veröffentlicht. Zusammen mit der Anmeldung zum Shanghai-Playtest lieferte er der Community ein letztes substantielles Update vor dem Release im Januar 2027.", "fr": "La bande-annonce est apparue après une fuite précoce, puis a été publiée officiellement. Avec les inscriptions au playtest de Shanghai, elle a offert à la communauté une dernière mise à jour substantielle avant la sortie de janvier 2027.", "es": "El tráiler apareció tras una filtración temprana y luego se publicó oficialmente. Junto con el registro de la prueba de Shanghái, dio a la comunidad una última actualización importante antes del lanzamiento de enero de 2027.", "pt-BR": "O trailer apareceu após um vazamento antecipado e depois foi publicado oficialmente. Junto com as inscrições para o playtest de Xangai, deu à comunidade uma última atualização substancial antes do lançamento de janeiro de 2027.", "zh-Hant": "預告在早期外流後出現，隨後由官方正式發布。它與上海試玩報名一同，在 2027 年 1 月上市前為社群提供最後一波重要更新。"},
+    {"en": "The Captain’s two versions are both visible in official material.", "ja": "キャプテンの2つのバージョンはどちらも公式資料で確認できます。", "ko": "캡틴의 두 버전 모두 공식 자료에서 확인할 수 있습니다.", "de": "Beide Versionen des Captains sind im offiziellen Material sichtbar.", "fr": "Les deux versions de la Captain sont visibles dans les documents officiels.", "es": "Las dos versiones de Captain son visibles en el material oficial.", "pt-BR": "As duas versões de Captain aparecem no material oficial.", "zh-Hant": "隊長的兩種版本都已出現在官方素材中。"},
+    {"en": "No major new platform or release-date change was announced.", "ja": "新たな主要プラットフォームや発売日の変更は発表されませんでした。", "ko": "주요 플랫폼 추가나 출시일 변경은 발표되지 않았습니다.", "de": "Es wurden keine größere neue Plattform und keine Terminänderung angekündigt.", "fr": "Aucune nouvelle plateforme majeure ni changement de date n’a été annoncé.", "es": "No se anunció ninguna plataforma principal nueva ni cambio de fecha.", "pt-BR": "Nenhuma nova plataforma importante ou mudança de data foi anunciada.", "zh-Hant": "官方未宣布新的主要平台，也未更改上市日期。"},
+    {"en": "The playtest registration opened on the same day.", "ja": "同じ日にプレイテスト登録が開始されました。", "ko": "같은 날 플레이테스트 등록이 열렸습니다.", "de": "Die Anmeldung zum Playtest öffnete am selben Tag.", "fr": "Les inscriptions au playtest ont ouvert le même jour.", "es": "El registro de la prueba se abrió el mismo día.", "pt-BR": "As inscrições para o playtest abriram no mesmo dia.", "zh-Hant": "試玩報名於同一天開放。"}
+  ]
+}

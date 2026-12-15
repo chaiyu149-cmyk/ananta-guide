@@ -1,0 +1,463 @@
+{
+  "source": "guides/pc-requirements.html",
+  "meta": {
+    "en": {
+      "title": "PC requirements and settings — TapTap reference specs — ANANTA Guide Hub",
+      "description": "ANANTA’s Chinese TapTap listing lists GTX 1060/16 GB/40 GB minimum and RTX 3080/32 GB/100 GB recommended. Steam remains TBD; read these as reference specs.",
+      "ogTitle": "ANANTA PC requirements and settings",
+      "ogDescription": "TapTap reference specs, Steam TBD fields, DLSS 4.5, storage advice and pre-launch hardware checks.",
+      "headline": "PC requirements and settings"
+    },
+    "ja": {
+      "title": "ANANTA PC必要スペックと設定 — TapTap参考スペック",
+      "description": "中国版TapTapには最小構成GTX 1060/16GB/40GB、推奨構成RTX 3080/32GB/100GBが掲載。SteamはTBDのため、参考値として解説します。",
+      "ogTitle": "ANANTA PC必要スペックと設定",
+      "ogDescription": "TapTapの参考スペック、Steamの未確定項目、DLSS 4.5、ストレージと発売前確認。",
+      "headline": "PC必要スペックと設定"
+    },
+    "ko": {
+      "title": "ANANTA PC 사양 및 설정 — TapTap 참고 사양",
+      "description": "중국 TapTap 페이지의 최소 GTX 1060/16GB/40GB, 권장 RTX 3080/32GB/100GB 정보를 정리했습니다. Steam은 아직 TBD이므로 참고 사양으로 읽어야 합니다.",
+      "ogTitle": "ANANTA PC 사양 및 설정",
+      "ogDescription": "TapTap 참고 사양, Steam TBD 항목, DLSS 4.5, 저장공간 조언과 출시 전 점검.",
+      "headline": "PC 사양 및 설정"
+    },
+    "de": {
+      "title": "PC-Anforderungen und Einstellungen — TapTap-Referenzwerte",
+      "description": "Der chinesische TapTap-Eintrag nennt GTX 1060/16 GB/40 GB minimal und RTX 3080/32 GB/100 GB empfohlen. Steam ist noch TBD; bitte als Referenzwerte lesen.",
+      "ogTitle": "ANANTA PC-Anforderungen und Einstellungen",
+      "ogDescription": "TapTap-Referenzwerte, offene Steam-Felder, DLSS 4.5, Speicherplatz und Hardware-Checks.",
+      "headline": "PC-Anforderungen und Einstellungen"
+    },
+    "fr": {
+      "title": "Configuration PC et réglages — specs de référence TapTap",
+      "description": "La page TapTap chinoise indique GTX 1060/16 Go/40 Go en minimum et RTX 3080/32 Go/100 Go en recommandé. Steam reste en TBD : à lire comme des repères.",
+      "ogTitle": "Configuration PC et réglages ANANTA",
+      "ogDescription": "Specs de référence TapTap, champs Steam en attente, DLSS 4.5, stockage et vérifications matérielles.",
+      "headline": "Configuration PC et réglages"
+    },
+    "es": {
+      "title": "Requisitos de PC y ajustes — especificaciones de referencia en TapTap",
+      "description": "La ficha china de TapTap indica GTX 1060/16 GB/40 GB como mínimo y RTX 3080/32 GB/100 GB como recomendado. Steam sigue en TBD; son valores de referencia.",
+      "ogTitle": "Requisitos de PC y ajustes de ANANTA",
+      "ogDescription": "Especificaciones de TapTap, campos pendientes en Steam, DLSS 4.5, almacenamiento y comprobaciones de hardware.",
+      "headline": "Requisitos de PC y ajustes"
+    },
+    "pt-BR": {
+      "title": "Requisitos de PC e configurações — specs de referência da TapTap",
+      "description": "A página chinesa da TapTap lista GTX 1060/16 GB/40 GB como mínimo e RTX 3080/32 GB/100 GB como recomendado. A Steam segue TBD; trate como referência.",
+      "ogTitle": "Requisitos de PC e configurações do ANANTA",
+      "ogDescription": "Specs de referência da TapTap, campos pendentes na Steam, DLSS 4.5, armazenamento e verificações de hardware.",
+      "headline": "Requisitos de PC e configurações"
+    },
+    "zh-Hant": {
+      "title": "ANANTA PC 配備需求與設定 — TapTap 參考規格",
+      "description": "中國 TapTap 頁面列出最低 GTX 1060/16GB/40GB、建議 RTX 3080/32GB/100GB；Steam 仍為 TBD，應視為參考規格。",
+      "ogTitle": "ANANTA PC 配備需求與設定",
+      "ogDescription": "TapTap 參考規格、Steam 未定欄位、DLSS 4.5、儲存空間建議與上市前硬體檢查。",
+      "headline": "PC 配備需求與設定"
+    }
+  },
+  "rows": [
+    {
+      "en": "PC requirements and settings",
+      "ja": "PC必要スペックと設定",
+      "ko": "PC 사양 및 설정",
+      "de": "PC-Anforderungen und Einstellungen",
+      "fr": "Configuration PC et réglages",
+      "es": "Requisitos de PC y ajustes",
+      "pt-BR": "Requisitos de PC e configurações",
+      "zh-Hant": "PC 配備需求與設定"
+    },
+    {
+      "en": "PC guide · TapTap reference specs",
+      "ja": "PCガイド · TapTap参考スペック",
+      "ko": "PC 가이드 · TapTap 참고 사양",
+      "de": "PC-Guide · TapTap-Referenzwerte",
+      "fr": "Guide PC · Specs de référence TapTap",
+      "es": "Guía de PC · Especificaciones de TapTap",
+      "pt-BR": "Guia de PC · Specs de referência TapTap",
+      "zh-Hant": "PC 指南 · TapTap 參考規格"
+    },
+    {
+      "en": "ANANTA PC requirements and settings",
+      "ja": "ANANTA PC必要スペックと設定",
+      "ko": "ANANTA PC 사양 및 설정",
+      "de": "ANANTA PC-Anforderungen und Einstellungen",
+      "fr": "Configuration PC et réglages d’ANANTA",
+      "es": "Requisitos de PC y ajustes de ANANTA",
+      "pt-BR": "Requisitos de PC e configurações do ANANTA",
+      "zh-Hant": "ANANTA PC 配備需求與設定"
+    },
+    {
+      "en": "The global Steam page still lists key hardware fields as TBD, but NetEase’s Chinese TapTap store page has published a Windows specification table. Treat the TapTap figures as publisher reference requirements until the global Steam or launcher requirements are final.",
+      "ja": "グローバルSteamページでは主要ハードウェア項目が依然TBDですが、NetEaseの中国TapTapストアページにはWindowsのスペック表が掲載されています。グローバルSteamまたはランチャーの要件が確定するまで、TapTapの数値をパブリッシャー参考要件として扱ってください。",
+      "ko": "글로벌 Steam 페이지는 여전히 주요 하드웨어 항목을 TBD로 표시하지만, NetEase의 중국 TapTap 스토어 페이지에는 Windows 사양표가 게시되어 있습니다. 글로벌 Steam 또는 런처 요구 사항이 확정될 때까지 TapTap 수치를 배급사 참고 요구 사항으로 취급하세요.",
+      "de": "Auf der globalen Steam-Seite stehen wichtige Hardwarefelder noch auf TBD, doch NetEases chinesische TapTap-Seite enthält eine Windows-Spezifikationstabelle. Betrachte die TapTap-Werte bis zu finalen Steam- oder Launcher-Angaben als Referenzwerte des Publishers.",
+      "fr": "La page Steam mondiale laisse encore des champs matériels clés en TBD, mais la page TapTap chinoise de NetEase publie un tableau Windows. Considérez les chiffres TapTap comme des exigences de référence de l’éditeur jusqu’à la version finale Steam ou du lanceur.",
+      "es": "La página global de Steam aún mantiene campos clave de hardware en TBD, pero la página china de TapTap de NetEase ha publicado una tabla para Windows. Trata las cifras de TapTap como requisitos de referencia del editor hasta que Steam o el launcher global los confirmen.",
+      "pt-BR": "A página global da Steam ainda deixa campos importantes de hardware como TBD, mas a página chinesa da TapTap da NetEase publicou uma tabela para Windows. Trate os números da TapTap como requisitos de referência da publisher até que a Steam ou o launcher global sejam finais.",
+      "zh-Hant": "全球 Steam 頁面的關鍵硬體欄位仍標示為 TBD，但 NetEase 中國 TapTap 商店頁已公布 Windows 規格表。在全球 Steam 或啟動器需求定案前，請將 TapTap 數值視為發行商參考需求。"
+    },
+    {
+      "en": "TapTap specs listed",
+      "ja": "TapTapスペックあり",
+      "ko": "TapTap 사양 공개",
+      "de": "TapTap-Werte vorhanden",
+      "fr": "Specs TapTap publiées",
+      "es": "Specs de TapTap listadas",
+      "pt-BR": "Specs da TapTap listadas",
+      "zh-Hant": "TapTap 已列規格"
+    },
+    {
+      "en": "Steam fields TBD",
+      "ja": "Steam項目はTBD",
+      "ko": "Steam 항목 TBD",
+      "de": "Steam-Felder TBD",
+      "fr": "Champs Steam en TBD",
+      "es": "Campos de Steam en TBD",
+      "pt-BR": "Campos da Steam em TBD",
+      "zh-Hant": "Steam 欄位待定"
+    },
+    {
+      "en": "DLSS 4.5 announced",
+      "ja": "DLSS 4.5発表済み",
+      "ko": "DLSS 4.5 발표됨",
+      "de": "DLSS 4.5 angekündigt",
+      "fr": "DLSS 4.5 annoncé",
+      "es": "DLSS 4.5 anunciado",
+      "pt-BR": "DLSS 4.5 anunciado",
+      "zh-Hant": "已宣布 DLSS 4.5"
+    },
+    {
+      "en": "The TapTap listing lists a GTX 1060 6 GB, 16 GB RAM and 40 GB storage at minimum, and an RTX 3080, 32 GB RAM and 100 GB storage as recommended. Steam’s global page remains incomplete, and neither table explicitly requires an SSD.",
+      "ja": "TapTapでは最小構成にGTX 1060 6GB、16GBメモリ、40GBストレージ、推奨構成にRTX 3080、32GBメモリ、100GBストレージが記載されています。グローバルSteamページは未完成で、どちらの表もSSDを明記していません。",
+      "ko": "TapTap은 최소 GTX 1060 6GB, 16GB RAM, 40GB 저장공간과 권장 RTX 3080, 32GB RAM, 100GB 저장공간을 제시합니다. 글로벌 Steam 페이지는 미완성이며, 두 표 모두 SSD를 명시적으로 요구하지 않습니다.",
+      "de": "Der TapTap-Eintrag nennt minimal eine GTX 1060 6 GB, 16 GB RAM und 40 GB Speicher sowie empfohlen eine RTX 3080, 32 GB RAM und 100 GB Speicher. Die globale Steam-Seite ist unvollständig; keine Tabelle schreibt explizit eine SSD vor.",
+      "fr": "La fiche TapTap indique en minimum une GTX 1060 6 Go, 16 Go de RAM et 40 Go de stockage, et en recommandé une RTX 3080, 32 Go de RAM et 100 Go. La page Steam mondiale reste incomplète et aucun tableau n’exige explicitement un SSD.",
+      "es": "La ficha de TapTap indica como mínimo GTX 1060 6 GB, 16 GB de RAM y 40 GB de almacenamiento, y como recomendado RTX 3080, 32 GB y 100 GB. La página global de Steam sigue incompleta y ninguna tabla exige explícitamente SSD.",
+      "pt-BR": "A listagem da TapTap cita no mínimo GTX 1060 6 GB, 16 GB de RAM e 40 GB de armazenamento, e como recomendado RTX 3080, 32 GB e 100 GB. A página global da Steam segue incompleta, e nenhuma tabela exige SSD explicitamente.",
+      "zh-Hant": "TapTap 列出的最低配置為 GTX 1060 6GB、16GB 記憶體、40GB 儲存空間；建議配置為 RTX 3080、32GB 記憶體、100GB 儲存空間。全球 Steam 頁面仍不完整，且兩張表都未明確要求 SSD。"
+    },
+    {
+      "en": "TapTap reference specifications",
+      "ja": "TapTap参考スペック",
+      "ko": "TapTap 참고 사양",
+      "de": "TapTap-Referenzspezifikationen",
+      "fr": "Spécifications de référence TapTap",
+      "es": "Especificaciones de referencia de TapTap",
+      "pt-BR": "Especificações de referência da TapTap",
+      "zh-Hant": "TapTap 參考規格"
+    },
+    {
+      "en": "Steam, DLSS and ray tracing",
+      "ja": "Steam、DLSS、レイトレーシング",
+      "ko": "Steam, DLSS 및 레이 트레이싱",
+      "de": "Steam, DLSS und Raytracing",
+      "fr": "Steam, DLSS et ray tracing",
+      "es": "Steam, DLSS y trazado de rayos",
+      "pt-BR": "Steam, DLSS e ray tracing",
+      "zh-Hant": "Steam、DLSS 與光線追蹤"
+    },
+    {
+      "en": "Settings, controller and pre-download",
+      "ja": "設定、コントローラー、事前ダウンロード",
+      "ko": "설정, 컨트롤러 및 사전 다운로드",
+      "de": "Einstellungen, Controller und Pre-Download",
+      "fr": "Réglages, manette et pré-téléchargement",
+      "es": "Ajustes, mando y predescarga",
+      "pt-BR": "Configurações, controle e pré-download",
+      "zh-Hant": "設定、手把與預先下載"
+    },
+    {
+      "en": "Crossplay and cross-save tracker",
+      "ja": "クロスプレイ・クロスセーブ追跡",
+      "ko": "크로스플레이 및 크로스세이브 추적",
+      "de": "Crossplay- und Cross-Save-Tracker",
+      "fr": "Suivi du cross-play et de la sauvegarde croisée",
+      "es": "Seguimiento de crossplay y guardado cruzado",
+      "pt-BR": "Rastreador de crossplay e cross-save",
+      "zh-Hant": "跨平台連線與進度互通追蹤"
+    },
+    {
+      "en": "Platform choice",
+      "ja": "プラットフォーム選択",
+      "ko": "플랫폼 선택",
+      "de": "Plattformwahl",
+      "fr": "Choix de plateforme",
+      "es": "Elección de plataforma",
+      "pt-BR": "Escolha de plataforma",
+      "zh-Hant": "平台選擇"
+    },
+    {
+      "en": "Core systems guide",
+      "ja": "コアシステムガイド",
+      "ko": "핵심 시스템 가이드",
+      "de": "Core-Systems-Guide",
+      "fr": "Guide des systèmes principaux",
+      "es": "Guía de sistemas principales",
+      "pt-BR": "Guia dos sistemas principais",
+      "zh-Hant": "核心系統指南"
+    },
+    {
+      "en": "Combat, traversal, city",
+      "ja": "戦闘、移動、都市",
+      "ko": "전투, 이동, 도시",
+      "de": "Kampf, Fortbewegung, Stadt",
+      "fr": "Combat, déplacement, ville",
+      "es": "Combate, desplazamiento, ciudad",
+      "pt-BR": "Combate, locomoção, cidade",
+      "zh-Hant": "戰鬥、移動、城市"
+    },
+    {
+      "en": "Hardware check",
+      "ja": "ハードウェア確認",
+      "ko": "하드웨어 점검",
+      "de": "Hardware-Prüfung",
+      "fr": "Vérification matérielle",
+      "es": "Comprobación de hardware",
+      "pt-BR": "Verificação de hardware",
+      "zh-Hant": "硬體檢查"
+    },
+    {
+      "en": "Updated 15 Dec 2026",
+      "ja": "更新日：2026年12月15日",
+      "ko": "업데이트: 2026년 12월 15일",
+      "de": "Aktualisiert am 15.12.2026",
+      "fr": "Mis à jour le 15 déc. 2026",
+      "es": "Actualizado el 15 dic. 2026",
+      "pt-BR": "Atualizado em 15 de dez. de 2026",
+      "zh-Hant": "更新於2026年12月15日"
+    },
+    {
+      "en": "The following table comes from the ANANTA PC block on NetEase Games’ Chinese TapTap listing, with a listing update date of 25 August 2026. It is the most complete first-party PC table currently available, but it is not a final benchmark result for the global release.",
+      "ja": "以下の表は、2026年8月25日更新のNetEase Games中国TapTapページにあるANANTAのPC項目から引用しています。現時点で最も完全なファーストパーティーのPC表ですが、グローバルリリースの最終的なベンチマーク結果ではありません。",
+      "ko": "아래 표는 2026년 8월 25일 업데이트된 NetEase Games 중국 TapTap 페이지의 ANANTA PC 블록에서 가져왔습니다. 현재 가장 완전한 자사 PC 표이지만 글로벌 출시의 최종 벤치마크 결과는 아닙니다.",
+      "de": "Die folgende Tabelle stammt aus dem PC-Block von ANANTAs chinesischem TapTap-Eintrag von NetEase Games, Aktualisierungsdatum 25. August 2026. Sie ist die derzeit vollständigste First-Party-Tabelle, aber kein finales Benchmark-Ergebnis für die globale Veröffentlichung.",
+      "fr": "Le tableau suivant provient du bloc PC de la fiche TapTap chinoise de NetEase Games, mise à jour le 25 août 2026. C’est le tableau first-party le plus complet disponible, mais pas un résultat de benchmark final pour la sortie mondiale.",
+      "es": "La siguiente tabla procede del bloque para PC de la ficha china de TapTap de NetEase Games, actualizada el 25 de agosto de 2026. Es la tabla oficial más completa disponible, pero no un resultado final de rendimiento para el lanzamiento global.",
+      "pt-BR": "A tabela abaixo vem do bloco de PC da página chinesa da TapTap da NetEase Games, atualizada em 25 de agosto de 2026. É a tabela oficial mais completa disponível, mas não um resultado final de benchmark para o lançamento global.",
+      "zh-Hant": "下表來自 NetEase Games 中國 TapTap 頁面的 ANANTA PC 區塊，頁面更新日期為2026年8月25日。這是目前最完整的官方 PC 規格表，但不是全球上市的最終效能測試結果。"
+    },
+    {
+      "en": "Minimum",
+      "ja": "最小",
+      "ko": "최소",
+      "de": "Minimum",
+      "fr": "Minimum",
+      "es": "Mínimo",
+      "pt-BR": "Mínimo",
+      "zh-Hant": "最低"
+    },
+    {
+      "en": "Recommended",
+      "ja": "推奨",
+      "ko": "권장",
+      "de": "Empfohlen",
+      "fr": "Recommandé",
+      "es": "Recomendado",
+      "pt-BR": "Recomendado",
+      "zh-Hant": "建議"
+    },
+    {
+      "en": "OS",
+      "ja": "OS",
+      "ko": "OS",
+      "de": "Betriebssystem",
+      "fr": "Système",
+      "es": "SO",
+      "pt-BR": "SO",
+      "zh-Hant": "作業系統"
+    },
+    {
+      "en": "Windows 10 (64-bit)",
+      "ja": "Windows 10（64ビット）",
+      "ko": "Windows 10(64비트)",
+      "de": "Windows 10 (64-Bit)",
+      "fr": "Windows 10 (64 bits)",
+      "es": "Windows 10 (64 bits)",
+      "pt-BR": "Windows 10 (64 bits)",
+      "zh-Hant": "Windows 10（64 位元）"
+    },
+    {
+      "en": "Version 11",
+      "ja": "バージョン11",
+      "ko": "버전 11",
+      "de": "Version 11",
+      "fr": "Version 11",
+      "es": "Versión 11",
+      "pt-BR": "Versão 11",
+      "zh-Hant": "版本 11"
+    },
+    {
+      "en": "Memory",
+      "ja": "メモリ",
+      "ko": "메모리",
+      "de": "Arbeitsspeicher",
+      "fr": "Mémoire",
+      "es": "Memoria",
+      "pt-BR": "Memória",
+      "zh-Hant": "記憶體"
+    },
+    {
+      "en": "Storage",
+      "ja": "ストレージ",
+      "ko": "저장공간",
+      "de": "Speicher",
+      "fr": "Stockage",
+      "es": "Almacenamiento",
+      "pt-BR": "Armazenamento",
+      "zh-Hant": "儲存空間"
+    },
+    {
+      "en": "The listing does <strong>not</strong> state SSD or HDD. SSD installation is still a practical recommendation for a dense streamed open world, but “SSD required” should not be attributed to this table.",
+      "ja": "ページにはSSDかHDDかの記載は<strong>ありません</strong>。密度の高いストリーミングオープンワールドではSSD導入が実用上推奨されますが、この表が「SSD必須」と言っているわけではありません。",
+      "ko": "해당 페이지는 SSD 또는 HDD를 명시하지 <strong>않았습니다</strong>. 밀도 높은 스트리밍 오픈 월드에는 SSD 설치가 실용적으로 권장되지만, 이 표를 “SSD 필수” 출처로 돌려서는 안 됩니다.",
+      "de": "Der Eintrag nennt <strong>weder SSD noch HDD</strong>. Für eine dichte gestreamte Open World ist eine SSD praktisch sinnvoll; „SSD erforderlich“ sollte aber nicht dieser Tabelle zugeschrieben werden.",
+      "fr": "La fiche n’indique <strong>pas</strong> SSD ou HDD. L’installation sur SSD reste recommandée dans la pratique pour un monde ouvert en streaming dense, mais il ne faut pas attribuer « SSD requis » à ce tableau.",
+      "es": "La ficha <strong>no</strong> indica SSD ni HDD. Instalar en SSD sigue siendo recomendable en la práctica para un mundo abierto denso con transmisión de datos, pero no debe atribuirse “SSD obligatorio” a esta tabla.",
+      "pt-BR": "A listagem <strong>não</strong> informa SSD ou HDD. A instalação em SSD segue sendo uma recomendação prática para um mundo aberto denso com streaming, mas “SSD obrigatório” não deve ser atribuído a esta tabela.",
+      "zh-Hant": "頁面<strong>沒有</strong>標示 SSD 或 HDD。對於高密度串流開放世界，實務上仍建議安裝於 SSD，但不應把「需要 SSD」歸因於這張表。"
+    },
+    {
+      "en": "The 40 GB and 100 GB figures may represent different install or asset-headroom targets; NetEase has not explained the gap. Budget toward 100 GB if you can.",
+      "ja": "40GBと100GBは、インストール容量と素材用の余裕という異なる目標を表している可能性があります。NetEaseは差を説明していません。可能なら100GBを確保してください。",
+      "ko": "40GB와 100GB 수치는 설치 용량과 에셋 여유 공간이라는 서로 다른 목표를 나타낼 수 있으며, NetEase는 차이를 설명하지 않았습니다. 가능하다면 100GB 기준으로 준비하세요.",
+      "de": "Die 40-GB- und 100-GB-Angaben könnten unterschiedliche Installations- oder Asset-Reserve-Ziele sein; NetEase hat die Lücke nicht erklärt. Plane nach Möglichkeit mit 100 GB.",
+      "fr": "Les chiffres de 40 Go et 100 Go peuvent correspondre à des objectifs différents d’installation ou de réserve de ressources ; NetEase n’a pas expliqué l’écart. Prévoyez 100 Go si possible.",
+      "es": "Las cifras de 40 GB y 100 GB pueden representar objetivos distintos de instalación o margen para recursos; NetEase no explicó la diferencia. Prepara 100 GB si puedes.",
+      "pt-BR": "Os números de 40 GB e 100 GB podem representar metas diferentes de instalação ou espaço para assets; a NetEase não explicou a diferença. Planeje 100 GB se possível.",
+      "zh-Hant": "40GB 與100GB 可能分別代表安裝容量與素材預留空間等不同目標；NetEase 尚未解釋差異。可行的話請以100GB 預留。"
+    },
+    {
+      "en": "Other circulating PC tables, including claims of a 60 GB SSD requirement, are not used here unless they appear on a publisher-controlled store page.",
+      "ja": "60GB SSD要件の主張を含む、出回っている別のPC表は、パブリッシャー管理のストアページにない限りここでは使用していません。",
+      "ko": "60GB SSD 요구 주장을 포함한 다른 유통 PC 표는 배급사 관리 스토어 페이지에 나타나지 않는 한 여기서 사용하지 않았습니다.",
+      "de": "Andere kursierende PC-Tabellen, darunter die Behauptung einer 60-GB-SSD-Pflicht, werden hier nicht verwendet, solange sie nicht auf einer vom Publisher kontrollierten Store-Seite stehen.",
+      "fr": "Les autres tableaux PC qui circulent, dont une exigence de SSD de 60 Go, ne sont pas utilisés ici tant qu’ils n’apparaissent pas sur une boutique contrôlée par l’éditeur.",
+      "es": "Otras tablas de PC circulantes, incluida una supuesta exigencia de SSD de 60 GB, no se usan aquí salvo que aparezcan en una tienda controlada por la editora.",
+      "pt-BR": "Outras tabelas de PC circulantes, incluindo uma alegada exigência de SSD de 60 GB, não são usadas aqui a menos que apareçam em uma loja controlada pela publisher.",
+      "zh-Hant": "其他流傳的 PC 規格表（包括聲稱需要60GB SSD 的版本）若未出現在發行商控制的商店頁面，本文不予採用。"
+    },
+    {
+      "en": "Region and launch caveat",
+      "ja": "地域とリリース時の注意",
+      "ko": "지역 및 출시 주의사항",
+      "de": "Regions- und Launch-Vorbehalt",
+      "fr": "Avertissement régional et lié au lancement",
+      "es": "Advertencia regional y de lanzamiento",
+      "pt-BR": "Ressalva regional e de lançamento",
+      "zh-Hant": "地區與上市備註"
+    },
+    {
+      "en": "These are Chinese storefront figures for an unreleased game. The global Steam requirements may differ, and final launch patches can change storage, driver and hardware expectations.",
+      "ja": "これらは未リリースゲームの中国ストア数値です。グローバルSteam要件は異なる可能性があり、リリース時のパッチによってストレージ、ドライバー、ハードウェアの見通しが変わることもあります。",
+      "ko": "이는 미출시 게임의 중국 스토어 수치입니다. 글로벌 Steam 요구 사항은 다를 수 있으며 출시 패치에 따라 저장공간, 드라이버, 하드웨어 기대치가 바뀔 수 있습니다.",
+      "de": "Das sind chinesische Store-Zahlen für ein noch nicht veröffentlichtes Spiel. Die globalen Steam-Anforderungen können abweichen, und Launch-Patches können Speicher-, Treiber- und Hardwareerwartungen verändern.",
+      "fr": "Il s’agit de chiffres de la boutique chinoise pour un jeu non sorti. Les exigences Steam mondiales peuvent différer, et les correctifs de lancement peuvent modifier le stockage, les pilotes et le matériel attendu.",
+      "es": "Son cifras de la tienda china para un juego no lanzado. Los requisitos globales de Steam pueden diferir, y los parches de lanzamiento pueden cambiar almacenamiento, drivers y expectativas de hardware.",
+      "pt-BR": "São números da loja chinesa para um jogo não lançado. Os requisitos globais da Steam podem diferir, e patches de lançamento podem alterar armazenamento, drivers e expectativas de hardware.",
+      "zh-Hant": "這些是未上市遊戲的中國商店數值。全球 Steam 需求可能不同，上市更新也可能改變儲存空間、驅動程式與硬體預期。"
+    },
+    {
+      "en": "The global Steam page currently confirms 64-bit Windows 10/11 support but leaves processor and graphics fields as TBD and does not provide the full memory or storage block. Treat Steam’s final launch-week table as the authoritative global PC specification.",
+      "ja": "現時点のグローバルSteamページは64bit Windows 10/11対応を確認していますが、プロセッサーとグラフィックスはTBDで、メモリやストレージの全項目もありません。発売週の最終Steam表を世界版PCの正式仕様として扱ってください。",
+      "ko": "현재 글로벌 Steam 페이지는 64비트 Windows 10/11 지원을 확인하지만 프로세서와 그래픽 항목은 TBD이며 전체 메모리 및 저장공간 블록도 제공하지 않습니다. 출시 주간의 최종 Steam 표를 권위 있는 글로벌 PC 사양으로 보세요.",
+      "de": "Die globale Steam-Seite bestätigt aktuell 64-Bit-Windows 10/11, lässt Prozessor- und Grafikfelder aber auf TBD und bietet keinen vollständigen Speicher-/RAM-Block. Die finale Steam-Tabelle zur Launch-Woche ist die maßgebliche globale PC-Spezifikation.",
+      "fr": "La page Steam mondiale confirme actuellement Windows 10/11 64 bits, mais laisse processeur et graphismes en TBD et ne fournit pas tout le bloc mémoire/stockage. Le tableau Steam final de la semaine de lancement doit faire autorité pour la config PC mondiale.",
+      "es": "La página global de Steam confirma por ahora Windows 10/11 de 64 bits, pero deja procesador y gráficos en TBD y no ofrece el bloque completo de memoria o almacenamiento. La tabla final de Steam en la semana de lanzamiento será la especificación global autoritativa.",
+      "pt-BR": "A página global da Steam confirma atualmente Windows 10/11 de 64 bits, mas deixa processador e gráficos como TBD e não fornece o bloco completo de memória ou armazenamento. A tabela final da Steam na semana do lançamento deve ser a especificação global definitiva.",
+      "zh-Hant": "目前全球 Steam 頁面確認支援64位元 Windows 10/11，但處理器與顯示卡欄位仍為 TBD，也未提供完整記憶體或儲存空間區塊。請以上市週 Steam 的最終表格作為全球 PC 正式規格。"
+    },
+    {
+      "en": "NVIDIA’s Gamescom 2026 announcement named DLSS 4.5 support, including Super Resolution and Dynamic Multi Frame Generation, alongside a ray-traced world. These are graphics-feature announcements, not minimum hardware requirements. According to NVIDIA’s feature rules, Super Resolution supports GeForce RTX cards while Dynamic Multi Frame Generation is tied to newer RTX 50-series hardware; the listed GTX 1060 minimum does not provide DLSS.",
+      "ja": "NVIDIAのGamescom 2026発表では、レイトレーシング対応の世界とともに、Super ResolutionとDynamic Multi Frame Generationを含むDLSS 4.5対応が挙げられました。これらはグラフィック機能の発表であり、最小ハードウェア要件ではありません。NVIDIAの機能条件によると、Super ResolutionはGeForce RTXカードで利用でき、Dynamic Multi Frame Generationは新しいRTX 50シリーズに関連します。最小構成のGTX 1060ではDLSSを利用できません。",
+      "ko": "NVIDIA의 Gamescom 2026 발표는 레이 트레이싱된 세계와 함께 Super Resolution 및 Dynamic Multi Frame Generation을 포함한 DLSS 4.5 지원을 명시했습니다. 이는 그래픽 기능 발표이지 최소 하드웨어 요구 사항이 아닙니다. NVIDIA 기능 규칙에 따라 Super Resolution은 GeForce RTX 카드에서 지원되고 Dynamic Multi Frame Generation은 최신 RTX 50 시리즈 하드웨어와 연결되며, 최소 사양의 GTX 1060은 DLSS를 제공하지 않습니다.",
+      "de": "NVIDIAs Gamescom-2026-Ankündigung nannte DLSS 4.5 mit Super Resolution und Dynamic Multi Frame Generation sowie eine raytracete Welt. Das sind Grafikfunktionen, keine Mindesthardware. Nach NVIDIAs Regeln unterstützt Super Resolution GeForce-RTX-Karten, während Dynamic Multi Frame Generation an neuere RTX-50-Hardware gebunden ist; die als Minimum gelistete GTX 1060 bietet kein DLSS.",
+      "fr": "L’annonce NVIDIA à la gamescom 2026 a cité DLSS 4.5, dont Super Resolution et Dynamic Multi Frame Generation, ainsi qu’un monde en ray tracing. Ce sont des annonces de fonctions graphiques, non des configurations minimales. Selon les règles NVIDIA, Super Resolution fonctionne sur les GeForce RTX tandis que Dynamic Multi Frame Generation est lié aux RTX 50 plus récentes ; la GTX 1060 minimale ne propose pas DLSS.",
+      "es": "El anuncio de NVIDIA en Gamescom 2026 mencionó compatibilidad con DLSS 4.5, incluidas Super Resolution y Dynamic Multi Frame Generation, junto a un mundo con trazado de rayos. Son anuncios de funciones gráficas, no requisitos mínimos. Según las reglas de NVIDIA, Super Resolution funciona en tarjetas GeForce RTX, mientras que Dynamic Multi Frame Generation está vinculado a hardware RTX 50 más reciente; la GTX 1060 mínima no ofrece DLSS.",
+      "pt-BR": "O anúncio da NVIDIA na Gamescom 2026 citou suporte a DLSS 4.5, incluindo Super Resolution e Dynamic Multi Frame Generation, além de um mundo com ray tracing. São anúncios de recursos gráficos, não requisitos mínimos. Pelas regras da NVIDIA, o Super Resolution funciona em placas GeForce RTX, enquanto o Dynamic Multi Frame Generation está ligado a hardware RTX 50 mais recente; a GTX 1060 mínima não oferece DLSS.",
+      "zh-Hant": "NVIDIA 在 Gamescom 2026 的發表中提到 DLSS 4.5 支援，包括 Super Resolution 與 Dynamic Multi Frame Generation，以及光線追蹤世界。這些是畫面功能宣布，而非最低硬體需求。根據 NVIDIA 的功能規則，Super Resolution 支援 GeForce RTX 顯示卡，Dynamic Multi Frame Generation 則與較新的 RTX 50 系列硬體有關；最低配置中的 GTX 1060 不提供 DLSS。"
+    },
+    {
+      "en": "<strong>Windows:</strong> Settings → System → About for CPU and RAM; Task Manager → Performance for GPU.",
+      "ja": "<strong>Windows：</strong>CPUとメモリは「設定」→「システム」→「バージョン情報」、GPUは「タスクマネージャー」→「パフォーマンス」で確認します。",
+      "ko": "<strong>Windows:</strong> CPU와 RAM은 설정 → 시스템 → 정보, GPU는 작업 관리자 → 성능에서 확인하세요.",
+      "de": "<strong>Windows:</strong> Einstellungen → System → Info für CPU und RAM; Task-Manager → Leistung für die GPU.",
+      "fr": "<strong>Windows :</strong> Paramètres → Système → Informations pour le CPU et la RAM ; Gestionnaire des tâches → Performances pour le GPU.",
+      "es": "<strong>Windows:</strong> Configuración → Sistema → Acerca de para CPU y RAM; Administrador de tareas → Rendimiento para la GPU.",
+      "pt-BR": "<strong>Windows:</strong> Configurações → Sistema → Sobre para CPU e RAM; Gerenciador de Tarefas → Desempenho para a GPU.",
+      "zh-Hant": "<strong>Windows：</strong>前往「設定 → 系統 → 關於」查看 CPU 與記憶體；在「工作管理員 → 效能」查看 GPU。"
+    },
+    {
+      "en": "<strong>Storage:</strong> check free space on the drive where you plan to install. Leave room beyond the listed 40 GB minimum for patches and possible high-resolution assets.",
+      "ja": "<strong>ストレージ：</strong>インストール予定ドライブの空き容量を確認してください。最小40GBだけでなく、パッチや高解像度素材用の余裕も残しましょう。",
+      "ko": "<strong>저장공간:</strong> 설치할 드라이브의 여유 공간을 확인하세요. 최소 40GB 이상으로 패치와 고해상도 에셋을 위한 공간을 남겨두세요.",
+      "de": "<strong>Speicher:</strong> Prüfe den freien Speicher auf dem Installationslaufwerk. Lasse über die 40-GB-Untergrenze hinaus Platz für Patches und mögliche hochauflösende Assets.",
+      "fr": "<strong>Stockage :</strong> vérifiez l’espace libre du disque d’installation. Prévoyez plus que les 40 Go minimum pour les correctifs et d’éventuelles ressources haute résolution.",
+      "es": "<strong>Almacenamiento:</strong> comprueba el espacio libre de la unidad de instalación. Deja margen por encima de los 40 GB mínimos para parches y posibles recursos de alta resolución.",
+      "pt-BR": "<strong>Armazenamento:</strong> verifique o espaço livre no disco de instalação. Deixe margem além dos 40 GB mínimos para patches e possíveis assets em alta resolução.",
+      "zh-Hant": "<strong>儲存空間：</strong>檢查預計安裝磁碟的可用空間。除了最低40GB 外，請為更新檔與可能的高解析素材保留空間。"
+    },
+    {
+      "en": "<strong>Driver:</strong> install a current GPU driver close to launch rather than months ahead.",
+      "ja": "<strong>ドライバー：</strong>数か月前ではなく、発売直前に最新のGPUドライバーをインストールしてください。",
+      "ko": "<strong>드라이버:</strong> 몇 달 전이 아니라 출시에 가까운 시점에 최신 GPU 드라이버를 설치하세요.",
+      "de": "<strong>Treiber:</strong> Installiere einen aktuellen GPU-Treiber kurz vor dem Launch und nicht Monate zuvor.",
+      "fr": "<strong>Pilote :</strong> installez un pilote GPU récent peu avant le lancement plutôt que des mois à l’avance.",
+      "es": "<strong>Driver:</strong> instala un controlador de GPU actualizado cerca del lanzamiento, no meses antes.",
+      "pt-BR": "<strong>Driver:</strong> instale um driver de GPU atualizado perto do lançamento, e não meses antes.",
+      "zh-Hant": "<strong>驅動程式：</strong>在接近上市時安裝較新的 GPU 驅動，而不是提前數個月安裝。"
+    },
+    {
+      "en": "Compare those numbers with both the TapTap reference table and the final Steam page before upgrading anything.",
+      "ja": "アップグレード前に、自分の数値をTapTap参考表と最終的なSteamページの両方と比較してください。",
+      "ko": "업그레이드 전에 본인 사양을 TapTap 참고 표와 최종 Steam 페이지 모두와 비교하세요.",
+      "de": "Vergleiche diese Werte vor Aufrüstungen sowohl mit der TapTap-Referenztabelle als auch der finalen Steam-Seite.",
+      "fr": "Comparez ces chiffres au tableau TapTap et à la page Steam finale avant de changer le moindre composant.",
+      "es": "Compara esos números con la tabla de TapTap y la página final de Steam antes de actualizar componentes.",
+      "pt-BR": "Compare esses números com a tabela de referência da TapTap e a página final da Steam antes de fazer upgrades.",
+      "zh-Hant": "升級任何硬體前，請將你的數值同時與 TapTap 參考表及最終 Steam 頁面比較。"
+    },
+    {
+      "en": "The final PC settings menu has not been fully documented. For planning, shadow quality, crowd density, draw distance, reflections and upscaling are common performance costs in a dense city. Measure a baseline before changing several options at once.",
+      "ja": "最終的なPC設定メニューはまだ完全に公開されていません。計画用として、影の品質、群衆密度、描画距離、反射、アップスケーリングは密度の高い都市で負荷になりやすい項目です。複数の設定を同時に変える前に基準値を測定してください。",
+      "ko": "최종 PC 설정 메뉴는 완전히 문서화되지 않았습니다. 계획 단계에서는 그림자 품질, 군중 밀도, 드로우 거리, 반사, 업스케일링이 밀집 도시의 일반적인 성능 비용이라는 점을 참고하세요. 여러 옵션을 한 번에 바꾸기 전 기준 성능을 측정하세요.",
+      "de": "Das finale PC-Einstellungsmenü ist nicht vollständig dokumentiert. Zur Planung: Schattenqualität, Menschenmengendichte, Sichtweite, Reflexionen und Upscaling sind in dichten Städten häufige Leistungskosten. Miss eine Basis, bevor du mehrere Optionen gleichzeitig änderst.",
+      "fr": "Le menu de réglages PC final n’a pas été entièrement documenté. Pour anticiper, qualité des ombres, densité de foule, distance d’affichage, reflets et mise à l’échelle sont des coûts fréquents dans une ville dense. Mesurez une base avant de changer plusieurs options à la fois.",
+      "es": "El menú final de ajustes de PC no se ha documentado por completo. Como planificación, la calidad de sombras, densidad de multitudes, distancia de dibujado, reflejos y reescalado suelen costar rendimiento en una ciudad densa. Mide una base antes de cambiar varias opciones a la vez.",
+      "pt-BR": "O menu final de configurações de PC não foi totalmente documentado. Para planejamento, qualidade das sombras, densidade de multidões, distância de renderização, reflexos e upscaling são custos comuns em uma cidade densa. Meça uma linha de base antes de alterar várias opções de uma vez.",
+      "zh-Hant": "最終 PC 設定選單尚未完整公開。規劃時可注意陰影品質、人群密度、顯示距離、反射與升頻等高密度城市常見效能開銷。一次調整多個選項前，先測量基準表現。"
+    },
+    {
+      "en": "Steam lists partial controller support, including DualShock and DualSense compatibility, but mobile controller support remains unconfirmed. If you plan to use a handheld PC, wait for launch-day performance reports and Steam Deck compatibility information.",
+      "ja": "SteamではDualShockとDualSenseを含む部分的なコントローラー対応が記載されていますが、モバイルのコントローラー対応は未確認です。ハンドヘルドPCを使う予定なら、発売日の性能レポートとSteam Deckの互換情報を待ってください。",
+      "ko": "Steam은 DualShock 및 DualSense 호환을 포함한 부분 컨트롤러 지원을 나열하지만 모바일 컨트롤러 지원은 미확인입니다. 휴대용 PC를 사용할 계획이라면 출시일 성능 보고와 Steam Deck 호환 정보를 기다리세요.",
+      "de": "Steam listet teilweise Controller-Unterstützung, einschließlich DualShock- und DualSense-Kompatibilität; mobile Controller-Unterstützung bleibt unbestätigt. Für einen Handheld-PC warte auf Launch-Day-Berichte und Steam-Deck-Kompatibilitätsinfos.",
+      "fr": "Steam indique une prise en charge partielle des manettes, dont DualShock et DualSense, mais la prise en charge mobile reste non confirmée. Si vous visez un PC portable de jeu, attendez les tests de performance du lancement et les infos de compatibilité Steam Deck.",
+      "es": "Steam lista compatibilidad parcial con mando, incluidas DualShock y DualSense, pero el soporte en móvil sigue sin confirmarse. Si planeas usar un PC portátil, espera informes de rendimiento de lanzamiento e información de compatibilidad con Steam Deck.",
+      "pt-BR": "A Steam lista suporte parcial a controle, incluindo compatibilidade com DualShock e DualSense, mas o suporte a controle no mobile segue não confirmado. Se pretende usar um PC portátil, aguarde relatos de desempenho no lançamento e informações de compatibilidade com Steam Deck.",
+      "zh-Hant": "Steam 列出部分手把支援，包括 DualShock 與 DualSense 相容性，但行動版手把支援仍未確認。若打算使用掌上型 PC，請等待上市日效能報告與 Steam Deck 相容性資訊。"
+    },
+    {
+      "en": "If pre-download is offered in your region, install it ahead of launch, use an SSD if available, leave extra space for day-one patches, and verify game files if the launcher provides a post-install check.",
+      "ja": "地域で事前ダウンロードが提供される場合は、リリース前にインストールし、可能ならSSDを使い、初日パッチ用の空きを残し、ランチャーにインストール後チェックがあればゲームファイルを検証してください。",
+      "ko": "해당 지역에서 사전 다운로드가 제공된다면 출시 전 설치하고 가능하면 SSD를 사용하며 첫날 패치 공간을 남겨두고, 런처에 설치 후 검사 기능이 있으면 게임 파일을 확인하세요.",
+      "de": "Wenn in deiner Region ein Pre-Download angeboten wird, installiere vor dem Launch, nutze nach Möglichkeit eine SSD, lasse Platz für Day-One-Patches und verifiziere die Spieldateien, falls der Launcher eine Prüfung anbietet.",
+      "fr": "Si un pré-téléchargement est proposé dans votre région, installez-le avant le lancement, utilisez un SSD si possible, gardez de la place pour les correctifs du premier jour et vérifiez les fichiers si le lanceur propose un contrôle après installation.",
+      "es": "Si hay predescarga en tu región, instálala antes del lanzamiento, usa SSD si es posible, deja espacio para parches de primer día y verifica los archivos si el launcher ofrece comprobación tras instalar.",
+      "pt-BR": "Se houver pré-download na sua região, instale antes do lançamento, use SSD se possível, deixe espaço para patches de dia um e verifique os arquivos se o launcher oferecer verificação após a instalação.",
+      "zh-Hant": "若所在地區提供預先下載，請在上市前安裝；可行時使用 SSD、保留首日更新空間，若啟動器提供安裝後檢查，請驗證遊戲檔案。"
+    },
+    {
+      "en": "How to check your own hardware",
+      "ja": "自分のハードウェアを確認する方法",
+      "ko": "내 하드웨어 사양을 확인하는 방법",
+      "de": "So prüfst du deine eigene Hardware",
+      "fr": "Comment vérifier votre matériel",
+      "es": "Cómo comprobar tu propio hardware",
+      "pt-BR": "Como verificar seu próprio hardware",
+      "zh-Hant": "如何檢查自己的硬體"
+    }
+  ]
+}

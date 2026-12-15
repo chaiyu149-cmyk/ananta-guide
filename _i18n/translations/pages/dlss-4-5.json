@@ -1,0 +1,89 @@
+{
+  "source": "news/dlss-4-5.html",
+  "meta": {
+    "en": {
+      "title": "DLSS 4.5 support announced for the PC version — ANANTA Guide Hub",
+      "description": "PC players received a technical note alongside the Gamescom material: ANANTA will support NVIDIA DLSS 4.5.",
+      "ogTitle": "DLSS 4.5 support announced for PC",
+      "ogDescription": "The PC version is slated to include NVIDIA DLSS 4.5, but settings and hardware details remain unconfirmed.",
+      "headline": "DLSS 4.5 support announced for the PC version"
+    },
+    "ja": {
+      "title": "PC版でDLSS 4.5対応が発表 — ANANTA Guide Hub",
+      "description": "Gamescomの資料とともにPC向けの技術情報が公開され、ANANTAはNVIDIA DLSS 4.5に対応することが明らかになりました。",
+      "ogTitle": "PC版でDLSS 4.5対応を発表",
+      "ogDescription": "PC版にNVIDIA DLSS 4.5が搭載される予定ですが、設定や対応ハードウェアは未確認です。",
+      "headline": "PC版でのDLSS 4.5対応が発表"
+    },
+    "ko": {
+      "title": "PC 버전 DLSS 4.5 지원 발표 — ANANTA Guide Hub",
+      "description": "Gamescom 자료와 함께 PC 기술 공지가 나왔고, ANANTA가 NVIDIA DLSS 4.5를 지원할 것이라고 밝혔습니다.",
+      "ogTitle": "PC DLSS 4.5 지원 발표",
+      "ogDescription": "PC 버전에 NVIDIA DLSS 4.5가 포함될 예정이지만 설정과 지원 하드웨어는 아직 확인되지 않았습니다.",
+      "headline": "PC 버전 DLSS 4.5 지원 발표"
+    },
+    "de": {
+      "title": "DLSS-4.5-Unterstützung für die PC-Version angekündigt — ANANTA Guide Hub",
+      "description": "Begleitend zum Gamescom-Material gab es einen technischen Hinweis für PC-Spieler: ANANTA wird NVIDIA DLSS 4.5 unterstützen.",
+      "ogTitle": "DLSS 4.5 für den PC angekündigt",
+      "ogDescription": "Die PC-Version soll NVIDIA DLSS 4.5 erhalten; Einstellungen und Hardware-Details sind noch unbestätigt.",
+      "headline": "DLSS-4.5-Unterstützung für die PC-Version angekündigt"
+    },
+    "fr": {
+      "title": "La prise en charge de DLSS 4.5 annoncée sur PC — ANANTA Guide Hub",
+      "description": "Une note technique destinée aux joueurs PC accompagnait les documents de la Gamescom : ANANTA prendra en charge NVIDIA DLSS 4.5.",
+      "ogTitle": "DLSS 4.5 annoncé sur PC",
+      "ogDescription": "La version PC doit inclure NVIDIA DLSS 4.5, mais les réglages et la compatibilité matérielle restent à confirmer.",
+      "headline": "La prise en charge de DLSS 4.5 annoncée pour la version PC"
+    },
+    "es": {
+      "title": "Anunciada compatibilidad con DLSS 4.5 en la versión de PC — ANANTA Guide Hub",
+      "description": "Junto al material de Gamescom se publicó una nota técnica para jugadores de PC: ANANTA será compatible con NVIDIA DLSS 4.5.",
+      "ogTitle": "DLSS 4.5 anunciado para PC",
+      "ogDescription": "La versión de PC incluirá NVIDIA DLSS 4.5, aunque faltan ajustes y detalles de hardware.",
+      "headline": "Anunciada compatibilidad con DLSS 4.5 para la versión de PC"
+    },
+    "pt-BR": {
+      "title": "Suporte ao DLSS 4.5 anunciado para a versão de PC — ANANTA Guide Hub",
+      "description": "Uma nota técnica para jogadores de PC acompanhou o material da Gamescom: o ANANTA terá suporte ao NVIDIA DLSS 4.5.",
+      "ogTitle": "DLSS 4.5 anunciado para PC",
+      "ogDescription": "A versão de PC deve incluir o NVIDIA DLSS 4.5, mas configurações e hardware compatível seguem sem confirmação.",
+      "headline": "Suporte ao DLSS 4.5 anunciado para a versão de PC"
+    },
+    "zh-Hant": {
+      "title": "PC 版宣布支援 DLSS 4.5 — ANANTA Guide Hub",
+      "description": "Gamescom 宣傳資料同時附上 PC 技術說明：ANANTA 將支援 NVIDIA DLSS 4.5。",
+      "ogTitle": "PC 版宣布支援 DLSS 4.5",
+      "ogDescription": "PC 版預計加入 NVIDIA DLSS 4.5，但具體設定與支援硬體尚未公布。",
+      "headline": "PC 版宣布支援 DLSS 4.5"
+    }
+  },
+  "rows": [
+    {"en": "Update · 27 August 2026", "ja": "アップデート · 2026年8月27日", "ko": "업데이트 · 2026년 8월 27일", "de": "Update · 27. August 2026", "fr": "Mise à jour · 27 août 2026", "es": "Actualización · 27 de agosto de 2026", "pt-BR": "Atualização · 27 de agosto de 2026", "zh-Hant": "更新 · 2026 年 8 月 27 日"},
+    {"en": "ANANTA DLSS 4.5 support announced for the PC version", "ja": "ANANTAのPC版でDLSS 4.5対応が発表", "ko": "ANANTA PC 버전 DLSS 4.5 지원 발표", "de": "ANANTA: DLSS-4.5-Unterstützung für die PC-Version angekündigt", "fr": "ANANTA : la prise en charge de DLSS 4.5 annoncée sur PC", "es": "ANANTA anuncia compatibilidad con DLSS 4.5 en PC", "pt-BR": "ANANTA anuncia suporte ao DLSS 4.5 na versão de PC", "zh-Hant": "ANANTA PC 版宣布支援 DLSS 4.5"},
+    {"en": "DLSS 4.5 support announced for the PC version", "ja": "PC版でのDLSS 4.5対応が発表", "ko": "PC 버전 DLSS 4.5 지원 발표", "de": "DLSS-4.5-Unterstützung für die PC-Version angekündigt", "fr": "La prise en charge de DLSS 4.5 annoncée pour la version PC", "es": "Anunciada compatibilidad con DLSS 4.5 para la versión de PC", "pt-BR": "Suporte ao DLSS 4.5 anunciado para a versão de PC", "zh-Hant": "PC 版宣布支援 DLSS 4.5"},
+    {"en": "PC players received a technical note alongside the Gamescom material: ANANTA will support NVIDIA DLSS 4.5.", "ja": "Gamescomの資料とともにPCプレイヤー向けの技術情報が公開され、ANANTAがNVIDIA DLSS 4.5に対応することが示されました。", "ko": "Gamescom 자료와 함께 PC 플레이어를 위한 기술 공지가 제공되었고, ANANTA가 NVIDIA DLSS 4.5를 지원할 것이라고 밝혔습니다.", "de": "Begleitend zum Gamescom-Material erhielten PC-Spieler einen technischen Hinweis: ANANTA wird NVIDIA DLSS 4.5 unterstützen.", "fr": "Une note technique accompagnait les documents de la Gamescom : ANANTA prendra en charge NVIDIA DLSS 4.5.", "es": "Junto al material de Gamescom, los jugadores de PC recibieron una nota técnica: ANANTA será compatible con NVIDIA DLSS 4.5.", "pt-BR": "Junto ao material da Gamescom, jogadores de PC receberam uma nota técnica: o ANANTA terá suporte ao NVIDIA DLSS 4.5.", "zh-Hant": "Gamescom 資料同步附上 PC 技術說明：ANANTA 將支援 NVIDIA DLSS 4.5。"},
+    {"en": "PC version", "ja": "PC版", "ko": "PC 버전", "de": "PC-Version", "fr": "Version PC", "es": "Versión de PC", "pt-BR": "Versão de PC", "zh-Hant": "PC 版"},
+    {"en": "Settings TBA", "ja": "設定は後日発表", "ko": "설정 미공개", "de": "Einstellungen folgen", "fr": "Réglages à venir", "es": "Ajustes por confirmar", "pt-BR": "Configurações a definir", "zh-Hant": "設定待公布"},
+    {"en": "DLSS 4.5 support has been announced for the PC version. Exact settings, supported hardware and performance targets have not been published.", "ja": "PC版でのDLSS 4.5対応が発表されました。正確な設定、対応ハードウェア、パフォーマンス目標はまだ公開されていません。", "ko": "PC 버전의 DLSS 4.5 지원이 발표되었습니다. 정확한 설정, 지원 하드웨어, 성능 목표는 공개되지 않았습니다.", "de": "Die DLSS-4.5-Unterstützung für die PC-Version wurde angekündigt. Genaue Einstellungen, unterstützte Hardware und Performance-Ziele wurden nicht veröffentlicht.", "fr": "La prise en charge de DLSS 4.5 a été annoncée pour la version PC. Les réglages précis, le matériel compatible et les objectifs de performance n’ont pas été publiés.", "es": "Se ha anunciado compatibilidad con DLSS 4.5 para la versión de PC. No se han publicado ajustes exactos, hardware compatible ni objetivos de rendimiento.", "pt-BR": "O suporte ao DLSS 4.5 foi anunciado para a versão de PC. Configurações exatas, hardware compatível e metas de desempenho ainda não foram publicados.", "zh-Hant": "官方已宣布 PC 版支援 DLSS 4.5，但尚未公布確切設定、支援硬體與效能目標。"},
+    {"en": "What was said", "ja": "発表された内容", "ko": "발표 내용", "de": "Was gesagt wurde", "fr": "Ce qui a été annoncé", "es": "Qué se dijo", "pt-BR": "O que foi anunciado", "zh-Hant": "官方說法"},
+    {"en": "What players can prepare", "ja": "プレイヤーが準備できること", "ko": "플레이어가 준비할 것", "de": "Was Spieler vorbereiten können", "fr": "Ce que les joueurs peuvent préparer", "es": "Qué pueden preparar los jugadores", "pt-BR": "O que os jogadores podem preparar", "zh-Hant": "玩家可先準備的事"},
+    {"en": "Still unknown", "ja": "不明な点", "ko": "아직 미공개", "de": "Weiterhin unbekannt", "fr": "Encore inconnu", "es": "Aún desconocido", "pt-BR": "Ainda desconhecido", "zh-Hant": "尚未公布"},
+    {"en": "Global launch officially set for 15 January 2027", "ja": "グローバルリリースは2027年1月15日に正式決定", "ko": "글로벌 출시일 2027년 1월 15일로 공식 확정", "de": "Globaler Release offiziell auf den 15. Januar 2027 terminiert", "fr": "La sortie mondiale officiellement fixée au 15 janvier 2027", "es": "Lanzamiento global fijado oficialmente para el 15 de enero de 2027", "pt-BR": "Lançamento global marcado oficialmente para 15 de janeiro de 2027", "zh-Hant": "全球上市日正式定為 2027 年 1 月 15 日"},
+    {"en": "Release", "ja": "リリース", "ko": "출시", "de": "Release", "fr": "Sortie", "es": "Lanzamiento", "pt-BR": "Lançamento", "zh-Hant": "上市"},
+    {"en": "Gamescom 2026: what the new ANANTA presentation showed", "ja": "Gamescom 2026：ANANTAの新しいプレゼンで見えたもの", "ko": "Gamescom 2026: 새로운 ANANTA 발표에서 공개된 내용", "de": "Gamescom 2026: Was die neue ANANTA-Präsentation zeigte", "fr": "Gamescom 2026 : ce que montrait la nouvelle présentation d’ANANTA", "es": "Gamescom 2026: qué mostró la nueva presentación de ANANTA", "pt-BR": "Gamescom 2026: o que a nova apresentação do ANANTA mostrou", "zh-Hant": "Gamescom 2026：ANANTA 新展示公開了哪些內容"},
+    {"en": "Event", "ja": "イベント", "ko": "이벤트", "de": "Event", "fr": "Événement", "es": "Evento", "pt-BR": "Evento", "zh-Hant": "活動"},
+    {"en": "Key visual and city overview added to the guide hub", "ja": "キービジュアルと都市概要をガイドハブに追加", "ko": "키 비주얼과 도시 개요를 가이드 허브에 추가", "de": "Key Visual und Stadtübersicht zum Guide-Hub hinzugefügt", "fr": "Visuel principal et aperçu de la ville ajoutés au guide", "es": "Imagen clave y resumen de la ciudad añadidos al centro de guías", "pt-BR": "Arte principal e visão geral da cidade adicionadas ao hub", "zh-Hant": "主視覺與城市概覽已加入攻略站"},
+    {"en": "Media", "ja": "メディア", "ko": "미디어", "de": "Medien", "fr": "Médias", "es": "Medios", "pt-BR": "Mídia", "zh-Hant": "媒體"},
+    {"en": "PC requirements and settings", "ja": "PC動作要件と設定", "ko": "PC 사양과 설정", "de": "PC-Anforderungen und Einstellungen", "fr": "Configuration requise et réglages PC", "es": "Requisitos y ajustes de PC", "pt-BR": "Requisitos e configurações de PC", "zh-Hant": "PC 配備需求與設定"},
+    {"en": "Hardware check", "ja": "ハードウェア確認", "ko": "하드웨어 확인", "de": "Hardwareprüfung", "fr": "Vérification matérielle", "es": "Comprobación de hardware", "pt-BR": "Verificação de hardware", "zh-Hant": "硬體檢查"},
+    {"en": "PC update", "ja": "PCアップデート", "ko": "PC 업데이트", "de": "PC-Update", "fr": "Mise à jour PC", "es": "Actualización de PC", "pt-BR": "Atualização de PC", "zh-Hant": "PC 更新"},
+    {"en": "Updated 27 Aug 2026", "ja": "2026年8月27日更新", "ko": "2026년 8월 27일 업데이트", "de": "Aktualisiert am 27.08.2026", "fr": "Mis à jour le 27 août 2026", "es": "Actualizado el 27 ago 2026", "pt-BR": "Atualizado em 27 ago 2026", "zh-Hant": "2026 年 8 月 27 日更新"},
+    {"en": "The PC version of ANANTA is slated to include DLSS 4.5 support. Upscaling is a natural fit for a dense city game where GPU load can rise sharply in crowded, neon-lit districts.", "ja": "ANANTAのPC版にはDLSS 4.5対応が予定されています。人混みやネオン街でGPU負荷が急上昇しやすい高密度都市ゲームでは、アップスケーリングは自然な選択肢です。", "ko": "ANANTA PC 버전에는 DLSS 4.5 지원이 포함될 예정입니다. 붐비는 네온 거리에서 GPU 부하가 급증할 수 있는 고밀도 도시 게임에서 업스케일링은 자연스러운 선택입니다.", "de": "Die PC-Version von ANANTA soll DLSS 4.5 unterstützen. Upscaling liegt in einem dichten Stadtspiel nahe, in dem die GPU-Last in belebten Neonvierteln stark ansteigen kann.", "fr": "La version PC d’ANANTA doit inclure la prise en charge de DLSS 4.5. La mise à l’échelle est pertinente dans un jeu urbain dense où la charge GPU peut augmenter fortement dans les quartiers bondés et néon.", "es": "La versión de PC de ANANTA incluirá soporte para DLSS 4.5. El escalado es especialmente útil en un juego de ciudad densa donde la carga de GPU puede subir mucho en distritos llenos de gente y neones.", "pt-BR": "A versão de PC do ANANTA deve incluir suporte ao DLSS 4.5. O upscale é adequado a um jogo de cidade densa, onde a carga da GPU pode subir bastante em distritos lotados e iluminados por neon.", "zh-Hant": "ANANTA PC 版預計加入 DLSS 4.5 支援。對於人群密集、霓虹區域可能讓 GPU 負載急升的高密度城市遊戲，超解析度是合理的效能選項。"},
+    {"en": "Confirm that your GPU is on the supported list when NVIDIA and the publisher publish it.", "ja": "NVIDIAとパブリッシャーが対応リストを公開したら、使用中のGPUが含まれるか確認してください。", "ko": "NVIDIA와 배급사가 지원 목록을 공개하면 본인 GPU가 포함되는지 확인하세요.", "de": "Prüfe nach Veröffentlichung der Liste von NVIDIA und Publisher, ob deine GPU unterstützt wird.", "fr": "Vérifiez que votre GPU figure sur la liste prise en charge lorsque NVIDIA et l’éditeur la publieront.", "es": "Confirma que tu GPU esté en la lista compatible cuando NVIDIA y la editorial la publiquen.", "pt-BR": "Confira se a sua GPU está na lista de compatibilidade quando a NVIDIA e a publicadora a divulgarem.", "zh-Hant": "等 NVIDIA 與發行商公布支援清單後，確認自己的 GPU 是否在列。"},
+    {"en": "Measure a baseline frame rate before enabling upscaling.", "ja": "アップスケーリングを有効にする前に、基準フレームレートを計測してください。", "ko": "업스케일링을 켜기 전 기준 프레임률을 측정하세요.", "de": "Miss vor dem Aktivieren des Upscalings eine Basis-Bildrate.", "fr": "Mesurez une fréquence d’images de référence avant d’activer la mise à l’échelle.", "es": "Mide una frecuencia de imágenes base antes de activar el escalado.", "pt-BR": "Meça uma taxa de quadros base antes de ativar o upscale.", "zh-Hant": "開啟超解析度前，先記錄基準幀率。"},
+    {"en": "Leave room in the settings for crowd density and shadow quality changes.", "ja": "群衆密度や影の品質を変更できるよう、設定に余裕を残しておきましょう。", "ko": "군중 밀도와 그림자 품질 변경을 위해 설정 여지를 남겨 두세요.", "de": "Lass in den Einstellungen Spielraum für Änderungen an Menschenmenge und Schattenqualität.", "fr": "Gardez une marge dans les réglages pour la densité de foule et la qualité des ombres.", "es": "Deja margen en los ajustes para cambios de densidad de multitudes y calidad de sombras.", "pt-BR": "Deixe margem nas configurações para mudanças de densidade de multidão e qualidade das sombras.", "zh-Hant": "保留調整人群密度與陰影品質的設定空間。"},
+    {"en": "A full PC requirements table has not been released, so avoid building or buying hardware solely around this announcement.", "ja": "完全なPC要件表は公開されていないため、この発表だけを理由にPCを組んだりハードウェアを購入したりしないでください。", "ko": "전체 PC 사양표는 공개되지 않았으므로 이 발표만 보고 하드웨어를 조립하거나 구매하지 마세요.", "de": "Eine vollständige Tabelle der PC-Anforderungen wurde nicht veröffentlicht. Baue oder kaufe Hardware nicht ausschließlich wegen dieser Ankündigung.", "fr": "Aucun tableau complet de configuration requise n’a été publié : évitez d’assembler ou d’acheter du matériel uniquement à cause de cette annonce.", "es": "No se ha publicado una tabla completa de requisitos para PC, así que no construyas ni compres hardware solo por este anuncio.", "pt-BR": "Uma tabela completa de requisitos de PC não foi divulgada; evite montar ou comprar hardware apenas por causa deste anúncio.", "zh-Hant": "官方尚未公布完整 PC 配備表，請勿只依此公告組裝或購買硬體。"},
+    {"en": "We do not yet know which DLSS features will be enabled at launch, how they interact with frame generation, or what the recommended resolution and frame-rate targets are. The PC guide will be updated when the final store listing appears.", "ja": "ローンチ時にどのDLSS機能が有効になるか、フレーム生成とどう連携するか、推奨解像度やフレームレート目標が何かはまだ分かっていません。最終的なストア情報が公開されたらPCガイドを更新します。", "ko": "출시 시 어떤 DLSS 기능이 활성화되는지, 프레임 생성과 어떻게 연동되는지, 권장 해상도와 프레임률 목표는 무엇인지 아직 알 수 없습니다. 최종 스토어 페이지가 나오면 PC 가이드를 업데이트하겠습니다.", "de": "Noch ist unbekannt, welche DLSS-Funktionen zum Launch aktiviert sind, wie sie mit der Frame-Generierung zusammenspielen und welche Auflösungs- oder FPS-Ziele empfohlen werden. Der PC-Guide wird aktualisiert, sobald der endgültige Store-Eintrag erscheint.", "fr": "Nous ignorons encore quelles fonctions DLSS seront activées au lancement, leur interaction avec la génération d’images et les cibles recommandées de résolution ou d’images/s. Le guide PC sera mis à jour lorsque la fiche boutique finale apparaîtra.", "es": "Aún no sabemos qué funciones DLSS estarán activas en el lanzamiento, cómo interactúan con la generación de fotogramas ni los objetivos recomendados de resolución y FPS. La guía de PC se actualizará cuando aparezca la ficha final de la tienda.", "pt-BR": "Ainda não sabemos quais recursos do DLSS estarão ativos no lançamento, como interagem com a geração de quadros nem as metas recomendadas de resolução e FPS. O guia de PC será atualizado quando a página final da loja aparecer.", "zh-Hant": "目前仍不知道上市時會啟用哪些 DLSS 功能、與畫格生成如何互動，也不清楚建議解析度與幀率目標。等最終商店頁面上線後，我們會更新 PC 攻略。"}
+  ]
+}

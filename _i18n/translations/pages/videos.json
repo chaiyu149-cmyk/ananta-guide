@@ -1,0 +1,110 @@
+{
+  "source": "videos.html",
+  "meta": {
+    "en": {
+      "title": "ANANTA Official Videos — Trailers & Gameplay",
+      "description": "Watch every official ANANTA trailer and gameplay video: launch date trailer, game overview, TGS gameplay and the original Project Mugen reveals.",
+      "ogTitle": "ANANTA Official Videos — Trailers & Gameplay",
+      "ogDescription": "Official ANANTA trailers, gameplay reveals and Project Mugen videos in one library.",
+      "headline": "ANANTA Videos"
+    },
+    "ja": {
+      "title": "ANANTA 公式動画 — トレイラーとゲームプレイ",
+      "description": "ANANTAの公式トレイラーとゲームプレイ動画をまとめて視聴。発売日トレイラー、ゲーム概要、TGSゲームプレイ、Project Mugen時代の映像を収録。",
+      "ogTitle": "ANANTA 公式動画",
+      "ogDescription": "公式トレイラー、ゲームプレイ映像、Project Mugen時代の公開映像を一つにまとめたライブラリ。",
+      "headline": "ANANTA 動画"
+    },
+    "ko": {
+      "title": "ANANTA 공식 영상 — 트레일러 및 게임플레이",
+      "description": "ANANTA 공식 트레일러와 게임플레이 영상을 한곳에서: 출시일 트레일러, 게임 개요, TGS 게임플레이, 초기 Project Mugen 공개 영상.",
+      "ogTitle": "ANANTA 공식 영상",
+      "ogDescription": "공식 트레일러, 게임플레이 공개, Project Mugen 시절 영상을 모은 라이브러리.",
+      "headline": "ANANTA 영상"
+    },
+    "de": {
+      "title": "ANANTA Offizielle Videos — Trailer & Gameplay",
+      "description": "Alle offiziellen ANANTA-Trailer und Gameplay-Videos: Release-Termin-Trailer, Spielübersicht, TGS-Gameplay und die ursprünglichen Project-Mugen-Reveals.",
+      "ogTitle": "ANANTA Offizielle Videos",
+      "ogDescription": "Offizielle Trailer, Gameplay-Reveals und Project-Mugen-Videos in einer Bibliothek.",
+      "headline": "ANANTA Videos"
+    },
+    "fr": {
+      "title": "Vidéos officielles ANANTA — Bandes-annonces et gameplay",
+      "description": "Regardez toutes les bandes-annonces et vidéos de gameplay officielles d’ANANTA : trailer de date de sortie, aperçu du jeu, gameplay TGS et révélations Project Mugen.",
+      "ogTitle": "Vidéos officielles ANANTA",
+      "ogDescription": "Bandes-annonces officielles, révélations de gameplay et vidéos Project Mugen dans une seule bibliothèque.",
+      "headline": "Vidéos ANANTA"
+    },
+    "es": {
+      "title": "Vídeos oficiales de ANANTA — Tráilers y gameplay",
+      "description": "Ver todos los tráilers y vídeos de gameplay oficiales de ANANTA: tráiler de fecha de lanzamiento, resumen del juego, gameplay del TGS y los reveals originales de Project Mugen.",
+      "ogTitle": "Vídeos oficiales de ANANTA",
+      "ogDescription": "Tráilers oficiales, revelaciones de gameplay y vídeos de Project Mugen en una biblioteca.",
+      "headline": "Vídeos de ANANTA"
+    },
+    "pt-BR": {
+      "title": "Vídeos oficiais de ANANTA — Trailers e gameplay",
+      "description": "Assista a todos os trailers e vídeos de gameplay oficiais de ANANTA: trailer da data de lançamento, visão geral, gameplay da TGS e os reveals originais de Project Mugen.",
+      "ogTitle": "Vídeos oficiais de ANANTA",
+      "ogDescription": "Trailers oficiais, revelações de gameplay e vídeos de Project Mugen em uma biblioteca.",
+      "headline": "Vídeos de ANANTA"
+    },
+    "zh-Hant": {
+      "title": "ANANTA 官方影片 — 預告與實機展示",
+      "description": "觀看所有 ANANTA 官方預告與實機影片：上市日期預告、遊戲概覽、TGS 實機，以及早期 Project Mugen 公開影像。",
+      "ogTitle": "ANANTA 官方影片",
+      "ogDescription": "官方預告、實機展示與 Project Mugen 時期影片的集中頁面。",
+      "headline": "ANANTA 影片"
+    }
+  },
+  "rows": [
+    {"en":"Videos","ja":"動画","ko":"영상","de":"Videos","fr":"Vidéos","es":"Vídeos","pt-BR":"Vídeos","zh-Hant":"影片"},
+    {"en":"Official trailers and gameplay videos","ja":"公式トレイラーとゲームプレイ動画","ko":"공식 트레일러 및 게임플레이 영상","de":"Offizielle Trailer und Gameplay-Videos","fr":"Bandes-annonces et vidéos de gameplay officielles","es":"Tráilers y vídeos de gameplay oficiales","pt-BR":"Trailers e vídeos de gameplay oficiais","zh-Hant":"官方預告與實機影片"},
+    {"en":"ANANTA Videos","ja":"ANANTA 動画","ko":"ANANTA 영상","de":"ANANTA Videos","fr":"Vidéos ANANTA","es":"Vídeos de ANANTA","pt-BR":"Vídeos de ANANTA","zh-Hant":"ANANTA 影片"},
+    {"en":"Every official ANANTA video published on the global channels, newest first. Click a cover to watch it here, or use Watch on YouTube for the original upload.","ja":"グローバルチャンネルで公開されたANANTAの公式動画を新しい順に掲載。カバーをクリックするとここで視聴でき、YouTubeで見るから元の投稿も開けます。","ko":"글로벌 채널에 공개된 모든 ANANTA 공식 영상을 최신순으로 정리했습니다. 표지를 클릭하면 여기서 재생되고, YouTube에서 보기로 원본 업로드를 열 수 있습니다.","de":"Alle offiziellen ANANTA-Videos der globalen Kanäle, neueste zuerst. Auf ein Cover klicken, um es hier anzusehen, oder über YouTube die Originalveröffentlichung öffnen.","fr":"Toutes les vidéos officielles d’ANANTA publiées sur les chaînes globales, des plus récentes aux plus anciennes. Cliquez sur une couverture pour la lire ici, ou utilisez YouTube pour l’upload original.","es":"Todos los vídeos oficiales de ANANTA publicados en los canales globales, del más nuevo al más antiguo. Haz clic en una portada para verlo aquí o usa YouTube para la subida original.","pt-BR":"Todos os vídeos oficiais de ANANTA publicados nos canais globais, dos mais novos aos mais antigos. Clique em uma capa para assistir aqui ou use o YouTube para o envio original.","zh-Hant":"收錄全球頻道發布的所有 ANANTA 官方影片，依最新順序排列。點擊封面可在本站播放，也可透過 YouTube 開啟原始上傳版本。"},
+    {"en":"8 videos","ja":"動画8本","ko":"영상 8개","de":"8 Videos","fr":"8 vidéos","es":"8 vídeos","pt-BR":"8 vídeos","zh-Hant":"8 部影片"},
+    {"en":"Global channels","ja":"グローバルチャンネル","ko":"글로벌 채널","de":"Globale Kanäle","fr":"Chaînes globales","es":"Canales globales","pt-BR":"Canais globais","zh-Hant":"全球頻道"},
+    {"en":"Official video library","ja":"公式動画ライブラリ","ko":"공식 영상 라이브러리","de":"Offizielle Videobibliothek","fr":"Vidéothèque officielle","es":"Videoteca oficial","pt-BR":"Videoteca oficial","zh-Hant":"官方影片庫"},
+    {"en":"Trailers, gameplay reveals and the original Project Mugen footage, in one place.","ja":"トレイラー、ゲームプレイ公開映像、初期Project Mugen映像を一か所にまとめました。","ko":"트레일러, 게임플레이 공개 영상, 초기 Project Mugen 영상을 한곳에 모았습니다.","de":"Trailer, Gameplay-Reveals und das ursprüngliche Project-Mugen-Material an einem Ort.","fr":"Bandes-annonces, révélations de gameplay et images originales Project Mugen réunies au même endroit.","es":"Tráilers, revelaciones de gameplay y el material original de Project Mugen en un solo lugar.","pt-BR":"Trailers, revelações de gameplay e as imagens originais de Project Mugen em um só lugar.","zh-Hant":"預告、實機展示與早期 Project Mugen 影像，一次集中整理。"},
+    {"en":"Newest · Overview · 8 Dec 2026","ja":"最新 · 概要 · 2026年12月8日","ko":"최신 · 개요 · 2026년 12월 8일","de":"Neueste · Übersicht · 8. Dez. 2026","fr":"Récent · Aperçu · 8 déc. 2026","es":"Más reciente · Resumen · 8 dic. 2026","pt-BR":"Mais recente · Visão geral · 8 dez. 2026","zh-Hant":"最新 · 概覽 · 2026年12月8日"},
+    {"en":"Story Mode across Nova City and Lingyun, with the cast rebuilding the ACD and switching roles during a mission.","ja":"新啓と凌雲を巡るストーリーモード。キャストがACDを再建し、ミッション中に役割を切り替えます。","ko":"신계와 능운을 아우르는 스토리 모드. 멤버들이 ACD를 재건하고 임무 중 역할을 전환합니다.","de":"Story-Modus durch Nova City und Lingyun: Die Besetzung baut die ACD wieder auf und wechselt während Missionen die Rollen.","fr":"Mode Histoire à travers Nova City et Lingyun, où l’équipe reconstruit l’ACD et change de rôle pendant une mission.","es":"Modo historia por Nova City y Lingyun, con el elenco reconstruyendo la ACD y cambiando de rol durante una misión.","pt-BR":"Modo história por Nova City e Lingyun, com o elenco reconstruindo a ACD e trocando de função durante uma missão.","zh-Hant":"橫跨新啟與凌雲的故事模式，角色們重建 ACD，並在任務中切換定位。"},
+    {"en":"Cherry-blossom street in Nova City","ja":"新啓の桜並木の街","ko":"신계의 벚꽃 거리","de":"Kirschblütenstraße in Nova City","fr":"Rue en fleurs de cerisiers à Nova City","es":"Calle de cerezos en flor en Nova City","pt-BR":"Rua com cerejeiras em Nova City","zh-Hant":"新啟的櫻花街道"},
+    {"en":"Release · Gamescom 2026 · 25 Aug 2026","ja":"リリース · Gamescom 2026 · 2026年8月25日","ko":"출시 · Gamescom 2026 · 2026년 8월 25일","de":"Release · Gamescom 2026 · 25. Aug. 2026","fr":"Sortie · Gamescom 2026 · 25 août 2026","es":"Lanzamiento · Gamescom 2026 · 25 ago. 2026","pt-BR":"Lançamento · Gamescom 2026 · 25 ago. 2026","zh-Hant":"上市 · Gamescom 2026 · 2026年8月25日"},
+    {"en":"Premiered at Gamescom Opening Night Live. Announces the global date and introduces Chongxiao’s Lingyun City.","ja":"Gamescom Opening Night Liveで初公開。グローバル発売日を発表し、重霄の凌雲市を紹介します。","ko":"Gamescom Opening Night Live에서 최초 공개. 글로벌 출시일을 발표하고 중소의 능운시를 소개합니다.","de":"Premiere bei der Gamescom Opening Night Live. Nennt den globalen Termin und stellt Chongxiaos Lingyun City vor.","fr":"Première à la Gamescom Opening Night Live. Annonce la date mondiale et présente la ville de Lingyun à Chongxiao.","es":"Estrenado en Gamescom Opening Night Live. Anuncia la fecha global y presenta la ciudad Lingyun de Chongxiao.","pt-BR":"Estreia na Gamescom Opening Night Live. Anuncia a data global e apresenta a cidade Lingyun de Chongxiao.","zh-Hant":"於 Gamescom Opening Night Live 首播，公布全球上市日期，並介紹重霄的凌雲市。"},
+    {"en":"Cast members together in a social space","ja":"ソーシャル空間に集まるキャラクターたち","ko":"소셜 공간에 모인 출연진","de":"Die Figuren gemeinsam in einem Sozialraum","fr":"Les personnages réunis dans un espace social","es":"Miembros del elenco juntos en un espacio social","pt-BR":"Membros do elenco juntos em um espaço social","zh-Hant":"角色們聚集在社交空間"},
+    {"en":"Gameplay · TGS 2025 · 25 Sep 2025","ja":"ゲームプレイ · TGS 2025 · 2025年9月25日","ko":"게임플레이 · TGS 2025 · 2025년 9월 25일","de":"Gameplay · TGS 2025 · 25. Sep. 2025","fr":"Gameplay · TGS 2025 · 25 sep. 2025","es":"Gameplay · TGS 2025 · 25 sep. 2025","pt-BR":"Gameplay · TGS 2025 · 25 set. 2025","zh-Hant":"實機 · TGS 2025 · 2025年9月25日"},
+    {"en":"A long look at the opening story, free roaming, Chaos incidents and character swapping in Nova City.","ja":"新啓でのオープニングストーリー、フリーローム、カオス事件、キャラクター切り替えを長めに紹介。","ko":"신계의 오프닝 스토리, 자유 탐험, 카오스 사건, 캐릭터 교체를 길게 보여줍니다.","de":"Ein langer Blick auf Einstiegsgeschichte, freie Erkundung, Chaos-Vorfälle und Charakterwechsel in Nova City.","fr":"Un long aperçu de l’histoire d’ouverture, de l’exploration libre, des incidents Chaos et du changement de personnage à Nova City.","es":"Un vistazo extenso a la historia inicial, la exploración libre, los incidentes de Chaos y el cambio de personajes en Nova City.","pt-BR":"Um longo olhar sobre a história inicial, exploração livre, incidentes de Chaos e troca de personagens em Nova City.","zh-Hant":"長篇展示新啟的開局劇情、自由探索、混厄事件與角色切換。"},
+    {"en":"Bowling mini-game in the city","ja":"街で遊べるボウリングミニゲーム","ko":"도시의 볼링 미니게임","de":"Bowling-Minispiel in der Stadt","fr":"Mini-jeu de bowling dans la ville","es":"Minijuego de bolos en la ciudad","pt-BR":"Minigame de boliche na cidade","zh-Hant":"城市中的保齡球小遊戲"},
+    {"en":"Gameplay · Systems · 23 Sep 2025","ja":"ゲームプレイ · システム · 2025年9月23日","ko":"게임플레이 · 시스템 · 2025년 9월 23일","de":"Gameplay · Systeme · 23. Sep. 2025","fr":"Gameplay · Systèmes · 23 sep. 2025","es":"Gameplay · Sistemas · 23 sep. 2025","pt-BR":"Gameplay · Sistemas · 23 set. 2025","zh-Hant":"實機 · 系統 · 2025年9月23日"},
+    {"en":"The first extended gameplay look: combat, the open world and the different jobs used by playable characters.","ja":"初の長めのゲームプレイ紹介。戦闘、オープンワールド、プレイアブルキャラの異なるジョブを確認できます。","ko":"첫 번째 확장 게임플레이 공개: 전투, 오픈월드, 플레이 가능 캐릭터의 다양한 직업.","de":"Der erste ausführliche Gameplay-Einblick: Kampf, offene Welt und die verschiedenen Jobs der spielbaren Figuren.","fr":"Premier long aperçu du gameplay : combat, monde ouvert et différents métiers des personnages jouables.","es":"La primera mirada extensa al gameplay: combate, mundo abierto y los distintos trabajos de los personajes jugables.","pt-BR":"O primeiro olhar extenso sobre o gameplay: combate, mundo aberto e os diferentes empregos dos personagens jogáveis.","zh-Hant":"首次較完整的實機展示：戰鬥、開放世界，以及可遊玩角色的不同職業。"},
+    {"en":"Blue-toned action scene","ja":"青みがかったアクションシーン","ko":"푸른 톤의 액션 장면","de":"Blaue Actionszene","fr":"Scène d’action aux tons bleus","es":"Escena de acción en tonos azules","pt-BR":"Cena de ação em tons azuis","zh-Hant":"藍色調動作場景"},
+    {"en":"Announcement · 5 Dec 2024","ja":"発表 · 2024年12月5日","ko":"발표 · 2024년 12월 5일","de":"Ankündigung · 5. Dez. 2024","fr":"Annonce · 5 déc. 2024","es":"Anuncio · 5 dic. 2024","pt-BR":"Anúncio · 5 dez. 2024","zh-Hant":"公布 · 2024年12月5日"},
+    {"en":"The first full trailer under the ANANTA name, revealing Nova City and confirming that pre-registration was open.","ja":"ANANTA名義で初のフルトレイラー。新啓を公開し、事前登録開始を確認しました。","ko":"ANANTA 이름으로 공개된 첫 정식 트레일러. 신계를 공개하고 사전등록 시작을 확인했습니다.","de":"Der erste vollständige Trailer unter dem Namen ANANTA: Nova City wird gezeigt und die laufende Vorregistrierung bestätigt.","fr":"La première bande-annonce complète sous le nom ANANTA, révélant Nova City et confirmant l’ouverture des préinscriptions.","es":"El primer tráiler completo bajo el nombre ANANTA, que revela Nova City y confirma el preregistro abierto.","pt-BR":"O primeiro trailer completo sob o nome ANANTA, revelando Nova City e confirmando o pré-registro aberto.","zh-Hant":"以 ANANTA 名稱發布的首支完整預告，公開新啟並確認預先註冊已開放。"},
+    {"en":"Card game table","ja":"カードゲームのテーブル","ko":"카드 게임 테이블","de":"Kartenspieltisch","fr":"Table de jeu de cartes","es":"Mesa de juego de cartas","pt-BR":"Mesa de jogo de cartas","zh-Hant":"卡牌遊戲桌"},
+    {"en":"Teaser · 29 Nov 2024","ja":"ティザー · 2024年11月29日","ko":"티저 · 2024년 11월 29일","de":"Teaser · 29. Nov. 2024","fr":"Teaser · 29 nov. 2024","es":"Teaser · 29 nov. 2024","pt-BR":"Teaser · 29 nov. 2024","zh-Hant":"前導預告 · 2024年11月29日"},
+    {"en":"The short video that revealed the new name ANANTA after the Project Mugen era.","ja":"Project Mugen時代の後、新名称ANANTAを明らかにした短い動画。","ko":"Project Mugen 시대 이후 새 이름 ANANTA를 공개한 짧은 영상.","de":"Das kurze Video, das nach der Project-Mugen-Ära den neuen Namen ANANTA enthüllte.","fr":"La courte vidéo révélant le nouveau nom ANANTA après l’ère Project Mugen.","es":"El breve vídeo que reveló el nuevo nombre ANANTA tras la etapa Project Mugen.","pt-BR":"O vídeo curto que revelou o novo nome ANANTA após a era Project Mugen.","zh-Hant":"Project Mugen 時期結束後，公布新名稱 ANANTA 的短片。"},
+    {"en":"Tabletop activity with game pieces","ja":"ゲーム駒を使ったテーブルアクティビティ","ko":"게임 말을 이용한 테이블 활동","de":"Tabletop-Aktivität mit Spielfiguren","fr":"Activité de plateau avec des pièces de jeu","es":"Actividad de mesa con piezas de juego","pt-BR":"Atividade de tabuleiro com peças","zh-Hant":"使用遊戲棋子的桌遊活動"},
+    {"en":"Project Mugen era · 28 Nov 2024","ja":"Project Mugen時代 · 2024年11月28日","ko":"Project Mugen 시대 · 2024년 11월 28일","de":"Project-Mugen-Ära · 28. Nov. 2024","fr":"Ère Project Mugen · 28 nov. 2024","es":"Etapa Project Mugen · 28 nov. 2024","pt-BR":"Era Project Mugen · 28 nov. 2024","zh-Hant":"Project Mugen 時期 · 2024年11月28日"},
+    {"en":"An early look at what the open world would let players do, published just before the rename.","ja":"改名直前に公開された、オープンワールドでできることの初期紹介。","ko":"이름 변경 직전 공개된 오픈월드 플레이 가능 요소의 초기 모습.","de":"Ein früher Blick darauf, was die offene Welt ermöglichen würde, kurz vor der Umbenennung veröffentlicht.","fr":"Un premier aperçu de ce que le monde ouvert permettrait, publié juste avant le changement de nom.","es":"Un vistazo inicial a lo que permitiría el mundo abierto, publicado justo antes del cambio de nombre.","pt-BR":"Uma prévia inicial do que o mundo aberto permitiria, publicada pouco antes da mudança de nome.","zh-Hant":"更名前發布的早期內容，展示開放世界可體驗的玩法。"},
+    {"en":"Street scene with playable characters","ja":"プレイアブルキャラが並ぶ街のシーン","ko":"플레이 가능 캐릭터가 있는 거리 장면","de":"Straßenszene mit spielbaren Figuren","fr":"Scène de rue avec les personnages jouables","es":"Escena callejera con personajes jugables","pt-BR":"Cena de rua com personagens jogáveis","zh-Hant":"可遊玩角色登場的街景"},
+    {"en":"The original reveal of the project that became ANANTA, showing a world where anomalies sit alongside daily life.","ja":"のちにANANTAとなるプロジェクトの初公開映像。日常と異常が隣り合う世界を描きます。","ko":"이후 ANANTA가 된 프로젝트의 최초 공개 영상으로, 일상과 이상 현상이 공존하는 세계를 보여줍니다.","de":"Die ursprüngliche Enthüllung des Projekts, das zu ANANTA wurde: eine Welt, in der Anomalien neben dem Alltag existieren.","fr":"La révélation originelle du projet devenu ANANTA, montrant un monde où les anomalies côtoient le quotidien.","es":"La revelación original del proyecto que se convirtió en ANANTA, mostrando un mundo donde las anomalías conviven con la vida cotidiana.","pt-BR":"A revelação original do projeto que se tornou ANANTA, mostrando um mundo onde anomalias convivem com a vida cotidiana.","zh-Hant":"後來成為 ANANTA 的專案最初公開影像，呈現異常與日常並存的世界。"},
+    {"en":"Cafe interaction between characters","ja":"キャラクター同士のカフェでの交流","ko":"카페에서 상호작용하는 캐릭터들","de":"Café-Interaktion zwischen Figuren","fr":"Interaction entre personnages dans un café","es":"Interacción entre personajes en una cafetería","pt-BR":"Interação entre personagens em um café","zh-Hant":"角色在咖啡廳互動"},
+    {"en":"Click a cover to play the video here on ANANTA Guide Hub. If it does not load, use <strong>Watch on YouTube</strong> on the card or inside the player to open the original upload. Dates and runtimes follow the original uploads; Japanese-channel versions are separate releases and are not listed here.","ja":"カバーをクリックするとANANTA Guide Hub内で再生できます。読み込まれない場合は、カードまたはプレイヤー内の<strong>YouTubeで見る</strong>から元の投稿を開いてください。日付と再生時間は元のアップロードに準拠します。日本語チャンネル版は別リリースのため、ここには含めていません。","ko":"표지를 클릭하면 ANANTA Guide Hub에서 바로 재생됩니다. 로드되지 않으면 카드나 플레이어의 <strong>YouTube에서 보기</strong>로 원본 업로드를 여세요. 날짜와 재생 시간은 원본 업로드 기준이며, 일본 채널 버전은 별도 릴리스라 여기에 포함되지 않았습니다.","de":"Klicke auf ein Cover, um das Video hier im ANANTA Guide Hub abzuspielen. Wenn es nicht lädt, öffne über <strong>Auf YouTube ansehen</strong> auf der Karte oder im Player die Originalveröffentlichung. Daten und Laufzeiten richten sich nach den Original-Uploads; Versionen japanischer Kanäle sind separate Veröffentlichungen und hier nicht aufgeführt.","fr":"Cliquez sur une couverture pour lire la vidéo ici sur ANANTA Guide Hub. Si elle ne se charge pas, utilisez <strong>Regarder sur YouTube</strong> sur la carte ou dans le lecteur pour ouvrir l’upload original. Les dates et durées suivent les uploads originaux ; les versions des chaînes japonaises sont des sorties distinctes et ne sont pas listées ici.","es":"Haz clic en una portada para reproducir el vídeo aquí en ANANTA Guide Hub. Si no carga, usa <strong>Ver en YouTube</strong> en la tarjeta o dentro del reproductor para abrir la subida original. Las fechas y duraciones siguen las subidas originales; las versiones de canales japoneses son lanzamientos separados y no se listan aquí.","pt-BR":"Clique em uma capa para reproduzir o vídeo aqui no ANANTA Guide Hub. Se não carregar, use <strong>Ver no YouTube</strong> no cartão ou no player para abrir o envio original. Datas e durações seguem os envios originais; versões de canais japoneses são lançamentos separados e não estão listadas aqui.","zh-Hant":"點擊封面即可在 ANANTA Guide Hub 本站播放。若無法載入，請使用卡片或播放器內的<strong>在 YouTube 觀看</strong>開啟原始上傳。日期與片長依原始上傳版本；日本頻道版本屬於獨立發布，未列於本頁。"},
+    {"en":"Read the guides","ja":"ガイドを読む","ko":"가이드 읽기","de":"Anleitungen lesen","fr":"Lire les guides","es":"Leer las guías","pt-BR":"Leia os guias","zh-Hant":"閱讀攻略"},
+    {"en":"What is confirmed","ja":"確認済みの内容","ko":"확인된 내용","de":"Was bestätigt ist","fr":"Ce qui est confirmé","es":"Qué está confirmado","pt-BR":"O que é confirmado","zh-Hant":"已確認內容"},
+    {"en":"Beginner guide","ja":"初心者ガイド","ko":"초보자 가이드","de":"Einsteiger-Guide","fr":"Guide du débutant","es":"Guía para principiantes","pt-BR":"Guia para iniciantes","zh-Hant":"新手攻略"},
+    {"en":"Before day one","ja":"発売前に","ko":"출시 전 준비","de":"Vor dem ersten Tag","fr":"Avant le premier jour","es":"Antes del primer día","pt-BR":"Antes do primeiro dia","zh-Hant":"開局前須知"},
+    {"en":"Core systems guide","ja":"コアシステムガイド","ko":"핵심 시스템 가이드","de":"Kernsysteme-Guide","fr":"Guide des systèmes principaux","es":"Guía de sistemas principales","pt-BR":"Guia dos sistemas principais","zh-Hant":"核心系統攻略"},
+    {"en":"Game Overview Trailer","ja":"ゲーム概要トレーラー","ko":"게임 개요 트레일러","de":"Übersichtstrailer zum Spiel","fr":"Bande-annonce de présentation du jeu","es":"Tráiler general del juego","pt-BR":"Trailer de visão geral do jogo","zh-Hant":"遊戲概覽預告片"},
+    {"en":"Play Game Overview Trailer","ja":"ゲーム概要トレーラーを再生","ko":"게임 개요 트레일러 재생","de":"Übersichtstrailer zum Spiel abspielen","fr":"Lire la bande-annonce de présentation du jeu","es":"Reproducir el tráiler general del juego","pt-BR":"Reproduzir o trailer de visão geral do jogo","zh-Hant":"播放遊戲概覽預告片"},
+    {"en":"Gameplay Video","ja":"ゲームプレイ動画","ko":"게임플레이 영상","de":"Gameplay-Video","fr":"Vidéo de gameplay","es":"Vídeo de gameplay","pt-BR":"Vídeo de gameplay","zh-Hant":"實機玩法影片"},
+    {"en":"Play Gameplay Video","ja":"ゲームプレイ動画を再生","ko":"게임플레이 영상 재생","de":"Gameplay-Video abspielen","fr":"Lire la vidéo de gameplay","es":"Reproducir el vídeo de gameplay","pt-BR":"Reproduzir o vídeo de gameplay","zh-Hant":"播放實機玩法影片"},
+    {"en":"Gameplay Trailer","ja":"ゲームプレイトレーラー","ko":"게임플레이 트레일러","de":"Gameplay-Trailer","fr":"Bande-annonce de gameplay","es":"Tráiler de gameplay","pt-BR":"Trailer de gameplay","zh-Hant":"實機玩法預告片"},
+    {"en":"Play Gameplay Trailer","ja":"ゲームプレイトレーラーを再生","ko":"게임플레이 트레일러 재생","de":"Gameplay-Trailer abspielen","fr":"Lire la bande-annonce de gameplay","es":"Reproducir el tráiler de gameplay","pt-BR":"Reproduzir o trailer de gameplay","zh-Hant":"播放實機玩法預告片"},
+    {"en":"Announce Trailer","ja":"発表トレーラー","ko":"발표 트레일러","de":"Ankündigungstrailer","fr":"Bande-annonce d’annonce","es":"Tráiler de anuncio","pt-BR":"Trailer de anúncio","zh-Hant":"首次公布預告片"},
+    {"en":"Play Announce Trailer","ja":"発表トレーラーを再生","ko":"발표 트레일러 재생","de":"Ankündigungstrailer abspielen","fr":"Lire la bande-annonce d’annonce","es":"Reproducir el tráiler de anuncio","pt-BR":"Reproduzir o trailer de anúncio","zh-Hant":"播放首次公布預告片"},
+    {"en":"Teaser Trailer","ja":"ティザートレーラー","ko":"티저 트레일러","de":"Teaser-Trailer","fr":"Bande-annonce teaser","es":"Tráiler teaser","pt-BR":"Trailer teaser","zh-Hant":"前導預告片"},
+    {"en":"Play Teaser Trailer","ja":"ティザートレーラーを再生","ko":"티저 트레일러 재생","de":"Teaser-Trailer abspielen","fr":"Lire la bande-annonce teaser","es":"Reproducir el tráiler teaser","pt-BR":"Reproduzir o trailer teaser","zh-Hant":"播放前導預告片"}
+  ]
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "en": "Home",
+    "ja": "ホーム",
+    "ko": "홈",
+    "de": "Startseite",
+    "fr": "Accueil",
+    "es": "Inicio",
+    "pt-BR": "Início",
+    "zh-Hant": "首頁"
+  },
+  {
+    "en": "Guides",
+    "ja": "ガイド",
+    "ko": "가이드",
+    "de": "Anleitungen",
+    "fr": "Guides",
+    "es": "Guías",
+    "pt-BR": "Guias",
+    "zh-Hant": "攻略"
+  },
+  {
+    "en": "Guide",
+    "ja": "ガイド",
+    "ko": "가이드",
+    "de": "Anleitung",
+    "fr": "Guide",
+    "es": "Guía",
+    "pt-BR": "Guia",
+    "zh-Hant": "攻略"
+  },
+  {
+    "en": "Quick answer",
+    "ja": "クイック回答",
+    "ko": "빠른 답변",
+    "de": "Kurzantwort",
+    "fr": "Réponse rapide",
+    "es": "Respuesta rápida",
+    "pt-BR": "Resposta rápida",
+    "zh-Hant": "快速答案"
+  },
+  {
+    "en": "On this page",
+    "ja": "このページの内容",
+    "ko": "이 페이지의 목차",
+    "de": "Auf dieser Seite",
+    "fr": "Sur cette page",
+    "es": "En esta página",
+    "pt-BR": "Nesta página",
+    "zh-Hant": "本頁目錄"
+  },
+  {
+    "en": "More from the hub",
+    "ja": "ハブの他の記事",
+    "ko": "허브의 다른 글",
+    "de": "Mehr aus dem Hub",
+    "fr": "Plus d’articles du hub",
+    "es": "Más del centro",
+    "pt-BR": "Mais do hub",
+    "zh-Hant": "更多本站內容"
+  },
+  {
+    "en": "Watch on YouTube ↗",
+    "ja": "YouTubeで見る ↗",
+    "ko": "YouTube에서 보기 ↗",
+    "de": "Auf YouTube ansehen ↗",
+    "fr": "Regarder sur YouTube ↗",
+    "es": "Ver en YouTube ↗",
+    "pt-BR": "Ver no YouTube ↗",
+    "zh-Hant": "在 YouTube 觀看 ↗"
+  },
+  {
+    "en": "Updated 13 Dec 2026",
+    "ja": "2026年12月13日更新",
+    "ko": "2026년 12월 13일 업데이트",
+    "de": "Aktualisiert am 13. Dez. 2026",
+    "fr": "Mis à jour le 13 déc. 2026",
+    "es": "Actualizado el 13 dic. 2026",
+    "pt-BR": "Atualizado em 13 de dez. de 2026",
+    "zh-Hant": "更新於 2026年12月13日"
+  },
+  {
+    "en": "Last updated 13 December 2026.",
+    "ja": "最終更新：2026年12月13日。",
+    "ko": "최종 업데이트: 2026년 12월 13일.",
+    "de": "Zuletzt aktualisiert am 13. Dezember 2026.",
+    "fr": "Dernière mise à jour le 13 décembre 2026.",
+    "es": "Última actualización: 13 de diciembre de 2026.",
+    "pt-BR": "Última atualização em 13 de dezembro de 2026.",
+    "zh-Hant": "最後更新：2026年12月13日。"
+  },
+  {
+    "en": "Pre-launch",
+    "ja": "リリース前",
+    "ko": "출시 전",
+    "de": "Vor dem Launch",
+    "fr": "Pré-lancement",
+    "es": "Antes del lanzamiento",
+    "pt-BR": "Pré-lançamento",
+    "zh-Hant": "上市前"
+  },
+  {
+    "en": "Release date and platforms",
+    "ja": "リリース日と対応プラットフォーム",
+    "ko": "출시일 및 지원 플랫폼",
+    "de": "Release-Termin und Plattformen",
+    "fr": "Date de sortie et plateformes",
+    "es": "Fecha de lanzamiento y plataformas",
+    "pt-BR": "Data de lançamento e plataformas",
+    "zh-Hant": "上市日期與平台"
+  },
+  {
+    "en": "Official status",
+    "ja": "公式状況",
+    "ko": "공식 상태",
+    "de": "Offizieller Status",
+    "fr": "Statut officiel",
+    "es": "Estado oficial",
+    "pt-BR": "Status oficial",
+    "zh-Hant": "官方狀態"
+  },
+  {
+    "en": "Pre-registration guide",
+    "ja": "事前登録ガイド",
+    "ko": "사전 등록 가이드",
+    "de": "Vorregistrierungs-Guide",
+    "fr": "Guide de préinscription",
+    "es": "Guía de preregistro",
+    "pt-BR": "Guia de pré-registro",
+    "zh-Hant": "預先註冊指南"
+  },
+  {
+    "en": "Before launch",
+    "ja": "リリース前の準備",
+    "ko": "출시 전 준비",
+    "de": "Vor dem Launch",
+    "fr": "Avant le lancement",
+    "es": "Antes del lanzamiento",
+    "pt-BR": "Antes do lançamento",
+    "zh-Hant": "上市前準備"
+  },
+  {
+    "en": "Beta and playtest tracker",
+    "ja": "βテスト＆プレイテスト追跡",
+    "ko": "베타 및 플레이테스트 추적",
+    "de": "Beta- und Playtest-Tracker",
+    "fr": "Suivi des bêtas et tests jouables",
+    "es": "Seguimiento de beta y pruebas",
+    "pt-BR": "Rastreador de beta e playtests",
+    "zh-Hant": "Beta 與試玩測試追蹤"
+  },
+  {
+    "en": "Tests and demos",
+    "ja": "テストとデモ",
+    "ko": "테스트 및 시연",
+    "de": "Tests und Demos",
+    "fr": "Tests et démos",
+    "es": "Pruebas y demos",
+    "pt-BR": "Testes e demos",
+    "zh-Hant": "測試與試玩"
+  },
+  {
+    "en": "Gacha and monetization tracker",
+    "ja": "ガチャ＆マネタイズ追跡",
+    "ko": "가챠 및 수익화 추적",
+    "de": "Gacha- & Monetarisierungs-Tracker",
+    "fr": "Suivi du gacha et de la monétisation",
+    "es": "Seguimiento de gacha y monetización",
+    "pt-BR": "Rastreador de gacha e monetização",
+    "zh-Hant": "抽卡與營運付費追蹤"
+  },
+  {
+    "en": "Reroll and account reset guide",
+    "ja": "リセマラとアカウントリセットガイド",
+    "ko": "리세마라 및 계정 초기화 가이드",
+    "de": "Reroll- und Account-Reset-Guide",
+    "fr": "Guide du reroll et de réinitialisation de compte",
+    "es": "Guía de reroll y reinicio de cuenta",
+    "pt-BR": "Guia de reroll e redefinição de conta",
+    "zh-Hant": "首抽重刷與帳號重置指南"
+  },
+  {
+    "en": "Terminology and glossary",
+    "ja": "用語集",
+    "ko": "용어 및 용어집",
+    "de": "Begriffe und Glossar",
+    "fr": "Terminologie et glossaire",
+    "es": "Terminología y glosario",
+    "pt-BR": "Terminologia e glossário",
+    "zh-Hant": "術語與詞彙表"
+  },
+  {
+    "en": "How characters join your crew",
+    "ja": "キャラクターが仲間になる方法",
+    "ko": "캐릭터가 합류하는 방식",
+    "de": "Wie Charaktere der Crew beitreten",
+    "fr": "Comment les personnages rejoignent l’équipe",
+    "es": "Cómo se unen los personajes al equipo",
+    "pt-BR": "Como os personagens entram para a equipe",
+    "zh-Hant": "角色如何加入隊伍"
+  },
+  {
+    "en": "Spending tracker",
+    "ja": "課金トラッカー",
+    "ko": "과금 추적",
+    "de": "Ausgaben-Tracker",
+    "fr": "Suivi des dépenses",
+    "es": "Seguimiento de gasto",
+    "pt-BR": "Rastreador de gastos",
+    "zh-Hant": "消費追蹤"
+  },
+  {
+    "en": "Account planning",
+    "ja": "アカウント計画",
+    "ko": "계정 계획",
+    "de": "Kontoplanung",
+    "fr": "Planification du compte",
+    "es": "Planificación de cuenta",
+    "pt-BR": "Planejamento de conta",
+    "zh-Hant": "帳號規劃"
+  },
+  {
+    "en": "Roster progression",
+    "ja": "仲間キャラの成長",
+    "ko": "로스터 성장",
+    "de": "Kaderfortschritt",
+    "fr": "Progression de l’équipe",
+    "es": "Progresión de la plantilla",
+    "pt-BR": "Progressão do elenco",
+    "zh-Hant": "隊伍成長"
+  },
+  {
+    "en": "Chaos, Espers, factions",
+    "ja": "カオス、エスパー、組織",
+    "ko": "카오스, 에스퍼, 세력",
+    "de": "Chaos, Espers, Fraktionen",
+    "fr": "Chaos, Espers, factions",
+    "es": "Chaos, Espers, facciones",
+    "pt-BR": "Chaos, Espers, facções",
+    "zh-Hant": "混厄、異能者、陣營"
+  },
+  {
+    "en": "Getting started",
+    "ja": "はじめに",
+    "ko": "시작하기",
+    "de": "Erste Schritte",
+    "fr": "Pour commencer",
+    "es": "Primeros pasos",
+    "pt-BR": "Começando",
+    "zh-Hant": "新手上路"
+  },
+  {
+    "en": "Systems",
+    "ja": "システム",
+    "ko": "시스템",
+    "de": "Systeme",
+    "fr": "Systèmes",
+    "es": "Sistemas",
+    "pt-BR": "Sistemas",
+    "zh-Hant": "系統"
+  },
+  {
+    "en": "Combat, traversal, city",
+    "ja": "戦闘、移動、都市",
+    "ko": "전투, 이동, 도시",
+    "de": "Kampf, Fortbewegung, Stadt",
+    "fr": "Combat, déplacement, ville",
+    "es": "Combate, desplazamiento, ciudad",
+    "pt-BR": "Combate, locomoção, cidade",
+    "zh-Hant": "戰鬥、移動、城市"
+  },
+  {
+    "en": "Platform choice",
+    "ja": "プラットフォーム選択",
+    "ko": "플랫폼 선택",
+    "de": "Plattformwahl",
+    "fr": "Choix de plateforme",
+    "es": "Elección de plataforma",
+    "pt-BR": "Escolha de plataforma",
+    "zh-Hant": "平台選擇"
+  },
+  {
+    "en": "Crossplay and cross-save tracker",
+    "ja": "クロスプレイ・クロスセーブ追跡",
+    "ko": "크로스플레이 및 크로스세이브 추적",
+    "de": "Crossplay- und Cross-Save-Tracker",
+    "fr": "Suivi du cross-play et de la sauvegarde croisée",
+    "es": "Seguimiento de crossplay y guardado cruzado",
+    "pt-BR": "Rastreador de crossplay e cross-save",
+    "zh-Hant": "跨平台連線與進度互通追蹤"
+  },
+  {
+    "en": "Beginner guide: before day one",
+    "ja": "初心者ガイド：発売初日までに",
+    "ko": "초보자 가이드: 출시 전 준비",
+    "de": "Einsteiger-Guide: Vor dem ersten Tag",
+    "fr": "Guide du débutant : avant le premier jour",
+    "es": "Guía para principiantes: antes del primer día",
+    "pt-BR": "Guia para iniciantes: antes do primeiro dia",
+    "zh-Hant": "新手攻略：上市前準備"
+  },
+  {
+    "en": "Core systems guide",
+    "ja": "コアシステムガイド",
+    "ko": "핵심 시스템 가이드",
+    "de": "Kernsysteme-Guide",
+    "fr": "Guide des systèmes principaux",
+    "es": "Guía de sistemas principales",
+    "pt-BR": "Guia dos sistemas principais",
+    "zh-Hant": "核心系統攻略"
+  },
+  {
+    "en": "Related",
+    "ja": "関連リンク",
+    "ko": "관련 문서",
+    "de": "Verwandt",
+    "fr": "À voir aussi",
+    "es": "Relacionado",
+    "pt-BR": "Relacionado",
+    "zh-Hant": "相關內容"
+  },
+  {
+    "en": "Keep exploring",
+    "ja": "探索を続ける",
+    "ko": "계속 둘러보기",
+    "de": "Weiter entdecken",
+    "fr": "Continuer l’exploration",
+    "es": "Sigue explorando",
+    "pt-BR": "Continue explorando",
+    "zh-Hant": "繼續探索"
+  },
+  {
+    "en": "Expand ▾",
+    "ja": "展開 ▾",
+    "ko": "펼치기 ▾",
+    "de": "Erweitern ▾",
+    "fr": "Déplier ▾",
+    "es": "Expandir ▾",
+    "pt-BR": "Expandir ▾",
+    "zh-Hant": "展開 ▾"
+  },
+  {
+    "en": "Collapse ▴",
+    "ja": "折りたたむ ▴",
+    "ko": "접기 ▴",
+    "de": "Einklappen ▴",
+    "fr": "Replier ▴",
+    "es": "Contraer ▴",
+    "pt-BR": "Recolher ▴",
+    "zh-Hant": "收合 ▴"
+  },
+  {
+    "en": "Policy",
+    "ja": "ポリシー",
+    "ko": "정책",
+    "de": "Richtlinien",
+    "fr": "Politique",
+    "es": "Política",
+    "pt-BR": "Política",
+    "zh-Hant": "政策"
+  }
+]

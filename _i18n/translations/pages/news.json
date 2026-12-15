@@ -1,0 +1,333 @@
+{
+  "source": "news.html",
+  "meta": {
+    "en": {
+      "title": "News — ANANTA Guide Hub",
+      "description": "ANANTA news archive: release date announcement, Gamescom 2026, the December overview trailer, the Shanghai playtest and PC updates.",
+      "ogTitle": "ANANTA News",
+      "ogDescription": "Release date, trailers, playtests, Gamescom and PC updates in one archive.",
+      "headline": "ANANTA News"
+    },
+    "ja": {
+      "title": "ニュース — ANANTA Guide Hub",
+      "description": "ANANTAのニュースアーカイブ。リリース日発表、Gamescom 2026、12月の概要トレイラー、上海プレイテスト、PCアップデートをまとめています。",
+      "ogTitle": "ANANTAニュース",
+      "ogDescription": "リリース日、トレイラー、プレイテスト、Gamescom、PC情報をまとめたアーカイブ。",
+      "headline": "ANANTAニュース"
+    },
+    "ko": {
+      "title": "뉴스 — ANANTA Guide Hub",
+      "description": "ANANTA 뉴스 아카이브: 출시일 발표, Gamescom 2026, 12월 개요 트레일러, 상하이 플레이테스트, PC 업데이트.",
+      "ogTitle": "ANANTA 뉴스",
+      "ogDescription": "출시일, 트레일러, 플레이테스트, Gamescom, PC 소식을 한곳에서 확인하세요.",
+      "headline": "ANANTA 뉴스"
+    },
+    "de": {
+      "title": "News — ANANTA Guide Hub",
+      "description": "ANANTA-News-Archiv: Release-Termin, Gamescom 2026, Dezember-Übersichtstrailer, Shanghai-Playtest und PC-Updates.",
+      "ogTitle": "ANANTA News",
+      "ogDescription": "Release-Termin, Trailer, Playtests, Gamescom und PC-Updates in einem Archiv.",
+      "headline": "ANANTA News"
+    },
+    "fr": {
+      "title": "Actualités — ANANTA Guide Hub",
+      "description": "Archives des actualités ANANTA : date de sortie, Gamescom 2026, bande-annonce de décembre, playtest de Shanghai et mises à jour PC.",
+      "ogTitle": "Actualités ANANTA",
+      "ogDescription": "Date de sortie, bandes-annonces, playtests, Gamescom et actualités PC dans une archive.",
+      "headline": "Actualités ANANTA"
+    },
+    "es": {
+      "title": "Noticias — ANANTA Guide Hub",
+      "description": "Archivo de noticias de ANANTA: fecha de lanzamiento, Gamescom 2026, tráiler general de diciembre, playtest de Shanghái y actualizaciones de PC.",
+      "ogTitle": "Noticias de ANANTA",
+      "ogDescription": "Fecha de lanzamiento, tráilers, pruebas, Gamescom y novedades de PC en un archivo.",
+      "headline": "Noticias de ANANTA"
+    },
+    "pt-BR": {
+      "title": "Notícias — ANANTA Guide Hub",
+      "description": "Arquivo de notícias do ANANTA: data de lançamento, Gamescom 2026, trailer geral de dezembro, playtest de Xangai e atualizações de PC.",
+      "ogTitle": "Notícias do ANANTA",
+      "ogDescription": "Data de lançamento, trailers, testes, Gamescom e novidades de PC em um arquivo.",
+      "headline": "Notícias do ANANTA"
+    },
+    "zh-Hant": {
+      "title": "新聞 — ANANTA Guide Hub",
+      "description": "ANANTA 新聞彙整：上市日期公布、Gamescom 2026、12 月概覽預告、上海試玩與 PC 更新。",
+      "ogTitle": "ANANTA 新聞",
+      "ogDescription": "上市日期、預告、試玩、Gamescom 與 PC 消息一次彙整。",
+      "headline": "ANANTA 新聞"
+    }
+  },
+  "rows": [
+    {
+      "en": "Newsroom · Pre-launch timeline",
+      "ja": "ニュースルーム · リリース前の年表",
+      "ko": "뉴스룸 · 출시 전 타임라인",
+      "de": "Newsroom · Zeitplan vor dem Launch",
+      "fr": "Rédaction · Chronologie avant sortie",
+      "es": "Redacción · Cronología previa al lanzamiento",
+      "pt-BR": "Redação · Linha do tempo antes do lançamento",
+      "zh-Hant": "新聞室 · 上市前時間軸"
+    },
+    {
+      "en": "ANANTA News",
+      "ja": "ANANTAニュース",
+      "ko": "ANANTA 뉴스",
+      "de": "ANANTA News",
+      "fr": "Actualités ANANTA",
+      "es": "Noticias de ANANTA",
+      "pt-BR": "Notícias do ANANTA",
+      "zh-Hant": "ANANTA 新聞"
+    },
+    {
+      "en": "Announcements, trailers and guide updates in one place. Each headline opens a full article, so “Latest news” on the homepage always leads somewhere real.",
+      "ja": "発表、トレイラー、ガイド更新を一か所にまとめています。各見出しは全文記事へつながり、ホームの「最新ニュース」が常に実際の記事へリンクします。",
+      "ko": "공지, 트레일러, 가이드 업데이트를 한곳에 모았습니다. 각 제목은 전체 기사로 연결되며 홈의 “최신 뉴스”가 항상 실제 페이지로 이어집니다.",
+      "de": "Ankündigungen, Trailer und Guide-Updates an einem Ort. Jede Überschrift öffnet einen vollständigen Artikel, damit „Neuigkeiten“ auf der Startseite immer zu echten Inhalten führt.",
+      "fr": "Annonces, bandes-annonces et mises à jour des guides au même endroit. Chaque titre ouvre un article complet ; les « dernières actualités » de l’accueil mènent donc toujours à une vraie page.",
+      "es": "Anuncios, tráilers y actualizaciones de guías en un solo lugar. Cada titular abre un artículo completo para que las “últimas noticias” de la página principal lleven siempre a contenido real.",
+      "pt-BR": "Anúncios, trailers e atualizações de guias em um só lugar. Cada título abre um artigo completo, para que as “últimas notícias” da página inicial sempre levem a uma página real.",
+      "zh-Hant": "公告、預告與攻略更新集中於此。每個標題都會開啟完整文章，讓首頁的「最新消息」始終連向真實內容。"
+    },
+    {
+      "en": "7 articles",
+      "ja": "記事7本",
+      "ko": "기사 7개",
+      "de": "7 Artikel",
+      "fr": "7 articles",
+      "es": "7 artículos",
+      "pt-BR": "7 artigos",
+      "zh-Hant": "7 篇文章"
+    },
+    {
+      "en": "Dated entries",
+      "ja": "日付付き",
+      "ko": "날짜 표기",
+      "de": "Mit Datum",
+      "fr": "Entrées datées",
+      "es": "Entradas con fecha",
+      "pt-BR": "Entradas com data",
+      "zh-Hant": "附日期條目"
+    },
+    {
+      "en": "Official + community context",
+      "ja": "公式情報とコミュニティの補足",
+      "ko": "공식 + 커뮤니티 맥락",
+      "de": "Offiziell + Community-Kontext",
+      "fr": "Contexte officiel et communautaire",
+      "es": "Contexto oficial y comunitario",
+      "pt-BR": "Contexto oficial e da comunidade",
+      "zh-Hant": "官方與社群脈絡"
+    },
+    {
+      "en": "Filter news",
+      "ja": "ニュースを絞り込み",
+      "ko": "뉴스 필터",
+      "de": "News filtern",
+      "fr": "Filtrer les actualités",
+      "es": "Filtrar noticias",
+      "pt-BR": "Filtrar notícias",
+      "zh-Hant": "篩選新聞"
+    },
+    {
+      "en": "All",
+      "ja": "すべて",
+      "ko": "전체",
+      "de": "Alle",
+      "fr": "Tout",
+      "es": "Todo",
+      "pt-BR": "Tudo",
+      "zh-Hant": "全部"
+    },
+    {
+      "en": "News",
+      "ja": "ニュース",
+      "ko": "뉴스",
+      "de": "News",
+      "fr": "Actualités",
+      "es": "Noticias",
+      "pt-BR": "Notícias",
+      "zh-Hant": "新聞"
+    },
+    {
+      "en": "Update",
+      "ja": "更新",
+      "ko": "업데이트",
+      "de": "Update",
+      "fr": "Mise à jour",
+      "es": "Actualización",
+      "pt-BR": "Atualização",
+      "zh-Hant": "更新"
+    },
+    {
+      "en": "Media",
+      "ja": "メディア",
+      "ko": "미디어",
+      "de": "Medien",
+      "fr": "Médias",
+      "es": "Medios",
+      "pt-BR": "Mídia",
+      "zh-Hant": "媒體"
+    },
+    {
+      "en": "Shanghai in-person playtest registration opens for 8–9 January 2027",
+      "ja": "2027年1月8～9日の上海オフラインプレイテスト参加登録が開始",
+      "ko": "2027년 1월 8~9일 상하이 오프라인 플레이테스트 등록 시작",
+      "de": "Anmeldung zum persönlichen Playtest in Shanghai für den 8.–9. Januar 2027 geöffnet",
+      "fr": "Inscriptions ouvertes pour le playtest en présentiel de Shanghai des 8 et 9 janvier 2027",
+      "es": "Abre el registro para la prueba presencial de Shanghái del 8 al 9 de enero de 2027",
+      "pt-BR": "Inscrições abertas para o playtest presencial de Xangai em 8 e 9 de janeiro de 2027",
+      "zh-Hant": "上海線下試玩會開放報名，場次為 2027 年 1 月 8 至 9 日"
+    },
+    {
+      "en": "Overview trailer reveals the female Captain",
+      "ja": "概要トレイラーで女性キャプテンが公開",
+      "ko": "개요 트레일러에서 여성 캡틴 공개",
+      "de": "Übersichtstrailer zeigt den weiblichen Captain",
+      "fr": "La bande-annonce générale révèle la Capitaine",
+      "es": "El tráiler general revela a la Capitana",
+      "pt-BR": "Trailer geral revela a Capitã",
+      "zh-Hant": "概覽預告揭露女性隊長"
+    },
+    {
+      "en": "Global launch officially set for 15 January 2027",
+      "ja": "グローバルリリースは2027年1月15日に正式決定",
+      "ko": "글로벌 출시일 2027년 1월 15일로 공식 확정",
+      "de": "Globaler Release offiziell auf den 15. Januar 2027 terminiert",
+      "fr": "La sortie mondiale officiellement fixée au 15 janvier 2027",
+      "es": "Lanzamiento global fijado oficialmente para el 15 de enero de 2027",
+      "pt-BR": "Lançamento global marcado oficialmente para 15 de janeiro de 2027",
+      "zh-Hant": "全球上市日正式定為 2027 年 1 月 15 日"
+    },
+    {
+      "en": "DLSS 4.5 support announced for the PC version",
+      "ja": "PC版でのDLSS 4.5対応が発表",
+      "ko": "PC 버전 DLSS 4.5 지원 발표",
+      "de": "DLSS-4.5-Unterstützung für die PC-Version angekündigt",
+      "fr": "La prise en charge de DLSS 4.5 annoncée pour la version PC",
+      "es": "Anunciada compatibilidad con DLSS 4.5 para la versión de PC",
+      "pt-BR": "Suporte ao DLSS 4.5 anunciado para a versão de PC",
+      "zh-Hant": "PC 版宣布支援 DLSS 4.5"
+    },
+    {
+      "en": "Six characters now profiled on the official site",
+      "ja": "公式サイトに6人のキャラクタープロフィールが公開",
+      "ko": "공식 사이트에 캐릭터 6명 프로필 공개",
+      "de": "Sechs Charaktere jetzt mit Profilen auf der offiziellen Website",
+      "fr": "Six personnages désormais présentés sur le site officiel",
+      "es": "Seis personajes ya tienen ficha en el sitio oficial",
+      "pt-BR": "Seis personagens agora têm perfis no site oficial",
+      "zh-Hant": "官方網站現已列出六名角色資料"
+    },
+    {
+      "en": "Gamescom 2026: what the new ANANTA presentation showed",
+      "ja": "Gamescom 2026：ANANTAの新しいプレゼンで見えたもの",
+      "ko": "Gamescom 2026: 새로운 ANANTA 발표에서 공개된 내용",
+      "de": "Gamescom 2026: Was die neue ANANTA-Präsentation zeigte",
+      "fr": "Gamescom 2026 : ce que montrait la nouvelle présentation d’ANANTA",
+      "es": "Gamescom 2026: qué mostró la nueva presentación de ANANTA",
+      "pt-BR": "Gamescom 2026: o que a nova apresentação do ANANTA mostrou",
+      "zh-Hant": "Gamescom 2026：ANANTA 新展示公開了哪些內容"
+    },
+    {
+      "en": "Key visual and city overview added to the guide hub",
+      "ja": "キービジュアルと都市概要をガイドハブに追加",
+      "ko": "가이드 허브에 키 비주얼과 도시 개요 추가",
+      "de": "Key Art und Stadtübersicht zum Guide Hub hinzugefügt",
+      "fr": "Ajout de l’illustration principale et de la vue des villes au guide",
+      "es": "Ilustración principal y resumen de ciudades añadidos al centro de guías",
+      "pt-BR": "Key visual e visão geral das cidades adicionados ao hub de guias",
+      "zh-Hant": "攻略站新增主視覺與城市總覽"
+    },
+    {
+      "en": "How we date news",
+      "ja": "ニュースの日付について",
+      "ko": "뉴스 날짜 기준",
+      "de": "So datieren wir News",
+      "fr": "Comment nous datons les actualités",
+      "es": "Cómo fechamos las noticias",
+      "pt-BR": "Como datamos as notícias",
+      "zh-Hant": "新聞日期標示方式"
+    },
+    {
+      "en": "News entries use the date of the original announcement or public appearance. Guide updates use the date of the most recent edit.",
+      "ja": "ニュース記事には元の発表または公開イベントの日付を使用します。ガイド更新には最終編集日を使用します。",
+      "ko": "뉴스 항목은 원래 발표 또는 공개 행사 날짜를 사용합니다. 가이드 업데이트는 최근 편집 날짜를 사용합니다.",
+      "de": "News-Einträge verwenden das Datum der ursprünglichen Ankündigung oder des öffentlichen Auftritts. Guide-Updates das Datum der letzten Bearbeitung.",
+      "fr": "Les actualités utilisent la date de l’annonce initiale ou de l’apparition publique. Les mises à jour de guides utilisent la date de dernière modification.",
+      "es": "Las noticias usan la fecha del anuncio original o de la aparición pública. Las actualizaciones de guías usan la fecha de la edición más reciente.",
+      "pt-BR": "As notícias usam a data do anúncio original ou da aparição pública. As atualizações de guias usam a data da edição mais recente.",
+      "zh-Hant": "新聞條目使用原始公告或公開亮相日期；攻略更新則使用最近編輯日期。"
+    },
+    {
+      "en": "Browse",
+      "ja": "閲覧",
+      "ko": "둘러보기",
+      "de": "Durchsuchen",
+      "fr": "Parcourir",
+      "es": "Explorar",
+      "pt-BR": "Explorar",
+      "zh-Hant": "瀏覽"
+    },
+    {
+      "en": "All guides",
+      "ja": "すべてのガイド",
+      "ko": "전체 가이드",
+      "de": "Alle Guides",
+      "fr": "Tous les guides",
+      "es": "Todas las guías",
+      "pt-BR": "Todos os guias",
+      "zh-Hant": "所有攻略"
+    },
+    {
+      "en": "11 practical guides",
+      "ja": "実用ガイド11本",
+      "ko": "실용 가이드 11개",
+      "de": "11 praktische Guides",
+      "fr": "11 guides pratiques",
+      "es": "11 guías prácticas",
+      "pt-BR": "11 guias práticos",
+      "zh-Hant": "11 篇實用攻略"
+    },
+    {
+      "en": "Characters &amp; factions",
+      "ja": "キャラクターと勢力",
+      "ko": "캐릭터와 세력",
+      "de": "Charaktere & Fraktionen",
+      "fr": "Personnages et factions",
+      "es": "Personajes y facciones",
+      "pt-BR": "Personagens e facções",
+      "zh-Hant": "角色與陣營"
+    },
+    {
+      "en": "18 profiles + lore",
+      "ja": "プロフィール18件＋設定",
+      "ko": "프로필 18개 + 설정",
+      "de": "18 Profile + Überlieferung",
+      "fr": "18 profils et lore",
+      "es": "18 perfiles e historia",
+      "pt-BR": "18 perfis e história",
+      "zh-Hant": "18 份資料與背景設定"
+    },
+    {
+      "en": "World &amp; cities",
+      "ja": "世界と都市",
+      "ko": "세계와 도시",
+      "de": "Welt & Städte",
+      "fr": "Monde et villes",
+      "es": "Mundo y ciudades",
+      "pt-BR": "Mundo e cidades",
+      "zh-Hant": "世界與城市"
+    },
+    {
+      "en": "Nova City and Chongxiao",
+      "ja": "新啓と重霄",
+      "ko": "신계와 중소",
+      "de": "Nova City und Chongxiao",
+      "fr": "Nova City et Chongxiao",
+      "es": "Nova City y Chongxiao",
+      "pt-BR": "Nova City e Chongxiao",
+      "zh-Hant": "新啟與重霄"
+    }
+  ]
+}

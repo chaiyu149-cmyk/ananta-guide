@@ -1,0 +1,293 @@
+{
+  "source": "guides/character-unlocks.html",
+  "meta": {
+    "en": {
+      "title": "How characters join your crew — ANANTA Guide Hub",
+      "description": "Since there is no character gacha, the important question is how people join your crew and when you can swap them. Here is what has been described so far.",
+      "ogTitle": "How characters join your crew",
+      "ogDescription": "Known recruitment routes, party switching and planning questions while ANANTA's launch roster remains incomplete.",
+      "headline": "How characters join your crew"
+    },
+    "ja": {
+      "title": "ANANTA キャラクター加入ガイド — 仲間と切り替え",
+      "description": "キャラクターガチャがない中で、どのように仲間が増え、いつ切り替えられるのか。現時点で説明されている情報をまとめます。",
+      "ogTitle": "キャラクターが仲間になる方法",
+      "ogDescription": "判明している加入ルート、パーティー切り替え、編成の計画方法。",
+      "headline": "キャラクターが仲間になる方法"
+    },
+    "ko": {
+      "title": "ANANTA 캐릭터 영입 가이드 — 합류와 교체",
+      "description": "캐릭터 가챠가 없는 ANANTA에서 동료는 어떻게 합류하고 언제 교체할 수 있는지 지금까지 공개된 내용을 정리했습니다.",
+      "ogTitle": "캐릭터가 합류하는 방식",
+      "ogDescription": "알려진 영입 경로, 파티 교체와 구성 계획.",
+      "headline": "캐릭터가 합류하는 방식"
+    },
+    "de": {
+      "title": "Wie Charaktere der Crew beitreten — ANANTA Guide Hub",
+      "description": "Ohne Charakter-Gacha stellt sich die Frage, wie Figuren zur Crew stoßen und wann sie gewechselt werden können. Hier ist der aktuelle Stand.",
+      "ogTitle": "Wie Charaktere der Crew beitreten",
+      "ogDescription": "Bekannte Rekrutierungswege, Charakterwechsel und offene Planungsfragen.",
+      "headline": "Wie Charaktere der Crew beitreten"
+    },
+    "fr": {
+      "title": "Comment les personnages rejoignent l’équipe — ANANTA Guide Hub",
+      "description": "Sans gacha de personnages, la question est de savoir comment les personnages rejoignent l’équipe et quand on peut les changer. Voici ce qui a été décrit.",
+      "ogTitle": "Comment les personnages rejoignent l’équipe",
+      "ogDescription": "Routes de recrutement connues, changement d’équipe et planification.",
+      "headline": "Comment les personnages rejoignent l’équipe"
+    },
+    "es": {
+      "title": "Cómo se unen los personajes al equipo — ANANTA Guide Hub",
+      "description": "Al no haber gacha de personajes, lo importante es saber cómo se unen al equipo y cuándo puedes cambiarlos. Esto es lo descrito hasta ahora.",
+      "ogTitle": "Cómo se unen los personajes al equipo",
+      "ogDescription": "Rutas de reclutamiento conocidas, cambio de personajes y planificación.",
+      "headline": "Cómo se unen los personajes al equipo"
+    },
+    "pt-BR": {
+      "title": "Como os personagens entram para a equipe — ANANTA Guide Hub",
+      "description": "Sem gacha de personagens, a questão é como eles entram para a equipe e quando podem ser trocados. Veja o que foi descrito até agora.",
+      "ogTitle": "Como os personagens entram para a equipe",
+      "ogDescription": "Formas conhecidas de recrutamento, troca de equipe e planejamento.",
+      "headline": "Como os personagens entram para a equipe"
+    },
+    "zh-Hant": {
+      "title": "ANANTA 角色加入隊伍指南 — 解鎖與切換",
+      "description": "既然沒有角色抽卡，重點會是角色如何加入隊伍、何時可以切換。以下整理目前已說明的機制。",
+      "ogTitle": "角色如何加入隊伍",
+      "ogDescription": "已知招募途徑、隊伍切換方式與培養規劃。",
+      "headline": "角色如何加入隊伍"
+    }
+  },
+  "rows": [
+    {
+      "en": "Roster guide · Unlocks & switching",
+      "ja": "ロスターガイド · 解放と切り替え",
+      "ko": "로스터 가이드 · 해금과 교체",
+      "de": "Kader-Guide · Freischaltung und Wechsel",
+      "fr": "Guide du roster · Déblocages et changement",
+      "es": "Guía de plantilla · Desbloqueo y cambios",
+      "pt-BR": "Guia do elenco · Desbloqueio e troca",
+      "zh-Hant": "陣容指南 · 解鎖與切換"
+    },
+    {
+      "en": "ANANTA How characters join your crew",
+      "ja": "ANANTA キャラクターが仲間になる方法",
+      "ko": "ANANTA 캐릭터가 합류하는 방식",
+      "de": "ANANTA: Wie Charaktere der Crew beitreten",
+      "fr": "ANANTA : comment les personnages rejoignent l’équipe",
+      "es": "ANANTA: cómo se unen los personajes al equipo",
+      "pt-BR": "ANANTA: como os personagens entram para a equipe",
+      "zh-Hant": "ANANTA 角色如何加入隊伍"
+    },
+    {
+      "en": "Since there is no character gacha, the important question is how people join your crew and when you can swap them. Here is what has been described so far.",
+      "ja": "キャラクターガチャがないため、重要なのは仲間の増え方と切り替えのタイミングです。現時点で説明されている内容をまとめます。",
+      "ko": "캐릭터 가챠가 없으므로 중요한 것은 동료가 합류하는 방식과 교체 시점입니다. 지금까지 설명된 내용을 정리했습니다.",
+      "de": "Da es kein Charakter-Gacha gibt, zählt, wie Figuren zur Crew stoßen und wann sie getauscht werden können. Das ist der aktuelle Stand.",
+      "fr": "Sans gacha de personnages, l’essentiel est de savoir comment ils rejoignent l’équipe et quand les changer. Voici les informations disponibles.",
+      "es": "Al no haber gacha de personajes, la clave es cómo se unen al equipo y cuándo puedes cambiarlos. Esto es lo que se ha descrito.",
+      "pt-BR": "Sem gacha de personagens, o importante é como eles entram para a equipe e quando podem ser trocados. Veja o que foi descrito.",
+      "zh-Hant": "由於沒有角色抽卡，真正的問題會是角色如何加入隊伍，以及何時可以替換。以下是目前已說明的內容。"
+    },
+    {
+      "en": "No pulls",
+      "ja": "ガチャなし",
+      "ko": "뽑기 없음",
+      "de": "Keine Pulls",
+      "fr": "Aucun tirage",
+      "es": "Sin pulls",
+      "pt-BR": "Sem pulls",
+      "zh-Hant": "無抽卡"
+    },
+    {
+      "en": "Story & affinity",
+      "ja": "ストーリーと親密度",
+      "ko": "스토리와 호감도",
+      "de": "Story & Zuneigung",
+      "fr": "Histoire et affinité",
+      "es": "Historia y afinidad",
+      "pt-BR": "História e afinidade",
+      "zh-Hant": "劇情與好感"
+    },
+    {
+      "en": "Switching rules TBA",
+      "ja": "切り替えルールは未発表",
+      "ko": "교체 규칙 추후 공개",
+      "de": "Wechselregeln noch offen",
+      "fr": "Règles de changement à venir",
+      "es": "Reglas de cambio por anunciar",
+      "pt-BR": "Regras de troca a anunciar",
+      "zh-Hant": "切換規則待定"
+    },
+    {
+      "en": "Most characters join through the main story; others through side missions or affinity-style friendships. Some citizens can be befriended and recruited. No character requires a pull.",
+      "ja": "多くのキャラクターはメインストーリーで加入し、サイドミッションや親密度による交友で仲間になる例もあります。親しくなってスカウトできる市民もいます。ガチャで引く必要はありません。",
+      "ko": "대부분 캐릭터는 메인 스토리로 합류하고, 일부는 사이드 미션이나 호감도 기반 우정으로 합류합니다. 친해져서 영입할 수 있는 시민도 있습니다. 뽑기가 필요한 캐릭터는 없습니다.",
+      "de": "Die meisten Figuren kommen über die Hauptgeschichte dazu, andere über Nebenmissionen oder freundschaftliche Affinität. Manche Bürger können befreundet und rekrutiert werden. Keine Figur erfordert einen Pull.",
+      "fr": "La plupart des personnages rejoignent l’équipe via l’histoire principale ; d’autres passent par des missions secondaires ou des liens d’affinité. Certains citoyens peuvent devenir des amis puis être recrutés. Aucun personnage ne nécessite de tirage.",
+      "es": "La mayoría se une por la historia principal; otros, por misiones secundarias o amistades basadas en afinidad. Algunos ciudadanos pueden ser amigos y reclutados. Ningún personaje requiere pulls.",
+      "pt-BR": "A maioria entra pela história principal; outros, por missões secundárias ou amizades de afinidade. Alguns cidadãos podem ser conquistados e recrutados. Nenhum personagem exige pulls.",
+      "zh-Hant": "多數角色會隨主線加入，其他則透過支線任務或好感型友誼加入；部分市民也能結交並招募。沒有角色需要抽卡取得。"
+    },
+    {
+      "en": "The baseline: no pulls",
+      "ja": "基本：ガチャは存在しない",
+      "ko": "기본 원칙: 뽑기 없음",
+      "de": "Grundlage: keine Pulls",
+      "fr": "Le principe de base : aucun tirage",
+      "es": "La base: sin pulls",
+      "pt-BR": "A base: sem pulls",
+      "zh-Hant": "基本原則：沒有抽卡"
+    },
+    {
+      "en": "Known routes into the roster",
+      "ja": "ロスター加入の既知ルート",
+      "ko": "알려진 영입 경로",
+      "de": "Bekannte Wege in den Kader",
+      "fr": "Les voies connues pour rejoindre le roster",
+      "es": "Rutas conocidas para entrar en la plantilla",
+      "pt-BR": "Formas conhecidas de entrar no elenco",
+      "zh-Hant": "已知的隊伍加入途徑"
+    },
+    {
+      "en": "Switching in and out",
+      "ja": "メンバーの切り替え",
+      "ko": "멤버 교체",
+      "de": "Wechseln der Figuren",
+      "fr": "Changer de personnage",
+      "es": "Cambio de personajes",
+      "pt-BR": "Troca de personagens",
+      "zh-Hant": "隊員切換"
+    },
+    {
+      "en": "How to plan your crew",
+      "ja": "編成の計画方法",
+      "ko": "크루 구성 계획",
+      "de": "So planst du deine Crew",
+      "fr": "Comment planifier votre équipe",
+      "es": "Cómo planificar tu equipo",
+      "pt-BR": "Como planejar sua equipe",
+      "zh-Hant": "如何規劃隊伍"
+    },
+    {
+      "en": "What remains unconfirmed",
+      "ja": "未確認のままの情報",
+      "ko": "아직 확인되지 않은 내용",
+      "de": "Was noch unbestätigt ist",
+      "fr": "Ce qui reste à confirmer",
+      "es": "Qué sigue sin confirmarse",
+      "pt-BR": "O que permanece sem confirmação",
+      "zh-Hant": "尚未確認的部分"
+    },
+    {
+      "en": "Character acquisition is tied to play. Producer interviews describe core members arriving with the story and others being met in the city first, then recruited through missions or friendship.",
+      "ja": "キャラクターの取得はプレイと結びついています。プロデューサーのインタビューでは、中心メンバーは物語とともに加入し、それ以外はまず街で出会い、ミッションや友情を通じて仲間になると説明されています。",
+      "ko": "캐릭터 획득은 플레이와 연결됩니다. 프로듀서 인터뷰에 따르면 핵심 멤버는 스토리와 함께 합류하고, 다른 인물은 먼저 도시에서 만난 뒤 임무나 우정을 통해 영입됩니다.",
+      "de": "Der Erwerb von Figuren ist ans Spielen gebunden. In Producer-Interviews heißt es, Kernmitglieder kämen mit der Geschichte hinzu, während andere zuerst in der Stadt getroffen und dann über Missionen oder Freundschaft rekrutiert werden.",
+      "fr": "L’obtention des personnages est liée au jeu. Dans les interviews des producteurs, les membres principaux arrivent avec l’histoire ; d’autres sont d’abord rencontrés en ville, puis recrutés via des missions ou l’amitié.",
+      "es": "La obtención de personajes está ligada a jugar. En entrevistas, los productores describen que los miembros principales llegan con la historia y que otros se conocen primero en la ciudad y luego se reclutan mediante misiones o amistad.",
+      "pt-BR": "A obtenção de personagens está ligada ao gameplay. Entrevistas com produtores descrevem membros principais chegando com a história e outros conhecidos primeiro na cidade, depois recrutados por missões ou amizade.",
+      "zh-Hant": "角色取得與遊玩過程綁定。製作人訪談提到，核心成員會隨劇情加入，另一些角色則會先在城市中相遇，再透過任務或友情招募。"
+    },
+    {
+      "en": "<strong>Main story:</strong> the most direct route for core crew members.",
+      "ja": "<strong>メインストーリー：</strong>中心メンバーを迎える最も直接的なルートです。",
+      "ko": "<strong>메인 스토리:</strong> 핵심 크루 멤버를 얻는 가장 직접적인 경로입니다.",
+      "de": "<strong>Hauptgeschichte:</strong> der direkteste Weg für Kernmitglieder.",
+      "fr": "<strong>Histoire principale :</strong> la voie la plus directe pour les membres principaux.",
+      "es": "<strong>Historia principal:</strong> la ruta más directa para los miembros principales.",
+      "pt-BR": "<strong>História principal:</strong> o caminho mais direto para os membros principais.",
+      "zh-Hant": "<strong>主線劇情：</strong>取得核心隊員最直接的途徑。"
+    },
+    {
+      "en": "<strong>Side quests:</strong> completing a character’s personal chain can bring someone close to them into the crew.",
+      "ja": "<strong>サイドクエスト：</strong>キャラクターの個人クエストを進めると、その人物に近い誰かが仲間になることがあります。",
+      "ko": "<strong>사이드 퀘스트:</strong> 캐릭터 개인 연쇄 임무를 완료하면 그와 가까운 인물이 크루에 합류할 수 있습니다.",
+      "de": "<strong>Nebenquests:</strong> Der Abschluss einer persönlichen Questreihe kann eine nahestehende Figur in die Crew bringen.",
+      "fr": "<strong>Quêtes secondaires :</strong> terminer la chaîne personnelle d’un personnage peut amener un proche à rejoindre l’équipe.",
+      "es": "<strong>Misiones secundarias:</strong> completar la cadena personal de un personaje puede hacer que alguien cercano se una al equipo.",
+      "pt-BR": "<strong>Missões secundárias:</strong> concluir a cadeia pessoal de um personagem pode trazer alguém próximo para a equipe.",
+      "zh-Hant": "<strong>支線任務：</strong>完成角色的個人任務鏈，可能讓其親近之人加入隊伍。"
+    },
+    {
+      "en": "<strong>Affinity and gifts:</strong> spending time with characters or giving gifts can deepen a relationship and unlock recruitment.",
+      "ja": "<strong>親密度とプレゼント：</strong>キャラクターと過ごしたり贈り物をしたりすると関係が深まり、加入が解放されることがあります。",
+      "ko": "<strong>호감도와 선물:</strong> 캐릭터와 시간을 보내거나 선물을 주면 관계가 깊어져 영입이 열릴 수 있습니다.",
+      "de": "<strong>Zuneigung und Geschenke:</strong> Zeit mit Figuren oder Geschenke können die Beziehung vertiefen und eine Rekrutierung freischalten.",
+      "fr": "<strong>Affinité et cadeaux :</strong> passer du temps avec des personnages ou leur offrir des cadeaux peut approfondir la relation et débloquer le recrutement.",
+      "es": "<strong>Afinidad y regalos:</strong> pasar tiempo con los personajes o darles regalos puede profundizar la relación y desbloquear el reclutamiento.",
+      "pt-BR": "<strong>Afinidade e presentes:</strong> passar tempo com personagens ou dar presentes pode aprofundar a relação e liberar o recrutamento.",
+      "zh-Hant": "<strong>好感與禮物：</strong>與角色相處或送禮可加深關係，並解鎖招募。"
+    },
+    {
+      "en": "<strong>Citizens:</strong> NetEase has described more than a hundred NPCs with their own stories; befriending one can lead to recruitment.",
+      "ja": "<strong>市民：</strong>NetEaseはそれぞれの物語を持つ100人以上のNPCがいると説明しており、仲良くなるとスカウトにつながることがあります。",
+      "ko": "<strong>시민:</strong> NetEase는 각자 이야기를 가진 NPC가 100명 이상 있다고 설명했으며, 친해지면 영입으로 이어질 수 있습니다.",
+      "de": "<strong>Bürger:</strong> NetEase hat mehr als hundert NPCs mit eigenen Geschichten beschrieben; Freundschaft kann zur Rekrutierung führen.",
+      "fr": "<strong>Citoyens :</strong> NetEase a décrit plus d’une centaine de PNJ ayant leur propre histoire ; se lier d’amitié peut mener à un recrutement.",
+      "es": "<strong>Ciudadanos:</strong> NetEase ha descrito más de cien PNJ con historias propias; hacerse amigo de uno puede llevar al reclutamiento.",
+      "pt-BR": "<strong>Cidadãos:</strong> a NetEase descreveu mais de cem NPCs com histórias próprias; fazer amizade pode levar ao recrutamento.",
+      "zh-Hant": "<strong>市民：</strong>網易描述過百名以上擁有自身故事的 NPC；與其中一人成為朋友，可能開啟招募。"
+    },
+    {
+      "en": "Switching is available during exploration and puzzle-solving, and in some scenes it can happen mid-action. Long combat missions, however, tend to keep you with one character for the duration rather than encouraging rapid swaps.",
+      "ja": "探索や謎解き中は切り替えが可能で、一部シーンでは行動中に切り替わることもあります。ただし長い戦闘ミッションでは、頻繁な交換ではなく1人のキャラクターで進める時間が長くなる傾向があります。",
+      "ko": "탐험과 퍼즐 해결 중 교체할 수 있고, 일부 장면에서는 행동 중에도 전환됩니다. 다만 긴 전투 임무에서는 빠른 교체보다 한 캐릭터로 계속 진행하는 경향이 있습니다.",
+      "de": "Der Wechsel ist bei Erkundung und Rätseln sowie in manchen Szenen mitten in der Aktion möglich. Lange Kampfmissionen halten dich aber eher bei einer Figur, statt schnelle Wechsel zu fördern.",
+      "fr": "Le changement est possible pendant l’exploration et les énigmes, et parfois en pleine action. Les longues missions de combat semblent toutefois garder un même personnage plutôt que d’encourager les permutations rapides.",
+      "es": "El cambio está disponible durante la exploración y los puzles, y en algunas escenas puede ocurrir en plena acción. Aun así, las misiones de combate largas suelen mantenerte con un personaje en lugar de fomentar cambios rápidos.",
+      "pt-BR": "A troca está disponível durante exploração e quebra-cabeças, e em algumas cenas pode ocorrer no meio da ação. Porém, missões de combate longas tendem a manter você com um personagem, em vez de incentivar trocas rápidas.",
+      "zh-Hant": "探索和解謎時可以切換角色，部分場景甚至能在行動中切換；但較長的戰鬥任務通常會讓你在一段時間內使用同一角色，而不是鼓勵快速換人。"
+    },
+    {
+      "en": "Practise switching at a safe distance first. It changes both your combat tools and your traversal options.",
+      "ja": "まずは安全な距離で切り替えを練習しましょう。戦闘手段だけでなく、移動方法も変わります。",
+      "ko": "먼저 안전한 거리에서 교체를 연습하세요. 전투 도구와 이동 방식이 모두 바뀝니다.",
+      "de": "Übe den Wechsel zuerst aus sicherer Entfernung. Er verändert sowohl Kampfwerkzeuge als auch Fortbewegungsoptionen.",
+      "fr": "Entraînez-vous d’abord au changement à distance sûre. Il modifie autant les outils de combat que les options de déplacement.",
+      "es": "Practica el cambio primero a una distancia segura. Cambia tanto tus herramientas de combate como tus opciones de movimiento.",
+      "pt-BR": "Pratique a troca primeiro a uma distância segura. Ela muda tanto as ferramentas de combate quanto as opções de locomoção.",
+      "zh-Hant": "先在安全距離練習切換；換人會同時改變戰鬥手段和移動方式。"
+    },
+    {
+      "en": "Do not judge the roster purely by early combat impressions. A character’s job mechanic may be their progression path, and a support character may matter more in city systems than in a street fight.",
+      "ja": "序盤の戦闘印象だけでロスターを判断しないでください。職業メカニクスが成長ルートになっていることや、サポート役が路上の戦闘より都市システムで重要になることがあります。",
+      "ko": "초반 전투 인상만으로 명단을 판단하지 마세요. 캐릭터의 직업 메커니즘이 성장 경로일 수 있고, 지원 캐릭터는 길거리 전투보다 도시 시스템에서 더 중요할 수 있습니다.",
+      "de": "Beurteile den Kader nicht nur nach frühen Kampfeindrücken. Die Jobmechanik kann der Entwicklungsweg einer Figur sein, und eine Support-Figur kann in Stadtsystemen wichtiger sein als im Straßenkampf.",
+      "fr": "Ne jugez pas le roster uniquement sur les premiers combats. La mécanique de métier peut être la voie de progression d’un personnage, et un soutien peut compter davantage dans les systèmes urbains que dans une rixe.",
+      "es": "No juzgues la plantilla solo por las primeras impresiones de combate. La mecánica de trabajo puede ser su ruta de progresión, y un personaje de apoyo puede importar más en los sistemas urbanos que en una pelea callejera.",
+      "pt-BR": "Não julgue o elenco apenas pelas primeiras impressões de combate. A mecânica de emprego pode ser o caminho de progressão, e um personagem de suporte pode ser mais importante nos sistemas da cidade do que numa briga.",
+      "zh-Hant": "不要只以前期戰鬥印象判斷陣容。角色的職業機制可能就是其成長路線，輔助型角色在城市系統中的重要性也可能高於街頭戰鬥。"
+    },
+    {
+      "en": "Practical tip",
+      "ja": "実践のヒント",
+      "ko": "실용적인 팁",
+      "de": "Praxistipp",
+      "fr": "Conseil pratique",
+      "es": "Consejo práctico",
+      "pt-BR": "Dica prática",
+      "zh-Hant": "實用提示"
+    },
+    {
+      "en": "When a new character joins, run one job with them immediately. It teaches their rhythm faster than repeating the same mission.",
+      "ja": "新しいキャラクターが加入したら、すぐにその人物の仕事を1つ試しましょう。同じミッションを繰り返すより、リズムを早く理解できます。",
+      "ko": "새 캐릭터가 합류하면 즉시 그 캐릭터의 직업 활동을 하나 해보세요. 같은 임무를 반복하는 것보다 리듬을 빨리 익힐 수 있습니다.",
+      "de": "Wenn eine neue Figur dazukommt, absolviere sofort einen Job mit ihr. So lernst du ihren Rhythmus schneller als durch Wiederholen derselben Mission.",
+      "fr": "Quand un nouveau personnage rejoint l’équipe, faites immédiatement une activité professionnelle avec lui. Cela enseigne son rythme plus vite que répéter la même mission.",
+      "es": "Cuando se una un personaje nuevo, realiza inmediatamente un trabajo con él. Enseña su ritmo más rápido que repetir la misma misión.",
+      "pt-BR": "Quando um novo personagem entrar, faça logo uma atividade de emprego com ele. Isso ensina o ritmo mais rápido do que repetir a mesma missão.",
+      "zh-Hant": "新角色加入後，立刻用他完成一次職業活動；這比重複同一個任務更快熟悉其節奏。"
+    },
+    {
+      "en": "The exact launch-day roster, the full affinity requirements and whether any characters are post-launch additions have not been finalised publicly. More characters are planned over time, with developers talking about long-term support.",
+      "ja": "発売日の正確なロスター、親密度条件の全容、発売後追加キャラクターの有無は公に確定していません。開発者は長期サポートとともに、今後も多くのキャラクターを追加すると話しています。",
+      "ko": "정확한 출시일 명단, 전체 호감도 요구 사항, 출시 후 추가 캐릭터 여부는 아직 공개적으로 확정되지 않았습니다. 개발진은 장기 지원과 함께 시간이 지나며 더 많은 캐릭터를 추가할 계획이라고 밝혔습니다.",
+      "de": "Der genaue Launch-Kader, alle Affinitätsanforderungen und mögliche Post-Launch-Figuren sind öffentlich noch nicht finalisiert. Die Entwickler sprechen von langfristiger Unterstützung und weiteren Figuren.",
+      "fr": "Le roster exact au lancement, l’ensemble des conditions d’affinité et les éventuels ajouts post-lancement n’ont pas été finalisés publiquement. Les développeurs évoquent un suivi sur le long terme et davantage de personnages.",
+      "es": "La plantilla exacta de lanzamiento, todos los requisitos de afinidad y si habrá personajes posteriores no se han cerrado públicamente. Los desarrolladores hablan de soporte a largo plazo y más personajes con el tiempo.",
+      "pt-BR": "O elenco exato no lançamento, todos os requisitos de afinidade e possíveis adições pós-lançamento não foram finalizados publicamente. Os desenvolvedores falam em suporte de longo prazo e mais personagens.",
+      "zh-Hant": "確切的首發陣容、完整好感條件，以及是否有角色在上市後追加，都尚未公開定案。開發團隊提到長期支援，並計劃隨時間加入更多角色。"
+    }
+  ]
+}

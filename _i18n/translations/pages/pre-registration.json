@@ -1,0 +1,373 @@
+{
+  "source": "guides/pre-registration.html",
+  "meta": {
+    "en": {
+      "title": "Pre-registration guide — ANANTA Guide Hub",
+      "description": "Pre-registration is open on the official site. Learn where to register, how milestone rewards work, and how to protect your account before launch.",
+      "ogTitle": "Pre-registration guide — ANANTA Guide Hub",
+      "ogDescription": "Where to pre-register for ANANTA, how milestone rewards usually work, and account-safety checks.",
+      "headline": "Pre-registration guide"
+    },
+    "ja": {
+      "title": "ANANTA事前登録ガイド — 登録方法・報酬・アカウント保護",
+      "description": "ANANTAの事前登録は公式サイトで受付中です。登録先、マイルストーン報酬の仕組み、リリースまでのアカウント安全対策を解説します。",
+      "ogTitle": "ANANTA事前登録ガイド — 登録方法・報酬・アカウント保護",
+      "ogDescription": "ANANTAの事前登録先、達成報酬の仕組み、アカウント保護の注意点をまとめました。",
+      "headline": "事前登録ガイド"
+    },
+    "ko": {
+      "title": "ANANTA 사전 등록 가이드 — 등록처, 보상, 계정 보안",
+      "description": "공식 사이트에서 ANANTA 사전 등록이 진행 중입니다. 등록 경로, 마일스톤 보상 방식, 출시 전 계정 보안 수칙을 정리했습니다.",
+      "ogTitle": "ANANTA 사전 등록 가이드 — 등록처, 보상, 계정 보안",
+      "ogDescription": "ANANTA 사전 등록 경로, 마일스톤 보상, 계정 안전 체크를 확인하세요.",
+      "headline": "사전 등록 가이드"
+    },
+    "de": {
+      "title": "Vorregistrierungs-Guide — ANANTA Guide Hub",
+      "description": "Die Vorregistrierung auf der offiziellen Website ist offen. Erfahre, wo du dich registrierst, wie Meilensteinbelohnungen funktionieren und wie du dein Konto schützt.",
+      "ogTitle": "Vorregistrierungs-Guide — ANANTA Guide Hub",
+      "ogDescription": "Wo du dich für ANANTA vorregistrierst, wie Belohnungen funktionieren und welche Sicherheitsregeln gelten.",
+      "headline": "Vorregistrierungs-Guide"
+    },
+    "fr": {
+      "title": "Guide de préinscription — ANANTA Guide Hub",
+      "description": "Les préinscriptions sont ouvertes sur le site officiel. Où s’inscrire, comment fonctionnent les récompenses par paliers et comment protéger votre compte avant le lancement.",
+      "ogTitle": "Guide de préinscription — ANANTA Guide Hub",
+      "ogDescription": "Où se préinscrire à ANANTA, fonctionnement des récompenses et conseils de sécurité du compte.",
+      "headline": "Guide de préinscription"
+    },
+    "es": {
+      "title": "Guía de preregistro — ANANTA Guide Hub",
+      "description": "El preregistro está abierto en el sitio oficial. Dónde registrarte, cómo funcionan las recompensas por hitos y cómo proteger tu cuenta antes del lanzamiento.",
+      "ogTitle": "Guía de preregistro — ANANTA Guide Hub",
+      "ogDescription": "Dónde preregistrarte en ANANTA, cómo funcionan las recompensas y medidas de seguridad.",
+      "headline": "Guía de preregistro"
+    },
+    "pt-BR": {
+      "title": "Guia de pré-registro — ANANTA Guide Hub",
+      "description": "O pré-registro está aberto no site oficial. Veja onde se registrar, como funcionam as recompensas por metas e como proteger sua conta antes do lançamento.",
+      "ogTitle": "Guia de pré-registro — ANANTA Guide Hub",
+      "ogDescription": "Onde fazer o pré-registro de ANANTA, como as recompensas funcionam e cuidados com a conta.",
+      "headline": "Guia de pré-registro"
+    },
+    "zh-Hant": {
+      "title": "ANANTA 預先註冊指南 — 管道、獎勵與帳號安全",
+      "description": "ANANTA 已於官方網站開放預先註冊。本文整理註冊管道、里程碑獎勵機制，以及上市前保護帳號的方法。",
+      "ogTitle": "ANANTA 預先註冊指南 — 管道、獎勵與帳號安全",
+      "ogDescription": "ANANTA 預先註冊管道、里程碑獎勵機制與帳號安全檢查重點。",
+      "headline": "預先註冊指南"
+    }
+  },
+  "rows": [
+    {
+      "en": "Pre-registration guide",
+      "ja": "事前登録ガイド",
+      "ko": "사전 등록 가이드",
+      "de": "Vorregistrierungs-Guide",
+      "fr": "Guide de préinscription",
+      "es": "Guía de preregistro",
+      "pt-BR": "Guia de pré-registro",
+      "zh-Hant": "預先註冊指南"
+    },
+    {
+      "en": "Pre-launch · Registration",
+      "ja": "リリース前 · 登録",
+      "ko": "출시 전 · 등록",
+      "de": "Vor dem Launch · Registrierung",
+      "fr": "Pré-lancement · Inscription",
+      "es": "Antes del lanzamiento · Registro",
+      "pt-BR": "Pré-lançamento · Registro",
+      "zh-Hant": "上市前 · 註冊"
+    },
+    {
+      "en": "ANANTA Pre-registration guide",
+      "ja": "ANANTA事前登録ガイド",
+      "ko": "ANANTA 사전 등록 가이드",
+      "de": "ANANTA: Vorregistrierungs-Guide",
+      "fr": "Guide de préinscription ANANTA",
+      "es": "Guía de preregistro de ANANTA",
+      "pt-BR": "Guia de pré-registro do ANANTA",
+      "zh-Hant": "ANANTA 預先註冊指南"
+    },
+    {
+      "en": "Pre-registration is open on the official site. This guide covers where to register, what milestone rewards usually mean, and how to keep your account safe while waiting for launch.",
+      "ja": "公式サイトで事前登録を受け付けています。このガイドでは登録先、マイルストーン報酬の一般的な仕組み、リリースを待つ間のアカウント保護を解説します。",
+      "ko": "공식 사이트에서 사전 등록이 진행 중입니다. 등록처, 마일스톤 보상의 일반적인 의미, 출시를 기다리는 동안 계정을 안전하게 지키는 방법을 정리했습니다.",
+      "de": "Die Vorregistrierung ist auf der offiziellen Website offen. Dieser Guide zeigt, wo du dich registrierst, was Meilensteinbelohnungen bedeuten und wie du dein Konto bis zum Launch schützt.",
+      "fr": "Les préinscriptions sont ouvertes sur le site officiel. Ce guide indique où s’inscrire, ce que signifient généralement les récompenses par paliers et comment protéger votre compte en attendant le lancement.",
+      "es": "El preregistro está abierto en el sitio oficial. Esta guía explica dónde registrarte, qué suelen significar las recompensas por hitos y cómo proteger tu cuenta mientras esperas el lanzamiento.",
+      "pt-BR": "O pré-registro está aberto no site oficial. Este guia mostra onde se registrar, o que as recompensas por metas costumam significar e como manter sua conta segura até o lançamento.",
+      "zh-Hant": "官方網站已開放預先註冊。本文說明註冊管道、里程碑獎勵的常見機制，以及等待上市期間如何保護帳號。"
+    },
+    {
+      "en": "Open now",
+      "ja": "受付中",
+      "ko": "현재 진행 중",
+      "de": "Jetzt geöffnet",
+      "fr": "Ouvert maintenant",
+      "es": "Abierto ahora",
+      "pt-BR": "Aberto agora",
+      "zh-Hant": "現已開放"
+    },
+    {
+      "en": "Official channels",
+      "ja": "公式チャンネル",
+      "ko": "공식 채널",
+      "de": "Offizielle Kanäle",
+      "fr": "Canaux officiels",
+      "es": "Canales oficiales",
+      "pt-BR": "Canais oficiais",
+      "zh-Hant": "官方管道"
+    },
+    {
+      "en": "Account safety",
+      "ja": "アカウント安全",
+      "ko": "계정 보안",
+      "de": "Kontosicherheit",
+      "fr": "Sécurité du compte",
+      "es": "Seguridad de la cuenta",
+      "pt-BR": "Segurança da conta",
+      "zh-Hant": "帳號安全"
+    },
+    {
+      "en": "Register through the official ANANTA site or the recognised store page for your region, use an email you control, and ignore third-party sites asking for your password.",
+      "ja": "ANANTA公式サイトまたは地域の正規ストアページから登録し、自分が管理するメールアドレスを使用してください。パスワードを求める第三者サイトは無視しましょう。",
+      "ko": "ANANTA 공식 사이트 또는 해당 지역의 공인 스토어 페이지에서 등록하고 본인이 관리하는 이메일을 사용하세요. 비밀번호를 요구하는 제3자 사이트는 무시하세요.",
+      "de": "Registriere dich über die offizielle ANANTA-Website oder die anerkannte Store-Seite deiner Region, verwende eine E-Mail-Adresse, die du kontrollierst, und ignoriere Drittseiten nach deinem Passwort.",
+      "fr": "Inscrivez-vous via le site officiel d’ANANTA ou la page de boutique reconnue de votre région, utilisez une adresse e-mail que vous contrôlez et ignorez les sites tiers demandant votre mot de passe.",
+      "es": "Regístrate en el sitio oficial de ANANTA o en la ficha reconocida de tu región, usa un correo que controles e ignora sitios de terceros que pidan tu contraseña.",
+      "pt-BR": "Registre-se pelo site oficial do ANANTA ou pela página oficial da loja na sua região, use um e-mail que você controla e ignore sites de terceiros pedindo sua senha.",
+      "zh-Hant": "請透過 ANANTA 官方網站或你所在地區的正規商店頁面註冊，使用自己可控制的電子郵件；不要理會要求密碼的第三方網站。"
+    },
+    {
+      "en": "Where to register",
+      "ja": "登録先",
+      "ko": "등록처",
+      "de": "Wo du dich registrierst",
+      "fr": "Où s’inscrire",
+      "es": "Dónde registrarse",
+      "pt-BR": "Onde se registrar",
+      "zh-Hant": "註冊管道"
+    },
+    {
+      "en": "How milestone rewards work",
+      "ja": "マイルストーン報酬の仕組み",
+      "ko": "마일스톤 보상 작동 방식",
+      "de": "So funktionieren Meilensteinbelohnungen",
+      "fr": "Fonctionnement des récompenses par paliers",
+      "es": "Cómo funcionan las recompensas por hitos",
+      "pt-BR": "Como funcionam as recompensas por metas",
+      "zh-Hant": "里程碑獎勵機制"
+    },
+    {
+      "en": "Pre-launch checklist",
+      "ja": "リリース前チェックリスト",
+      "ko": "출시 전 체크리스트",
+      "de": "Checkliste vor dem Launch",
+      "fr": "Check-list avant le lancement",
+      "es": "Lista de comprobación previa",
+      "pt-BR": "Checklist de pré-lançamento",
+      "zh-Hant": "上市前檢查清單"
+    },
+    {
+      "en": "Release date and platforms",
+      "ja": "リリース日と対応プラットフォーム",
+      "ko": "출시일 및 지원 플랫폼",
+      "de": "Release-Termin und Plattformen",
+      "fr": "Date de sortie et plateformes",
+      "es": "Fecha de lanzamiento y plataformas",
+      "pt-BR": "Data de lançamento e plataformas",
+      "zh-Hant": "上市日期與平台"
+    },
+    {
+      "en": "Official status",
+      "ja": "公式状況",
+      "ko": "공식 상태",
+      "de": "Offizieller Status",
+      "fr": "Statut officiel",
+      "es": "Estado oficial",
+      "pt-BR": "Status oficial",
+      "zh-Hant": "官方狀態"
+    },
+    {
+      "en": "Reroll and account reset guide",
+      "ja": "リセマラとアカウントリセットガイド",
+      "ko": "리세마라 및 계정 초기화 가이드",
+      "de": "Reroll- und Account-Reset-Guide",
+      "fr": "Guide du reroll et de réinitialisation de compte",
+      "es": "Guía de reroll y reinicio de cuenta",
+      "pt-BR": "Guia de reroll e redefinição de conta",
+      "zh-Hant": "首抽重刷與帳號重置指南"
+    },
+    {
+      "en": "Account planning",
+      "ja": "アカウント計画",
+      "ko": "계정 계획",
+      "de": "Kontoplanung",
+      "fr": "Planification du compte",
+      "es": "Planificación de cuenta",
+      "pt-BR": "Planejamento de conta",
+      "zh-Hant": "帳號規劃"
+    },
+    {
+      "en": "Beta and playtest tracker",
+      "ja": "βテスト＆プレイテスト追跡",
+      "ko": "베타 및 플레이테스트 추적",
+      "de": "Beta- und Playtest-Tracker",
+      "fr": "Suivi des bêtas et tests jouables",
+      "es": "Seguimiento de beta y pruebas",
+      "pt-BR": "Rastreador de beta e playtests",
+      "zh-Hant": "Beta 與試玩測試追蹤"
+    },
+    {
+      "en": "Tests and demos",
+      "ja": "テストとデモ",
+      "ko": "테스트 및 시연",
+      "de": "Tests und Demos",
+      "fr": "Tests et démos",
+      "es": "Pruebas y demos",
+      "pt-BR": "Testes e demos",
+      "zh-Hant": "測試與試玩"
+    },
+    {
+      "en": "Pre-launch",
+      "ja": "リリース前",
+      "ko": "출시 전",
+      "de": "Vor dem Launch",
+      "fr": "Pré-lancement",
+      "es": "Antes del lanzamiento",
+      "pt-BR": "Pré-lançamento",
+      "zh-Hant": "上市前"
+    },
+    {
+      "en": "The safest route is the official ANANTA website and the official store listing for your platform. Pre-registration is described as open globally ahead of the 15 January 2027 release.",
+      "ja": "最も安全な経路はANANTA公式サイトと、利用するプラットフォームの公式ストアページです。2027年1月15日のリリースに向けて、世界中で事前登録が開放されていると説明されています。",
+      "ko": "가장 안전한 경로는 ANANTA 공식 사이트와 사용 플랫폼의 공식 스토어 페이지입니다. 2027년 1월 15일 출시를 앞두고 전 세계에서 사전 등록이 열려 있다고 안내됩니다.",
+      "de": "Der sicherste Weg führt über die offizielle ANANTA-Website und den offiziellen Store-Eintrag deiner Plattform. Die Vorregistrierung ist vor dem Release am 15. Januar 2027 weltweit geöffnet.",
+      "fr": "La voie la plus sûre reste le site officiel d’ANANTA et la fiche officielle de la boutique de votre plateforme. Les préinscriptions sont décrites comme ouvertes mondialement avant la sortie du 15 janvier 2027.",
+      "es": "La ruta más segura es el sitio oficial de ANANTA y la ficha oficial de la tienda de tu plataforma. El preregistro está abierto globalmente antes del lanzamiento del 15 de enero de 2027.",
+      "pt-BR": "O caminho mais seguro é o site oficial do ANANTA e a página oficial da loja da sua plataforma. O pré-registro é descrito como aberto globalmente antes do lançamento em 15 de janeiro de 2027.",
+      "zh-Hant": "最安全的管道是 ANANTA 官方網站，以及你所用平台的官方商店頁面。官方表示，在2027年1月15日上市前，全球預先註冊已開放。"
+    },
+    {
+      "en": "Chinese-language players may also encounter the domestic announcement channel and TapTap reservation page. These are region-specific routes to the same game, not separate games.",
+      "ja": "中国語圏のプレイヤーは、国内向け発表チャンネルやTapTapの予約ページも見かけるかもしれません。これらは同じゲームの地域別ルートであり、別のゲームではありません。",
+      "ko": "중국어 사용자는 현지 공지 채널과 TapTap 예약 페이지를 접할 수도 있습니다. 이는 같은 게임의 지역별 경로이며 별도의 게임이 아닙니다.",
+      "de": "Chinesischsprachige Spieler finden möglicherweise auch den inländischen Ankündigungskanal und die TapTap-Reservierungsseite. Dies sind regionale Zugangswege zum selben Spiel, keine separaten Spiele.",
+      "fr": "Les joueurs sinophones peuvent aussi rencontrer le canal d’annonce national et la page de réservation TapTap. Ce sont des accès régionaux au même jeu, pas des jeux distincts.",
+      "es": "Los jugadores de habla china también pueden encontrar el canal nacional de anuncios y la página de reserva en TapTap. Son rutas regionales al mismo juego, no juegos distintos.",
+      "pt-BR": "Jogadores em chinês também podem encontrar o canal de anúncios doméstico e a página de reserva na TapTap. São caminhos regionais para o mesmo jogo, não jogos separados.",
+      "zh-Hant": "中文玩家可能還會看到中國國內發布管道與 TapTap 預約頁面。這些是同一遊戲的地區性入口，並非不同遊戲。"
+    },
+    {
+      "en": "Pre-registration campaigns typically unlock rewards when the total number of sign-ups crosses set thresholds. Rewards are usually granted to the registered account shortly after launch, not immediately.",
+      "ja": "事前登録キャンペーンでは、登録者数が一定のしきい値を超えると報酬が解放されるのが一般的です。報酬は即時ではなく、リリース後に登録済みアカウントへ付与されることが多いです。",
+      "ko": "사전 등록 캠페인은 보통 총 등록 수가 정해진 기준을 넘으면 보상이 열립니다. 보상은 즉시 지급되지 않고 출시 후 등록된 계정으로 지급되는 경우가 많습니다.",
+      "de": "Bei Vorregistrierungskampagnen werden Belohnungen typischerweise freigeschaltet, wenn die Gesamtzahl der Anmeldungen bestimmte Schwellen überschreitet. Sie werden dem registrierten Konto meist kurz nach dem Launch gutgeschrieben, nicht sofort.",
+      "fr": "Les campagnes de préinscription débloquent généralement des récompenses lorsque le nombre total d’inscriptions dépasse des paliers. Les récompenses sont souvent versées au compte inscrit peu après le lancement, pas immédiatement.",
+      "es": "Las campañas de preregistro suelen desbloquear recompensas cuando el total de inscripciones supera ciertos umbrales. Normalmente se entregan a la cuenta registrada poco después del lanzamiento, no de inmediato.",
+      "pt-BR": "Campanhas de pré-registro costumam liberar recompensas quando o total de inscrições cruza metas. As recompensas geralmente são concedidas à conta registrada pouco após o lançamento, não imediatamente.",
+      "zh-Hant": "預先註冊活動通常會在總註冊人數跨過指定門檻時解鎖獎勵。獎勵多半在上市後發放到註冊帳號，而非立即取得。"
+    },
+    {
+      "en": "Check the reward list on the official page rather than a repost.",
+      "ja": "転載ではなく公式ページの報酬リストを確認してください。",
+      "ko": "재게시물이 아니라 공식 페이지의 보상 목록을 확인하세요.",
+      "de": "Prüfe die Belohnungsliste auf der offiziellen Seite statt in einem Repost.",
+      "fr": "Vérifiez la liste des récompenses sur la page officielle plutôt que sur une republication.",
+      "es": "Comprueba la lista de recompensas en la página oficial, no en una republicación.",
+      "pt-BR": "Confira a lista de recompensas na página oficial, não em uma republicação.",
+      "zh-Hant": "請查看官方頁面的獎勵清單，而不是轉載內容。"
+    },
+    {
+      "en": "Note the deadline — some campaigns close before launch.",
+      "ja": "締め切りに注意してください。リリース前に終了するキャンペーンもあります。",
+      "ko": "마감일을 확인하세요. 일부 캠페인은 출시 전에 종료됩니다.",
+      "de": "Beachte die Frist — manche Kampagnen enden vor dem Launch.",
+      "fr": "Notez la date limite : certaines campagnes se terminent avant le lancement.",
+      "es": "Anota la fecha límite: algunas campañas terminan antes del lanzamiento.",
+      "pt-BR": "Observe o prazo: algumas campanhas terminam antes do lançamento.",
+      "zh-Hant": "留意截止時間；部分活動會在上市前結束。"
+    },
+    {
+      "en": "Keep the confirmation email; it is the simplest proof of registration if rewards are delayed.",
+      "ja": "確認メールを保管してください。報酬が遅れた場合、最も簡単な登録証明になります。",
+      "ko": "확인 이메일을 보관하세요. 보상이 지연될 때 가장 간단한 등록 증명입니다.",
+      "de": "Hebe die Bestätigungsmail auf; sie ist bei verspäteten Belohnungen der einfachste Registrierungsnachweis.",
+      "fr": "Conservez l’e-mail de confirmation : c’est la preuve d’inscription la plus simple si les récompenses tardent.",
+      "es": "Guarda el correo de confirmación: es la prueba de registro más sencilla si las recompensas se retrasan.",
+      "pt-BR": "Guarde o e-mail de confirmação; ele é a prova de registro mais simples se as recompensas atrasarem.",
+      "zh-Hant": "保留確認信；若獎勵延遲，這是最簡單的註冊證明。"
+    },
+    {
+      "en": "Never share credentials",
+      "ja": "認証情報を絶対に共有しない",
+      "ko": "로그인 정보를 공유하지 마세요",
+      "de": "Gib niemals Zugangsdaten weiter",
+      "fr": "Ne partagez jamais vos identifiants",
+      "es": "Nunca compartas credenciales",
+      "pt-BR": "Nunca compartilhe credenciais",
+      "zh-Hant": "絕不分享帳號憑證"
+    },
+    {
+      "en": "No legitimate pre-registration needs your password, a payment card, or a code sent to your phone by a stranger.",
+      "ja": "正当な事前登録で、パスワード、支払いカード、見知らぬ相手から携帯へ送られたコードが必要になることはありません。",
+      "ko": "합법적인 사전 등록은 비밀번호, 결제 카드, 낯선 사람이 휴대폰으로 보낸 코드를 요구하지 않습니다.",
+      "de": "Für eine seriöse Vorregistrierung werden weder Passwort noch Zahlungskarte oder ein Code benötigt, den dir ein Fremder aufs Handy schickt.",
+      "fr": "Aucune préinscription légitime ne demande votre mot de passe, une carte de paiement ou un code envoyé sur votre téléphone par un inconnu.",
+      "es": "Ningún preregistro legítimo necesita tu contraseña, una tarjeta de pago ni un código enviado a tu teléfono por un desconocido.",
+      "pt-BR": "Nenhum pré-registro legítimo pede sua senha, cartão de pagamento ou um código enviado ao seu celular por um estranho.",
+      "zh-Hant": "合法的預先註冊不會要求密碼、付款卡，或陌生人傳到手機的驗證碼。"
+    },
+    {
+      "en": "Use a unique password for the email account tied to your game account. Avoid logging in through links in social media comments, and do not install “beta APKs” from unofficial sources.",
+      "ja": "ゲームアカウントに紐づくメールには固有のパスワードを使ってください。SNSのコメント内リンクからのログインを避け、非公式ソースの「β版APK」をインストールしないでください。",
+      "ko": "게임 계정과 연결된 이메일에는 고유한 비밀번호를 사용하세요. 소셜 미디어 댓글의 링크로 로그인하지 말고 비공식 출처의 “베타 APK”를 설치하지 마세요.",
+      "de": "Verwende ein einzigartiges Passwort für die mit dem Spielkonto verknüpfte E-Mail. Melde dich nicht über Links in Social-Media-Kommentaren an und installiere keine „Beta-APKs“ aus inoffiziellen Quellen.",
+      "fr": "Utilisez un mot de passe unique pour l’e-mail lié à votre compte de jeu. Évitez de vous connecter via des liens dans les commentaires sur les réseaux sociaux et n’installez pas d’« APK bêta » provenant de sources non officielles.",
+      "es": "Usa una contraseña única para el correo vinculado a tu cuenta del juego. Evita iniciar sesión desde enlaces en comentarios de redes y no instales “APK beta” de fuentes no oficiales.",
+      "pt-BR": "Use uma senha exclusiva no e-mail vinculado à sua conta do jogo. Evite entrar por links em comentários de redes sociais e não instale “APKs beta” de fontes não oficiais.",
+      "zh-Hant": "遊戲帳號綁定的電子郵件應使用獨特密碼。避免透過社群留言中的連結登入，也不要安裝非官方來源的「Beta APK」。"
+    },
+    {
+      "en": "Register on the official site with your main email.",
+      "ja": "メインのメールアドレスで公式サイトに登録する。",
+      "ko": "주 이메일로 공식 사이트에 등록하세요.",
+      "de": "Registriere dich mit deiner Haupt-E-Mail auf der offiziellen Seite.",
+      "fr": "Inscrivez-vous sur le site officiel avec votre e-mail principal.",
+      "es": "Regístrate en el sitio oficial con tu correo principal.",
+      "pt-BR": "Registre-se no site oficial com seu e-mail principal.",
+      "zh-Hant": "使用主要電子郵件於官方網站註冊。"
+    },
+    {
+      "en": "Screenshot or save the reward tier list and confirmation.",
+      "ja": "報酬ティア一覧と登録確認をスクリーンショットまたは保存する。",
+      "ko": "보상 단계 목록과 등록 확인을 스크린샷으로 찍거나 저장하세요.",
+      "de": "Mache einen Screenshot der Belohnungsstufen und der Bestätigung oder speichere sie.",
+      "fr": "Capturez ou enregistrez la liste des paliers de récompenses et la confirmation.",
+      "es": "Haz captura o guarda la lista de niveles de recompensa y la confirmación.",
+      "pt-BR": "Tire print ou salve a lista de metas de recompensa e a confirmação.",
+      "zh-Hant": "截圖或保存獎勵門檻清單與註冊確認。"
+    },
+    {
+      "en": "Check your region's store page in the final week.",
+      "ja": "最後の1週間に地域のストアページを確認する。",
+      "ko": "출시 마지막 주에 지역 스토어 페이지를 확인하세요.",
+      "de": "Prüfe in der letzten Woche die Store-Seite deiner Region.",
+      "fr": "Vérifiez la page de boutique de votre région lors de la dernière semaine.",
+      "es": "Revisa la ficha de la tienda de tu región en la última semana.",
+      "pt-BR": "Confira a página da loja da sua região na última semana.",
+      "zh-Hant": "上市前最後一週檢查所在地區的商店頁面。"
+    },
+    {
+      "en": "Confirm whether your account needs to be linked before launch.",
+      "ja": "リリース前にアカウント連携が必要か確認する。",
+      "ko": "출시 전 계정 연동이 필요한지 확인하세요.",
+      "de": "Prüfe, ob dein Konto vor dem Launch verknüpft werden muss.",
+      "fr": "Vérifiez si votre compte doit être lié avant le lancement.",
+      "es": "Confirma si tu cuenta debe vincularse antes del lanzamiento.",
+      "pt-BR": "Confirme se a conta precisa ser vinculada antes do lançamento.",
+      "zh-Hant": "確認上市前是否需要先連動帳號。"
+    }
+  ]
+}

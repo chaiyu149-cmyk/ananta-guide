@@ -1,0 +1,90 @@
+{
+  "source": "news/official-character-roster.html",
+  "meta": {
+    "en": {
+      "title": "Six characters now profiled on the official site — ANANTA Guide Hub",
+      "description": "The official site currently profiles six characters: Captain, Shi Ye, Taffy, Richie, Wei Yinglong and Seymour, while earlier reveals add more names.",
+      "ogTitle": "Six official character profiles",
+      "ogDescription": "Captain, Shi Ye, Taffy, Richie, Wei Yinglong and Seymour have active profiles; other revealed names need status caveats.",
+      "headline": "Six characters now profiled on the official site"
+    },
+    "ja": {
+      "title": "公式サイトに6人のキャラクタープロフィールが公開 — ANANTA Guide Hub",
+      "description": "公式サイトには現在、キャプテン、時夜、タフィー、リキ、瓔瓏、セモアのプロフィールがあり、以前の発表にもさらに名前があります。",
+      "ogTitle": "公式プロフィールは6人",
+      "ogDescription": "キャプテン、時夜、タフィー、リキ、瓔瓏、セモアが公開中。その他の名前には状態の注意が必要です。",
+      "headline": "公式サイトに6人のキャラクタープロフィールが公開"
+    },
+    "ko": {
+      "title": "공식 사이트에 여섯 캐릭터 프로필 공개 — ANANTA Guide Hub",
+      "description": "공식 사이트에는 현재 Captain, Shi Ye, Taffy, Richie, Wei Yinglong, Seymour 프로필이 있으며, 이전 공개에도 여러 이름이 있습니다.",
+      "ogTitle": "공식 캐릭터 프로필 6개",
+      "ogDescription": "Captain, Shi Ye, Taffy, Richie, Wei Yinglong, Seymour 프로필이 활성화되어 있으며 다른 이름은 상태 확인이 필요합니다.",
+      "headline": "공식 사이트에 여섯 캐릭터 프로필 공개"
+    },
+    "de": {
+      "title": "Sechs Charaktere jetzt mit Profil auf der offiziellen Seite — ANANTA Guide Hub",
+      "description": "Die offizielle Seite profile aktuell Captain, Shi Ye, Taffy, Richie, Wei Yinglong und Seymour; frühere Reveals nennen weitere Namen.",
+      "ogTitle": "Sechs offizielle Charakterprofile",
+      "ogDescription": "Captain, Shi Ye, Taffy, Richie, Wei Yinglong und Seymour haben aktive Profile; bei anderen Namen ist der Status zu beachten.",
+      "headline": "Sechs Charaktere jetzt mit Profil auf der offiziellen Seite"
+    },
+    "fr": {
+      "title": "Six personnages désormais présentés sur le site officiel — ANANTA Guide Hub",
+      "description": "Le site officiel présente actuellement Captain, Shi Ye, Taffy, Richie, Wei Yinglong et Seymour ; des révélations antérieures ajoutent d’autres noms.",
+      "ogTitle": "Six profils officiels de personnages",
+      "ogDescription": "Captain, Shi Ye, Taffy, Richie, Wei Yinglong et Seymour ont une fiche active ; les autres noms demandent des précisions.",
+      "headline": "Six personnages désormais présentés sur le site officiel"
+    },
+    "es": {
+      "title": "Seis personajes ya tienen perfil en el sitio oficial — ANANTA Guide Hub",
+      "description": "El sitio oficial presenta actualmente a Captain, Shi Ye, Taffy, Richie, Wei Yinglong y Seymour; revelaciones anteriores añaden más nombres.",
+      "ogTitle": "Seis perfiles oficiales de personajes",
+      "ogDescription": "Captain, Shi Ye, Taffy, Richie, Wei Yinglong y Seymour tienen perfil activo; otros nombres requieren cautela sobre su estado.",
+      "headline": "Seis personajes ya tienen perfil en el sitio oficial"
+    },
+    "pt-BR": {
+      "title": "Seis personagens agora têm perfil no site oficial — ANANTA Guide Hub",
+      "description": "O site oficial apresenta atualmente Captain, Shi Ye, Taffy, Richie, Wei Yinglong e Seymour; revelações anteriores acrescentam outros nomes.",
+      "ogTitle": "Seis perfis oficiais de personagens",
+      "ogDescription": "Captain, Shi Ye, Taffy, Richie, Wei Yinglong e Seymour têm perfis ativos; outros nomes exigem cautela sobre seu status.",
+      "headline": "Seis personagens agora têm perfil no site oficial"
+    },
+    "zh-Hant": {
+      "title": "官網已列出六名角色資料 — ANANTA Guide Hub",
+      "description": "官網目前列出隊長、時夜、塔菲、里希、瓔瓏與賽默的資料；更早的公布與預告中還出現其他名字。",
+      "ogTitle": "六名官方角色資料",
+      "ogDescription": "隊長、時夜、塔菲、里希、瓔瓏與賽默已有現行檔案；其他名單需留意實裝狀態。",
+      "headline": "官網已列出六名角色資料"
+    }
+  },
+  "rows": [
+    {"en": "Roster note · Updated December 2026", "ja": "ロスター情報 · 2026年12月更新", "ko": "명단 안내 · 2026년 12월 업데이트", "de": "Kader-Hinweis · Aktualisiert Dezember 2026", "fr": "Note sur le casting · Mis à jour en décembre 2026", "es": "Nota de reparto · Actualizado en diciembre de 2026", "pt-BR": "Nota do elenco · Atualizado em dezembro de 2026", "zh-Hant": "名單說明 · 2026 年 12 月更新"},
+    {"en": "ANANTA Six characters now profiled on the official site", "ja": "ANANTA公式サイトに6人のキャラクタープロフィールが公開", "ko": "ANANTA 공식 사이트에 여섯 캐릭터 프로필 공개", "de": "ANANTA: Sechs Charaktere jetzt mit Profil auf der offiziellen Seite", "fr": "ANANTA : six personnages désormais présentés sur le site officiel", "es": "ANANTA: seis personajes ya tienen perfil en el sitio oficial", "pt-BR": "ANANTA: seis personagens agora têm perfil no site oficial", "zh-Hant": "ANANTA 官網已列出六名角色資料"},
+    {"en": "Six characters now profiled on the official site", "ja": "公式サイトに6人のキャラクタープロフィールが公開", "ko": "공식 사이트에 여섯 캐릭터 프로필 공개", "de": "Sechs Charaktere jetzt mit Profil auf der offiziellen Seite", "fr": "Six personnages désormais présentés sur le site officiel", "es": "Seis personajes ya tienen perfil en el sitio oficial", "pt-BR": "Seis personagens agora têm perfil no site oficial", "zh-Hant": "官網已列出六名角色資料"},
+    {"en": "The official site currently profiles six characters: the Captain, Shi Ye, Taffy, Richie, Wei Yinglong and Seymour. Earlier reveals and trailers add several more names.", "ja": "公式サイトには現在、キャプテン、時夜、タフィー、リキ、瓔瓏、セモアのプロフィールがあります。以前の発表やトレイラーには、さらに複数の名前が登場しています。", "ko": "공식 사이트에는 현재 캡틴, Shi Ye, 타피, 리키, Wei Yinglong, 세이머 프로필이 있습니다. 이전 공개와 트레일러에는 여러 이름이 더 등장합니다.", "de": "Die offizielle Seite profile aktuell den Captain, Shi Ye, Taffy, Richie, Wei Yinglong und Seymour. Frühere Reveals und Trailer nennen mehrere weitere Namen.", "fr": "Le site officiel présente actuellement Captain, Shi Ye, Taffy, Richie, Wei Yinglong et Seymour. Des révélations et bandes-annonces antérieures ajoutent plusieurs autres noms.", "es": "El sitio oficial presenta actualmente a Captain, Shi Ye, Taffy, Richie, Wei Yinglong y Seymour. Revelaciones y tráilers anteriores añaden varios nombres más.", "pt-BR": "O site oficial apresenta atualmente Captain, Shi Ye, Taffy, Richie, Wei Yinglong e Seymour. Revelações e trailers anteriores acrescentam vários outros nomes.", "zh-Hant": "官網目前列出隊長、時夜、塔菲、里希、瓔瓏與賽默的資料。更早的公布與預告中還出現其他數個名字。"},
+    {"en": "6 profiled", "ja": "プロフィール6人", "ko": "프로필 6명", "de": "6 mit Profil", "fr": "6 fiches", "es": "6 con perfil", "pt-BR": "6 perfis", "zh-Hant": "6 名有資料"},
+    {"en": "14 archived", "ja": "アーカイブ14件", "ko": "보관됨 14개", "de": "14 archiviert", "fr": "14 archives", "es": "14 archivados", "pt-BR": "14 arquivados", "zh-Hant": "14 筆封存"},
+    {"en": "Status labels vary", "ja": "状態表記は様々", "ko": "상태 표기 다양", "de": "Unterschiedliche Statusangaben", "fr": "Statuts variables", "es": "Etiquetas de estado variables", "pt-BR": "Rótulos de status variam", "zh-Hant": "狀態標註不一"},
+    {"en": "Six characters have active official profiles. Eight more are archived from earlier reveals and trailers; their launch status is not always confirmed.", "ja": "6人には有効な公式プロフィールがあります。さらに8人が以前の発表やトレイラーからアーカイブされていますが、ローンチ時の状態は常に確認されているわけではありません。", "ko": "여섯 캐릭터의 공식 프로필이 활성화되어 있습니다. 여덟 명은 이전 공개와 트레일러에서 보관되었으며 출시 상태가 항상 확인되지는 않았습니다.", "de": "Sechs Charaktere haben aktive offizielle Profile. Acht weitere sind aus früheren Reveals und Trailern archiviert; ihr Launch-Status ist nicht immer bestätigt.", "fr": "Six personnages ont une fiche officielle active. Huit autres sont archivés à partir de révélations et bandes-annonces antérieures ; leur statut au lancement n’est pas toujours confirmé.", "es": "Seis personajes tienen perfiles oficiales activos. Ocho más están archivados a partir de revelaciones y tráilers anteriores; su estado de lanzamiento no siempre está confirmado.", "pt-BR": "Seis personagens têm perfis oficiais ativos. Outros oito estão arquivados de revelações e trailers anteriores; seu status no lançamento nem sempre é confirmado.", "zh-Hant": "目前有六名角色具備現行官方資料，另有八名來自早期公布與預告的封存條目；其上市時狀態不一定已確認。"},
+    {"en": "The current six", "ja": "現在の6人", "ko": "현재 여섯 명", "de": "Die aktuellen Sechs", "fr": "Les six actuels", "es": "Los seis actuales", "pt-BR": "Os seis atuais", "zh-Hant": "目前六名角色"},
+    {"en": "Beyond the six", "ja": "6人以外", "ko": "여섯 명 이후", "de": "Außerhalb der Sechs", "fr": "Au-delà des six", "es": "Más allá de los seis", "pt-BR": "Além dos seis", "zh-Hant": "六名之外"},
+    {"en": "How characters are obtained", "ja": "キャラクターの入手方法", "ko": "캐릭터 획득 방법", "de": "So werden Charaktere freigeschaltet", "fr": "Comment obtenir les personnages", "es": "Cómo se obtienen los personajes", "pt-BR": "Como obter personagens", "zh-Hant": "角色取得方式"},
+    {"en": "Key visual and city overview added to the guide hub", "ja": "キービジュアルと都市概要をガイドハブに追加", "ko": "키 비주얼과 도시 개요를 가이드 허브에 추가", "de": "Key Visual und Stadtübersicht zum Guide-Hub hinzugefügt", "fr": "Visuel principal et aperçu de la ville ajoutés au guide", "es": "Imagen clave y resumen de la ciudad añadidos al centro de guías", "pt-BR": "Arte principal e visão geral da cidade adicionadas ao hub", "zh-Hant": "主視覺與城市概覽已加入攻略站"},
+    {"en": "Media", "ja": "メディア", "ko": "미디어", "de": "Medien", "fr": "Médias", "es": "Medios", "pt-BR": "Mídia", "zh-Hant": "媒體"},
+    {"en": "Overview trailer reveals the female Captain", "ja": "概要トレイラーで女性キャプテンが公開", "ko": "개요 트레일러에서 여성 캡틴 공개", "de": "Übersichtstrailer zeigt den weiblichen Captain", "fr": "La bande-annonce générale révèle la Captain féminine", "es": "El tráiler general revela a la Captain femenina", "pt-BR": "Trailer geral revela a Captain feminina", "zh-Hant": "概覽預告揭露女性隊長"},
+    {"en": "Trailer", "ja": "トレイラー", "ko": "트레일러", "de": "Trailer", "fr": "Bande-annonce", "es": "Tráiler", "pt-BR": "Trailer", "zh-Hant": "預告"},
+    {"en": "Global launch officially set for 15 January 2027", "ja": "グローバルリリースは2027年1月15日に正式決定", "ko": "글로벌 출시일 2027년 1월 15일로 공식 확정", "de": "Globaler Release offiziell auf den 15. Januar 2027 terminiert", "fr": "La sortie mondiale officiellement fixée au 15 janvier 2027", "es": "Lanzamiento global fijado oficialmente para el 15 de enero de 2027", "pt-BR": "Lançamento global marcado oficialmente para 15 de janeiro de 2027", "zh-Hant": "全球上市日正式定為 2027 年 1 月 15 日"},
+    {"en": "Release", "ja": "リリース", "ko": "출시", "de": "Release", "fr": "Sortie", "es": "Lanzamiento", "pt-BR": "Lançamento", "zh-Hant": "上市"},
+    {"en": "How characters join your crew", "ja": "キャラクターが仲間になる方法", "ko": "캐릭터가 크루에 합류하는 방법", "de": "So kommen Charaktere in deine Crew", "fr": "Comment les personnages rejoignent l’équipe", "es": "Cómo se unen los personajes a tu equipo", "pt-BR": "Como os personagens entram para a equipe", "zh-Hant": "角色如何加入隊伍"},
+    {"en": "Roster progression", "ja": "ロスター進行", "ko": "명단 진행", "de": "Kader-Fortschritt", "fr": "Progression du casting", "es": "Progresión del reparto", "pt-BR": "Progressão do elenco", "zh-Hant": "角色陣容進度"},
+    {"en": "Roster", "ja": "ロスター", "ko": "명단", "de": "Kader", "fr": "Casting", "es": "Reparto", "pt-BR": "Elenco", "zh-Hant": "角色名單"},
+    {"en": "Updated 13 Dec 2026", "ja": "2026年12月13日更新", "ko": "2026년 12월 13일 업데이트", "de": "Aktualisiert am 13.12.2026", "fr": "Mis à jour le 13 déc. 2026", "es": "Actualizado el 13 dic 2026", "pt-BR": "Atualizado em 13 dez 2026", "zh-Hant": "2026 年 12 月 13 日更新"},
+    {"en": "The official character row presents the Captain, Shi Ye, Taffy, Richie, Wei Yinglong and Seymour. Each has a short introduction and a line about their place in Nova City.", "ja": "公式のキャラクター欄にはキャプテン、時夜、タフィー、リキ、瓔瓏、セモアが並びます。それぞれ短い紹介と、新啓での位置づけに関する一文があります。", "ko": "공식 캐릭터 목록에는 캡틴, Shi Ye, 타피, 리키, Wei Yinglong, 세이머가 있습니다. 각 캐릭터에는 짧은 소개와 신계에서의 위치를 설명하는 문장이 있습니다.", "de": "Die offizielle Charakterreihe zeigt Captain, Shi Ye, Taffy, Richie, Wei Yinglong und Seymour. Jeder hat eine kurze Einleitung und einen Satz zur Rolle in Nova City.", "fr": "La rangée officielle présente Captain, Shi Ye, Taffy, Richie, Wei Yinglong et Seymour. Chacun dispose d’une courte introduction et d’une phrase sur sa place à Nova City.", "es": "La fila oficial de personajes presenta a Captain, Shi Ye, Taffy, Richie, Wei Yinglong y Seymour. Cada uno tiene una breve introducción y una línea sobre su lugar en Nova City.", "pt-BR": "A fileira oficial de personagens apresenta Captain, Shi Ye, Taffy, Richie, Wei Yinglong e Seymour. Cada um tem uma breve introdução e uma frase sobre seu lugar em Nova City.", "zh-Hant": "官方角色列展示隊長、時夜、塔菲、里希、瓔瓏與賽默。每個角色都有簡短介紹，以及一句關於其在新啟中位置的描述。"},
+    {"en": "The Captain can be played as a male or female version; the female option was shown publicly in late 2026.", "ja": "キャプテンは男性版または女性版でプレイでき、女性版は2026年後半に公開されました。", "ko": "캡틴은 남성 또는 여성 버전으로 플레이할 수 있으며, 여성 옵션은 2026년 말에 공개되었습니다.", "de": "Der Captain kann in einer männlichen oder weiblichen Version gespielt werden; die weibliche Option wurde Ende 2026 öffentlich gezeigt.", "fr": "Le Captain peut être joué en version masculine ou féminine ; l’option féminine a été montrée publiquement fin 2026.", "es": "Captain puede jugarse en versión masculina o femenina; la opción femenina se mostró públicamente a finales de 2026.", "pt-BR": "Captain pode ser jogado nas versões masculina ou feminina; a opção feminina foi mostrada publicamente no fim de 2026.", "zh-Hant": "隊長可選擇男性或女性版本；女性選項已於 2026 年底公開展示。"},
+    {"en": "Earlier material profiled Alan, Bansy, Dila, Mechanika and Ringo. Trailers and press coverage also name Aileen and Lykaia, alongside several characters who have never received an official profile. Those entries remain useful for tracking the world and the cast, but their playable status should be read carefully.", "ja": "以前の資料ではAlan、Bansy、Dila、Mechanika、Ringoが紹介されています。トレイラーや報道ではAileenとLykaia、さらに公式プロフィールが一度もない複数のキャラクターも名前を挙げられています。これらの項目は世界観やキャストを追うのに役立ちますが、プレイアブル状態には注意が必要です。", "ko": "이전 자료에는 Alan, Bansy, Dila, Mechanika, Ringo 프로필이 있었습니다. 트레일러와 보도에는 Aileen, Lykaia와 함께 공식 프로필이 없는 여러 캐릭터도 등장합니다. 이 항목들은 세계와 캐스트를 추적하는 데 유용하지만 플레이 가능 상태는 신중히 읽어야 합니다.", "de": "Früheres Material profile Alan, Bansy, Dila, Mechanika und Ringo. Trailer und Presse nennen außerdem Aileen und Lykaia sowie mehrere Charaktere ohne eigenes offizielles Profil. Diese Einträge bleiben für Welt und Kader nützlich, doch ihr Spielbarkeitsstatus ist vorsichtig zu lesen.", "fr": "Des documents antérieurs présentaient Alan, Bansy, Dila, Mechanika et Ringo. Les bandes-annonces et la presse nomment aussi Aileen et Lykaia, ainsi que plusieurs personnages sans fiche officielle. Ces entrées restent utiles pour suivre l’univers et le casting, mais leur statut jouable doit être lu avec prudence.", "es": "Material anterior presentó a Alan, Bansy, Dila, Mechanika y Ringo. Tráilers y prensa también nombran a Aileen y Lykaia, junto con varios personajes que nunca recibieron perfil oficial. Estas entradas siguen siendo útiles para seguir el mundo y el reparto, pero su estado jugable debe leerse con cautela.", "pt-BR": "Materiais anteriores apresentaram Alan, Bansy, Dila, Mechanika e Ringo. Trailers e imprensa também nomeiam Aileen e Lykaia, além de vários personagens que nunca receberam perfil oficial. Essas entradas seguem úteis para acompanhar o mundo e o elenco, mas seu status jogável deve ser lido com cautela.", "zh-Hant": "早期資料曾介紹亞蘭、班茜、狄菈、梅卡妮卡 與林檎。預告與媒體報導也提到愛琳和萊卡婭，以及數名從未獲得官方檔案的角色。這些條目仍可用於追蹤世界觀與陣容，但其可遊玩狀態應謹慎解讀。"},
+    {"en": "Label, not guess", "ja": "推測ではなく区分表示", "ko": "추측이 아닌 상태 표시", "de": "Kennzeichnung statt Ratearbeit", "fr": "Une étiquette, pas une supposition", "es": "Etiqueta, no suposición", "pt-BR": "Rótulo, não palpite", "zh-Hant": "標註狀態，而非猜測"},
+    {"en": "This site marks each entry as confirmed, announced or unconfirmed. A name on this site is never a promise that the character is playable at launch.", "ja": "当サイトでは各項目を確認済み、発表済み、未確認として区別します。サイトに名前があることは、ローンチ時のプレイアブルを約束するものではありません。", "ko": "이 사이트는 각 항목을 확인됨, 발표됨, 미확인으로 표시합니다. 사이트에 이름이 있다고 해서 출시 시 플레이 가능하다는 약속은 아닙니다.", "de": "Diese Seite kennzeichnet jeden Eintrag als bestätigt, angekündigt oder unbestätigt. Ein Name auf dieser Seite ist keine Zusage, dass die Figur zum Launch spielbar ist.", "fr": "Ce site marque chaque entrée comme confirmée, annoncée ou non confirmée. Un nom présent sur le site ne promet pas que le personnage soit jouable au lancement.", "es": "Este sitio marca cada entrada como confirmada, anunciada o no confirmada. Que un nombre aparezca aquí no garantiza que el personaje sea jugable en el lanzamiento.", "pt-BR": "Este site marca cada entrada como confirmada, anunciada ou não confirmada. Um nome no site não é uma promessa de que o personagem seja jogável no lançamento.", "zh-Hant": "本站將每個條目標示為已確認、已公布或未確認。網站上出現某個名字，並不代表該角色一定會在上市時可遊玩。"},
+    {"en": "NetEase has repeatedly said that ANANTA does not use a character gacha. Most characters join through the main story; others through side quests, affinity and city interactions.", "ja": "NetEaseはANANTAにキャラクターガチャがないと繰り返し述べています。ほとんどのキャラクターはメインストーリーで加入し、その他はサイドクエスト、親密度、都市での交流を通じて加入します。", "ko": "NetEase는 ANANTA에 캐릭터 가챠가 없다고 반복해서 밝혔습니다. 대부분 캐릭터는 메인 스토리로 합류하고, 다른 캐릭터는 사이드 퀘스트, 호감도, 도시 상호작용을 통해 합류합니다.", "de": "NetEase hat wiederholt erklärt, dass ANANTA kein Charakter-Gacha verwendet. Die meisten Charaktere kommen über die Hauptgeschichte dazu, andere über Nebenquests, Affinität und Stadtinteraktionen.", "fr": "NetEase a répété qu’ANANTA n’utilisait pas de gacha de personnages. La plupart des personnages rejoignent l’équipe via l’histoire principale ; d’autres via des quêtes secondaires, l’affinité et les interactions en ville.", "es": "NetEase ha dicho repetidamente que ANANTA no usa gacha de personajes. La mayoría se une mediante la historia principal; otros, mediante misiones secundarias, afinidad e interacciones en la ciudad.", "pt-BR": "A NetEase disse repetidamente que o ANANTA não usa gacha de personagens. A maioria entra pela história principal; outros, por missões secundárias, afinidade e interações na cidade.", "zh-Hant": "NetEase 已多次表示 ANANTA 不使用角色轉蛋。多數角色會隨主線故事加入，其他角色則透過支線任務、好感度與城市互動加入。"}
+  ]
+}

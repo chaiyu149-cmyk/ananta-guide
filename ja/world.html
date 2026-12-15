@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="night">
+<head>
+<meta charset="UTF-8">
+<meta name="site-root" content="../">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANANTAインタラクティブマップ — ANANTA Guide Hub</title>
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon.png">
+<link rel="icon" type="image/x-icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/android-chrome-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="../assets/android-chrome-512.png">
+<meta name="description" content="ANANTAの計画中マップ。マーカー種別、新啓／重霄の切り替え、共有ピン、公式都市情報をまとめます。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ANANTAインタラクティブマップ — ANANTA Guide Hub">
+<meta property="og:description" content="計画中のマップ機能と新啓・重霄の確定情報。">
+<meta property="og:image" content="https://anantacompass.com/assets/kv.webp">
+<link rel="canonical" href="https://anantacompass.com/ja/world.html">
+<link rel="alternate" hreflang="en" href="https://anantacompass.com/world.html">
+<link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/world.html">
+<link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/world.html">
+<link rel="alternate" hreflang="de" href="https://anantacompass.com/de/world.html">
+<link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/world.html">
+<link rel="alternate" hreflang="es" href="https://anantacompass.com/es/world.html">
+<link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/world.html">
+<link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/world.html">
+<link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/world.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/world.html">
+<link rel="alternate" hreflang="x-default" href="https://anantacompass.com/world.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/base.css?v=20261215-home-search5">
+<link rel="stylesheet" href="../css/i18n.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTAプレイヤー向けの独立したファン制作攻略・データサイト。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"CollectionPage","name":"ANANTAインタラクティブマップ","description":"ANANTAの計画中マップ。マーカー種別、新啓／重霄の切り替え、共有ピン、公式都市情報をまとめます。","headline":"ANANTAインタラクティブマップ","inLanguage":"ja"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
+  <meta property="og:site_name" content="ANANTA Guide Hub">
+  <meta property="og:url" content="https://anantacompass.com/ja/world.html">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="ANANTA Guide Hubのホーム">
+      <span class="mark"><img width="128" height="128" src="../assets/logo.png" alt=""></span>
+      <span class="brand-txt">ANANTA<small>ガイドハブ · フィールドターミナル</small></span>
+    </a>
+    <button class="menubtn" id="menuBtn" aria-label="メニューを切り替え">☰</button>
+    <nav id="nav">
+      <a href="guides.html">ガイド</a>
+      <a href="characters.html">キャラクター＆勢力</a>
+      <a href="world.html">インタラクティブマップ</a>
+      <a href="vehicles.html">乗り物</a>
+      <a href="weapons.html">武器</a>
+      <a href="tools.html">ツール</a>
+      <a href="news.html">ニュース</a>
+    </nav>
+    <div class="htools">
+      <div id="langSwitcher" class="lang-switch"><details><summary>日本語</summary><div class="lang-list"><a href="../world.html" hreflang="en">English</a><a href="world.html" hreflang="ja" aria-current="page">日本語</a><a href="../ko/world.html" hreflang="ko">한국어</a><a href="../de/world.html" hreflang="de">Deutsch</a><a href="../fr/world.html" hreflang="fr">Français</a><a href="../es/world.html" hreflang="es">Español</a><a href="../pt-br/world.html" hreflang="pt-BR">Português (Brasil)</a><a href="../zh-hant/world.html" hreflang="zh-TW">繁體中文</a></div></details></div>
+      <button class="tbtn" id="themeBtn" aria-label="昼モードに切り替え" title="昼モードに切り替え">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="pagehead">
+  <div class="wrap">
+    <nav class="crumb"><a href="index.html">ホーム</a><span>›</span><span>インタラクティブマップ</span></nav>
+    <div class="kicker">ツール · リリース前状況</div>
+    <h1>ANANTAインタラクティブマップ</h1>
+    <p class="lede"><b style="color:var(--accent)">インタラクティブマップはリリース後の提供を予定しています。</b></p>
+    <div class="chips"><span class="chip2 hi">提供予定機能</span><span class="chip2">2都市</span><span class="chip2">共有可能なマーカー</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap article">
+    <article class="prose">
+      <div class="artmeta"><span class="chip2 hi">マップ状況</span><span class="chip2">リリース前</span><span class="when">2026年12月13日更新</span></div>
+      <div class="qbox"><h3>マップはもう使える？</h3><p><strong>いいえ。</strong>インタラクティブマップは、ANANTAが<strong>2027年1月15日</strong>にリリースされた後に向けて計画しているツールです。このページに動作するマップはありません。以下では構築予定の機能と、現時点で確認できる都市情報を案内します。</p></div>
+
+      <h2 id="plan">マップに予定している内容</h2>
+      <p>ゲームがリリースされ、街の構造を検証でき次第、マーカー絞り込み、都市切り替え、任意の場所のワンクリック共有を提供する予定です。</p>
+      <div class="systems">
+        <div class="sys rv"><div class="ico">01</div><h3>マーカーカテゴリー</h3><p>乗り物、武器、収集物、ショップ、イベントなどの種類で絞り込み。カテゴリーごとにレイヤーを分け、ルートを見やすく保ちます。</p></div>
+        <div class="sys rv"><div class="ico">02</div><h3>都市の切り替え</h3><p>同じ画面で<a class="inline" href="cities/nova-city.html">新啓</a>と<a class="inline" href="cities/chongxiao.html">重霄</a>を切り替えられ、フィルターや表示位置を維持します。</p></div>
+        <div class="sys rv"><div class="ico">03</div><h3>マーカーを共有</h3><p>個別マーカーへのリンクをコピーして、収集物、店、イベント会場などの正確な場所をフレンドに送信。スクリーンショットは不要です。</p></div>
+      </div>
+      <p>それまでの間は、このページでマップの予定機能と各都市の現時点の既知情報を確認できます。</p>
+
+      <h2 id="before">マップ公開前に：2つの都市</h2>
+      <p>ツールが公開されるまでは、確定情報を読むのが最善の準備です。各都市ページには公式エリア、ランドマーク、交通情報をまとめ、各主張の出典を修正・情報源ページに記録しています。</p>
+      <p>新啓はリリース時の密集した沿岸都市で、公式資料では<strong>城中区</strong>と<strong>夕速区</strong>が挙げられています。重霄は中国の都市から着想を得た第2の大都市で、公式エリアは<strong>明浦区</strong>、<strong>未瀾湖</strong>、<strong>龍棲村</strong>です。</p>
+    </article>
+    <aside class="aside">
+      <div class="card"><h4>このページの内容</h4><div class="toc">
+        <a href="#plan">マップに予定している内容</a><a href="#before">Before the map</a><a href="#cities">都市を探索</a><a href="#areas">エリア早見</a><a href="#faq-preview">マップFAQ</a>
+      </div></div>
+      <div class="card"><h4>都市ページ</h4><div class="minichars">
+        <a href="cities/nova-city.html"><span><b>新啓</b><small>城中区 · 夕速区</small></span></a>
+        <a href="cities/chongxiao.html"><span><b>重霄</b><small>明浦区 · 未瀾湖 · 龍棲村</small></span></a>
+      </div></div>
+      <div class="card"><h4>発売時</h4><p style="font-size:12.5px;color:var(--ink2);line-height:1.65">2027年1月15日 · 2都市 · 昼夜 · 自由探索。</p></div>
+    </aside>
+  </div>
+</section>
+
+<section id="cities" style="background:var(--bg2);border-block:1px solid var(--line2)">
+  <div class="wrap">
+    <div class="sec-head rv"><div>
+      <h2><span class="num">01</span>都市を探索</h2>
+      <p>ヘッダーの昼夜切り替えで、両方のカードとガイド全体の雰囲気を変更できます。</p>
+    </div></div>
+    <div class="cities">
+      <a class="city rv" href="cities/nova-city.html"><img width="1400" height="788" src="../assets/city-nova.webp" alt="新啓 skyline across the water" loading="lazy"><div class="city-txt"><div class="kicker">ロケーションA · リリース時にプレイ可能</div><h3>新啓</h3><p>ガラスの高層ビルと生活道路が入り混じる密集した近代都市。この世界の明るく慌ただしい一面であり、プレイヤーが最初に探索する都市です。</p><div class="areas"><span>城中区</span><span>夕速区</span><span>昼夜フルサイクル</span></div></div></a>
+      <a class="city rv" href="cities/chongxiao.html"><img width="1400" height="687" src="../assets/city-chongxiao-wide.webp" alt="重霄 lake and skyline" loading="lazy"><div class="city-txt"><div class="kicker">ロケーションB · 第2の大都市</div><h3>重霄</h3><p>水辺、緑の丘、古い街並みが近代都市と並び、まったく異なるリズムを生む。3つの公式エリアの舞台でもあります。</p><div class="areas"><span>明浦区</span><span>未瀾湖</span><span>龍棲村</span></div></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="areas" style="background:var(--bg2);border-block:1px solid var(--line2)">
+  <div class="wrap">
+    <div class="sec-head rv"><div>
+      <h2><span class="num">02</span>エリア早見</h2>
+      <p>公式資料で名前が挙げられた5つのエリア。カードをタップすると各都市ページの詳細を開けます。</p>
+    </div></div>
+    <div class="areagrid">
+      <a class="area rv" href="cities/nova-city.html#official-areas"><img width="1400" height="789" src="../assets/area-downtown.webp" alt="城中区, 新啓" loading="lazy"><div class="area-txt"><span class="chip2 hi">新啓</span><h3>城中区</h3><p>明るく歩きやすい中心部で、待ち合わせ、食事、人間観察の場が詰まり、初めての訪問者でも常連のように迎えられます。</p></div></a>
+      <a class="area rv" href="cities/nova-city.html#official-areas"><img width="1400" height="788" src="../assets/area-veluxity.webp" alt="夕速区, 新啓" loading="lazy"><div class="area-txt"><span class="chip2 hi">新啓</span><h3>夕速区</h3><p>新啓のより刺激的な側面。整ったショッピング街の代わりにストリートレースや格闘クラブが並び、危険を楽しみたい訪問者向けの場所です。</p></div></a>
+      <a class="area rv" href="cities/chongxiao.html#official-areas"><img width="1400" height="789" src="../assets/area-mingpu.webp" alt="明浦区, 重霄" loading="lazy"><div class="area-txt"><span class="chip2 hi">重霄</span><h3>明浦区</h3><p>ガラスの高層ビルと古いレンガの路地が同じ水辺に並び、最先端テクノロジー企業の隣に霊境監督機構があります。</p></div></a>
+      <a class="area rv" href="cities/chongxiao.html#official-areas"><img width="1400" height="788" src="../assets/area-weilan.webp" alt="未瀾湖, 重霄" loading="lazy"><div class="area-txt"><span class="chip2 hi">重霄</span><h3>未瀾湖</h3><p>凌雲マップの真珠。丘、湖水、八崇塔の倒影が広がり、景色は人を集めますが、湖にまつわる伝説が強く印象に残ります。</p></div></a>
+      <a class="area rv" href="cities/chongxiao.html#official-areas"><img width="1400" height="788" src="../assets/area-longqi.webp" alt="龍棲村, 重霄" loading="lazy"><div class="area-txt"><span class="chip2 hi">重霄</span><h3>龍棲村</h3><p>白壁と黒い瓦屋根が古い暮らしの習慣を残し、静かな避難所のような場所です。魏英龍が子どもたちの面倒を見る寺と結びついています。</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="faq-preview">
+  <div class="wrap">
+    <div class="sec-head rv"><div>
+      <h2><span class="num">03</span>マップFAQ</h2>
+      <p>ツール公開前の簡潔な回答。</p>
+    </div></div>
+    <div class="answers">
+      <div class="ans rv"><h3>マップはいつ登場する？</h3><p>リリース後の提供を予定しています。ツール自体の日程は未発表のため、初日機能ではなくリリース後プロジェクトとして扱ってください。</p></div>
+      <div class="ans rv"><h3>両方の都市が載る？</h3><p>予定では、新啓と重霄を1つのインターフェースにまとめ、都市切り替えと共通のマーカー絞り込みを提供します。</p></div>
+      <div class="ans rv"><h3>場所を共有できる？</h3><p>はい。任意のマーカーへの直接リンク共有を予定しています。それまでは該当する都市ページへリンクし、ランドマークを説明してください。</p></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>このサイトについて</h4>
+        <p>ANANTA ガイド Hubは、ファンによる独立した攻略サイトです。NetEaseまたはNaked Rainとの提携、承認、支援関係はありません。ANANTAおよび関連素材の商標・著作権は各権利者に帰属します。</p>
+      </div>
+      <div>
+        <h4>探す</h4>
+        <p><a href="guides.html">ガイド</a><br><a href="characters.html">キャラクターと勢力</a><br><a href="world.html">インタラクティブマップ</a><br><a href="videos.html">公式動画</a><br><a href="vehicles.html">乗り物</a><br><a href="weapons.html">武器</a><br><a href="news.html">最新ニュース</a><br><a href="index.html#faq">FAQ</a></p>
+      </div>
+      <div>
+        <h4>サイト</h4>
+        <p><a href="index.html">ホーム</a><br><a href="https://www.anantagame.com/" target="_blank" rel="noopener">公式サイト</a><br><a href="corrections-sources.html">修正と情報源</a><br><a href="corrections-sources.html#about">このサイトについて</a><br><a href="privacy-policy.html">プライバシーポリシー</a><br><a href="terms-of-service.html">利用規約</a><br><a href="contact.html">お問い合わせ</a></p>
+      </div>
+    </div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>お問い合わせ： <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · 最終更新：2026年12月13日。</span></div>
+  </div>
+</footer>
+<dialog class="vm" id="videoModal" aria-label="Video player">
+  <div class="vm-frame" data-vm-frame></div>
+  <div class="vm-info">
+    <div class="vm-meta"><p class="vm-title" data-vm-title></p><p class="vm-channel" data-vm-channel></p></div>
+    <a class="vm-watch" data-vm-watch href="https://www.youtube.com/" target="_blank" rel="noopener">YouTubeで見る ↗</a>
+    <button type="button" class="vm-close" data-vm-close aria-label="Close video">×</button>
+  </div>
+</dialog>
+<script src="../js/i18n/home.ja.js"></script>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/search-index.js"></script>
+<script src="../js/search.js?v=20261215-home-search5"></script>
+</body>
+</html>

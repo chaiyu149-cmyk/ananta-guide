@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="night">
+<head>
+<meta charset="UTF-8">
+<meta name="site-root" content="../">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANANTA（無限大）攻略ガイド — リリース日・キャラ・都市・勢力 — ANANTA Guide Hub</title>
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon.png">
+<link rel="icon" type="image/x-icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/android-chrome-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="../assets/android-chrome-512.png">
+<meta name="description" content="ANANTAプレイヤー向けの独立攻略・データベース。リリース日、18人のキャラクター、2つの都市、勢力、マップ、実用ガイドをまとめています。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ANANTA（無限大）攻略ガイド — リリース日・キャラ・都市・勢力 — ANANTA Guide Hub">
+<meta property="og:description" content="ANANTAのリリース日、キャラクター、都市、勢力、マップ、攻略情報をまとめた独立ファンサイト。">
+<meta property="og:image" content="https://anantacompass.com/kv.webp">
+<link rel="canonical" href="https://anantacompass.com/ja/">
+<link rel="alternate" hreflang="en" href="https://anantacompass.com/">
+<link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/">
+<link rel="alternate" hreflang="de" href="https://anantacompass.com/de/">
+<link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/">
+<link rel="alternate" hreflang="es" href="https://anantacompass.com/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/">
+<link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/">
+<link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/">
+<link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://anantacompass.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/base.css?v=20261215-search-i18n-5">
+<link rel="stylesheet" href="../css/i18n.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTAプレイヤー向けの独立したファン制作攻略・データサイト。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ANANTAのリリース日はいつですか？","acceptedAnswer":{"@type":"Answer","text":"ANANTAは2027年1月15日にPC、PS5、iOS、Androidでグローバルリリースされます。"}}]},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
+<style>
+.chr-link{display:block;border-radius:9px}
+.chr-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.note-sub{font-size:10px;color:var(--muted);letter-spacing:.12em;margin-top:2px}
+.hero h1{font-size:clamp(38px,4.4vw,58px);line-height:1.02}
+.hero h1 em{display:block;font-size:.66em;line-height:1.06;margin-top:6px}
+@media(max-width:680px){.hero h1{font-size:clamp(30px,8.4vw,42px)}}
+.tool-entry{min-height:340px}
+.tool-entry img{object-position:62% 12%}
+@media(max-width:680px){.tool-entry{min-height:250px}.tool-entry img{object-position:62% center}}
+</style>
+  <meta property="og:site_name" content="ANANTA Guide Hub">
+  <meta property="og:url" content="https://anantacompass.com/ja/">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="ANANTA Guide Hubのホーム">
+      <span class="mark"><img width="128" height="128" src="../assets/logo.png" alt=""></span>
+      <span class="brand-txt">ANANTA<small>ガイドハブ · フィールドターミナル</small></span>
+    </a>
+    <button class="menubtn" id="menuBtn" aria-label="メニューを切り替え">☰</button>
+    <nav id="nav">
+      <a href="guides.html">ガイド</a>
+      <a href="characters.html">キャラクター＆勢力</a>
+      <a href="world.html">インタラクティブマップ</a>
+      <a href="vehicles.html">乗り物</a>
+      <a href="weapons.html">武器</a>
+      <a href="tools.html">ツール</a>
+      <a href="news.html">ニュース</a>
+    </nav>
+    <div class="htools">
+      <div id="langSwitcher" class="lang-switch"><details><summary>日本語</summary><div class="lang-list"><a href="../index.html" hreflang="en">English</a><a href="index.html" hreflang="ja" aria-current="page">日本語</a><a href="../ko/index.html" hreflang="ko">한국어</a><a href="../de/index.html" hreflang="de">Deutsch</a><a href="../fr/index.html" hreflang="fr">Français</a><a href="../es/index.html" hreflang="es">Español</a><a href="../pt-br/index.html" hreflang="pt-BR">Português (Brasil)</a><a href="../zh-hant/index.html" hreflang="zh-TW">繁體中文</a></div></details></div>
+      <button class="tbtn" id="themeBtn" aria-label="昼モードに切り替え" title="昼モードに切り替え">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="top">
+<section class="hero">
+  <img width="1600" height="877" class="hero-img" src="../assets/kv.webp" alt="ANANTA key visual: the cast together in a sunlit city by the water" fetchpriority="high">
+  <div class="wrap hero-inner">
+    <div class="panel rv">
+      <span class="corner c1"></span><span class="corner c2"></span>
+      <div class="kicker">● ANANTAプレイヤー向けのガイド、ツール、マップ、コミュニティ攻略ルート</div>
+      <h1>ANANTA <em>攻略・Wiki・データベース</em></h1>
+      <div class="hero-tag">都市型オープンワールド · 2027.01.15</div>
+      <p class="hero-desc">NetEaseの都市型オープンワールドRPGを独立した立場で解説。リリース日、全キャラクター、2つの都市、勢力、マップ、実用ガイドを、プレイヤー目線で分かりやすくまとめます。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="guides.html">ガイドを開く <span>↗</span></a>
+        <a class="btn btn-ghost" href="#characters">キャラクターを見る</a>
+      </div>
+    </div>
+  </div>
+  <div class="hud">
+    <div class="wrap hud-in">
+      <div class="hud-label">グローバルリリースまで<b>2027年1月15日</b></div>
+      <div class="cd" aria-label="Countdown to release">
+        <div><b id="cdD">—</b><span>日</span></div>
+        <div><b id="cdH">—</b><span>時</span></div>
+        <div><b id="cdM">—</b><span>分</span></div>
+        <div><b id="cdS">—</b><span>秒</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-search-band" aria-label="Site search">
+  <div class="wrap">
+    <div class="search search-home" data-search-home>
+      <input id="siteSearch" type="search" placeholder="ANANTAを検索…" aria-label="ANANTA Guide Hubを検索" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="srchPop">
+    </div>
+  </div>
+</section>
+
+<section id="answers">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2><span class="num">01</span>ANANTAについて</h2>
+      <p>プレイヤーが最もよく聞く質問に、公式情報とコミュニティ情報をもとに先回りして回答。推測には明確にラベルを付け、事実のようには扱いません。</p>
+    </div>
+    <div class="answers" id="answerGrid">
+      <article class="ans rv" data-search="release date launch time when releases january 15">
+        <div class="idx">Q / リリース</div>
+        <h3>ANANTAのリリース日はいつですか？</h3>
+        <p>グローバルリリースは<strong>2027年1月15日</strong>、PC・PS5・iOS・Androidです。正確な時刻は公式未発表のため、具体的な時刻は非公式情報として扱ってください。</p>
+        <div class="foot"><span>クイック事実</span></div>
+      </article>
+      <article class="ans rv" data-search="free to play gacha microtransactions is it free pay">
+        <div class="idx">Q / 料金</div>
+        <h3>ANANTAは無料？ガチャはある？</h3>
+        <p>はい、基本プレイ無料で、開発者は<strong>キャラガチャはない</strong>と説明しています。Google Playには「ランダムなアイテム」を含む購入が記載されていますが、キャラクター獲得ガチャとは別の問題です。</p>
+        <div class="foot"><span>クイック事実</span></div>
+      </article>
+      <article class="ans rv" data-search="system requirements pc specs dlss minimum recommended">
+        <div class="idx">Q / 動作環境</div>
+        <h3>PCの必要スペックは？</h3>
+        <p>グローバル公式スペックは未発表で、SteamではCPU・GPUが<strong>TBD</strong>のままです。Windows 10/11 64-bitとDLSS 4.5対応は確認済み。地域ストアの数値は暫定情報です。</p>
+        <div class="foot"><span>クイック事実</span></div>
+      </article>
+      <article class="ans rv" data-search="platforms ps5 xbox mobile pc android ios">
+        <div class="idx">Q / 対応機種</div>
+        <h3>対応プラットフォームは？</h3>
+        <p><strong>PC、PlayStation 5、iOS、Android</strong>が確認済み。Xbox版は発表されていません。クロスプラットフォームプレイの詳細は公式確認待ちです。</p>
+        <div class="foot"><span>クイック事実</span></div>
+      </article>
+      <article class="ans rv" data-search="characters list playable roster captain taffy richie seymour shi ye wei yinglong">
+        <div class="idx">Q / キャラ</div>
+        <h3>キャラクターは何人？</h3>
+        <p>公式サイトでは6人が紹介されています。<strong>キャプテン、タフィー、リキ、セモア</strong>はプレイアブル確定。時夜と魏瓔瓏のプレイアブル可否は未発表です。</p>
+        <div class="foot"><span>クイック事実</span></div>
+      </article>
+      <article class="ans rv" data-search="map cities areas nova city chongxiao weilan lake mingpu downtown">
+        <div class="idx">Q / 世界</div>
+        <h3>マップはどんな世界？</h3>
+        <p>2つの都市です。<strong>新啓</strong>（ダウンタウン、Veluxity Zone）と<strong>重霄</strong>（凌雲、Mingpu District、Weilan Lake、Longqi Village）。</p>
+        <div class="foot"><span>クイック事実</span></div>
+      </article>
+    </div>
+    
+  </div>
+</section>
+
+<section class="chars" id="characters">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><h2><span class="num">02</span>キャラクター一覧</h2>
+      <p>公式サイトの6人のプロフィール。カードを開くと詳細を確認できます。完全なロスターは18人です。</p></div>
+      <a class="sec-action" href="characters.html">全18キャラ <span>↗</span></a>
+    </div>
+    <div class="roster" id="roster">
+      <a class="chr-link" href="characters/captain.html"><article class="chr rv" data-char="captain">
+        <div class="chr-media"><span class="chr-no">UNIT 01</span><img width="760" height="428" src="../assets/captain.webp" alt="Captain crouching in a city park" style="object-position:72% center" loading="lazy"></div>
+        <div class="chr-info"><h3>キャプテン</h3><div class="chr-role">現場リーダー · プレイアブル確定</div><div class="chr-tags"><span class="tag on">プレイアブル</span><span class="tag">新啓</span></div></div>
+      </article></a>
+      <a class="chr-link" href="characters/taffy.html"><article class="chr rv" data-char="taffy">
+        <div class="chr-media"><span class="chr-no">UNIT 02</span><img width="760" height="428" src="../assets/taffy.webp" alt="Taffy, a rabbit-eared character, in her room" style="object-position:32% center" loading="lazy"></div>
+        <div class="chr-info"><h3>タフィー</h3><div class="chr-role">ウサギ耳の運び屋 · プレイアブル確定</div><div class="chr-tags"><span class="tag on">プレイアブル</span><span class="tag">新啓</span></div></div>
+      </article></a>
+      <a class="chr-link" href="characters/richie.html"><article class="chr rv" data-char="richie">
+        <div class="chr-media"><span class="chr-no">UNIT 03</span><img width="760" height="428" src="../assets/richie.webp" alt="Richie in an urban setting" style="object-position:center" loading="lazy"></div>
+        <div class="chr-info"><h3>リキ</h3><div class="chr-role">プレイアブル確定</div><div class="chr-tags"><span class="tag on">プレイアブル</span><span class="tag">ロスター</span></div></div>
+      </article></a>
+      <a class="chr-link" href="characters/seymour.html"><article class="chr rv" data-char="seymour">
+        <div class="chr-media"><span class="chr-no">UNIT 04</span><img width="760" height="428" src="../assets/seymour.webp" alt="Seymour in an urban setting" style="object-position:center" loading="lazy"></div>
+        <div class="chr-info"><h3>セモア</h3><div class="chr-role">プレイアブル確定</div><div class="chr-tags"><span class="tag on">プレイアブル</span><span class="tag">ロスター</span></div></div>
+      </article></a>
+      <a class="chr-link" href="characters/shi-ye.html"><article class="chr rv" data-char="shiye">
+        <div class="chr-media"><span class="chr-no">UNIT 05</span><img width="760" height="428" src="../assets/shiye.webp" alt="Shi Ye in an urban setting" style="object-position:center" loading="lazy"></div>
+        <div class="chr-info"><h3>Shi Ye</h3><div class="chr-role">プレイアブル状況は未発表</div><div class="chr-tags"><span class="tag tba">状態未定</span><span class="tag">プロフィール公開</span></div></div>
+      </article></a>
+      <a class="chr-link" href="characters/wei-yinglong.html"><article class="chr rv" data-char="yinglong">
+        <div class="chr-media"><span class="chr-no">UNIT 06</span><img width="760" height="428" src="../assets/yinglong.webp" alt="Wei Yinglong in an urban setting" style="object-position:center" loading="lazy"></div>
+        <div class="chr-info"><h3>Wei Yinglong</h3><div class="chr-role">プレイアブル状況は未発表</div><div class="chr-tags"><span class="tag tba">状態未定</span><span class="tag">プロフィール公開</span></div></div>
+      </article></a>
+    </div>
+    <div class="legend rv"><span><i style="background:var(--cyan)"></i>プレイアブル確定</span><span><i style="border:1px dashed var(--muted);background:transparent"></i>プレイアブル状況は未発表</span><span>キャラクター画像：ANANTA公式サイト</span></div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><h2><span class="num">03</span>最新ニュース</h2><p>公式発表とガイド更新。日付を分かりやすく表示します。</div>
+      <a class="sec-action" href="news.html">すべてのニュース <span>↗</span></a>
+    </div>
+    <div class="news-layout rv">
+      <div>
+        <div class="news-filters" role="group" aria-label="Filter news">
+          <button class="news-filter active" type="button" data-filter="all">すべて</button>
+          <button class="news-filter" type="button" data-filter="news">ニュース</button>
+          <button class="news-filter" type="button" data-filter="update">更新</button>
+          <button class="news-filter" type="button" data-filter="media">メディア</button>
+        </div>
+        <div class="news-list" id="newsList">
+          <a class="news-row" href="news/shanghai-playtest.html" data-category="news"><span class="news-date">08.12.26</span><span class="news-type">ニュース</span><h3>2027年1月8～9日の上海対面プレイテスト参加登録が開始 <span class="news-new">NEW</span></h3><span class="news-arrow">↗</span></a>
+          <a class="news-row" href="news/global-launch-date.html" data-category="news"><span class="news-date">27.08.26</span><span class="news-type">ニュース</span><h3>グローバルリリースは2027年1月15日に正式決定</h3><span class="news-arrow">↗</span></a>
+          <a class="news-row" href="news/dlss-4-5.html" data-category="update"><span class="news-date">27.08.26</span><span class="news-type update">更新</span><h3>PC版のDLSS 4.5対応が発表</h3><span class="news-arrow">↗</span></a>
+          <a class="news-row" href="news/official-character-roster.html" data-category="news"><span class="news-date">—</span><span class="news-type">ニュース</span><h3>公式サイトで6人のキャラクターが公開</h3><span class="news-arrow">↗</span></a>
+          <a class="news-row" href="news/key-visual-city.html" data-category="media"><span class="news-date">—</span><span class="news-type media">メディア</span><h3>キービジュアルと都市概要をガイドハブに追加</h3><span class="news-arrow">↗</span></a>
+        </div>
+      </div>
+      <aside class="glance" aria-label="ANANTA at a glance">
+        <h3>基本データ</h3><div class="note-sub">必要な情報をひとまとめ</div>
+        <dl>
+          <div class="pair"><dt>リリース</dt><dd>2027年1月15日</dd></div>
+          <div class="pair"><dt>対応機種</dt><dd>PC / PS5 / モバイル</dd></div>
+          <div class="pair"><dt>課金形態</dt><dd>基本無料</dd></div>
+          <div class="pair"><dt>キャラガチャ</dt><dd>発表されていない</dd></div>
+          <div class="pair"><dt>プレイアブル人数</dt><dd>4人確定</dd></div>
+          <div class="pair"><dt>都市</dt><dd>2</dd></div>
+        </dl>
+        
+      </aside>
+    </div>
+  </div>
+</section>
+
+
+<section id="guide-teaser" style="background:var(--bg2);border-block:1px solid var(--line2)">
+  <div class="wrap">
+    <div class="sec-head rv"><div>
+      <h2><span class="num">04</span>重要ガイド</h2>
+      <p>プラットフォーム、アカウント、システム、設定について、答えを先に示す短いガイド。</p>
+    </div><a class="sec-action" href="guides.html">すべてのガイド <span>↗</span></a></div>
+    <div class="guidegrid">
+      <a class="gcard rv" href="guides/release-date-platforms.html"><span class="gthumb"><img width="1280" height="720" src="../assets/guide-release.webp" alt="Fireworks over the city at night" loading="lazy"></span><span class="gbody"><span class="gtag">リリースとプラットフォーム</span><h3>リリース日と対応機種</h3><p>NetEaseが確認した内容、未確定の内容、今後の変更を追う場所を整理。</p><span class="gmore">ガイドを読む ↗</span></span></a>
+      <a class="gcard rv" href="guides/beginner-guide.html"><span class="gthumb"><img width="1280" height="720" src="../assets/guide-beginner.webp" alt="Player character crossing a downtown street" loading="lazy"></span><span class="gbody"><span class="gtag">始め方</span><h3>初心者ガイド：リリース初日までに</h3><p>新啓に足を踏み入れる前に理解しておきたいシステム。</p><span class="gmore">ガイドを読む ↗</span></span></a>
+      <a class="gcard rv" href="guides/reroll-guide.html"><span class="gthumb"><img width="1280" height="720" src="../assets/guide-account.webp" alt="Pink-haired character beside a cat" loading="lazy"></span><span class="gbody"><span class="gtag">アカウント</span><h3>リセマラとアカウントリセット</h3><p>従来のリセマラが通用しない可能性と、リリース時に確認すべき点。</p><span class="gmore">ガイドを読む ↗</span></span></a>
+      <a class="gcard rv" href="guides/crossplay-cross-save.html"><span class="gthumb"><img width="1280" height="720" src="../assets/guide-crossplay.webp" alt="Wide view of the city skyline" loading="lazy"></span><span class="gbody"><span class="gtag">プラットフォーム</span><h3>クロスプレイとクロスセーブ</h3><p>プラットフォーム選択、アカウント連携、未確認事項。</p><span class="gmore">ガイドを読む ↗</span></span></a>
+      <a class="gcard rv" href="guides/pc-requirements.html"><span class="gthumb"><img width="1280" height="720" src="../assets/guide-pc.webp" alt="PC desk and game interface" loading="lazy"></span><span class="gbody"><span class="gtag">パフォーマンス</span><h3>PCスペックと設定</h3><p>ハードウェアを確認し、PC版リリースに備える方法。</p><span class="gmore">ガイドを読む ↗</span></span></a>
+      <a class="gcard rv" href="guides/pre-registration.html"><span class="gthumb"><img width="1280" height="720" src="../assets/guide-prereg.webp" alt="Waterfront promenade at sunset" loading="lazy"></span><span class="gbody"><span class="gtag">報酬</span><h3>事前登録ガイド</h3><p>公式チャンネル、報酬の達成条件、アカウント安全。</p><span class="gmore">ガイドを読む ↗</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section id="cities">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2><span class="num">05</span>2つの都市、ひとつの世界</h2>
+      <p>ANANTAの世界は異なる2つの都市を軸に構築されています。上部の昼夜切り替えでガイド全体の雰囲気を変更できます。</p>
+    </div>
+    <div class="cities">
+      <a class="city rv" href="cities/nova-city.html"><img width="1400" height="788" src="../assets/city-nova.webp" alt="Nova City skyline in daylight" loading="lazy"><div class="city-txt"><div class="kicker">ロケーションA</div><h3>新啓</h3><p>ガラスの高層ビルと生活道路が入り混じる濃密な近代都市。この世界の明るく慌ただしい一面です。</p><div class="areas"><span>ダウンタウン</span><span>Veluxity Zone</span></div></div></a>
+      <a class="city rv" href="cities/chongxiao.html"><img width="1400" height="687" src="../assets/city-chongxiao-wide.webp" alt="Chongxiao waterfront and traditional architecture" loading="lazy"><div class="city-txt"><div class="kicker">ロケーションB</div><h3>重霄</h3><p>ウォーターフロント、緑の丘、古い街並みが近代都市と並び、まったく異なる時間の流れを感じさせます。</p><div class="areas"><span>凌雲</span><span>Mingpu District</span><span>Weilan Lake</span><span>Longqi Village</span></div></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <h2><span class="num">06</span>ANANTAツール</h2>
+        <p>リリース前の計画に使えるインタラクティブなプランナーと記録ツール。最初のツールは4人編成のスクワッドビルダーです。</p>
+      </div>
+      <a class="sec-action" href="tools.html">すべてのツール <span>↗</span></a>
+    </div>
+    <a class="city tool-entry rv" href="tools.html#squad">
+      <img width="1754" height="697" src="../assets/squad-builder-card.jpg" alt="ANANTA agents gathered around a red sports car on a city bridge" loading="lazy">
+      <div class="city-txt">
+        <div class="kicker">利用可能</div>
+        <h3>ANANTAスクワッドビルダー</h3>
+        <p>確認済み4人のエージェントを選び、役割カバーと属性分布を確認し、リリース前のスクワッドボーナス参考情報をチェックできます。</p>
+        <div class="areas"><span>4エージェント枠</span><span>ローカル保存</span><span>ツールを開く ↗</span></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section id="systems" style="background:var(--bg2);border-block:1px solid var(--line2)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2><span class="num">07</span>コアシステム</h2>
+      <p>公式資料で実際に確認できた内容のみ。詳細なメカニクスはリリース後に追加し、現時点で推測はしません。</p>
+    </div>
+    <div class="systems">
+      <article class="sys rv"><div class="ico">01</div><h3>戦闘とキャラ切り替え</h3><p>キャラクター切り替えを戦闘サイクルの中心に据えたリアルタイムアクション。</p></article>
+      <article class="sys rv"><div class="ico">02</div><h3>乗り物</h3><p>2つの都市を移動するためのバイク、自転車、水上乗り物、ウィングスーツ。</p></article>
+      <article class="sys rv"><div class="ico">03</div><h3>ミニゲーム</h3><p>公式映像にはダーツや麻雀などのサイドアクティビティが登場します。</p></article>
+      <article class="sys rv"><div class="ico">04</div><h3>名声と成長</h3><p>これまでの映像では、評判システムが世界の進行要素のひとつとして描かれています。</p></article>
+      <article class="sys rv"><div class="ico">05</div><h3>仕事とサイドコンテンツ</h3><p>都市のアクティビティやアルバイトが、メインストーリーの合間に生活感を加えます。</p></article>
+      <article class="sys rv"><div class="ico">06</div><h3>マルチプレイ</h3><p>オンライン要素は確認済み。モードやクロスプレイの詳細は未発表です。</p></article>
+    </div>
+  </div>
+</section>
+
+
+<section id="videos" style="background:var(--bg2);border-block:1px solid var(--line2)">
+  <div class="wrap">
+    <div class="sec-head rv"><div>
+      <h2><span class="num">08</span>公式動画</h2>
+      <p>カバーをクリックすると、サイトから離れずに公式トレイラーやゲームプレイ映像を視聴できます。</p>
+    </div><a class="sec-action" href="videos.html">すべての動画 <span>↗</span></a></div>
+    <div class="vgrid">
+<article class="vcard rv">
+  <a class="vposter" href="https://www.youtube.com/watch?v=VnFwQQD3z1U" target="_blank" rel="noopener" data-yt="VnFwQQD3z1U" data-title="Game Overview Trailer" data-channel="ANANTA Official" aria-label="Play Game Overview Trailer">
+    <img width="640" height="480" src="https://i.ytimg.com/vi/VnFwQQD3z1U/sddefault.jpg" data-yt-fallback="https://i.ytimg.com/vi/VnFwQQD3z1U/hqdefault.jpg" data-local="../assets/video-overview.webp" alt="Cherry-blossom street in Nova City" loading="eager">
+    <span class="vplay"><span>▶</span></span>
+    <span class="vdur">8:13</span>
+  </a>
+  <div class="vbody">
+    <span class="vtag">最新 · 概要 · 2026年12月8日</span>
+    <h3>Game Overview Trailer</h3>
+    <p>新啓と凌雲を巡るストーリーモード。キャラクターたちがACDを再建し、ミッション中に役割を切り替えます。</p>
+    <div class="vlinks"><a href="https://www.youtube.com/watch?v=VnFwQQD3z1U" target="_blank" rel="noopener">YouTubeで見る ↗</a></div>
+  </div>
+</article>
+<article class="vcard rv">
+  <a class="vposter" href="https://www.youtube.com/watch?v=MM60juTPkSM" target="_blank" rel="noopener" data-yt="MM60juTPkSM" data-title="Launch Date Trailer | Global Release 15 January 2027" data-channel="ANANTA Official" aria-label="Play Launch Date Trailer | Global Release 15 January 2027">
+    <img width="640" height="480" src="https://i.ytimg.com/vi/MM60juTPkSM/sddefault.jpg" data-yt-fallback="https://i.ytimg.com/vi/MM60juTPkSM/hqdefault.jpg" data-local="../assets/video-launch.webp" alt="Cast members together in a social space" loading="eager">
+    <span class="vplay"><span>▶</span></span>
+    <span class="vdur">3:00</span>
+  </a>
+  <div class="vbody">
+    <span class="vtag">リリース · Gamescom 2026 · 2026年8月25日</span>
+    <h3>Launch Date Trailer | Global Release 15 January 2027</h3>
+    <p>Gamescom Opening Night Liveで初公開。グローバル日程と重霄の凌雲城が発表されました。</p>
+    <div class="vlinks"><a href="https://www.youtube.com/watch?v=MM60juTPkSM" target="_blank" rel="noopener">YouTubeで見る ↗</a><a href="guides/release-date-platforms.html" target="_blank" rel="noopener">関連ガイド ↗</a></div>
+  </div>
+</article>
+<article class="vcard rv">
+  <a class="vposter" href="https://www.youtube.com/watch?v=uYejjuRrLzw" target="_blank" rel="noopener" data-yt="uYejjuRrLzw" data-title="Gameplay Trailer" data-channel="ANANTA Official" aria-label="Play Gameplay Trailer">
+    <img width="640" height="480" src="https://i.ytimg.com/vi/uYejjuRrLzw/sddefault.jpg" data-yt-fallback="https://i.ytimg.com/vi/uYejjuRrLzw/hqdefault.jpg" data-local="../assets/video-gameplay.webp" alt="Blue-toned action scene" loading="eager">
+    <span class="vplay"><span>▶</span></span>
+    <span class="vdur">7:21</span>
+  </a>
+  <div class="vbody">
+    <span class="vtag">ゲームプレイ · システム · 2025年9月23日</span>
+    <h3>Gameplay Trailer</h3>
+    <p>初の長めのゲームプレイ映像。戦闘、オープンワールド、プレイアブルキャラのさまざまな仕事を確認できます。</p>
+    <div class="vlinks"><a href="https://www.youtube.com/watch?v=uYejjuRrLzw" target="_blank" rel="noopener">YouTubeで見る ↗</a></div>
+  </div>
+</article>
+</div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2><span class="num">09</span>公開ロードマップ</h2>
+      <p>攻略サイトの成長方針。今は検索需要の高い疑問に答え、リリース後にメカニクスが固まってから実際の攻略手順を追加します。</p>
+    </div>
+    <div class="road">
+      <div class="phase rv"><div class="dot2"></div><div class="when">現在 · リリース前</div><h3>検索される疑問に回答</h3><ul><li>リリース日と開始時刻</li><li>基本無料 / ガチャ</li><li>プラットフォームとスペック</li><li>キャラクターとマップ</li><li>プレイテストとFAQ</li></ul></div>
+      <div class="phase p2 rv"><div class="dot2"></div><div class="when">ローンチ週 · 2027年1月</div><h3>ゲームを解説</h3><ul><li>初心者ガイド</li><li>戦闘と切り替え</li><li>乗り物と移動</li><li>通貨と課金</li><li>ミニゲーム</li></ul></div>
+      <div class="phase p3 rv"><div class="dot2"></div><div class="when">リリース後</div><h3>さらに深く</h3><ul><li>キャラ別ガイド</li><li>エリア収集物</li><li>ストーリーとクエスト</li><li>アップデートとイベント</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--bg2);border-top:1px solid var(--line2)">
+  <div class="wrap">
+    <div class="sec-head rv" style="justify-content:center;text-align:center"><h2><span class="num">10</span>よくある質問</h2></div>
+    <div class="faq rv">
+      <details><summary>ANANTAのリリース日はいつですか？</summary><p>PC、PS5、iOS、Android向けに2027年1月15日へグローバルリリースされます。正確なアンロック時刻は未発表のため、他で見かける具体的な時刻は非公式です。</p></details>
+      <details><summary>ANANTAは基本無料？キャラガチャはある？</summary><p>基本プレイ無料で、開発者はキャラガチャがないと明言しています。Google Playの記載には「ランダムなアイテム」を含むアプリ内購入がありますが、キャラ獲得とは別の論点です。曖昧にせず追跡していきます。</p></details>
+      <details><summary>オープンβはありましたか？リリース前にプレイできますか？</summary><p>一般向けオープンβは発表されていません。2026年12月8日、2027年1月8～9日に上海で開催される対面プレイテストの登録が開始されました。これは会場参加型イベントであり、グローバルβではありません。</p></details>
+      <details><summary>PCの必要スペックは？</summary><p>グローバルでは未公開です。SteamではCPUとGPUがTBDのままです。Windows 10/11 64-bitとDLSS 4.5は確認済み。NetEaseがグローバル数値を公開するまで、完全なスペック表は「暫定」として扱ってください。</p></details>
+      <details><summary>ANANTAはマルチプレイやクロスプラットフォームに対応する？</summary><p>マルチプレイ要素を持つオンライン・オープンワールドRPGです。クロスプレイやモード構成の詳細はまだ公式発表されていません。</p></details>
+      <details><summary>何人のキャラがプレイアブルですか？</summary><p>キャプテン、タフィー、リキ、セモアの4人がプレイアブル確定です。Shi YeとWei Yinglongは公式サイトで紹介されていますが、プレイアブル状況は未発表です。</p></details>
+    </div>
+  </div>
+</section>
+</main><footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>このサイトについて</h4>
+        <p>ANANTA Guide Hubは独立したファン制作の攻略サイトです。NetEaseおよびNaked Rainとの提携、承認、支援はありません。ANANTAおよび関連素材の商標・著作権は各権利者に帰属します。</p>
+      </div>
+      <div>
+        <h4>探す</h4>
+        <p><a href="guides.html">ガイド</a><br><a href="characters.html">キャラクターと勢力</a><br><a href="world.html">インタラクティブマップ</a><br><a href="videos.html">公式動画</a><br><a href="vehicles.html">乗り物</a><br><a href="weapons.html">武器</a><br><a href="news.html">最新ニュース</a><br><a href="index.html#faq">FAQ</a></p>
+      </div>
+      <div>
+        <h4>サイト</h4>
+        <p><a href="index.html">ホーム</a><br><a href="https://www.anantagame.com/" target="_blank" rel="noopener">公式サイト</a><br><a href="corrections-sources.html">修正と情報源</a><br><a href="corrections-sources.html#about">このサイトについて</a><br><a href="privacy-policy.html">プライバシーポリシー</a><br><a href="terms-of-service.html">利用規約</a><br><a href="contact.html">お問い合わせ</a></p>
+      </div>
+    </div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>お問い合わせ： <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · 最終更新：2026年12月13日。</span></div>
+  </div>
+</footer>
+<dialog class="vm" id="videoModal" aria-label="Video player">
+  <div class="vm-frame" data-vm-frame></div>
+  <div class="vm-info">
+    <div class="vm-meta"><p class="vm-title" data-vm-title></p><p class="vm-channel" data-vm-channel></p></div>
+    <a class="vm-watch" data-vm-watch href="https://www.youtube.com/" target="_blank" rel="noopener">YouTubeで見る ↗</a>
+    <button type="button" class="vm-close" data-vm-close aria-label="Close video">×</button>
+  </div>
+</dialog>
+<script src="../js/i18n/home.ja.js?v=20261215-search-i18n-5"></script>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/search-index.js"></script>
+<script src="../js/search.js?v=20261215-search-i18n-5"></script>
+</body>
+</html>

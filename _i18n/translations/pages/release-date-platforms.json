@@ -1,0 +1,541 @@
+{
+  "source": "guides/release-date-platforms.html",
+  "meta": {
+    "en": {
+      "title": "Release date and platforms — ANANTA Guide Hub",
+      "description": "ANANTA is scheduled for a simultaneous global release on 15 January 2027. Here is what has actually been announced, which platforms are confirmed, and which details are still open.",
+      "ogTitle": "Release date and platforms — ANANTA Guide Hub",
+      "ogDescription": "ANANTA is scheduled for a simultaneous global release on 15 January 2027. Confirmed platforms, timeline and remaining unknowns.",
+      "jsonDescription": "Independent fan-made guide and database for ANANTA players.",
+      "headline": "Release date and platforms"
+    },
+    "ja": {
+      "title": "ANANTAのリリース日と対応プラットフォーム — ANANTA Guide Hub",
+      "description": "ANANTAは2027年1月15日に世界同時リリースされる予定です。正式発表された内容、対応プラットフォーム、未確定の詳細をまとめました。",
+      "ogTitle": "ANANTAのリリース日と対応プラットフォーム — ANANTA Guide Hub",
+      "ogDescription": "ANANTAは2027年1月15日に世界同時リリース予定。確定プラットフォーム、経緯、残された不明点を解説します。",
+      "jsonDescription": "ANANTAプレイヤー向けの独立したファン制作攻略・データサイト。",
+      "headline": "リリース日と対応プラットフォーム"
+    },
+    "ko": {
+      "title": "ANANTA 출시일 및 지원 플랫폼 — ANANTA Guide Hub",
+      "description": "ANANTA는 2027년 1월 15일 동시 글로벌 출시가 예정되어 있습니다. 실제 발표 내용, 확인된 플랫폼, 아직 공개되지 않은 정보를 정리했습니다.",
+      "ogTitle": "ANANTA 출시일 및 지원 플랫폼 — ANANTA Guide Hub",
+      "ogDescription": "ANANTA는 2027년 1월 15일 동시 글로벌 출시 예정입니다. 확인된 플랫폼, 타임라인, 남은 미확정 정보를 확인하세요.",
+      "jsonDescription": "ANANTA 플레이어를 위한 독립 팬 제작 가이드 및 데이터베이스.",
+      "headline": "출시일 및 지원 플랫폼"
+    },
+    "de": {
+      "title": "Release-Termin und Plattformen — ANANTA Guide Hub",
+      "description": "ANANTA soll am 15. Januar 2027 gleichzeitig weltweit erscheinen. Hier sind die tatsächlichen Ankündigungen, bestätigten Plattformen und noch offenen Details.",
+      "ogTitle": "Release-Termin und Plattformen — ANANTA Guide Hub",
+      "ogDescription": "ANANTA soll am 15. Januar 2027 weltweit erscheinen. Bestätigte Plattformen, Zeitlinie und offene Fragen.",
+      "jsonDescription": "Unabhängiges, von Fans erstelltes Guide- und Datenbankangebot für ANANTA-Spieler.",
+      "headline": "Release-Termin und Plattformen"
+    },
+    "fr": {
+      "title": "Date de sortie et plateformes — ANANTA Guide Hub",
+      "description": "ANANTA doit sortir simultanément dans le monde entier le 15 janvier 2027. Voici les annonces officielles, les plateformes confirmées et les détails encore en suspens.",
+      "ogTitle": "Date de sortie et plateformes — ANANTA Guide Hub",
+      "ogDescription": "Sortie mondiale prévue le 15 janvier 2027 : plateformes confirmées, chronologie et questions restantes.",
+      "jsonDescription": "Guide et base de données indépendants créés par des fans pour les joueurs d’ANANTA.",
+      "headline": "Date de sortie et plateformes"
+    },
+    "es": {
+      "title": "Fecha de lanzamiento y plataformas — ANANTA Guide Hub",
+      "description": "ANANTA tiene previsto un lanzamiento global simultáneo el 15 de enero de 2027. Esto es lo anunciado, las plataformas confirmadas y los detalles pendientes.",
+      "ogTitle": "Fecha de lanzamiento y plataformas — ANANTA Guide Hub",
+      "ogDescription": "Lanzamiento global previsto para el 15 de enero de 2027: plataformas confirmadas, cronología e incógnitas.",
+      "jsonDescription": "Guía y base de datos independientes creadas por fans para jugadores de ANANTA.",
+      "headline": "Fecha de lanzamiento y plataformas"
+    },
+    "pt-BR": {
+      "title": "Data de lançamento e plataformas — ANANTA Guide Hub",
+      "description": "O lançamento global simultâneo de ANANTA está previsto para 15 de janeiro de 2027. Veja os anúncios, as plataformas confirmadas e os detalhes em aberto.",
+      "ogTitle": "Data de lançamento e plataformas — ANANTA Guide Hub",
+      "ogDescription": "Lançamento global previsto para 15 de janeiro de 2027: plataformas confirmadas, linha do tempo e pontos pendentes.",
+      "jsonDescription": "Guia e banco de dados independentes feitos por fãs para jogadores de ANANTA.",
+      "headline": "Data de lançamento e plataformas"
+    },
+    "zh-Hant": {
+      "title": "ANANTA 上市日期與平台 — ANANTA Guide Hub",
+      "description": "ANANTA 預計於2027年1月15日全球同步上市。以下整理已公布資訊、已確認平台，以及尚未確定的細節。",
+      "ogTitle": "ANANTA 上市日期與平台 — ANANTA Guide Hub",
+      "ogDescription": "ANANTA 預計2027年1月15日全球同步上市，包含已確認平台、時程與待確認資訊。",
+      "jsonDescription": "由粉絲製作、與官方無隸屬關係的 ANANTA 攻略與資料庫。",
+      "headline": "上市日期與平台"
+    }
+  },
+  "rows": [
+    {
+      "en": "ANANTA Release date and platforms",
+      "ja": "ANANTAのリリース日と対応プラットフォーム",
+      "ko": "ANANTA 출시일 및 지원 플랫폼",
+      "de": "ANANTA: Release-Termin und Plattformen",
+      "fr": "Date de sortie et plateformes d’ANANTA",
+      "es": "Fecha de lanzamiento y plataformas de ANANTA",
+      "pt-BR": "Data de lançamento e plataformas do ANANTA",
+      "zh-Hant": "ANANTA 上市日期與平台"
+    },
+    {
+      "en": "ANANTA is scheduled for a simultaneous global release on 15 January 2027. Here is what has actually been announced, which platforms are confirmed, and which details are still open.",
+      "ja": "ANANTAは2027年1月15日の世界同時リリースが予定されています。ここでは実際に発表された内容、確定しているプラットフォーム、未確定の詳細を整理します。",
+      "ko": "ANANTA는 2027년 1월 15일 동시 글로벌 출시가 예정되어 있습니다. 실제로 발표된 내용, 확인된 플랫폼, 아직 공개되지 않은 세부 정보를 정리했습니다.",
+      "de": "ANANTA soll am 15. Januar 2027 gleichzeitig weltweit erscheinen. Hier steht, was tatsächlich angekündigt wurde, welche Plattformen bestätigt sind und welche Details noch offen sind.",
+      "fr": "ANANTA doit sortir simultanément dans le monde entier le 15 janvier 2027. Voici ce qui a été annoncé, les plateformes confirmées et les détails encore en suspens.",
+      "es": "ANANTA tiene previsto un lanzamiento global simultáneo el 15 de enero de 2027. Esto es lo que se ha anunciado, las plataformas confirmadas y los detalles pendientes.",
+      "pt-BR": "O lançamento global simultâneo de ANANTA está previsto para 15 de janeiro de 2027. Veja o que foi anunciado, quais plataformas estão confirmadas e quais detalhes ainda estão em aberto.",
+      "zh-Hant": "ANANTA 預計於2027年1月15日全球同步上線。以下整理已實際公布的資訊、已確認平台，以及尚未確定的細節。"
+    },
+    {
+      "en": "Global launch is planned for 15 January 2027 on PC, PlayStation 5, iOS and Android. Pre-registration is open; a separate global open beta has not been announced.",
+      "ja": "世界同時リリースは2027年1月15日にPC、PlayStation 5、iOS、Androidで予定されています。事前登録は受付中ですが、別途のグローバルオープンβは発表されていません。",
+      "ko": "글로벌 출시는 2027년 1월 15일 PC, PlayStation 5, iOS, Android로 예정되어 있습니다. 사전 등록은 진행 중이며 별도의 글로벌 공개 베타는 발표되지 않았습니다.",
+      "de": "Der weltweite Start ist für den 15. Januar 2027 auf PC, PlayStation 5, iOS und Android geplant. Die Vorregistrierung ist offen; eine separate globale offene Beta wurde nicht angekündigt.",
+      "fr": "Le lancement mondial est prévu le 15 janvier 2027 sur PC, PlayStation 5, iOS et Android. Les préinscriptions sont ouvertes ; aucune bêta ouverte mondiale distincte n’a été annoncée.",
+      "es": "El lanzamiento global está previsto para el 15 de enero de 2027 en PC, PlayStation 5, iOS y Android. El preregistro está abierto; no se ha anunciado una beta abierta global independiente.",
+      "pt-BR": "O lançamento global está previsto para 15 de janeiro de 2027 no PC, PlayStation 5, iOS e Android. O pré-registro está aberto; um beta aberto global separado não foi anunciado.",
+      "zh-Hant": "全球上線預計為2027年1月15日，登陸 PC、PlayStation 5、iOS 與 Android。預先註冊已開放；官方尚未宣布獨立的全球公測。"
+    },
+    {
+      "en": "The current official date is <strong>15 January 2027</strong>. It was revealed alongside the Gamescom 2026 presentation in August 2026, after a long gap in news, and is described as a simultaneous global rollout rather than a staged regional launch.",
+      "ja": "現在の公式日付は<strong>2027年1月15日</strong>です。ニュースが長く途絶えた後、2026年8月のGamescom 2026プレゼンテーションで明らかにされ、段階的な地域別リリースではなく世界同時の一斉展開として説明されています。",
+      "ko": "현재 공식 날짜는 <strong>2027년 1월 15일</strong>입니다. 긴 소식 공백 이후 2026년 8월 Gamescom 2026 발표에서 공개되었으며, 단계적 지역 출시가 아닌 동시 글로벌 출시로 설명됩니다.",
+      "de": "Der aktuelle offizielle Termin ist der <strong>15. Januar 2027</strong>. Er wurde nach einer langen Nachrichtenpause im August 2026 auf der Gamescom 2026 bekannt gegeben und als gleichzeitiger globaler Rollout statt als gestaffelter Regionalstart beschrieben.",
+      "fr": "La date officielle actuelle est le <strong>15 janvier 2027</strong>. Elle a été révélée lors de la présentation de la gamescom 2026 en août 2026, après une longue période sans actualité, et est décrite comme un déploiement mondial simultané plutôt qu’une sortie régionale échelonnée.",
+      "es": "La fecha oficial actual es el <strong>15 de enero de 2027</strong>. Se reveló en la presentación de Gamescom 2026 en agosto de 2026, tras una larga pausa informativa, y se describe como un lanzamiento global simultáneo, no por fases regionales.",
+      "pt-BR": "A data oficial atual é <strong>15 de janeiro de 2027</strong>. Ela foi revelada na apresentação da Gamescom 2026 em agosto de 2026, após uma longa lacuna de notícias, e é descrita como um lançamento global simultâneo, não como uma estreia regional escalonada.",
+      "zh-Hant": "目前官方日期為<strong>2027年1月15日</strong>。在長期沒有新消息後，該日期於2026年8月的 Gamescom 2026 發表會上公布，並被描述為全球同步推出，而非分區域階段性上市。"
+    },
+    {
+      "en": "Release: 15 January 2027 · Model: free-to-play · Developer: Naked Rain · Publisher: NetEase Games · Engine: Unity.",
+      "ja": "リリース：2027年1月15日 · モデル：基本プレイ無料 · 開発：Naked Rain · パブリッシャー：NetEase Games · エンジン：Unity。",
+      "ko": "출시: 2027년 1월 15일 · 모델: 무료 플레이 · 개발: Naked Rain · 배급: NetEase Games · 엔진: Unity.",
+      "de": "Release: 15. Januar 2027 · Modell: Free-to-play · Entwickler: Naked Rain · Publisher: NetEase Games · Engine: Unity.",
+      "fr": "Sortie : 15 janvier 2027 · Modèle : free-to-play · Développeur : Naked Rain · Éditeur : NetEase Games · Moteur : Unity.",
+      "es": "Lanzamiento: 15 de enero de 2027 · Modelo: free-to-play · Desarrollador: Naked Rain · Editor: NetEase Games · Motor: Unity.",
+      "pt-BR": "Lançamento: 15 de janeiro de 2027 · Modelo: free-to-play · Desenvolvedora: Naked Rain · Publicadora: NetEase Games · Engine: Unity.",
+      "zh-Hant": "上市：2027年1月15日 · 模式：免費遊玩 · 開發商：Naked Rain · 發行商：NetEase Games · 引擎：Unity。"
+    },
+    {
+      "en": "Treat the date as a plan, not a guarantee. Pre-release dates in this genre do move, and the most reliable confirmation will be the store pages and official channels in the final weeks.",
+      "ja": "この日付は保証ではなく計画として扱ってください。このジャンルではリリース前の日程が変わることがあり、最も信頼できる確認は直前数週間のストアページと公式チャンネルです。",
+      "ko": "날짜는 보장이 아니라 계획으로 받아들이세요. 이 장르의 출시 전 일정은 변경될 수 있으며, 가장 신뢰할 수 있는 확인은 마지막 몇 주의 스토어 페이지와 공식 채널입니다.",
+      "de": "Behandle den Termin als Plan, nicht als Garantie. Vorab-Termine in diesem Genre können sich verschieben; die zuverlässigste Bestätigung sind kurz vor dem Start die Store-Seiten und offiziellen Kanäle.",
+      "fr": "Considérez cette date comme un plan, non comme une garantie. Les dates de pré-lancement bougent dans ce genre ; la confirmation la plus fiable viendra des pages des boutiques et des canaux officiels dans les dernières semaines.",
+      "es": "Toma la fecha como un plan, no como una garantía. Las fechas previas al lanzamiento en este género pueden moverse; la confirmación más fiable serán las fichas de las tiendas y los canales oficiales en las últimas semanas.",
+      "pt-BR": "Trate a data como um plano, não como garantia. Datas de pré-lançamento nesse gênero podem mudar; a confirmação mais confiável virá das páginas das lojas e dos canais oficiais nas últimas semanas.",
+      "zh-Hant": "請把該日期視為計畫而非保證。此類型遊戲在上市前仍可能調整日程，最可靠的確認方式是最後幾週的商店頁面與官方頻道。"
+    },
+    {
+      "en": "<strong>PC (Windows)</strong> — the platform used for the Tokyo Game Show 2025 demo and the Gamescom 2026 build.",
+      "ja": "<strong>PC（Windows）</strong> — 2025年東京ゲームショウのデモとGamescom 2026のビルドで使用されたプラットフォームです。",
+      "ko": "<strong>PC(Windows)</strong> — 2025 도쿄 게임 쇼 시연과 Gamescom 2026 빌드에 사용된 플랫폼입니다.",
+      "de": "<strong>PC (Windows)</strong> — die Plattform der Demo auf der Tokyo Game Show 2025 und des Gamescom-2026-Builds.",
+      "fr": "<strong>PC (Windows)</strong> — la plateforme utilisée pour la démo du Tokyo Game Show 2025 et la build de la gamescom 2026.",
+      "es": "<strong>PC (Windows)</strong> — la plataforma usada en la demo del Tokyo Game Show 2025 y la build de Gamescom 2026.",
+      "pt-BR": "<strong>PC (Windows)</strong> — a plataforma usada na demo da Tokyo Game Show 2025 e na build da Gamescom 2026.",
+      "zh-Hant": "<strong>PC（Windows）</strong> — 2025 年東京電玩展試玩與 Gamescom 2026 版本使用的平台。"
+    },
+    {
+      "en": "<strong>PlayStation 5</strong> — announced at the original reveal and carried through the 2026 material.",
+      "ja": "<strong>PlayStation 5</strong> — 最初の発表時から告知され、2026年の資料でも引き継がれました。",
+      "ko": "<strong>PlayStation 5</strong> — 최초 공개 때 발표되었고 2026년 자료에서도 유지되었습니다.",
+      "de": "<strong>PlayStation 5</strong> — seit der ursprünglichen Enthüllung angekündigt und auch in den Materialien 2026 genannt.",
+      "fr": "<strong>PlayStation 5</strong> — annoncée dès la révélation initiale et conservée dans les documents de 2026.",
+      "es": "<strong>PlayStation 5</strong> — anunciada en la revelación original y mantenida en el material de 2026.",
+      "pt-BR": "<strong>PlayStation 5</strong> — anunciada na revelação original e mantida nos materiais de 2026.",
+      "zh-Hant": "<strong>PlayStation 5</strong> — 最初公布時即已宣布，並延續至2026年的宣傳資料。"
+    },
+    {
+      "en": "<strong>iOS</strong> — listed in every official platform block.",
+      "ja": "<strong>iOS</strong> — すべての公式プラットフォーム表示に記載されています。",
+      "ko": "<strong>iOS</strong> — 모든 공식 플랫폼 목록에 포함되어 있습니다.",
+      "de": "<strong>iOS</strong> — in jedem offiziellen Plattformblock aufgeführt.",
+      "fr": "<strong>iOS</strong> — présent dans chaque bloc officiel des plateformes.",
+      "es": "<strong>iOS</strong> — aparece en todos los bloques oficiales de plataformas.",
+      "pt-BR": "<strong>iOS</strong> — listado em todos os blocos oficiais de plataformas.",
+      "zh-Hant": "<strong>iOS</strong> — 出現在每個官方平台清單中。"
+    },
+    {
+      "en": "<strong>Android</strong> — listed alongside iOS; store availability can still vary by region.",
+      "ja": "<strong>Android</strong> — iOSと並んで記載されています。ストアの提供状況は地域によって異なる場合があります。",
+      "ko": "<strong>Android</strong> — iOS와 함께 표시되며, 스토어 제공 여부는 지역에 따라 달라질 수 있습니다.",
+      "de": "<strong>Android</strong> — zusammen mit iOS aufgeführt; die Store-Verfügbarkeit kann je Region variieren.",
+      "fr": "<strong>Android</strong> — listé avec iOS ; la disponibilité sur les boutiques peut varier selon les régions.",
+      "es": "<strong>Android</strong> — aparece junto a iOS; la disponibilidad en las tiendas puede variar por región.",
+      "pt-BR": "<strong>Android</strong> — listado junto ao iOS; a disponibilidade nas lojas pode variar por região.",
+      "zh-Hant": "<strong>Android</strong> — 與 iOS 並列；各地區商店的實際提供情況可能不同。"
+    },
+    {
+      "en": "Cloud versions are discussed in some coverage, but the four platforms above are the ones consistently attached to the release announcement.",
+      "ja": "一部の報道ではクラウド版も取り上げられていますが、リリース発表に一貫して付随しているのは上記4プラットフォームです。",
+      "ko": "일부 보도에서 클라우드 버전이 언급되지만, 출시 발표에 일관되게 포함된 것은 위 4개 플랫폼입니다.",
+      "de": "In einigen Berichten werden Cloud-Versionen diskutiert, doch die vier genannten Plattformen sind diejenigen, die durchgängig mit der Ankündigung verbunden werden.",
+      "fr": "Certains articles évoquent des versions cloud, mais les quatre plateformes ci-dessus sont celles qui accompagnent systématiquement l’annonce de sortie.",
+      "es": "Algunas coberturas hablan de versiones en la nube, pero las cuatro plataformas anteriores son las vinculadas de forma constante al anuncio.",
+      "pt-BR": "Algumas coberturas mencionam versões em nuvem, mas as quatro plataformas acima são as consistentemente associadas ao anúncio.",
+      "zh-Hant": "部分報導提到雲端版本，但與上市公告一致連結的仍是上述四個平台。"
+    },
+    {
+      "en": "The project began as <strong>Project Mugen</strong> at Gamescom in August 2023. It was reintroduced as ANANTA in December 2024 with Nova City as its setting. A playable demo appeared at Tokyo Game Show in September 2025, and a new gameplay trailer followed days later. After a quiet period, Gamescom 2026 brought the 2027 launch date.",
+      "ja": "プロジェクトは2023年8月のGamescomで<strong>Project Mugen</strong>として始まりました。2024年12月には新啓を舞台とするANANTAとして再紹介されました。2025年9月の東京ゲームショウでプレイアブルデモが登場し、数日後に新しいゲームプレイトレーラーが公開されました。沈黙期間の後、Gamescom 2026で2027年のリリース日が発表されました。",
+      "ko": "이 프로젝트는 2023년 8월 Gamescom에서 <strong>Project Mugen</strong>으로 시작되었습니다. 2024년 12월 신계를 배경으로 한 ANANTA로 다시 소개되었습니다. 2025년 9월 도쿄 게임 쇼에서 플레이 가능한 시연이 등장했고 며칠 뒤 새로운 게임플레이 트레일러가 공개되었습니다. 조용한 기간 이후 Gamescom 2026에서 2027년 출시일이 발표되었습니다.",
+      "de": "Das Projekt begann im August 2023 auf der Gamescom als <strong>Project Mugen</strong>. Im Dezember 2024 wurde es als ANANTA mit Nova City als Schauplatz neu vorgestellt. Auf der Tokyo Game Show im September 2025 gab es eine spielbare Demo, Tage später folgte ein neuer Gameplay-Trailer. Nach einer ruhigen Phase nannte die Gamescom 2026 den Starttermin 2027.",
+      "fr": "Le projet a débuté sous le nom de <strong>Project Mugen</strong> à la gamescom d’août 2023. Il a été représenté sous le nom d’ANANTA en décembre 2024, avec Nova City pour cadre. Une démo jouable est apparue au Tokyo Game Show en septembre 2025, suivie quelques jours plus tard d’une nouvelle bande-annonce de gameplay. Après une période de silence, la gamescom 2026 a donné la date de sortie 2027.",
+      "es": "El proyecto comenzó como <strong>Project Mugen</strong> en Gamescom en agosto de 2023. En diciembre de 2024 se reintrodujo como ANANTA, con Nova City como escenario. En el Tokyo Game Show de septiembre de 2025 apareció una demo jugable y días después un nuevo tráiler de gameplay. Tras un periodo de silencio, Gamescom 2026 trajo la fecha de lanzamiento de 2027.",
+      "pt-BR": "O projeto começou como <strong>Project Mugen</strong> na Gamescom de agosto de 2023. Foi reapresentado como ANANTA em dezembro de 2024, com Nova City como cenário. Uma demo jogável apareceu na Tokyo Game Show em setembro de 2025, e um novo trailer de gameplay seguiu dias depois. Após um período de silêncio, a Gamescom 2026 trouxe a data de lançamento de 2027.",
+      "zh-Hant": "該專案最初於2023年8月 Gamescom 以 <strong>Project Mugen</strong> 之名展開，2024年12月以新啟為舞台、改名 ANANTA 重新介紹。2025年9月東京電玩展出現可遊玩試玩，數日後再公布新的玩法預告。經過一段沉寂後，Gamescom 2026 公布了2027年上市日期。"
+    },
+    {
+      "en": "In December 2026 an overview trailer and an in-person playtest recruitment in Shanghai added the final pre-launch milestone. The playtest itself is scheduled for 8–9 January 2027.",
+      "ja": "2026年12月には概要トレーラーと上海での対面プレイテスト参加募集があり、リリース前の最後の節目が加わりました。プレイテスト自体は2027年1月8～9日に予定されています。",
+      "ko": "2026년 12월에는 개요 트레일러와 상하이 오프라인 플레이테스트 모집이 이어지며 출시 전 마지막 이정표가 추가되었습니다. 플레이테스트는 2027년 1월 8~9일로 예정되어 있습니다.",
+      "de": "Im Dezember 2026 kamen ein Übersichtstrailer und die Rekrutierung für einen Vor-Ort-Spieltest in Shanghai als letzter Meilenstein hinzu. Der Spieltest selbst ist für den 8. und 9. Januar 2027 geplant.",
+      "fr": "En décembre 2026, une bande-annonce de présentation et le recrutement pour un test en présentiel à Shanghai ont ajouté le dernier jalon pré-lancement. Le test est prévu les 8 et 9 janvier 2027.",
+      "es": "En diciembre de 2026, un tráiler general y la convocatoria para una prueba presencial en Shanghái añadieron el último hito previo al lanzamiento. La prueba está programada para el 8 y 9 de enero de 2027.",
+      "pt-BR": "Em dezembro de 2026, um trailer geral e o recrutamento para um teste presencial em Xangai adicionaram o último marco antes do lançamento. O teste está marcado para 8 e 9 de janeiro de 2027.",
+      "zh-Hant": "2026年12月，概述預告與上海線下試玩招募成為上市前最後一個里程碑；試玩本身預計於2027年1月8日至9日舉行。"
+    },
+    {
+      "en": "Storefront listings going live with exact regional unlock times.",
+      "ja": "正確な地域別アンロック時刻とともにストアページが公開されること。",
+      "ko": "정확한 지역별 잠금 해제 시간과 함께 스토어 페이지가 열리는지 확인하세요.",
+      "de": "Live geschaltete Store-Einträge mit genauen regionalen Freischaltzeiten.",
+      "fr": "La mise en ligne des fiches de boutiques avec les heures de déverrouillage régionales exactes.",
+      "es": "La publicación de las fichas de tienda con horarios de desbloqueo regionales exactos.",
+      "pt-BR": "As páginas das lojas no ar com horários exatos de liberação por região.",
+      "zh-Hant": "商店頁面上線並公布各地區精確解鎖時間。"
+    },
+    {
+      "en": "Pre-registration milestone rewards and any launch bonus codes.",
+      "ja": "事前登録の達成報酬と、ローンチボーナスコードの有無。",
+      "ko": "사전 등록 달성 보상과 출시 보너스 코드.",
+      "de": "Meilensteinbelohnungen der Vorregistrierung und mögliche Launch-Bonuscodes.",
+      "fr": "Les récompenses des paliers de préinscription et les éventuels codes bonus de lancement.",
+      "es": "Recompensas por hitos de preregistro y posibles códigos de bonificación de lanzamiento.",
+      "pt-BR": "Recompensas por metas de pré-registro e possíveis códigos de bônus de lançamento.",
+      "zh-Hant": "預先註冊里程碑獎勵，以及任何上市獎勵序號。"
+    },
+    {
+      "en": "A clear statement on cross-save and account linking before you pick a platform.",
+      "ja": "プラットフォームを選ぶ前の、クロスセーブとアカウント連携に関する明確な声明。",
+      "ko": "플랫폼을 선택하기 전 크로스 세이브 및 계정 연동에 대한 명확한 안내.",
+      "de": "Eine klare Aussage zu Cross-Save und Kontoverknüpfung vor der Plattformwahl.",
+      "fr": "Une déclaration claire sur la sauvegarde croisée et la liaison des comptes avant de choisir une plateforme.",
+      "es": "Una declaración clara sobre guardado cruzado y vinculación de cuentas antes de elegir plataforma.",
+      "pt-BR": "Uma declaração clara sobre progresso cruzado e vinculação de contas antes de escolher a plataforma.",
+      "zh-Hant": "選擇平台前，官方對跨平台存檔與帳號連動的明確說明。"
+    },
+    {
+      "en": "PC requirement details, which have not yet been published in full.",
+      "ja": "まだ全容が公開されていないPC動作要件の詳細。",
+      "ko": "아직 전체가 공개되지 않은 PC 사양 세부 정보.",
+      "de": "Details zu den PC-Anforderungen, die noch nicht vollständig veröffentlicht wurden.",
+      "fr": "Les détails de configuration PC, qui n’ont pas encore été entièrement publiés.",
+      "es": "Los detalles de requisitos para PC, que aún no se han publicado por completo.",
+      "pt-BR": "Detalhes dos requisitos de PC, que ainda não foram publicados na íntegra.",
+      "zh-Hant": "尚未完整公布的 PC 配備需求細節。"
+    },
+    {
+      "en": "Do not buy a device solely on a pre-launch rumour. If you are undecided, wait for the final store pages and the platform guide before committing.",
+      "ja": "リリース前のうわさだけで端末を購入しないでください。迷っている場合は、最終的なストアページとプラットフォームガイドを待ってから決めましょう。",
+      "ko": "출시 전 루머만 보고 기기를 구매하지 마세요. 결정하지 못했다면 최종 스토어 페이지와 플랫폼 가이드를 기다린 뒤 선택하세요.",
+      "de": "Kaufe kein Gerät ausschließlich aufgrund eines Vorab-Gerüchts. Wenn du unentschlossen bist, warte auf die finalen Store-Seiten und den Plattform-Guide, bevor du dich festlegst.",
+      "fr": "N’achetez pas d’appareil uniquement sur une rumeur de pré-lancement. Si vous hésitez, attendez les fiches finales des boutiques et le guide des plateformes avant de vous engager.",
+      "es": "No compres un dispositivo solo por un rumor previo al lanzamiento. Si tienes dudas, espera a las fichas finales de las tiendas y a la guía de plataformas antes de decidir.",
+      "pt-BR": "Não compre um dispositivo apenas com base em um rumor de pré-lançamento. Se estiver em dúvida, aguarde as páginas finais das lojas e o guia de plataformas antes de decidir.",
+      "zh-Hant": "不要只根據上市前傳聞購買裝置。若尚未決定，請等最終商店頁面與平台指南公布後再投入。"
+    },
+    {
+      "en": "Cast members together in a social space",
+      "ja": "交流スペースに集まったキャラクターたち",
+      "ko": "소셜 공간에 함께 모인 캐릭터들",
+      "de": "Charaktere gemeinsam in einem sozialen Raum",
+      "fr": "Personnages réunis dans un espace social",
+      "es": "Personajes reunidos en un espacio social",
+      "pt-BR": "Personagens reunidos em um espaço social",
+      "zh-Hant": "角色們聚集在社交空間中"
+    },
+    {
+      "en": "Official launch date trailer · 25 Aug 2026 ·",
+      "ja": "公式リリース日トレーラー · 2026年8月25日 ·",
+      "ko": "공식 출시일 트레일러 · 2026년 8월 25일 ·",
+      "de": "Offizieller Release-Termin-Trailer · 25. Aug. 2026 ·",
+      "fr": "Bande-annonce officielle de la date de sortie · 25 août 2026 ·",
+      "es": "Tráiler oficial de la fecha de lanzamiento · 25 ago. 2026 ·",
+      "pt-BR": "Trailer oficial da data de lançamento · 25 de ago. de 2026 ·",
+      "zh-Hant": "官方上市日期預告片 · 2026年8月25日 ·"
+    },
+    {
+      "en": "Watch on YouTube ↗",
+      "ja": "YouTubeで見る ↗",
+      "ko": "YouTube에서 보기 ↗",
+      "de": "Auf YouTube ansehen ↗",
+      "fr": "Regarder sur YouTube ↗",
+      "es": "Ver en YouTube ↗",
+      "pt-BR": "Ver no YouTube ↗",
+      "zh-Hant": "在 YouTube 觀看 ↗"
+    },
+    {
+      "en": "Release date and platforms",
+      "ja": "リリース日と対応プラットフォーム",
+      "ko": "출시일 및 지원 플랫폼",
+      "de": "Release-Termin und Plattformen",
+      "fr": "Date de sortie et plateformes",
+      "es": "Fecha de lanzamiento y plataformas",
+      "pt-BR": "Data de lançamento e plataformas",
+      "zh-Hant": "上市日期與平台"
+    },
+    {
+      "en": "Guides",
+      "ja": "ガイド",
+      "ko": "가이드",
+      "de": "Anleitungen",
+      "fr": "Guides",
+      "es": "Guías",
+      "pt-BR": "Guias",
+      "zh-Hant": "攻略"
+    },
+    {
+      "en": "Home",
+      "ja": "ホーム",
+      "ko": "홈",
+      "de": "Startseite",
+      "fr": "Accueil",
+      "es": "Inicio",
+      "pt-BR": "Início",
+      "zh-Hant": "首頁"
+    },
+    {
+      "en": "Release tracker · Official status",
+      "ja": "リリース追跡 · 公式状況",
+      "ko": "출시 추적 · 공식 상태",
+      "de": "Release-Tracker · Offizieller Status",
+      "fr": "Suivi de sortie · Statut officiel",
+      "es": "Seguimiento de lanzamiento · Estado oficial",
+      "pt-BR": "Acompanhamento de lançamento · Status oficial",
+      "zh-Hant": "上市追蹤 · 官方狀態"
+    },
+    {
+      "en": "15 Jan 2027",
+      "ja": "2027年1月15日",
+      "ko": "2027년 1월 15일",
+      "de": "15. Jan. 2027",
+      "fr": "15 janv. 2027",
+      "es": "15 ene. 2027",
+      "pt-BR": "15 de jan. de 2027",
+      "zh-Hant": "2027年1月15日"
+    },
+    {
+      "en": "4 platforms",
+      "ja": "4プラットフォーム",
+      "ko": "4개 플랫폼",
+      "de": "4 Plattformen",
+      "fr": "4 plateformes",
+      "es": "4 plataformas",
+      "pt-BR": "4 plataformas",
+      "zh-Hant": "4 個平台"
+    },
+    {
+      "en": "Subject to change",
+      "ja": "変更される可能性があります",
+      "ko": "변경될 수 있음",
+      "de": "Änderungen möglich",
+      "fr": "Sujet à modification",
+      "es": "Sujeto a cambios",
+      "pt-BR": "Sujeito a alterações",
+      "zh-Hant": "可能變動"
+    },
+    {
+      "en": "Quick answer",
+      "ja": "クイック回答",
+      "ko": "빠른 답변",
+      "de": "Kurzantwort",
+      "fr": "Réponse rapide",
+      "es": "Respuesta rápida",
+      "pt-BR": "Resposta rápida",
+      "zh-Hant": "快速答案"
+    },
+    {
+      "en": "At a glance",
+      "ja": "概要",
+      "ko": "한눈에 보기",
+      "de": "Auf einen Blick",
+      "fr": "En bref",
+      "es": "De un vistazo",
+      "pt-BR": "Em resumo",
+      "zh-Hant": "重點速覽"
+    },
+    {
+      "en": "On this page",
+      "ja": "このページの内容",
+      "ko": "이 페이지의 목차",
+      "de": "Auf dieser Seite",
+      "fr": "Sur cette page",
+      "es": "En esta página",
+      "pt-BR": "Nesta página",
+      "zh-Hant": "本頁目錄"
+    },
+    {
+      "en": "Official release status",
+      "ja": "公式のリリース状況",
+      "ko": "공식 출시 상태",
+      "de": "Offizieller Release-Status",
+      "fr": "Statut officiel de la sortie",
+      "es": "Estado oficial del lanzamiento",
+      "pt-BR": "Status oficial de lançamento",
+      "zh-Hant": "官方上市狀態"
+    },
+    {
+      "en": "Confirmed platforms",
+      "ja": "確定しているプラットフォーム",
+      "ko": "확인된 플랫폼",
+      "de": "Bestätigte Plattformen",
+      "fr": "Plateformes confirmées",
+      "es": "Plataformas confirmadas",
+      "pt-BR": "Plataformas confirmadas",
+      "zh-Hant": "已確認平台"
+    },
+    {
+      "en": "How the timeline developed",
+      "ja": "タイムラインの経緯",
+      "ko": "타임라인 전개",
+      "de": "Entwicklung der Zeitlinie",
+      "fr": "Évolution de la chronologie",
+      "es": "Evolución de la cronología",
+      "pt-BR": "Evolução da linha do tempo",
+      "zh-Hant": "時程發展"
+    },
+    {
+      "en": "What to watch next",
+      "ja": "今後の注目ポイント",
+      "ko": "다음으로 주목할 점",
+      "de": "Worauf als Nächstes zu achten ist",
+      "fr": "Prochaines informations à surveiller",
+      "es": "Qué vigilar a continuación",
+      "pt-BR": "O que acompanhar a seguir",
+      "zh-Hant": "後續觀察重點"
+    },
+    {
+      "en": "More from the hub",
+      "ja": "ハブの他の記事",
+      "ko": "허브의 다른 글",
+      "de": "Mehr aus dem Hub",
+      "fr": "Plus d’articles du hub",
+      "es": "Más del centro",
+      "pt-BR": "Mais do hub",
+      "zh-Hant": "更多本站內容"
+    },
+    {
+      "en": "Crossplay and cross-save tracker",
+      "ja": "クロスプレイ＆クロスセーブ追跡",
+      "ko": "크로스플레이 및 크로스 세이브 추적",
+      "de": "Crossplay- und Cross-Save-Tracker",
+      "fr": "Suivi du cross-play et de la sauvegarde croisée",
+      "es": "Seguimiento de juego cruzado y guardado cruzado",
+      "pt-BR": "Rastreador de crossplay e progresso cruzado",
+      "zh-Hant": "跨平台連線與跨平台存檔追蹤"
+    },
+    {
+      "en": "Platform choice",
+      "ja": "プラットフォーム選択",
+      "ko": "플랫폼 선택",
+      "de": "Plattformwahl",
+      "fr": "Choix de la plateforme",
+      "es": "Elección de plataforma",
+      "pt-BR": "Escolha de plataforma",
+      "zh-Hant": "平台選擇"
+    },
+    {
+      "en": "Pre-registration guide",
+      "ja": "事前登録ガイド",
+      "ko": "사전 등록 가이드",
+      "de": "Vorregistrierungs-Guide",
+      "fr": "Guide de préinscription",
+      "es": "Guía de preregistro",
+      "pt-BR": "Guia de pré-registro",
+      "zh-Hant": "預先註冊指南"
+    },
+    {
+      "en": "Before launch",
+      "ja": "リリース前の準備",
+      "ko": "출시 전 준비",
+      "de": "Vor dem Launch",
+      "fr": "Avant le lancement",
+      "es": "Antes del lanzamiento",
+      "pt-BR": "Antes do lançamento",
+      "zh-Hant": "上市前準備"
+    },
+    {
+      "en": "PC requirements and settings",
+      "ja": "PC動作要件と設定",
+      "ko": "PC 사양 및 설정",
+      "de": "PC-Anforderungen und Einstellungen",
+      "fr": "Configuration requise et paramètres PC",
+      "es": "Requisitos de PC y ajustes",
+      "pt-BR": "Requisitos de PC e configurações",
+      "zh-Hant": "PC 配備需求與設定"
+    },
+    {
+      "en": "Hardware check",
+      "ja": "ハードウェア確認",
+      "ko": "하드웨어 점검",
+      "de": "Hardware-Check",
+      "fr": "Vérification matérielle",
+      "es": "Comprobación de hardware",
+      "pt-BR": "Verificação de hardware",
+      "zh-Hant": "硬體檢查"
+    },
+    {
+      "en": "Guide",
+      "ja": "ガイド",
+      "ko": "가이드",
+      "de": "Anleitung",
+      "fr": "Guide",
+      "es": "Guía",
+      "pt-BR": "Guia",
+      "zh-Hant": "攻略"
+    },
+    {
+      "en": "Release & platform",
+      "ja": "リリースとプラットフォーム",
+      "ko": "출시 및 플랫폼",
+      "de": "Release & Plattform",
+      "fr": "Sortie et plateformes",
+      "es": "Lanzamiento y plataformas",
+      "pt-BR": "Lançamento e plataformas",
+      "zh-Hant": "上市與平台"
+    },
+    {
+      "en": "Updated 13 Dec 2026",
+      "ja": "2026年12月13日更新",
+      "ko": "2026년 12월 13일 업데이트",
+      "de": "Aktualisiert am 13. Dez. 2026",
+      "fr": "Mis à jour le 13 déc. 2026",
+      "es": "Actualizado el 13 dic. 2026",
+      "pt-BR": "Atualizado em 13 de dez. de 2026",
+      "zh-Hant": "更新於 2026年12月13日"
+    },
+    {
+      "en": "Practical advice",
+      "ja": "実用上のアドバイス",
+      "ko": "실용적인 조언",
+      "de": "Praktischer Hinweis",
+      "fr": "Conseil pratique",
+      "es": "Consejo práctico",
+      "pt-BR": "Conselho prático",
+      "zh-Hant": "實用建議"
+    },
+    {
+      "en": "Last updated 13 December 2026.",
+      "ja": "最終更新：2026年12月13日。",
+      "ko": "최종 업데이트: 2026년 12월 13일.",
+      "de": "Zuletzt aktualisiert am 13. Dezember 2026.",
+      "fr": "Dernière mise à jour le 13 décembre 2026.",
+      "es": "Última actualización: 13 de diciembre de 2026.",
+      "pt-BR": "Última atualização em 13 de dezembro de 2026.",
+      "zh-Hant": "最後更新：2026年12月13日。"
+    }
+  ]
+}

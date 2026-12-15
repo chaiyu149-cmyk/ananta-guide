@@ -1,0 +1,313 @@
+{
+  "source": "privacy-policy.html",
+  "meta": {
+    "en": {
+      "title": "Privacy Policy — ANANTA Guide Hub",
+      "description": "How ANANTA Guide Hub handles privacy: no accounts, no tracking cookies, and a theme setting stored locally in your browser.",
+      "ogTitle": "Privacy Policy — ANANTA Guide Hub",
+      "ogDescription": "No accounts or tracking cookies; only a local theme preference and basic server logs may apply.",
+      "headline": "Privacy Policy"
+    },
+    "ja": {
+      "title": "プライバシーポリシー — ANANTA Guide Hub",
+      "description": "ANANTA Guide Hubのプライバシー対応。アカウントなし、トラッキングCookieなし、テーマ設定はブラウザ内にローカル保存。",
+      "ogTitle": "プライバシーポリシー — ANANTA Guide Hub",
+      "ogDescription": "アカウントとトラッキングCookieはなく、テーマ設定のみローカル保存します。",
+      "headline": "プライバシーポリシー"
+    },
+    "ko": {
+      "title": "개인정보 처리방침 — ANANTA Guide Hub",
+      "description": "ANANTA Guide Hub의 개인정보 처리 방식: 계정 없음, 추적 쿠키 없음, 테마 설정은 브라우저에 로컬 저장.",
+      "ogTitle": "개인정보 처리방침 — ANANTA Guide Hub",
+      "ogDescription": "계정과 추적 쿠키가 없으며 테마 설정만 로컬에 저장됩니다.",
+      "headline": "개인정보 처리방침"
+    },
+    "de": {
+      "title": "Datenschutzerklärung — ANANTA Guide Hub",
+      "description": "Datenschutz bei ANANTA Guide Hub: keine Konten, keine Tracking-Cookies und eine lokal im Browser gespeicherte Theme-Einstellung.",
+      "ogTitle": "Datenschutzerklärung — ANANTA Guide Hub",
+      "ogDescription": "Keine Konten oder Tracking-Cookies; nur eine lokale Theme-Einstellung und einfache Server-Logs.",
+      "headline": "Datenschutzerklärung"
+    },
+    "fr": {
+      "title": "Politique de confidentialité — ANANTA Guide Hub",
+      "description": "La confidentialité sur ANANTA Guide Hub : aucun compte, aucun cookie de suivi et un thème stocké localement dans votre navigateur.",
+      "ogTitle": "Politique de confidentialité — ANANTA Guide Hub",
+      "ogDescription": "Aucun compte ni cookie de suivi ; seule la préférence de thème est stockée localement.",
+      "headline": "Politique de confidentialité"
+    },
+    "es": {
+      "title": "Política de privacidad — ANANTA Guide Hub",
+      "description": "Cómo gestiona la privacidad ANANTA Guide Hub: sin cuentas, sin cookies de seguimiento y con el tema guardado localmente en tu navegador.",
+      "ogTitle": "Política de privacidad — ANANTA Guide Hub",
+      "ogDescription": "Sin cuentas ni cookies de seguimiento; solo una preferencia de tema local y registros básicos del servidor.",
+      "headline": "Política de privacidad"
+    },
+    "pt-BR": {
+      "title": "Política de Privacidade — ANANTA Guide Hub",
+      "description": "Como o ANANTA Guide Hub trata privacidade: sem contas, sem cookies de rastreamento e tema armazenado localmente no navegador.",
+      "ogTitle": "Política de Privacidade — ANANTA Guide Hub",
+      "ogDescription": "Sem contas ou cookies de rastreamento; apenas preferência de tema local e logs básicos do servidor.",
+      "headline": "Política de Privacidade"
+    },
+    "zh-Hant": {
+      "title": "隱私權政策 — ANANTA Guide Hub",
+      "description": "ANANTA Guide Hub 的隱私處理方式：無帳號、無追蹤 Cookie，主題設定僅儲存在你的瀏覽器本機。",
+      "ogTitle": "隱私權政策 — ANANTA Guide Hub",
+      "ogDescription": "無帳號或追蹤 Cookie；僅有本機主題偏好與基本伺服器記錄。",
+      "headline": "隱私權政策"
+    }
+  },
+  "rows": [
+    {
+      "en": "Site policies · Last updated 13 December 2026",
+      "ja": "サイトポリシー · 最終更新：2026年12月13日",
+      "ko": "사이트 정책 · 최종 업데이트: 2026년 12월 13일",
+      "de": "Website-Richtlinien · Zuletzt aktualisiert am 13. Dezember 2026",
+      "fr": "Politiques du site · Dernière mise à jour le 13 décembre 2026",
+      "es": "Políticas del sitio · Última actualización: 13 de diciembre de 2026",
+      "pt-BR": "Políticas do site · Última atualização em 13 de dezembro de 2026",
+      "zh-Hant": "網站政策 · 最後更新：2026 年 12 月 13 日"
+    },
+    {
+      "en": "Privacy policy",
+      "ja": "プライバシーポリシー",
+      "ko": "개인정보 처리방침",
+      "de": "Datenschutzerklärung",
+      "fr": "Politique de confidentialité",
+      "es": "Política de privacidad",
+      "pt-BR": "Política de Privacidade",
+      "zh-Hant": "隱私權政策"
+    },
+    {
+      "en": "A plain-language explanation of what this static guide site stores, what it does not, and how to contact us about privacy.",
+      "ja": "この静的ガイドサイトが保存するもの・しないもの、プライバシーについての連絡方法をわかりやすく説明します。",
+      "ko": "이 정적 가이드 사이트가 무엇을 저장하고 저장하지 않는지, 개인정보 문의 방법을 쉽게 설명합니다.",
+      "de": "Eine verständliche Erklärung, was diese statische Guide-Website speichert, was nicht und wie du uns zum Datenschutz erreichst.",
+      "fr": "Une explication simple de ce que ce site statique stocke ou non, et de la manière de nous contacter sur la confidentialité.",
+      "es": "Una explicación clara de lo que este sitio estático guarda y lo que no, y de cómo contactarnos sobre privacidad.",
+      "pt-BR": "Uma explicação simples sobre o que este site estático armazena ou não, e como falar conosco sobre privacidade.",
+      "zh-Hant": "以淺顯方式說明這個靜態攻略網站儲存與不儲存的資料，以及隱私問題的聯絡方式。"
+    },
+    {
+      "en": "No accounts",
+      "ja": "アカウント不要",
+      "ko": "계정 없음",
+      "de": "Keine Konten",
+      "fr": "Aucun compte",
+      "es": "Sin cuentas",
+      "pt-BR": "Sem contas",
+      "zh-Hant": "無帳號"
+    },
+    {
+      "en": "No tracking cookies",
+      "ja": "追跡Cookieなし",
+      "ko": "추적 쿠키 없음",
+      "de": "Keine Tracking-Cookies",
+      "fr": "Aucun cookie de suivi",
+      "es": "Sin cookies de seguimiento",
+      "pt-BR": "Sem cookies de rastreamento",
+      "zh-Hant": "無追蹤 Cookie"
+    },
+    {
+      "en": "Local setting only",
+      "ja": "ローカル設定のみ",
+      "ko": "로컬 설정만 저장",
+      "de": "Nur lokale Einstellung",
+      "fr": "Paramètre local uniquement",
+      "es": "Solo configuración local",
+      "pt-BR": "Apenas configuração local",
+      "zh-Hant": "僅有本機設定"
+    },
+    {
+      "en": "Scope",
+      "ja": "適用範囲",
+      "ko": "적용 범위",
+      "de": "Geltungsbereich",
+      "fr": "Champ d’application",
+      "es": "Alcance",
+      "pt-BR": "Escopo",
+      "zh-Hant": "適用範圍"
+    },
+    {
+      "en": "Information we collect",
+      "ja": "収集する情報",
+      "ko": "수집하는 정보",
+      "de": "Erhobene Informationen",
+      "fr": "Informations que nous collectons",
+      "es": "Información que recopilamos",
+      "pt-BR": "Informações que coletamos",
+      "zh-Hant": "我們收集的資訊"
+    },
+    {
+      "en": "Local device storage",
+      "ja": "端末内ローカル保存",
+      "ko": "기기 로컬 저장소",
+      "de": "Lokaler Gerätespeicher",
+      "fr": "Stockage local sur l’appareil",
+      "es": "Almacenamiento local del dispositivo",
+      "pt-BR": "Armazenamento local no dispositivo",
+      "zh-Hant": "本機裝置儲存"
+    },
+    {
+      "en": "Third-party links",
+      "ja": "第三者サイトへのリンク",
+      "ko": "제3자 링크",
+      "de": "Links zu Drittanbietern",
+      "fr": "Liens tiers",
+      "es": "Enlaces de terceros",
+      "pt-BR": "Links de terceiros",
+      "zh-Hant": "第三方連結"
+    },
+    {
+      "en": "Children",
+      "ja": "子どもについて",
+      "ko": "아동",
+      "de": "Kinder",
+      "fr": "Enfants",
+      "es": "Menores",
+      "pt-BR": "Crianças",
+      "zh-Hant": "兒童"
+    },
+    {
+      "en": "Changes",
+      "ja": "変更",
+      "ko": "변경 사항",
+      "de": "Änderungen",
+      "fr": "Modifications",
+      "es": "Cambios",
+      "pt-BR": "Alterações",
+      "zh-Hant": "政策變更"
+    },
+    {
+      "en": "Changes to this policy",
+      "ja": "本ポリシーの変更",
+      "ko": "본 정책의 변경",
+      "de": "Änderungen dieser Richtlinie",
+      "fr": "Modifications de la présente politique",
+      "es": "Cambios en esta política",
+      "pt-BR": "Alterações nesta política",
+      "zh-Hant": "本政策的變更"
+    },
+    {
+      "en": "Summary",
+      "ja": "まとめ",
+      "ko": "요약",
+      "de": "Zusammenfassung",
+      "fr": "Résumé",
+      "es": "Resumen",
+      "pt-BR": "Resumo",
+      "zh-Hant": "摘要"
+    },
+    {
+      "en": "This is a read-only static website. There are no user accounts, logins, comment forms or checkout flows. The day/night setting is stored only in your own browser.",
+      "ja": "これは読み取り専用の静的ウェブサイトです。ユーザーアカウント、ログイン、コメントフォーム、購入フローはありません。昼夜の設定はあなたのブラウザにのみ保存されます。",
+      "ko": "이 사이트는 읽기 전용 정적 웹사이트입니다. 사용자 계정, 로그인, 댓글 양식, 결제 흐름이 없습니다. 주/야간 설정은 오직 본인 브라우저에 저장됩니다.",
+      "de": "Dies ist eine schreibgeschützte statische Website. Es gibt keine Konten, Logins, Kommentarformulare oder Kaufabläufe. Die Tag-/Nacht-Einstellung wird nur in deinem eigenen Browser gespeichert.",
+      "fr": "Ce site est statique et en lecture seule. Il n’y a aucun compte, connexion, formulaire de commentaire ou parcours d’achat. Le réglage jour/nuit est stocké uniquement dans votre navigateur.",
+      "es": "Es un sitio web estático de solo lectura. No hay cuentas de usuario, inicios de sesión, formularios de comentarios ni procesos de pago. La configuración de día/noche se guarda solo en tu navegador.",
+      "pt-BR": "Este é um site estático somente leitura. Não há contas de usuário, logins, formulários de comentários ou fluxos de compra. A configuração de dia/noite fica armazenada apenas no seu navegador.",
+      "zh-Hant": "本站是唯讀靜態網站，沒有用戶帳號、登入、留言表單或結帳流程。日間／夜間設定只會儲存在你自己的瀏覽器中。"
+    },
+    {
+      "en": "Privacy",
+      "ja": "プライバシー",
+      "ko": "개인정보",
+      "de": "Datenschutz",
+      "fr": "Confidentialité",
+      "es": "Privacidad",
+      "pt-BR": "Privacidade",
+      "zh-Hant": "隱私"
+    },
+    {
+      "en": "Updated 13 Dec 2026",
+      "ja": "2026年12月13日更新",
+      "ko": "2026년 12월 13일 업데이트",
+      "de": "Aktualisiert am 13.12.2026",
+      "fr": "Mis à jour le 13 déc. 2026",
+      "es": "Actualizado el 13 dic 2026",
+      "pt-BR": "Atualizado em 13 dez 2026",
+      "zh-Hant": "2026 年 12 月 13 日更新"
+    },
+    {
+      "en": "This privacy policy applies to <strong>anantacompass.com</strong> (ANANTA Guide Hub), an independent fan-made guide website. It does not cover third-party websites that we link to, including the official ANANTA site, the community wiki or game storefronts. Those sites have their own privacy policies.",
+      "ja": "このプライバシーポリシーは、独立したファン制作ガイドサイトである<strong>anantacompass.com</strong>（ANANTA Guide Hub）に適用されます。リンク先のANANTA公式サイト、コミュニティWiki、ゲームストアなどの第三者サイトには適用されません。それらのサイトには独自のプライバシーポリシーがあります。",
+      "ko": "이 개인정보 처리방침은 독립 팬 제작 가이드 사이트인 <strong>anantacompass.com</strong>(ANANTA Guide Hub)에 적용됩니다. 링크된 ANANTA 공식 사이트, 커뮤니티 위키, 게임 스토어 등 제3자 웹사이트에는 적용되지 않으며, 해당 사이트에는 자체 개인정보 정책이 있습니다.",
+      "de": "Diese Datenschutzerklärung gilt für <strong>anantacompass.com</strong> (ANANTA Guide Hub), eine unabhängige Fan-Guide-Website. Sie gilt nicht für verlinkte Websites Dritter, darunter die offizielle ANANTA-Seite, das Community-Wiki oder Game-Storefronts. Diese haben eigene Datenschutzerklärungen.",
+      "fr": "La présente politique s’applique à <strong>anantacompass.com</strong> (ANANTA Guide Hub), un site de guide indépendant réalisé par des fans. Elle ne couvre pas les sites tiers vers lesquels nous créons des liens, notamment le site officiel d’ANANTA, le wiki communautaire ou les boutiques de jeux. Ces sites ont leurs propres politiques.",
+      "es": "Esta política de privacidad se aplica a <strong>anantacompass.com</strong> (ANANTA Guide Hub), un sitio de guías independiente creado por fans. No cubre sitios de terceros enlazados, como el sitio oficial de ANANTA, el wiki comunitario o las tiendas de juegos. Esos sitios tienen sus propias políticas de privacidad.",
+      "pt-BR": "Esta política de privacidade se aplica a <strong>anantacompass.com</strong> (ANANTA Guide Hub), um site de guia independente feito por fãs. Ela não cobre sites de terceiros vinculados, incluindo o site oficial do ANANTA, a wiki da comunidade ou lojas de jogos. Esses sites têm suas próprias políticas de privacidade.",
+      "zh-Hant": "本隱私權政策適用於獨立粉絲攻略網站 <strong>anantacompass.com</strong>（ANANTA Guide Hub），不涵蓋我們連結的第三方網站，包括 ANANTA 官方網站、社群 Wiki 或遊戲商店；這些網站有各自的隱私權政策。"
+    },
+    {
+      "en": "We do not ask you to create an account, sign in, subscribe or submit personal details through this site. There are no contact forms, newsletter forms, comment sections or payment features on the site. We therefore do not receive names, email addresses, payment information or other identifying details from you through normal use of the guide.",
+      "ja": "当サイトでアカウント作成、ログイン、購読、個人情報の送信を求めることはありません。お問い合わせフォーム、ニュースレターフォーム、コメント欄、支払い機能もありません。そのため、ガイドの通常利用によって氏名、メールアドレス、支払い情報、その他の識別情報を受け取ることはありません。",
+      "ko": "이 사이트에서 계정 생성, 로그인, 구독 또는 개인정보 제출을 요청하지 않습니다. 문의 양식, 뉴스레터 양식, 댓글 섹션, 결제 기능이 없습니다. 따라서 가이드를 정상적으로 사용하는 과정에서 이름, 이메일 주소, 결제 정보나 기타 식별 정보를 받지 않습니다.",
+      "de": "Wir bitten dich nicht, ein Konto zu erstellen, dich anzumelden, zu abonnieren oder persönliche Daten zu übermitteln. Es gibt keine Kontaktformulare, Newsletter-Formulare, Kommentarbereiche oder Zahlungsfunktionen. Daher erhalten wir bei der normalen Nutzung keine Namen, E-Mail-Adressen, Zahlungsinformationen oder anderen Identifikationsdaten von dir.",
+      "fr": "Nous ne vous demandons pas de créer de compte, de vous connecter, de vous abonner ou de soumettre des informations personnelles. Le site n’a ni formulaire de contact, ni formulaire de newsletter, ni section de commentaires, ni fonction de paiement. Nous ne recevons donc pas de noms, d’adresses e-mail, d’informations de paiement ou d’autres données identifiantes lors de l’utilisation normale du guide.",
+      "es": "No te pedimos crear una cuenta, iniciar sesión, suscribirte ni enviar datos personales. El sitio no tiene formularios de contacto, formularios de boletín, comentarios ni funciones de pago. Por tanto, no recibimos nombres, correos, información de pago ni otros datos identificativos durante el uso normal de la guía.",
+      "pt-BR": "Não pedimos que você crie uma conta, faça login, assine ou envie dados pessoais. Não há formulários de contato, formulários de newsletter, seções de comentários ou recursos de pagamento. Assim, não recebemos nomes, endereços de e-mail, informações de pagamento ou outros dados identificáveis durante o uso normal do guia.",
+      "zh-Hant": "我們不會要求你在本站建立帳號、登入、訂閱或提交個人資料。網站沒有聯絡表單、電子報表單、留言區或付款功能，因此在你正常使用攻略時，我們不會收到姓名、電子郵件、付款資訊或其他識別資料。"
+    },
+    {
+      "en": "The site is delivered as static files. It does not run its own analytics, advertising scripts or behavioural tracking, and it does not place advertising or tracking cookies. Standard web servers may keep basic technical logs such as requested pages, browser type and approximate access times; these are used only to keep the site working and are not used to build personal profiles.",
+      "ja": "当サイトは静的ファイルとして提供されます。独自の分析、広告スクリプト、行動追跡は実行せず、広告または追跡Cookieも設置しません。標準的なウェブサーバーは、要求されたページ、ブラウザの種類、おおよそのアクセス時刻などの基本的な技術ログを保持する場合があります。これらはサイトの稼働維持にのみ使用され、個人プロファイルの構築には使用されません。",
+      "ko": "사이트는 정적 파일로 제공됩니다. 자체 분석, 광고 스크립트 또는 행동 추적을 실행하지 않으며 광고나 추적 쿠키를 배치하지 않습니다. 표준 웹 서버는 요청 페이지, 브라우저 유형, 대략적인 접속 시간 같은 기본 기술 로그를 보관할 수 있습니다. 이는 사이트 동작 유지에만 사용되며 개인 프로필 생성에 사용되지 않습니다.",
+      "de": "Die Website wird als statische Dateien ausgeliefert. Sie betreibt keine eigene Analyse, keine Werbeskripte und kein Verhaltens-Tracking und setzt keine Werbe- oder Tracking-Cookies. Standard-Webserver können einfache technische Protokolle wie aufgerufene Seiten, Browsertyp und ungefähre Zugriffszeiten speichern; diese dienen nur dem Betrieb und nicht der Erstellung von Persönlichkeitsprofilen.",
+      "fr": "Le site est livré sous forme de fichiers statiques. Il n’exécute pas ses propres analyses, scripts publicitaires ou suivi comportemental, et ne dépose pas de cookies publicitaires ou de suivi. Les serveurs web standard peuvent conserver des journaux techniques de base tels que les pages demandées, le type de navigateur et les heures d’accès approximatives ; ils servent uniquement au fonctionnement du site et non à créer des profils personnels.",
+      "es": "El sitio se entrega como archivos estáticos. No ejecuta análisis propios, scripts publicitarios ni seguimiento del comportamiento, y no instala cookies publicitarias o de seguimiento. Los servidores web estándar pueden conservar registros técnicos básicos, como páginas solicitadas, tipo de navegador y horas aproximadas de acceso; solo se usan para mantener el sitio y no para crear perfiles personales.",
+      "pt-BR": "O site é entregue como arquivos estáticos. Ele não executa análise própria, scripts de publicidade ou rastreamento comportamental, e não instala cookies de publicidade ou rastreamento. Servidores web padrão podem manter logs técnicos básicos, como páginas solicitadas, tipo de navegador e horários aproximados de acesso; eles servem apenas para manter o site funcionando e não para criar perfis pessoais.",
+      "zh-Hant": "本站以靜態檔案提供，不執行自己的分析、廣告指令碼或行為追蹤，也不會放置廣告或追蹤 Cookie。標準網頁伺服器可能保留請求頁面、瀏覽器類型與大約存取時間等基本技術記錄；這些記錄僅用於維持網站運作，不用於建立個人檔案。"
+    },
+    {
+      "en": "The day/night theme toggle remembers your choice using your browser’s local storage. This value stays on your device and is not transmitted to us. You can clear it at any time by clearing site data in your browser settings. The site also needs JavaScript for the theme toggle, mobile menu, search filter and tabbed lists; the written guide content remains readable without it, though those controls will not function.",
+      "ja": "昼夜のテーマ切り替えは、ブラウザのローカルストレージを使って選択を記憶します。この値は端末に残り、当サイトへ送信されません。ブラウザ設定でサイトデータを消去すればいつでも削除できます。テーマ切り替え、モバイルメニュー、検索フィルター、タブ付きリストにはJavaScriptも必要です。無効でも攻略の文章は読めますが、これらの操作は機能しません。",
+      "ko": "주/야간 테마 전환은 브라우저 로컬 저장소를 사용해 선택을 기억합니다. 이 값은 기기에만 남으며 당사로 전송되지 않습니다. 브라우저 설정에서 사이트 데이터를 지우면 언제든 삭제할 수 있습니다. 테마 전환, 모바일 메뉴, 검색 필터, 탭 목록에는 JavaScript가 필요합니다. JavaScript가 없어도 가이드 본문은 읽을 수 있지만 해당 컨트롤은 작동하지 않습니다.",
+      "de": "Der Tag-/Nacht-Schalter speichert deine Auswahl im lokalen Speicher deines Browsers. Dieser Wert bleibt auf deinem Gerät und wird nicht an uns übertragen. Du kannst ihn jederzeit durch das Löschen der Website-Daten in den Browsereinstellungen entfernen. Für Theme-Schalter, mobiles Menü, Suchfilter und Tabellenlisten ist außerdem JavaScript erforderlich; die geschriebenen Guide-Inhalte bleiben auch ohne lesbar, aber diese Bedienelemente funktionieren nicht.",
+      "fr": "Le bouton jour/nuit mémorise votre choix dans le stockage local de votre navigateur. Cette valeur reste sur votre appareil et ne nous est pas transmise. Vous pouvez l’effacer à tout moment en supprimant les données du site dans les paramètres du navigateur. JavaScript est aussi nécessaire pour le thème, le menu mobile, le filtre de recherche et les listes à onglets ; le contenu textuel reste lisible sans JavaScript, mais ces contrôles ne fonctionneront pas.",
+      "es": "El selector de tema día/noche recuerda tu elección mediante el almacenamiento local del navegador. Este valor permanece en tu dispositivo y no se nos transmite. Puedes borrarlo en cualquier momento eliminando los datos del sitio en la configuración del navegador. El sitio también necesita JavaScript para el tema, el menú móvil, el filtro de búsqueda y las listas con pestañas; el contenido escrito de la guía sigue siendo legible sin él, aunque esos controles no funcionarán.",
+      "pt-BR": "O alternador de tema dia/noite lembra sua escolha usando o armazenamento local do navegador. Esse valor permanece no seu dispositivo e não é transmitido a nós. Você pode limpá-lo a qualquer momento removendo os dados do site nas configurações do navegador. O site também precisa de JavaScript para o tema, menu móvel, filtro de busca e listas em abas; o conteúdo escrito do guia permanece legível sem ele, embora esses controles não funcionem.",
+      "zh-Hant": "日間／夜間主題切換會使用瀏覽器的本機儲存記住你的選擇。此值保留在你的裝置上，不會傳送給我們。你可以隨時在瀏覽器設定中清除網站資料來移除。主題切換、行動版選單、搜尋篩選與分頁清單也需要 JavaScript；停用 JavaScript 時，攻略文字仍可閱讀，但這些控制項將無法運作。"
+    },
+    {
+      "en": "Pages on this site link to external resources for attribution and further reading, including the official game site, the community wiki, Creative Commons licence pages and game press. When you follow one of those links, the destination site’s own privacy practices apply. We are not responsible for how those sites handle your information.",
+      "ja": "当サイトのページは、帰属表示や追加情報のために公式ゲームサイト、コミュニティWiki、Creative Commonsライセンスページ、ゲームメディアなどの外部リソースへリンクします。これらのリンクを開くと、遷移先サイトのプライバシー慣行が適用されます。遷移先が情報をどう扱うかについて当サイトは責任を負いません。",
+      "ko": "이 사이트 페이지는 출처 표기와 추가 열람을 위해 공식 게임 사이트, 커뮤니티 위키, Creative Commons 라이선스 페이지, 게임 언론 등 외부 자료로 연결합니다. 해당 링크를 따라가면 대상 사이트의 개인정보 처리 방식이 적용됩니다. 해당 사이트가 정보를 처리하는 방식에 대해 저희는 책임지지 않습니다.",
+      "de": "Seiten dieser Website verlinken zur Quellenangabe und zum Weiterlesen auf externe Ressourcen, darunter die offizielle Spielseite, das Community-Wiki, Creative-Commons-Lizenzseiten und Spielepresse. Wenn du einem Link folgst, gelten die Datenschutzpraktiken der Zielseite. Wir sind nicht dafür verantwortlich, wie diese Sites mit deinen Informationen umgehen.",
+      "fr": "Les pages de ce site renvoient à des ressources externes pour l’attribution et la lecture complémentaire, notamment le site officiel du jeu, le wiki communautaire, les pages de licence Creative Commons et la presse spécialisée. Lorsque vous suivez ces liens, les pratiques de confidentialité du site de destination s’appliquent. Nous ne sommes pas responsables du traitement de vos informations par ces sites.",
+      "es": "Las páginas de este sitio enlazan a recursos externos para atribución y lectura adicional, como el sitio oficial del juego, el wiki comunitario, las páginas de licencias Creative Commons y la prensa de juegos. Al seguir un enlace, se aplican las prácticas de privacidad del sitio de destino. No somos responsables de cómo esos sitios gestionan tu información.",
+      "pt-BR": "As páginas deste site vinculam recursos externos para atribuição e leitura adicional, incluindo o site oficial do jogo, a wiki da comunidade, páginas de licença Creative Commons e imprensa de jogos. Ao seguir um desses links, as práticas de privacidade do site de destino se aplicam. Não somos responsáveis por como esses sites tratam suas informações.",
+      "zh-Hant": "本站頁面會為了署名與延伸閱讀而連結外部資源，包括遊戲官方網站、社群 Wiki、Creative Commons 授權頁面與遊戲媒體。前往這些連結後，將適用目的地網站自身的隱私權做法；我們對這些網站如何處理你的資訊不負責任。"
+    },
+    {
+      "en": "The guide is written for a general audience and does not knowingly collect information from children. If you believe a child has provided personal information through a site feature, contact us so we can review it.",
+      "ja": "本ガイドは一般向けに作成されており、子どもからの情報を意図的に収集しません。サイト機能を通じて子どもが個人情報を提供したと思われる場合は、確認のためご連絡ください。",
+      "ko": "이 가이드는 일반 독자를 대상으로 하며 아동의 정보를 고의로 수집하지 않습니다. 아동이 사이트 기능을 통해 개인정보를 제공했다고 판단되면 검토할 수 있도록 연락해 주세요.",
+      "de": "Der Guide ist für ein allgemeines Publikum geschrieben und sammelt wissentlich keine Informationen von Kindern. Wenn du glaubst, dass ein Kind über eine Website-Funktion personenbezogene Daten übermittelt hat, kontaktiere uns zur Prüfung.",
+      "fr": "Ce guide s’adresse à un public général et ne collecte pas sciemment d’informations auprès des enfants. Si vous pensez qu’un enfant a fourni des informations personnelles via une fonction du site, contactez-nous afin que nous l’examinions.",
+      "es": "La guía está escrita para un público general y no recopila a sabiendas información de menores. Si crees que un menor proporcionó datos personales mediante alguna función del sitio, contáctanos para revisarlo.",
+      "pt-BR": "O guia é escrito para o público geral e não coleta intencionalmente informações de crianças. Se você acredita que uma criança forneceu dados pessoais por um recurso do site, entre em contato para análise.",
+      "zh-Hant": "本攻略以一般大眾為對象，不會刻意收集兒童資訊。若你認為兒童曾透過網站功能提供個人資訊，請聯絡我們以便審核。"
+    },
+    {
+      "en": "We may update this page when the site’s features change. The date at the top shows when the policy was last revised. Material changes will be reflected on this page rather than sent by email, because we do not hold email addresses.",
+      "ja": "サイトの機能が変わった場合、このページを更新することがあります。上部の日付が最終改訂日です。重要な変更はメールではなくこのページに反映します。メールアドレスを保有していないためです。",
+      "ko": "사이트 기능이 변경되면 이 페이지를 업데이트할 수 있습니다. 상단 날짜는 정책의 최종 개정일을 나타냅니다. 중요한 변경은 이메일 주소를 보관하지 않으므로 이메일 대신 이 페이지에 반영됩니다.",
+      "de": "Wir können diese Seite aktualisieren, wenn sich die Funktionen der Website ändern. Das Datum oben zeigt die letzte Überarbeitung. Wesentliche Änderungen werden auf dieser Seite statt per E-Mail veröffentlicht, da wir keine E-Mail-Adressen speichern.",
+      "fr": "Nous pouvons mettre à jour cette page lorsque les fonctionnalités du site changent. La date en haut indique la dernière révision. Les modifications importantes seront reflétées sur cette page plutôt qu’envoyées par e-mail, car nous ne détenons pas d’adresses e-mail.",
+      "es": "Podemos actualizar esta página cuando cambien las funciones del sitio. La fecha superior muestra la última revisión. Los cambios importantes se reflejarán aquí en lugar de enviarse por correo, ya que no conservamos direcciones de correo.",
+      "pt-BR": "Podemos atualizar esta página quando os recursos do site mudarem. A data no topo mostra a última revisão. Mudanças relevantes serão refletidas nesta página, em vez de enviadas por e-mail, pois não mantemos endereços de e-mail.",
+      "zh-Hant": "網站功能變動時，我們可能更新本頁。頂端日期為政策最近修訂時間。重大變更會直接反映在本頁，而不會以電子郵件通知，因為我們並未保存電子郵件地址。"
+    },
+    {
+      "en": "Questions about this policy can be sent to <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
+      "ja": "このポリシーに関する質問は<a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>までお送りください。",
+      "ko": "이 정책에 대한 질문은 <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>으로 보내주세요.",
+      "de": "Fragen zu dieser Richtlinie können an <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a> gesendet werden.",
+      "fr": "Les questions sur cette politique peuvent être envoyées à <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
+      "es": "Las preguntas sobre esta política pueden enviarse a <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
+      "pt-BR": "Dúvidas sobre esta política podem ser enviadas para <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
+      "zh-Hant": "對本政策有任何問題，可寄信至 <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>。"
+    }
+  ]
+}

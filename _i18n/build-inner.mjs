@@ -1,0 +1,445 @@
+#!/usr/bin/env node
+/* Build localized nested inner pages from JSON row dictionaries. */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import {
+  applySeoHead,
+  ensureAboutFooterLink,
+  injectImageDimensions,
+  strengthenStructuredData
+} from './seo-shared.mjs';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(__dirname, '..');
+const config = JSON.parse(fs.readFileSync(path.join(__dirname, 'locales.json'), 'utf8'));
+const toolsByLocale = JSON.parse(fs.readFileSync(path.join(__dirname, 'translations', 'tools.json'), 'utf8'));
+
+const BASE_URL = config.baseUrl.replace(/\/$/, '');
+const pagesDir = path.join(__dirname, 'translations', 'pages');
+const templateDir = path.join(__dirname, 'templates');
+const localizedSitePaths = new Set(['index.html', 'tools.html']);
+const imageDimensionWarnings = new Set();
+
+const locales = [
+  { code: 'en', hreflang: 'en', dir: '', label: 'English' },
+  ...config.locales.map((locale) => ({
+    code: locale.code,
+    hreflang: locale.hreflang,
+    dir: locale.dir,
+    label: locale.label,
+    additionalHreflang: locale.additionalHreflang || []
+  }))
+];
+
+function escapeHtml(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function escapeRegExp(value) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function posixDir(sourcePath) {
+  return path.posix.dirname(sourcePath.replace(/\\/g, '/'));
+}
+
+function outputDirectory(sourcePath, locale) {
+  const sourceDir = posixDir(sourcePath);
+  return locale.dir ? path.posix.join(locale.dir, sourceDir) : sourceDir;
+}
+
+function rootPrefix(sourcePath, locale) {
+  const outDir = outputDirectory(sourcePath, locale);
+  return path.posix.relative(outDir, '.') || '.';
+}
+
+function pageUrl(sourcePath, locale) {
+  const normalized = sourcePath.replace(/\\/g, '/');
+  return locale.dir
+    ? `${BASE_URL}/${locale.dir}/${normalized}`
+    : `${BASE_URL}/${normalized}`;
+}
+
+function switcherHref(sourcePath, current, target) {
+  const outDir = outputDirectory(sourcePath, current);
+  const targetPath = target.dir
+    ? path.posix.join(target.dir, sourcePath.replace(/\\/g, '/'))
+    : sourcePath.replace(/\\/g, '/');
+  return path.posix.relative(outDir, targetPath);
+}
+
+function replaceTitle(html, value) {
+  if (!/<title>[\s\S]*?<\/title>/.test(html)) throw new Error('Missing title tag');
+  return html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(value)}</title>`);
+}
+
+function replaceMeta(html, name, value) {
+  const re = new RegExp(`(<meta\\b[^>]*\\b(?:name|property)="${escapeRegExp(name)}"[^>]*content=")[^"]*(")`, 'i');
+  if (!re.test(html)) throw new Error(`Missing meta tag: ${name}`);
+  return html.replace(re, `$1${escapeHtml(value)}$2`);
+}
+
+function setAttribute(html, tagPattern, attribute, value) {
+  return html.replace(tagPattern, (tag) => {
+    const attrRe = new RegExp(`(\\s)${attribute}="[^"]*"`);
+    if (attrRe.test(tag)) return tag.replace(attrRe, `$1${attribute}="${escapeHtml(value)}"`);
+    return tag.replace(/^<([a-zA-Z0-9]+)/, `<$1 ${attribute}="${escapeHtml(value)}"`);
+  });
+}
+
+function replaceInSection(html, sectionPattern, transform) {
+  const match = html.match(sectionPattern);
+  if (!match) return html;
+  const replacement = transform(match[0]);
+  return html.replace(match[0], replacement);
+}
+
+function setAnchorByHrefSuffix(section, hrefSuffix, text) {
+  const suffix = escapeRegExp(hrefSuffix);
+  const re = new RegExp(
+    `(<a\\b[^>]*href="(?:\\.\\./)*${suffix}"[^>]*>)[\\s\\S]*?(</a>)`,
+    'g'
+  );
+  return section.replace(re, `$1${escapeHtml(text)}$2`);
+}
+
+function localizeJsonLd(html, locale, meta) {
+  const websiteDescription = toolsByLocale[locale.code]['json.websiteDescription'];
+  return html.replace(
+    /(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/,
+    (match, open, json, close) => {
+      const nodes = strengthenStructuredData(JSON.parse(json));
+      for (const node of nodes) {
+        if (node['@type'] === 'WebSite') {
+          node.description = websiteDescription;
+          node.inLanguage = locale.code === 'zh-Hant' ? 'zh-Hant' : locale.code;
+        }
+        if (['Article', 'CollectionPage', 'Place', 'ProfilePage', 'WebPage', 'AboutPage'].includes(node['@type'])) {
+          node.name = meta.headline;
+          node.headline = meta.headline;
+          node.description = meta.description;
+          node.inLanguage = locale.code === 'zh-Hant' ? 'zh-Hant' : locale.code;
+        }
+      }
+      return `${open}${JSON.stringify(nodes)}${close}`;
+    }
+  );
+}
+
+function applyChrome(html, locale) {
+  const t = toolsByLocale[locale.code];
+  if (!t) throw new Error(`Missing shared tools dictionary: ${locale.code}`);
+
+  html = setAttribute(html, /<a class="brand"[\s\S]*?>/, 'aria-label', t['brand.aria']);
+  html = html.replace(
+    /(<span class="brand-txt">ANANTA<small>)[\s\S]*?(<\/small><\/span>)/,
+    `$1${escapeHtml(t['brand.sub'])}$2`
+  );
+  html = setAttribute(html, /<button class="menubtn"[\s\S]*?>/, 'aria-label', t['nav.menu']);
+
+  const navLinks = {
+    'guides.html': 'nav.guides',
+    'characters.html': 'nav.characters',
+    'world.html': 'nav.world',
+    'vehicles.html': 'nav.vehicles',
+    'weapons.html': 'nav.weapons',
+    'tools.html': 'nav.tools',
+    'news.html': 'nav.news'
+  };
+  html = replaceInSection(html, /<nav id="nav">[\s\S]*?<\/nav>/, (section) => {
+    let next = section;
+    for (const [href, key] of Object.entries(navLinks)) {
+      next = setAnchorByHrefSuffix(next, href, t[key]);
+    }
+    return next;
+  });
+
+  const footerLinks = {
+    'guides.html': 'footer.guides',
+    'characters.html': 'footer.characters',
+    'world.html': 'footer.map',
+    'videos.html': 'footer.videos',
+    'vehicles.html': 'footer.vehicles',
+    'weapons.html': 'footer.weapons',
+    'news.html': 'footer.news',
+    'index.html#faq': 'footer.faq',
+    'index.html': 'footer.home',
+    'corrections-sources.html': 'footer.corrections',
+    'privacy-policy.html': 'footer.privacy',
+    'terms-of-service.html': 'footer.terms',
+    'contact.html': 'footer.contact',
+    'https://www.anantagame.com/': 'footer.official'
+  };
+  html = replaceInSection(html, /<footer>[\s\S]*?<\/footer>/, (section) => {
+    let next = section;
+    for (const [href, key] of Object.entries(footerLinks)) {
+      if (href.startsWith('http')) {
+        const re = new RegExp(
+          `(<a\\b[^>]*href="${escapeRegExp(href)}"[^>]*>)[\\s\\S]*?(</a>)`,
+          'g'
+        );
+        next = next.replace(re, `$1${escapeHtml(t[key])}$2`);
+      } else {
+        next = setAnchorByHrefSuffix(next, href, t[key]);
+      }
+    }
+    return next;
+  });
+
+  html = html.replace('<h4>About this site</h4>', `<h4>${escapeHtml(t['footer.aboutTitle'])}</h4>`);
+  html = html.replace('<h4>Explore</h4>', `<h4>${escapeHtml(t['footer.exploreTitle'])}</h4>`);
+  html = html.replace('<h4>Site</h4>', `<h4>${escapeHtml(t['footer.siteTitle'])}</h4>`);
+  html = html.split(toolsByLocale.en['footer.aboutBody']).join(t['footer.aboutBody']);
+  html = html.replace(/Contact:\s*(<a href="mailto:)/, `${escapeHtml(t['footer.contactLabel'])} $1`);
+  html = ensureAboutFooterLink(html, t['footer.aboutTitle']);
+
+  html = setAttribute(html, /<input id="siteSearch"[\s\S]*?>/, 'placeholder', t['search.placeholder']);
+  html = setAttribute(html, /<input id="siteSearch"[\s\S]*?>/, 'aria-label', t['search.aria']);
+  html = html.replace(
+    /\s*<div class="search">\s*<input id="siteSearch"[\s\S]*?<\/div>/,
+    ''
+  );
+  html = setAttribute(html, /<button class="tbtn" id="themeBtn"[\s\S]*?>/, 'aria-label', t['theme.day']);
+  html = setAttribute(html, /<button class="tbtn" id="themeBtn"[\s\S]*?>/, 'title', t['theme.day']);
+
+  html = html.replace(
+    /<dialog class="vm" id="videoModal"[\s\S]*?aria-label="[^"]*"/,
+    (tag) => tag.replace(/aria-label="[^"]*"/, `aria-label="${escapeHtml(t['video.dialog'] || 'Video player')}"`)
+  );
+
+  return html;
+}
+
+function applyRows(html, rows, locale) {
+  const sorted = [...rows].sort((a, b) => b.en.length - a.en.length);
+  for (const row of sorted) {
+    const value = row[locale.code];
+    if (typeof value !== 'string') {
+      throw new Error(`Missing ${locale.code} translation for: ${row.en.slice(0, 120)}`);
+    }
+    if (!html.includes(row.en)) continue;
+    html = html.split(row.en).join(value);
+  }
+  return html;
+}
+
+function rewriteRelativeUrls(html, sourcePath, locale) {
+  const sourceDir = posixDir(sourcePath);
+  const outDir = outputDirectory(sourcePath, locale);
+
+  function mapUrl(rawUrl) {
+    if (
+      !rawUrl ||
+      rawUrl.startsWith('#') ||
+      rawUrl.startsWith('//') ||
+      /^[a-z][a-z0-9+.-]*:/i.test(rawUrl)
+    ) {
+      return rawUrl;
+    }
+
+    const hashAt = rawUrl.indexOf('#');
+    const queryAt = rawUrl.indexOf('?');
+    let splitAt = -1;
+    if (hashAt >= 0 && queryAt >= 0) splitAt = Math.min(hashAt, queryAt);
+    else splitAt = Math.max(hashAt, queryAt);
+
+    const pathPart = splitAt >= 0 ? rawUrl.slice(0, splitAt) : rawUrl;
+    const suffix = splitAt >= 0 ? rawUrl.slice(splitAt) : '';
+    if (!pathPart) return rawUrl;
+
+    const resolved = path.posix.normalize(path.posix.join(sourceDir, pathPart));
+    let targetPath = resolved;
+    if (
+      locale.dir &&
+      /\.html?$/i.test(resolved) &&
+      localizedSitePaths.has(resolved)
+    ) {
+      targetPath = path.posix.join(locale.dir, resolved);
+    }
+    let relative = path.posix.relative(outDir, targetPath);
+    if (!relative) relative = path.posix.basename(targetPath);
+    return `${relative}${suffix}`;
+  }
+
+  html = html.replace(/\b(href|src)="([^"]*)"/g, (match, attr, url) => {
+    if (attr === 'href' && /^(?:https?:|mailto:|tel:|data:|#)/i.test(url)) return match;
+    return `${attr}="${mapUrl(url)}"`;
+  });
+  html = html.replace(/\bdata-local="([^"]*)"/g, (match, url) => `data-local="${mapUrl(url)}"`);
+  return html;
+}
+
+function buildHreflang(sourcePath) {
+  const lines = [];
+  for (const locale of locales) {
+    lines.push(`<link rel="alternate" hreflang="${locale.hreflang}" href="${pageUrl(sourcePath, locale)}">`);
+    for (const extra of locale.additionalHreflang || []) {
+      lines.push(`<link rel="alternate" hreflang="${extra}" href="${pageUrl(sourcePath, locale)}">`);
+    }
+  }
+  lines.push(`<link rel="alternate" hreflang="x-default" href="${pageUrl(sourcePath, locales[0])}">`);
+  return lines.join('\n');
+}
+
+function buildSwitcher(sourcePath, current) {
+  const items = locales.map((target) => {
+    const currentAttr = target.code === current.code ? ' aria-current="page"' : '';
+    return `<a href="${switcherHref(sourcePath, current, target)}" hreflang="${target.hreflang}"${currentAttr}>${escapeHtml(target.label)}</a>`;
+  }).join('');
+  return `<details><summary>${escapeHtml(current.label)}</summary><div class="lang-list">${items}</div></details>`;
+}
+
+function buildPage(page, template, locale) {
+  const sourcePath = page.source.replace(/\\/g, '/');
+  const meta = page.meta[locale.code];
+  if (!meta) throw new Error(`Missing meta.${locale.code} for ${sourcePath}`);
+
+  let html = template;
+  const prefix = rootPrefix(sourcePath, locale);
+  const lang = locale.code === 'zh-Hant' ? 'zh-Hant' : locale.code;
+
+  html = html.replace('<html lang="en"', `<html lang="${lang}"`);
+  html = html.replace(/<meta name="site-root" content="[^"]*">/, `<meta name="site-root" content="${prefix}/">`);
+
+  // Protect all inline scripts from global body-string replacement. This keeps
+  // JSON-LD values and JavaScript identifiers/method names intact. Visible
+  // strings used by inline JS must be read from data-* attributes in HTML.
+  const inlineScriptBlocks = [];
+  html = html.replace(
+    /<script\b(?![^>]*\bsrc=)[^>]*>[\s\S]*?<\/script>/gi,
+    (block) => {
+      const token = `@@ANANTA_INLINE_SCRIPT_BLOCK_${inlineScriptBlocks.length}@@`;
+      inlineScriptBlocks.push(block);
+      return token;
+    }
+  );
+
+  // Translate source body rows before writing localized metadata/JSON-LD.
+  // Otherwise short body words such as "Guide" can rewrite metadata strings.
+  html = applyRows(html, page.rows, locale);
+  html = applyChrome(html, locale);
+
+  html = replaceTitle(html, meta.title);
+  html = replaceMeta(html, 'description', meta.description);
+  html = replaceMeta(html, 'og:title', meta.ogTitle);
+  html = replaceMeta(html, 'og:description', meta.ogDescription);
+  html = replaceMeta(html, 'og:image', `${BASE_URL}/assets/kv.webp`);
+  html = html.replace(/@@ANANTA_INLINE_SCRIPT_BLOCK_(\d+)@@/g, (match, index) => {
+    const block = inlineScriptBlocks[Number(index)];
+    if (!block) throw new Error(`Missing protected inline script block: ${index}`);
+    return block;
+  });
+  html = localizeJsonLd(html, locale, meta);
+
+  const canonical = pageUrl(sourcePath, locale);
+  html = html.replace(
+    /<link rel="canonical" href="[^"]*">/,
+    `<link rel="canonical" href="${canonical}">\n${buildHreflang(sourcePath)}`
+  );
+
+  html = rewriteRelativeUrls(html, sourcePath, locale);
+
+  html = html.replace(
+    /(<link\b[^>]*href="[^"]*css\/base\.css"[^>]*>)/,
+    `$1\n<link rel="stylesheet" href="${prefix}/css/i18n.css">`
+  );
+
+  if (!html.includes('id="langSwitcher"')) {
+    html = html.replace(
+      /<div class="htools">/,
+      `<div class="htools">\n      <div id="langSwitcher" class="lang-switch">${buildSwitcher(sourcePath, locale)}</div>`
+    );
+  }
+
+  const dictionarySrc = `${prefix}/js/i18n/home.${locale.code}.js`;
+  html = html.replace(
+    /<script\b[^>]*src="(?:\.\.\/)*js\/data\.js"[^>]*><\/script>/,
+    `<script src="${dictionarySrc}"></script>\n<script src="${prefix}/js/data.js"></script>`
+  );
+
+  const assetVersion = '20261215-home-search5';
+  html = html.replace(
+    /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
+    `$1="$2?v=${assetVersion}"`
+  );
+  html = html.replace(
+    /\b(src)="((?:\.\.\/)*js\/search\.js)(?:\?[^"]*)?"/g,
+    `$1="$2?v=${assetVersion}"`
+  );
+
+  const outputPath = locale.dir
+    ? path.join(root, locale.dir, sourcePath)
+    : path.join(root, sourcePath);
+
+  html = applySeoHead(html, canonical);
+  const imageResult = injectImageDimensions(html, path.dirname(outputPath));
+  html = imageResult.html;
+  for (const src of imageResult.missing) {
+    imageDimensionWarnings.add(`${path.relative(root, outputPath)}: ${src}`);
+  }
+
+  fs.mkdirSync(path.dirname(outputPath), { recursive: true });
+  fs.writeFileSync(outputPath, html, 'utf8');
+  return outputPath;
+}
+
+const sharedRowFiles = ['_shared.json', '_database.json'];
+const sharedRows = sharedRowFiles.flatMap((file) => {
+  const sharedPath = path.join(pagesDir, file);
+  return fs.existsSync(sharedPath)
+    ? JSON.parse(fs.readFileSync(sharedPath, 'utf8'))
+    : [];
+});
+const pageFiles = fs.readdirSync(pagesDir)
+  .filter((file) => file.endsWith('.json') && !file.startsWith('_'))
+  .sort();
+if (!pageFiles.length) throw new Error('No inner page dictionaries found.');
+for (const file of pageFiles) {
+  const planned = JSON.parse(fs.readFileSync(path.join(pagesDir, file), 'utf8'));
+  if (planned.source) localizedSitePaths.add(planned.source.replace(/\\/g, '/'));
+}
+
+for (const file of pageFiles) {
+  const page = JSON.parse(fs.readFileSync(path.join(pagesDir, file), 'utf8'));
+  const sourceRows = page.rows || [];
+  const rowMap = new Map();
+  for (const row of sharedRows) rowMap.set(row.en, row);
+  for (const row of sourceRows) rowMap.set(row.en, row);
+  page.rows = [...rowMap.values()];
+
+  const sourcePath = page.source.replace(/\\/g, '/');
+  const templatePath = path.join(templateDir, sourcePath);
+  if (!fs.existsSync(templatePath)) throw new Error(`Missing template: ${templatePath}`);
+  const template = fs.readFileSync(templatePath, 'utf8');
+
+  if (!Array.isArray(sourceRows) || !sourceRows.length) throw new Error(`${file}: rows must be a non-empty array`);
+  for (const row of sourceRows) {
+    if (!template.includes(row.en)) {
+      throw new Error(`${file}: English source not found: ${row.en.slice(0, 180)}`);
+    }
+  }
+  for (const row of page.rows) {
+    for (const locale of locales) {
+      if (locale.code === 'en') continue;
+      if (typeof row[locale.code] !== 'string' || !row[locale.code].trim()) {
+        throw new Error(`${file}: missing ${locale.code} row: ${row.en.slice(0, 100)}`);
+      }
+    }
+  }
+
+  for (const locale of locales) {
+    const output = buildPage(page, template, locale);
+    console.log(`built ${path.relative(root, output)}`);
+  }
+}
+
+if (imageDimensionWarnings.size) {
+  console.warn(`Image dimensions skipped for ${imageDimensionWarnings.size} local image references:`);
+  for (const warning of [...imageDimensionWarnings].slice(0, 20)) console.warn(`  ${warning}`);
+}

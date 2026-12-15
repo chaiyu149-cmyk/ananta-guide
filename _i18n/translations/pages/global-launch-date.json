@@ -1,0 +1,96 @@
+{
+  "source": "news/global-launch-date.html",
+  "meta": {
+    "en": {
+      "title": "Global launch officially set for 15 January 2027 — ANANTA Guide Hub",
+      "description": "ANANTA is planned for a simultaneous global launch on 15 January 2027 on PC, PS5, iOS and Android, according to the Gamescom 2026 presentation.",
+      "ogTitle": "Global launch set for 15 January 2027",
+      "ogDescription": "The Gamescom 2026 presentation attached a firm date to the global PC, console and mobile release.",
+      "headline": "Global launch officially set for 15 January 2027"
+    },
+    "ja": {
+      "title": "グローバルリリースは2027年1月15日に正式決定 — ANANTA Guide Hub",
+      "description": "Gamescom 2026の発表によると、ANANTAは2027年1月15日にPC、PS5、iOS、Androidで同時グローバルリリースされる予定です。",
+      "ogTitle": "グローバルリリースは2027年1月15日",
+      "ogDescription": "Gamescom 2026の発表で、PC・コンソール・モバイルの世界同時リリース日が示されました。",
+      "headline": "グローバルリリースは2027年1月15日に正式決定"
+    },
+    "ko": {
+      "title": "글로벌 출시일 2027년 1월 15일로 공식 확정 — ANANTA Guide Hub",
+      "description": "Gamescom 2026 발표에 따르면 ANANTA는 2027년 1월 15일 PC, PS5, iOS, Android로 동시 글로벌 출시될 예정입니다.",
+      "ogTitle": "글로벌 출시일 2027년 1월 15일",
+      "ogDescription": "Gamescom 2026 발표에서 PC, 콘솔, 모바일 출시일이 제시되었습니다.",
+      "headline": "글로벌 출시일 2027년 1월 15일로 공식 확정"
+    },
+    "de": {
+      "title": "Globaler Release offiziell auf den 15. Januar 2027 terminiert — ANANTA Guide Hub",
+      "description": "Laut Gamescom-2026-Präsentation soll ANANTA am 15. Januar 2027 gleichzeitig global für PC, PS5, iOS und Android erscheinen.",
+      "ogTitle": "Globaler Release am 15. Januar 2027",
+      "ogDescription": "Die Gamescom-2026-Präsentation nannte einen festen Termin für PC, Konsole und Mobilgeräte.",
+      "headline": "Globaler Release offiziell auf den 15. Januar 2027 terminiert"
+    },
+    "fr": {
+      "title": "La sortie mondiale fixée au 15 janvier 2027 — ANANTA Guide Hub",
+      "description": "D’après la présentation de la Gamescom 2026, ANANTA doit sortir simultanément dans le monde le 15 janvier 2027 sur PC, PS5, iOS et Android.",
+      "ogTitle": "Sortie mondiale le 15 janvier 2027",
+      "ogDescription": "La présentation de la Gamescom 2026 a donné une date pour les versions PC, consoles et mobiles.",
+      "headline": "La sortie mondiale officiellement fixée au 15 janvier 2027"
+    },
+    "es": {
+      "title": "Lanzamiento global fijado para el 15 de enero de 2027 — ANANTA Guide Hub",
+      "description": "Según la presentación de Gamescom 2026, ANANTA tiene previsto un lanzamiento global simultáneo el 15 de enero de 2027 en PC, PS5, iOS y Android.",
+      "ogTitle": "Lanzamiento global el 15 de enero de 2027",
+      "ogDescription": "La presentación de Gamescom 2026 fijó una fecha para PC, consolas y móviles.",
+      "headline": "Lanzamiento global fijado oficialmente para el 15 de enero de 2027"
+    },
+    "pt-BR": {
+      "title": "Lançamento global marcado para 15 de janeiro de 2027 — ANANTA Guide Hub",
+      "description": "Segundo a apresentação da Gamescom 2026, o ANANTA deve ter lançamento global simultâneo em 15 de janeiro de 2027 para PC, PS5, iOS e Android.",
+      "ogTitle": "Lançamento global em 15 de janeiro de 2027",
+      "ogDescription": "A apresentação da Gamescom 2026 definiu uma data para PC, consoles e celular.",
+      "headline": "Lançamento global marcado oficialmente para 15 de janeiro de 2027"
+    },
+    "zh-Hant": {
+      "title": "全球上市日正式定為 2027 年 1 月 15 日 — ANANTA Guide Hub",
+      "description": "根據 Gamescom 2026 展示，ANANTA 預計於 2027 年 1 月 15 日在 PC、PS5、iOS 與 Android 全球同步上市。",
+      "ogTitle": "全球上市日定為 2027 年 1 月 15 日",
+      "ogDescription": "Gamescom 2026 展示為 PC、主機與手機版本給出明確日期。",
+      "headline": "全球上市日正式定為 2027 年 1 月 15 日"
+    }
+  },
+  "rows": [
+    {"en": "News · 27 August 2026", "ja": "ニュース · 2026年8月27日", "ko": "뉴스 · 2026년 8월 27일", "de": "News · 27. August 2026", "fr": "Actualités · 27 août 2026", "es": "Noticias · 27 de agosto de 2026", "pt-BR": "Notícias · 27 de agosto de 2026", "zh-Hant": "新聞 · 2026 年 8 月 27 日"},
+    {"en": "ANANTA Global launch officially set for 15 January 2027", "ja": "ANANTAのグローバルリリースが2027年1月15日に正式決定", "ko": "ANANTA 글로벌 출시, 2027년 1월 15일로 공식 확정", "de": "ANANTA: Globaler Release offiziell auf den 15. Januar 2027 terminiert", "fr": "ANANTA : la sortie mondiale officiellement fixée au 15 janvier 2027", "es": "ANANTA: lanzamiento global fijado oficialmente para el 15 de enero de 2027", "pt-BR": "ANANTA: lançamento global marcado oficialmente para 15 de janeiro de 2027", "zh-Hant": "ANANTA 全球上市日正式定為 2027 年 1 月 15 日"},
+    {"en": "Global launch officially set for 15 January 2027", "ja": "グローバルリリースは2027年1月15日に正式決定", "ko": "글로벌 출시일 2027년 1월 15일로 공식 확정", "de": "Globaler Release offiziell auf den 15. Januar 2027 terminiert", "fr": "La sortie mondiale officiellement fixée au 15 janvier 2027", "es": "Lanzamiento global fijado oficialmente para el 15 de enero de 2027", "pt-BR": "Lançamento global marcado oficialmente para 15 de janeiro de 2027", "zh-Hant": "全球上市日正式定為 2027 年 1 月 15 日"},
+    {"en": "The long-awaited release date arrived with the Gamescom 2026 presentation: ANANTA is planned for a simultaneous global launch on 15 January 2027.", "ja": "待望のリリース日はGamescom 2026のプレゼンで発表され、ANANTAは2027年1月15日に世界同時リリースされる予定です。", "ko": "기다려온 출시일이 Gamescom 2026 발표와 함께 공개되었습니다. ANANTA는 2027년 1월 15일 전 세계 동시 출시될 예정입니다.", "de": "Der lang erwartete Termin kam mit der Gamescom-2026-Präsentation: ANANTA soll am 15. Januar 2027 gleichzeitig global erscheinen.", "fr": "La date tant attendue a été annoncée lors de la présentation de la Gamescom 2026 : ANANTA doit sortir simultanément dans le monde le 15 janvier 2027.", "es": "La esperada fecha llegó con la presentación de Gamescom 2026: ANANTA tiene previsto un lanzamiento global simultáneo el 15 de enero de 2027.", "pt-BR": "A tão esperada data chegou com a apresentação da Gamescom 2026: o ANANTA deve ter lançamento global simultâneo em 15 de janeiro de 2027.", "zh-Hant": "備受期待的上市日期在 Gamescom 2026 展示中公布：ANANTA 預計於 2027 年 1 月 15 日全球同步上市。"},
+    {"en": "15 Jan 2027", "ja": "2027年1月15日", "ko": "2027년 1월 15일", "de": "15. Jan. 2027", "fr": "15 janv. 2027", "es": "15 ene 2027", "pt-BR": "15 jan 2027", "zh-Hant": "2027/1/15"},
+    {"en": "Global", "ja": "グローバル", "ko": "글로벌", "de": "Global", "fr": "Mondial", "es": "Global", "pt-BR": "Global", "zh-Hant": "全球"},
+    {"en": "Free-to-play", "ja": "基本プレイ無料", "ko": "무료 플레이", "de": "Free-to-play", "fr": "Gratuit", "es": "Gratis", "pt-BR": "Gratuito", "zh-Hant": "免費遊玩"},
+    {"en": "Quick answer", "ja": "簡単な答え", "ko": "빠른 답변", "de": "Kurzantwort", "fr": "Réponse rapide", "es": "Respuesta rápida", "pt-BR": "Resposta rápida", "zh-Hant": "快速答案"},
+    {"en": "ANANTA is scheduled to launch globally on 15 January 2027 on PC, PS5, iOS and Android.", "ja": "ANANTAは2027年1月15日にPC、PS5、iOS、Androidでグローバルリリースされる予定です。", "ko": "ANANTA는 2027년 1월 15일 PC, PS5, iOS, Android로 글로벌 출시될 예정입니다.", "de": "ANANTA soll am 15. Januar 2027 global für PC, PS5, iOS und Android erscheinen.", "fr": "ANANTA doit sortir mondialement le 15 janvier 2027 sur PC, PS5, iOS et Android.", "es": "ANANTA tiene previsto lanzarse globalmente el 15 de enero de 2027 en PC, PS5, iOS y Android.", "pt-BR": "O ANANTA deve ser lançado globalmente em 15 de janeiro de 2027 para PC, PS5, iOS e Android.", "zh-Hant": "ANANTA 預計於 2027 年 1 月 15 日在 PC、PS5、iOS 與 Android 全球上市。"},
+    {"en": "On this page", "ja": "このページの内容", "ko": "이 페이지의 내용", "de": "Auf dieser Seite", "fr": "Sur cette page", "es": "En esta página", "pt-BR": "Nesta página", "zh-Hant": "本頁內容"},
+    {"en": "The announcement", "ja": "発表内容", "ko": "발표 내용", "de": "Die Ankündigung", "fr": "L’annonce", "es": "El anuncio", "pt-BR": "O anúncio", "zh-Hant": "公告內容"},
+    {"en": "Context for the date", "ja": "日程の背景", "ko": "날짜의 배경", "de": "Hintergrund des Termins", "fr": "Contexte de la date", "es": "Contexto de la fecha", "pt-BR": "Contexto da data", "zh-Hant": "日期背景"},
+    {"en": "What happens next", "ja": "今後の予定", "ko": "다음 단계", "de": "Wie es weitergeht", "fr": "Prochaines étapes", "es": "Qué sigue", "pt-BR": "O que acontece depois", "zh-Hant": "後續發展"},
+    {"en": "More from the hub", "ja": "ハブの他の記事", "ko": "허브의 다른 글", "de": "Mehr aus dem Hub", "fr": "Plus d’articles du hub", "es": "Más del centro", "pt-BR": "Mais do hub", "zh-Hant": "更多相關內容"},
+    {"en": "Shanghai in-person playtest registration opens for 8–9 January 2027", "ja": "2027年1月8～9日の上海オフラインプレイテスト参加登録が開始", "ko": "2027년 1월 8~9일 상하이 오프라인 플레이테스트 등록 시작", "de": "Anmeldung zum Playtest in Shanghai für den 8.–9. Januar 2027 geöffnet", "fr": "Inscriptions au playtest de Shanghai des 8 et 9 janvier 2027 ouvertes", "es": "Abre el registro para la prueba presencial de Shanghái del 8 al 9 de enero de 2027", "pt-BR": "Inscrições abertas para o playtest presencial de Xangai em 8 e 9 de janeiro de 2027", "zh-Hant": "上海線下試玩會開放報名，場次為 2027 年 1 月 8 至 9 日"},
+    {"en": "Playtest", "ja": "プレイテスト", "ko": "플레이테스트", "de": "Playtest", "fr": "Playtest", "es": "Prueba", "pt-BR": "Teste", "zh-Hant": "試玩"},
+    {"en": "Gamescom 2026: what the new ANANTA presentation showed", "ja": "Gamescom 2026：ANANTAの新しいプレゼンで見えたもの", "ko": "Gamescom 2026: 새로운 ANANTA 발표에서 공개된 내용", "de": "Gamescom 2026: Was die neue ANANTA-Präsentation zeigte", "fr": "Gamescom 2026 : ce que montrait la nouvelle présentation d’ANANTA", "es": "Gamescom 2026: qué mostró la nueva presentación de ANANTA", "pt-BR": "Gamescom 2026: o que a nova apresentação do ANANTA mostrou", "zh-Hant": "Gamescom 2026：ANANTA 新展示公開了哪些內容"},
+    {"en": "Event", "ja": "イベント", "ko": "이벤트", "de": "Event", "fr": "Événement", "es": "Evento", "pt-BR": "Evento", "zh-Hant": "活動"},
+    {"en": "DLSS 4.5 support announced for the PC version", "ja": "PC版でのDLSS 4.5対応が発表", "ko": "PC 버전 DLSS 4.5 지원 발표", "de": "DLSS-4.5-Unterstützung für die PC-Version angekündigt", "fr": "La prise en charge de DLSS 4.5 annoncée pour la version PC", "es": "Anunciada compatibilidad con DLSS 4.5 para la versión de PC", "pt-BR": "Suporte ao DLSS 4.5 anunciado para a versão de PC", "zh-Hant": "PC 版宣布支援 DLSS 4.5"},
+    {"en": "PC update", "ja": "PCアップデート", "ko": "PC 업데이트", "de": "PC-Update", "fr": "Mise à jour PC", "es": "Actualización de PC", "pt-BR": "Atualização de PC", "zh-Hant": "PC 更新"},
+    {"en": "Release date and platforms", "ja": "リリース日と対応プラットフォーム", "ko": "출시일과 플랫폼", "de": "Release-Termin und Plattformen", "fr": "Date de sortie et plateformes", "es": "Fecha de lanzamiento y plataformas", "pt-BR": "Data de lançamento e plataformas", "zh-Hant": "上市日期與平台"},
+    {"en": "Official status", "ja": "公式状況", "ko": "공식 상태", "de": "Offizieller Status", "fr": "Statut officiel", "es": "Estado oficial", "pt-BR": "Status oficial", "zh-Hant": "官方狀態"},
+    {"en": "Release", "ja": "リリース", "ko": "출시", "de": "Release", "fr": "Sortie", "es": "Lanzamiento", "pt-BR": "Lançamento", "zh-Hant": "上市"},
+    {"en": "Updated 27 Aug 2026", "ja": "2026年8月27日更新", "ko": "2026년 8월 27일 업데이트", "de": "Aktualisiert am 27.08.2026", "fr": "Mis à jour le 27 août 2026", "es": "Actualizado el 27 ago 2026", "pt-BR": "Atualizado em 27 ago 2026", "zh-Hant": "2026 年 8 月 27 日更新"},
+    {"en": "After roughly ten months without a major update, the Gamescom 2026 presentation confirmed <strong>15 January 2027</strong> as the global release date. The game is free-to-play and planned for PC, PlayStation 5, iOS and Android.", "ja": "大きな更新が約10か月間なかった後、Gamescom 2026のプレゼンは<strong>2027年1月15日</strong>をグローバルリリース日として確認しました。基本プレイ無料で、PC、PlayStation 5、iOS、Android向けに予定されています。", "ko": "약 10개월간의 주요 업데이트 공백 이후 Gamescom 2026 발표에서 <strong>2027년 1월 15일</strong>이 글로벌 출시일로 확인되었습니다. 게임은 무료 플레이이며 PC, PlayStation 5, iOS, Android로 출시될 예정입니다.", "de": "Nach rund zehn Monaten ohne großes Update bestätigte die Gamescom-2026-Präsentation den <strong>15. Januar 2027</strong> als globalen Release-Termin. Das Spiel ist free-to-play und für PC, PlayStation 5, iOS und Android geplant.", "fr": "Après environ dix mois sans mise à jour majeure, la présentation de la Gamescom 2026 a confirmé le <strong>15 janvier 2027</strong> comme date de sortie mondiale. Le jeu sera gratuit et est prévu sur PC, PlayStation 5, iOS et Android.", "es": "Tras unos diez meses sin una actualización importante, la presentación de Gamescom 2026 confirmó el <strong>15 de enero de 2027</strong> como fecha de lanzamiento global. El juego será gratuito y está previsto para PC, PlayStation 5, iOS y Android.", "pt-BR": "Após cerca de dez meses sem uma grande atualização, a apresentação da Gamescom 2026 confirmou <strong>15 de janeiro de 2027</strong> como data de lançamento global. O jogo será gratuito e está planejado para PC, PlayStation 5, iOS e Android.", "zh-Hant": "在約十個月沒有重大更新後，Gamescom 2026 展示確認 <strong>2027 年 1 月 15 日</strong>為全球上市日。遊戲採免費遊玩，預計登陸 PC、PlayStation 5、iOS 與 Android。"},
+    {"en": "The date was paired with renewed promotional material, ending a period in which the project’s release window had been one of the most common community questions.", "ja": "日程には新たな販促資料も伴い、リリース時期がコミュニティで最も多い疑問の一つだった期間が終わりました。", "ko": "날짜와 함께 새로운 홍보 자료가 공개되었고, 출시 시기가 커뮤니티의 대표적인 질문이었던 기간이 마무리되었습니다.", "de": "Zum Termin gehörte neues Werbematerial. Damit endete eine Phase, in der das Release-Fenster eine der häufigsten Community-Fragen war.", "fr": "La date s’accompagnait de nouveaux supports promotionnels et mettait fin à une période où la fenêtre de sortie était l’une des questions les plus fréquentes de la communauté.", "es": "La fecha llegó acompañada de material promocional renovado, lo que puso fin a un periodo en el que la ventana de lanzamiento era una de las preguntas más comunes de la comunidad.", "pt-BR": "A data veio acompanhada de novo material promocional, encerrando um período em que a janela de lançamento era uma das dúvidas mais comuns da comunidade.", "zh-Hant": "官方同時釋出全新宣傳素材，結束了上市窗口長期作為社群最常見問題之一的階段。"},
+    {"en": "ANANTA began as Project Mugen in 2023, was rebranded in December 2024, and was playable at Tokyo Game Show 2025. The Gamescom 2026 announcement was the first time a specific date was attached to the project.", "ja": "ANANTAは2023年にProject Mugenとして始まり、2024年12月にリブランドされ、東京ゲームショウ2025でプレイアブル出展されました。Gamescom 2026の発表で初めて具体的な日程が示されました。", "ko": "ANANTA는 2023년 Project Mugen으로 시작해 2024년 12월 리브랜딩되었고 Tokyo Game Show 2025에서 플레이 가능했습니다. Gamescom 2026 발표에서 처음 구체적인 날짜가 제시되었습니다.", "de": "ANANTA begann 2023 als Project Mugen, wurde im Dezember 2024 umbenannt und war auf der Tokyo Game Show 2025 spielbar. Die Gamescom-2026-Ankündigung nannte erstmals einen konkreten Termin.", "fr": "ANANTA a débuté sous le nom de Project Mugen en 2023, a été renommé en décembre 2024 et était jouable au Tokyo Game Show 2025. L’annonce de la Gamescom 2026 a été la première date précise associée au projet.", "es": "ANANTA comenzó como Project Mugen en 2023, cambió de marca en diciembre de 2024 y fue jugable en Tokyo Game Show 2025. El anuncio de Gamescom 2026 fue la primera vez que se asoció una fecha específica al proyecto.", "pt-BR": "O ANANTA começou como Project Mugen em 2023, foi renomeado em dezembro de 2024 e esteve jogável na Tokyo Game Show 2025. O anúncio da Gamescom 2026 foi a primeira vez que uma data específica foi associada ao projeto.", "zh-Hant": "ANANTA 最初於 2023 年以 Project Mugen 之名展開，2024 年 12 月更名，並在 2025 年東京電玩展提供試玩。Gamescom 2026 公告首次為專案給出具體日期。"},
+    {"en": "Developers have described a long-term support plan, so launch is framed as the beginning of the game rather than a one-off release.", "ja": "開発者は長期サポート計画を説明しており、リリースは一回限りの完成ではなく、ゲームの始まりとして位置づけられています。", "ko": "개발진은 장기 지원 계획을 설명했으며, 출시를 일회성 발매가 아닌 게임의 시작으로 보고 있습니다.", "de": "Die Entwickler haben einen langfristigen Supportplan beschrieben; der Launch wird daher als Beginn des Spiels und nicht als einmalige Veröffentlichung dargestellt.", "fr": "Les développeurs ont décrit un plan de suivi à long terme : la sortie est présentée comme le début du jeu, non comme une publication unique.", "es": "Los desarrolladores han descrito un plan de soporte a largo plazo, por lo que el lanzamiento se plantea como el inicio del juego y no como una entrega única.", "pt-BR": "Os desenvolvedores descreveram um plano de suporte de longo prazo; o lançamento é apresentado como o início do jogo, não como uma publicação única.", "zh-Hant": "開發團隊說明了長期支援計畫，因此上市被定位為遊戲營運的起點，而非一次性發行。"},
+    {"en": "Pre-registration campaigns continue on official channels.", "ja": "公式チャンネルで事前登録キャンペーンが継続しています。", "ko": "공식 채널에서 사전 등록 이벤트가 계속됩니다.", "de": "Vorregistrierungskampagnen laufen auf offiziellen Kanälen weiter.", "fr": "Les campagnes de préinscription se poursuivent sur les canaux officiels.", "es": "Las campañas de preregistro continúan en los canales oficiales.", "pt-BR": "As campanhas de pré-registro continuam nos canais oficiais.", "zh-Hant": "官方管道將持續進行預先註冊活動。"},
+    {"en": "Store pages should publish exact regional launch times.", "ja": "ストアページには地域別の正確なリリース時刻が掲載される見込みです。", "ko": "스토어 페이지에 지역별 정확한 출시 시간이 공개될 예정입니다.", "de": "Die Store-Seiten sollten die genauen regionalen Release-Zeiten veröffentlichen.", "fr": "Les pages des boutiques devraient publier les horaires de sortie précis par région.", "es": "Las páginas de las tiendas deberían publicar los horarios exactos por región.", "pt-BR": "As páginas das lojas devem publicar os horários exatos por região.", "zh-Hant": "商店頁面應會公布各地區的確切解鎖時間。"},
+    {"en": "A late playtest can still refine the build before launch.", "ja": "リリース前の後期プレイテストでビルドがさらに調整される可能性があります。", "ko": "출시 전 막바지 플레이테스트에서 빌드가 계속 다듬어질 수 있습니다.", "de": "Ein später Playtest kann den Build vor dem Launch weiter verfeinern.", "fr": "Un playtest tardif peut encore affiner la version avant la sortie.", "es": "Una prueba final puede seguir perfeccionando la compilación antes del lanzamiento.", "pt-BR": "Um playtest tardio ainda pode refinar a versão antes do lançamento.", "zh-Hant": "上市前的後期試玩仍可能繼續調整版本內容。"},
+    {"en": "Reminder", "ja": "注意", "ko": "참고", "de": "Hinweis", "fr": "Rappel", "es": "Recordatorio", "pt-BR": "Lembrete", "zh-Hant": "提醒"},
+    {"en": "Dates can move. Check the release tracker for the current status before making plans.", "ja": "日程は変更される可能性があります。予定を立てる前に、リリーストラッカーで最新状況を確認してください。", "ko": "날짜는 변경될 수 있습니다. 계획을 세우기 전 출시 추적기에서 현재 상태를 확인하세요.", "de": "Termine können sich verschieben. Prüfe vor Planungen den Release-Tracker auf den aktuellen Stand.", "fr": "Les dates peuvent changer. Consultez le suivi de sortie pour le statut actuel avant de planifier.", "es": "Las fechas pueden cambiar. Revisa el seguimiento de lanzamiento para conocer el estado actual antes de hacer planes.", "pt-BR": "As datas podem mudar. Confira o rastreador de lançamento para o status atual antes de planejar.", "zh-Hant": "日期仍可能變動；安排計畫前，請查看上市追蹤頁的最新狀態。"}
+  ]
+}

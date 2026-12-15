@@ -1,0 +1,86 @@
+{
+  "source": "news/key-visual-city.html",
+  "meta": {
+    "en": {
+      "title": "Key visual and city overview added to the guide hub — ANANTA Guide Hub",
+      "description": "A key visual and Nova City overview are now used across the guide hub, with daylight and night views reflecting the in-game day–night cycle.",
+      "ogTitle": "Key visual and Nova City overview",
+      "ogDescription": "The hub imagery shows the cast in Nova City and uses compact inner-page headers for mobile readability.",
+      "headline": "Key visual and city overview added to the guide hub"
+    },
+    "ja": {
+      "title": "キービジュアルと都市概要をガイドハブに追加 — ANANTA Guide Hub",
+      "description": "ガイドハブ全体でキービジュアルと新啓の概要を使用し、ゲーム内の昼夜サイクルを反映した昼と夜の景色を示しています。",
+      "ogTitle": "キービジュアルと新啓の概要",
+      "ogDescription": "新啓に立つキャストを描き、モバイルで読みやすいコンパクトなヘッダーを内ページに採用しています。",
+      "headline": "キービジュアルと都市概要をガイドハブに追加"
+    },
+    "ko": {
+      "title": "키 비주얼과 도시 개요를 가이드 허브에 추가 — ANANTA Guide Hub",
+      "description": "가이드 허브 전체에 키 비주얼과 신계 개요를 사용하며, 게임 내 주야 순환을 반영한 주간 및 야간 풍경을 보여 줍니다.",
+      "ogTitle": "키 비주얼과 신계 개요",
+      "ogDescription": "신계의 캐스트 이미지를 사용하고 모바일 가독성을 위해 내부 페이지 헤더를 간결하게 정리했습니다.",
+      "headline": "키 비주얼과 도시 개요를 가이드 허브에 추가"
+    },
+    "de": {
+      "title": "Key Visual und Stadtübersicht zum Guide-Hub hinzugefügt — ANANTA Guide Hub",
+      "description": "Ein Key Visual und eine Nova-City-Übersicht werden jetzt im gesamten Guide-Hub verwendet; Tag- und Nachtansichten spiegeln den Tageszeitenzyklus.",
+      "ogTitle": "Key Visual und Nova-City-Übersicht",
+      "ogDescription": "Die Hub-Bilder zeigen die Figuren in Nova City und nutzen kompakte Header für bessere mobile Lesbarkeit.",
+      "headline": "Key Visual und Stadtübersicht zum Guide-Hub hinzugefügt"
+    },
+    "fr": {
+      "title": "Visuel principal et aperçu de la ville ajoutés au guide — ANANTA Guide Hub",
+      "description": "Un visuel principal et un aperçu de Nova City sont désormais utilisés dans tout le guide, avec des vues de jour et de nuit reflétant le cycle jour–nuit.",
+      "ogTitle": "Visuel principal et aperçu de Nova City",
+      "ogDescription": "Les images du hub montrent les personnages à Nova City et utilisent des en-têtes compacts sur mobile.",
+      "headline": "Visuel principal et aperçu de la ville ajoutés au guide"
+    },
+    "es": {
+      "title": "Imagen clave y resumen de la ciudad añadidos al centro de guías — ANANTA Guide Hub",
+      "description": "Ahora se usan una imagen clave y un resumen de Nova City en todo el centro de guías, con vistas diurnas y nocturnas que reflejan el ciclo de día y noche.",
+      "ogTitle": "Imagen clave y resumen de Nova City",
+      "ogDescription": "Las imágenes muestran al reparto en Nova City y usan encabezados compactos para mejorar la lectura en móviles.",
+      "headline": "Imagen clave y resumen de la ciudad añadidos al centro de guías"
+    },
+    "pt-BR": {
+      "title": "Arte principal e visão geral da cidade adicionadas ao hub — ANANTA Guide Hub",
+      "description": "Uma arte principal e uma visão geral de Nova City passaram a ser usadas no hub, com vistas diurnas e noturnas que refletem o ciclo de dia e noite.",
+      "ogTitle": "Arte principal e visão de Nova City",
+      "ogDescription": "As imagens mostram o elenco em Nova City e usam cabeçalhos compactos para melhor leitura no celular.",
+      "headline": "Arte principal e visão geral da cidade adicionadas ao hub"
+    },
+    "zh-Hant": {
+      "title": "主視覺與城市概覽已加入攻略站 — ANANTA Guide Hub",
+      "description": "攻略站現已全面使用主視覺與新啟概覽，並以白晝和夜晚景色呈現遊戲的完整晝夜循環。",
+      "ogTitle": "主視覺與新啟概覽",
+      "ogDescription": "主視覺呈現角色群在新啟的畫面，內頁改用緊湊標題區以提升手機閱讀性。",
+      "headline": "主視覺與城市概覽已加入攻略站"
+    }
+  },
+  "rows": [
+    {"en": "Media note · Guide hub update", "ja": "メディア情報 · ガイドハブ更新", "ko": "미디어 안내 · 가이드 허브 업데이트", "de": "Medienhinweis · Guide-Hub-Update", "fr": "Note média · Mise à jour du guide", "es": "Nota de medios · Actualización del centro", "pt-BR": "Nota de mídia · Atualização do hub", "zh-Hant": "媒體說明 · 攻略站更新"},
+    {"en": "ANANTA Key visual and city overview added to the guide hub", "ja": "ANANTAキービジュアルと都市概要をガイドハブに追加", "ko": "ANANTA 키 비주얼과 도시 개요를 가이드 허브에 추가", "de": "ANANTA: Key Visual und Stadtübersicht zum Guide-Hub hinzugefügt", "fr": "ANANTA : visuel principal et aperçu de la ville ajoutés au guide", "es": "ANANTA: imagen clave y resumen de la ciudad añadidos al centro de guías", "pt-BR": "ANANTA: arte principal e visão geral da cidade adicionadas ao hub", "zh-Hant": "ANANTA 主視覺與城市概覽已加入攻略站"},
+    {"en": "Key visual and city overview added to the guide hub", "ja": "キービジュアルと都市概要をガイドハブに追加", "ko": "키 비주얼과 도시 개요를 가이드 허브에 추가", "de": "Key Visual und Stadtübersicht zum Guide-Hub hinzugefügt", "fr": "Visuel principal et aperçu de la ville ajoutés au guide", "es": "Imagen clave y resumen de la ciudad añadidos al centro de guías", "pt-BR": "Arte principal e visão geral da cidade adicionadas ao hub", "zh-Hant": "主視覺與城市概覽已加入攻略站"},
+    {"en": "A key visual and city overview are now used throughout the guide hub, showing Nova City in daylight and at night to reflect the game’s full day–night cycle.", "ja": "ガイドハブ全体でキービジュアルと都市概要が使用され、ゲームの完全な昼夜サイクルを反映するため、新啓の昼と夜の姿が示されています。", "ko": "가이드 허브 전체에서 키 비주얼과 도시 개요를 사용하며, 게임의 완전한 주야 순환을 반영해 신계의 주간과 야간 모습을 보여 줍니다.", "de": "Ein Key Visual und eine Stadtübersicht werden jetzt im gesamten Guide-Hub verwendet und zeigen Nova City bei Tag und Nacht, um den vollständigen Tageszeitenzyklus des Spiels widerzuspiegeln.", "fr": "Un visuel principal et un aperçu de la ville sont désormais utilisés dans tout le guide, montrant Nova City de jour comme de nuit pour refléter le cycle jour–nuit complet du jeu.", "es": "Ahora se usan una imagen clave y un resumen de la ciudad en todo el centro de guías, mostrando Nova City de día y de noche para reflejar el ciclo completo de día y noche.", "pt-BR": "Uma arte principal e uma visão geral da cidade passaram a ser usadas em todo o hub, mostrando Nova City de dia e à noite para refletir o ciclo completo de dia e noite do jogo.", "zh-Hant": "攻略站現已全面使用主視覺與城市概覽，呈現新啟的白晝與夜晚樣貌，以反映遊戲完整的晝夜循環。"},
+    {"en": "Key visual", "ja": "キービジュアル", "ko": "키 비주얼", "de": "Key Visual", "fr": "Visuel principal", "es": "Imagen clave", "pt-BR": "Arte principal", "zh-Hant": "主視覺"},
+    {"en": "Day / night", "ja": "昼 / 夜", "ko": "주간 / 야간", "de": "Tag / Nacht", "fr": "Jour / nuit", "es": "Día / noche", "pt-BR": "Dia / noite", "zh-Hant": "白天／夜晚"},
+    {"en": "The hub’s lead imagery shows the cast in Nova City. The day and night views are a presentation choice that mirrors the game’s own cycle.", "ja": "ハブのメイン画像には新啓にいるキャストが写っています。昼と夜の景色は、ゲーム内のサイクルを反映した表示上の選択です。", "ko": "허브의 대표 이미지는 신계에 있는 캐스트를 보여 줍니다. 주간 및 야간 보기는 게임 자체 순환을 반영한 연출 선택입니다.", "de": "Die Hauptbilder des Hubs zeigen die Figuren in Nova City. Die Tag- und Nachtansichten sind eine gestalterische Entscheidung, die den Spielzyklus aufgreift.", "fr": "L’image principale du hub montre le casting à Nova City. Les vues de jour et de nuit sont un choix de présentation qui reflète le cycle du jeu.", "es": "La imagen principal del centro muestra al reparto en Nova City. Las vistas diurna y nocturna son una decisión de presentación que refleja el ciclo del juego.", "pt-BR": "A imagem principal do hub mostra o elenco em Nova City. As vistas diurna e noturna são uma escolha de apresentação que espelha o ciclo do jogo.", "zh-Hant": "攻略站主視覺呈現角色群在新啟的畫面。白天與夜晚視圖是呈現方式的選擇，用來對應遊戲自身的晝夜循環。"},
+    {"en": "What the image shows", "ja": "画像の内容", "ko": "이미지가 보여 주는 것", "de": "Was das Bild zeigt", "fr": "Ce que montre l’image", "es": "Qué muestra la imagen", "pt-BR": "O que a imagem mostra", "zh-Hant": "圖片內容"},
+    {"en": "The city behind it", "ja": "背景の都市", "ko": "배경의 도시", "de": "Die Stadt dahinter", "fr": "La ville en arrière-plan", "es": "La ciudad detrás de la imagen", "pt-BR": "A cidade por trás dela", "zh-Hant": "圖中的城市"},
+    {"en": "Why we removed the inner-page banners", "ja": "内ページのバナーを外した理由", "ko": "내부 페이지 배너를 제거한 이유", "de": "Warum wir die Banner auf Unterseiten entfernt haben", "fr": "Pourquoi les bannières des pages internes ont été retirées", "es": "Por qué quitamos los banners de las páginas internas", "pt-BR": "Por que removemos os banners das páginas internas", "zh-Hant": "為何移除內頁大型橫幅"},
+    {"en": "Six characters now profiled on the official site", "ja": "公式サイトに6人のキャラクタープロフィールが公開", "ko": "공식 사이트에 여섯 캐릭터 프로필 공개", "de": "Sechs Charaktere jetzt mit Profil auf der offiziellen Seite", "fr": "Six personnages désormais présentés sur le site officiel", "es": "Seis personajes ya tienen perfil en el sitio oficial", "pt-BR": "Seis personagens agora têm perfil no site oficial", "zh-Hant": "官網已列出六名角色資料"},
+    {"en": "Roster", "ja": "ロスター", "ko": "명단", "de": "Kader", "fr": "Casting", "es": "Reparto", "pt-BR": "Elenco", "zh-Hant": "角色名單"},
+    {"en": "Overview trailer reveals the female Captain", "ja": "概要トレイラーで女性キャプテンが公開", "ko": "개요 트레일러에서 여성 캡틴 공개", "de": "Übersichtstrailer zeigt den weiblichen Captain", "fr": "La bande-annonce générale révèle la Captain féminine", "es": "El tráiler general revela a la Captain femenina", "pt-BR": "Trailer geral revela a Captain feminina", "zh-Hant": "概覽預告揭露女性隊長"},
+    {"en": "Trailer", "ja": "トレイラー", "ko": "트레일러", "de": "Trailer", "fr": "Bande-annonce", "es": "Tráiler", "pt-BR": "Trailer", "zh-Hant": "預告"},
+    {"en": "Gamescom 2026: what the new ANANTA presentation showed", "ja": "Gamescom 2026：ANANTAの新しいプレゼンで見えたもの", "ko": "Gamescom 2026: 새로운 ANANTA 발표에서 공개된 내용", "de": "Gamescom 2026: Was die neue ANANTA-Präsentation zeigte", "fr": "Gamescom 2026 : ce que montrait la nouvelle présentation d’ANANTA", "es": "Gamescom 2026: qué mostró la nueva presentación de ANANTA", "pt-BR": "Gamescom 2026: o que a nova apresentação do ANANTA mostrou", "zh-Hant": "Gamescom 2026：ANANTA 新展示公開了哪些內容"},
+    {"en": "Event", "ja": "イベント", "ko": "이벤트", "de": "Event", "fr": "Événement", "es": "Evento", "pt-BR": "Evento", "zh-Hant": "活動"},
+    {"en": "Terminology and glossary", "ja": "用語とグロッサリー", "ko": "용어 및 용어집", "de": "Begriffe und Glossar", "fr": "Terminologie et glossaire", "es": "Terminología y glosario", "pt-BR": "Terminologia e glossário", "zh-Hant": "術語與詞彙表"},
+    {"en": "Chaos, Espers, factions", "ja": "Chaos、Espers、勢力", "ko": "Chaos, Espers, 세력", "de": "Chaos, Espers, Fraktionen", "fr": "Chaos, Espers, factions", "es": "Chaos, Espers, facciones", "pt-BR": "Chaos, Espers, facções", "zh-Hant": "混厄、Espers、陣營"},
+    {"en": "Media", "ja": "メディア", "ko": "미디어", "de": "Medien", "fr": "Médias", "es": "Medios", "pt-BR": "Mídia", "zh-Hant": "媒體"},
+    {"en": "Updated 13 Dec 2026", "ja": "2026年12月13日更新", "ko": "2026년 12월 13일 업데이트", "de": "Aktualisiert am 13.12.2026", "fr": "Mis à jour le 13 déc. 2026", "es": "Actualizado el 13 dic 2026", "pt-BR": "Atualizado em 13 dez 2026", "zh-Hant": "2026 年 12 月 13 日更新"},
+    {"en": "The key visual places the cast together against a sunlit city waterfront. It is used as the opening image of the hub and as a compact header on inner pages where a full banner would push the text too far down on a phone.", "ja": "キービジュアルは、日差しを受ける都市のウォーターフロントを背景にキャストを並べています。ハブの冒頭画像として、また、スマートフォンで大きなバナーが本文を下へ押しすぎる内ページではコンパクトなヘッダーとして使用します。", "ko": "키 비주얼은 햇빛이 드는 도시 수변을 배경으로 캐스트를 함께 배치합니다. 허브의 시작 이미지로 사용되며, 모바일에서 전체 배너가 본문을 너무 아래로 밀어내는 내부 페이지에서는 간결한 헤더로 사용됩니다.", "de": "Das Key Visual zeigt die Figuren gemeinsam vor einer sonnigen Uferpromenade. Es dient als Einstiegsbild des Hubs und als kompakter Header auf Unterseiten, wo ein volles Banner den Text auf dem Handy zu weit nach unten schieben würde.", "fr": "Le visuel principal réunit le casting devant un front de mer ensoleillé. Il sert d’image d’ouverture du hub et d’en-tête compact sur les pages internes où une grande bannière repousserait le texte trop loin sur mobile.", "es": "La imagen clave reúne al reparto frente a un paseo marítimo soleado. Se usa como imagen inicial del centro y como encabezado compacto en las páginas internas, donde un banner completo empujaría demasiado el texto hacia abajo en el móvil.", "pt-BR": "A arte principal reúne o elenco em uma orla urbana ensolarada. Ela é usada como imagem de abertura do hub e como cabeçalho compacto nas páginas internas, onde um banner completo empurraria o texto para baixo demais no celular.", "zh-Hant": "主視覺讓角色群一同出現在陽光下的城市濱水區。它作為攻略站的開場圖，也作為內頁的緊湊頁首；在手機上，完整大型橫幅會把正文推得過低。"},
+    {"en": "Nova City — officially Nova Inception Urbs — is a coastal metropolis roughly the size of Manhattan, with dense high-rises, beach areas, parks and industrial zones. The second highlighted city, Chongxiao, brings a Chinese-inspired waterfront and older streetscapes.", "ja": "新啓（公式名称はNova Inception Urbs）はマンハッタンほどの規模の沿岸大都市で、高密度の高層ビル、ビーチ、公園、工業地帯があります。2つ目の注目都市である重霄には、中国風の水辺と古い街並みがあります。", "ko": "신계(공식 명칭 Nova Inception Urbs)는 맨해튼 정도 크기의 해안 대도시로, 빽빽한 고층 건물, 해변, 공원, 산업 지대를 갖추고 있습니다. 두 번째로 강조된 도시 중소에는 중국풍 수변과 오래된 거리 풍경이 있습니다.", "de": "Nova City – offiziell Nova Inception Urbs – ist eine Küstenmetropole von etwa Manhattan-Größe mit dichten Hochhäusern, Stränden, Parks und Industriezonen. Die zweite hervorgehobene Stadt Chongxiao bringt eine chinesisch inspirierte Uferpromenade und ältere Straßenbilder mit.", "fr": "Nova City — officiellement Nova Inception Urbs — est une métropole côtière de la taille approximative de Manhattan, avec des gratte-ciel denses, des plages, des parcs et des zones industrielles. La seconde ville mise en avant, Chongxiao, propose un front de mer d’inspiration chinoise et des paysages urbains plus anciens.", "es": "Nova City —oficialmente Nova Inception Urbs— es una metrópolis costera de tamaño aproximado al de Manhattan, con rascacielos densos, playas, parques y zonas industriales. La segunda ciudad destacada, Chongxiao, aporta un paseo marítimo de inspiración china y paisajes urbanos más antiguos.", "pt-BR": "Nova City — oficialmente Nova Inception Urbs — é uma metrópole costeira de tamanho aproximado ao de Manhattan, com arranha-céus densos, praias, parques e zonas industriais. A segunda cidade destacada, Chongxiao, traz uma orla de inspiração chinesa e paisagens urbanas mais antigas.", "zh-Hant": "新啟（官方名稱為 Nova Inception Urbs）是一座規模約如曼哈頓的濱海大都會，擁有密集高樓、海灘、公園與工業區。第二座重點城市重霄則帶來中式風格濱水區與較舊的街景。"},
+    {"en": "Large images below every page title made the hub harder to read on mobile. Inner pages now use a compact title block so the first answer appears immediately, while the imagery stays on the homepage and in character profiles.", "ja": "各ページタイトルの下に大きな画像があると、モバイルでハブが読みにくくなっていました。内ページではコンパクトなタイトルブロックを使い、最初の回答がすぐ表示されるようにしました。画像はホームページとキャラクタープロフィールに残しています。", "ko": "모든 페이지 제목 아래 큰 이미지가 있으면 모바일에서 허브를 읽기 어려웠습니다. 내부 페이지는 이제 간결한 제목 블록을 사용해 첫 답변이 바로 나타나고, 이미지는 홈페이지와 캐릭터 프로필에 유지됩니다.", "de": "Große Bilder unter jedem Seitentitel erschwerten die mobile Lesbarkeit. Unterseiten verwenden jetzt einen kompakten Titelblock, damit die erste Antwort sofort erscheint; die Bilder bleiben auf der Startseite und in Charakterprofilen.", "fr": "De grandes images sous chaque titre rendaient le guide plus difficile à lire sur mobile. Les pages internes utilisent désormais un bloc de titre compact pour que la première réponse apparaisse immédiatement, tandis que les images restent sur l’accueil et dans les fiches de personnages.", "es": "Las imágenes grandes bajo cada título dificultaban la lectura del centro en móviles. Las páginas internas usan ahora un bloque de título compacto para que la primera respuesta aparezca de inmediato, mientras las imágenes permanecen en la página principal y en los perfiles de personajes.", "pt-BR": "Imagens grandes abaixo de cada título dificultavam a leitura do hub no celular. As páginas internas agora usam um bloco de título compacto para que a primeira resposta apareça imediatamente, enquanto as imagens ficam na página inicial e nos perfis de personagens.", "zh-Hant": "過去每個頁面標題下方都有大圖，使手機閱讀攻略站較吃力。內頁現在改用緊湊標題區，讓第一個答案立即出現；圖片則保留在首頁與角色檔案頁。"}
+  ]
+}

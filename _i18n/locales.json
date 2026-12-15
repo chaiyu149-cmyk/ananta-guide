@@ -1,0 +1,73 @@
+{
+  "default": "en",
+  "baseUrl": "https://anantacompass.com",
+  "urlStrategy": "subdirectory",
+  "xDefault": "en",
+  "locales": [
+    {
+      "code": "ja",
+      "hreflang": "ja",
+      "dir": "ja",
+      "label": "日本語",
+      "playStationLocale": "ja-jp",
+      "steamLanguage": "japanese",
+      "status": "pilot"
+    },
+    {
+      "code": "ko",
+      "hreflang": "ko",
+      "dir": "ko",
+      "label": "한국어",
+      "playStationLocale": "ko-kr",
+      "steamLanguage": "koreana",
+      "status": "queued"
+    },
+    {
+      "code": "de",
+      "hreflang": "de",
+      "dir": "de",
+      "label": "Deutsch",
+      "playStationLocale": "de-de",
+      "steamLanguage": "german",
+      "status": "queued"
+    },
+    {
+      "code": "fr",
+      "hreflang": "fr",
+      "dir": "fr",
+      "label": "Français",
+      "playStationLocale": "fr-fr",
+      "steamLanguage": "french",
+      "status": "queued"
+    },
+    {
+      "code": "es",
+      "hreflang": "es",
+      "dir": "es",
+      "label": "Español",
+      "playStationLocale": "es-es",
+      "steamLanguage": "spanish",
+      "status": "queued"
+    },
+    {
+      "code": "pt-BR",
+      "hreflang": "pt-BR",
+      "dir": "pt-br",
+      "label": "Português (Brasil)",
+      "playStationLocale": "pt-br",
+      "steamLanguage": "brazilian",
+      "status": "queued"
+    },
+    {
+      "code": "zh-Hant",
+      "hreflang": "zh-TW",
+      "additionalHreflang": ["zh-HK", "zh-Hant"],
+      "dir": "zh-hant",
+      "label": "繁體中文",
+      "playStationLocale": "zh-hant",
+      "steamLanguage": "tchinese",
+      "status": "queued",
+      "hreflangNote": "URL uses the script-based folder zh-hant. Emit zh-TW as the primary locale, plus zh-HK and a zh-Hant script-level self-annotation so the generated cluster contains the current page URL."
+    }
+  ]
+}

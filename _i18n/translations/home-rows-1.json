@@ -1,0 +1,322 @@
+[
+  {
+    "en": "● Guides, tools, maps, and community routes for ANANTA players",
+    "ja": "● ANANTAプレイヤー向けのガイド、ツール、マップ、コミュニティ攻略ルート",
+    "ko": "● ANANTA 플레이어를 위한 가이드, 도구, 지도, 커뮤니티 동선",
+    "de": "● Guides, Tools, Karten und Community-Routen für ANANTA-Spieler",
+    "fr": "● Guides, outils, cartes et parcours communautaires pour les joueurs d’ANANTA",
+    "es": "● Guías, herramientas, mapas y rutas de la comunidad para jugadores de ANANTA",
+    "pt-BR": "● Guias, ferramentas, mapas e rotas da comunidade para jogadores de ANANTA",
+    "zh-Hant": "● 為 ANANTA 玩家整理的指南、工具、地圖與社群路線"
+  },
+  {
+    "en": "Guides, Wiki &amp; Database",
+    "ja": "攻略・Wiki・データベース",
+    "ko": "가이드, 위키 &amp; 데이터베이스",
+    "de": "Guides, Wiki &amp; Datenbank",
+    "fr": "Guides, wiki et base de données",
+    "es": "Guías, wiki y base de datos",
+    "pt-BR": "Guias, wiki e banco de dados",
+    "zh-Hant": "攻略、Wiki 與資料庫"
+  },
+  {
+    "en": "Urban open world · 15.01.2027",
+    "ja": "都市型オープンワールド · 2027.01.15",
+    "ko": "도시 오픈월드 · 2027.01.15",
+    "de": "Urbane Open World · 15.01.2027",
+    "fr": "Open world urbain · 15.01.2027",
+    "es": "Mundo abierto urbano · 15.01.2027",
+    "pt-BR": "Mundo aberto urbano · 15.01.2027",
+    "zh-Hant": "都市開放世界 · 2027.01.15"
+  },
+  {
+    "en": "An independent companion to NetEase's urban open-world RPG. Find the release date, the full cast, both cities, factions, maps, and practical guides — written for players, kept simple to navigate.",
+    "ja": "NetEaseの都市型オープンワールドRPGを独立した立場で解説。リリース日、全キャラクター、2つの都市、勢力、マップ、実用ガイドを、プレイヤー目線で分かりやすくまとめます。",
+    "ko": "NetEase의 도시 오픈월드 RPG를 위한 독립 팬 가이드입니다. 출시일, 전체 캐스트, 두 도시, 세력, 지도와 실용 공략을 플레이어 중심으로 쉽게 정리했습니다.",
+    "de": "Ein unabhängiger Begleiter zu NetEases urbanem Open-World-RPG: Release-Datum, kompletter Cast, beide Städte, Fraktionen, Karten und praktische Guides — spielernah und einfach navigierbar.",
+    "fr": "Un compagnon indépendant pour le RPG urbain en monde ouvert de NetEase : date de sortie, casting complet, deux villes, factions, cartes et guides pratiques, rédigés pour les joueurs.",
+    "es": "Un acompañamiento independiente para el RPG urbano de mundo abierto de NetEase: fecha de lanzamiento, elenco completo, ambas ciudades, facciones, mapas y guías prácticas.",
+    "pt-BR": "Um acompanhamento independente para o RPG urbano de mundo aberto da NetEase: data de lançamento, elenco completo, as duas cidades, facções, mapas e guias práticos.",
+    "zh-Hant": "以獨立立場整理 NetEase 都市開放世界 RPG 的上市日期、完整角色、兩座城市、陣營、地圖與實用指南，以玩家需求為優先、保持簡單好查。"
+  },
+  {
+    "en": "Open the guide",
+    "ja": "ガイドを開く",
+    "ko": "가이드 열기",
+    "de": "Guide öffnen",
+    "fr": "Ouvrir le guide",
+    "es": "Abrir la guía",
+    "pt-BR": "Abrir o guia",
+    "zh-Hant": "開啟指南"
+  },
+  {
+    "en": "Meet the cast",
+    "ja": "キャラクターを見る",
+    "ko": "캐릭터 보기",
+    "de": "Zum Cast",
+    "fr": "Voir les personnages",
+    "es": "Ver al elenco",
+    "pt-BR": "Conhecer o elenco",
+    "zh-Hant": "查看角色"
+  },
+  {
+    "en": "Global launch countdown<b>15 Jan 2027</b>",
+    "ja": "グローバルリリースまで<b>2027年1月15日</b>",
+    "ko": "전 세계 출시 카운트다운<b>2027년 1월 15일</b>",
+    "de": "Countdown zum globalen Launch<b>15. Jan. 2027</b>",
+    "fr": "Compte à rebours mondial<b>15 janv. 2027</b>",
+    "es": "Cuenta atrás global<b>15 ene. 2027</b>",
+    "pt-BR": "Contagem regressiva global<b>15 jan. 2027</b>",
+    "zh-Hant": "全球上市倒數<b>2027 年 1 月 15 日</b>"
+  },
+  {
+    "en": ">Days</span>",
+    "ja": ">日</span>",
+    "ko": ">일</span>",
+    "de": ">Tage</span>",
+    "fr": ">Jours</span>",
+    "es": ">Días</span>",
+    "pt-BR": ">Dias</span>",
+    "zh-Hant": ">天</span>"
+  },
+  {
+    "en": ">Hrs</span>",
+    "ja": ">時</span>",
+    "ko": ">시</span>",
+    "de": ">Std.</span>",
+    "fr": ">Heures</span>",
+    "es": ">Hrs.</span>",
+    "pt-BR": ">Horas</span>",
+    "zh-Hant": ">時</span>"
+  },
+  {
+    "en": ">Min</span>",
+    "ja": ">分</span>",
+    "ko": ">분</span>",
+    "de": ">Min</span>",
+    "fr": ">Min</span>",
+    "es": ">Min</span>",
+    "pt-BR": ">Min</span>",
+    "zh-Hant": ">分</span>"
+  },
+  {
+    "en": ">Sec</span>",
+    "ja": ">秒</span>",
+    "ko": ">초</span>",
+    "de": ">Sek.</span>",
+    "fr": ">Sec</span>",
+    "es": ">Seg</span>",
+    "pt-BR": ">Seg</span>",
+    "zh-Hant": ">秒</span>"
+  },
+  {
+    "en": "About ANANTA",
+    "ja": "ANANTAについて",
+    "ko": "ANANTA란?",
+    "de": "Über ANANTA",
+    "fr": "À propos d’ANANTA",
+    "es": "Acerca de ANANTA",
+    "pt-BR": "Sobre ANANTA",
+    "zh-Hant": "關於 ANANTA"
+  },
+  {
+    "en": "The questions players ask most, answered up front from official and community sources. Speculation is labelled, never presented as fact.",
+    "ja": "プレイヤーが最もよく聞く質問に、公式情報とコミュニティ情報をもとに先回りして回答。推測には明確にラベルを付け、事実のようには扱いません。",
+    "ko": "플레이어가 가장 많이 묻는 질문을 공식 및 커뮤니티 출처로 먼저 답합니다. 추측은 사실로 제시하지 않고 명확히 표시합니다.",
+    "de": "Die häufigsten Spielerfragen direkt beantwortet, basierend auf offiziellen und Community-Quellen. Spekulation wird als solche gekennzeichnet und nicht als Fakt dargestellt.",
+    "fr": "Les questions les plus fréquentes, avec des réponses fondées sur des sources officielles et communautaires. Les spéculations sont signalées et jamais présentées comme des faits.",
+    "es": "Respondemos primero las dudas más frecuentes con fuentes oficiales y de la comunidad. La especulación se etiqueta y nunca se presenta como hecho.",
+    "pt-BR": "Respondemos primeiro as dúvidas mais comuns com fontes oficiais e da comunidade. Especulação é identificada e nunca apresentada como fato.",
+    "zh-Hant": "優先回答玩家最常問的問題，並以官方與社群來源為依據；推測內容會明確標示，絕不包裝成事實。"
+  },
+  {
+    "en": "Q / RELEASE",
+    "ja": "Q / リリース",
+    "ko": "Q / 출시",
+    "de": "Q / RELEASE",
+    "fr": "Q / SORTIE",
+    "es": "P / LANZAMIENTO",
+    "pt-BR": "P / LANÇAMENTO",
+    "zh-Hant": "Q / 上市"
+  },
+  {
+    "en": "When does ANANTA release?",
+    "ja": "ANANTAのリリース日はいつですか？",
+    "ko": "ANANTA는 언제 출시되나요?",
+    "de": "Wann erscheint ANANTA?",
+    "fr": "Quand ANANTA sort-il ?",
+    "es": "¿Cuándo se lanza ANANTA?",
+    "pt-BR": "Quando ANANTA será lançado?",
+    "zh-Hant": "ANANTA 什麼時候上市？"
+  },
+  {
+    "en": "Global launch is <strong>15 January 2027</strong> on PC, PS5, iOS and Android. The exact hour has not been officially confirmed, so treat any specific time as unofficial.",
+    "ja": "グローバルリリースは<strong>2027年1月15日</strong>、PC・PS5・iOS・Androidです。正確な時刻は公式未発表のため、具体的な時刻は非公式情報として扱ってください。",
+    "ko": "전 세계 출시는 <strong>2027년 1월 15일</strong> PC, PS5, iOS, Android입니다. 정확한 시간은 공식 확인되지 않았으므로 구체적인 시간은 비공식으로 보아야 합니다.",
+    "de": "Der globale Launch ist am <strong>15. Januar 2027</strong> für PC, PS5, iOS und Android. Die genaue Uhrzeit ist nicht offiziell bestätigt; konkrete Zeiten sind inoffiziell.",
+    "fr": "Le lancement mondial est fixé au <strong>15 janvier 2027</strong> sur PC, PS5, iOS et Android. L’heure exacte n’a pas été confirmée ; tout horaire précis reste non officiel.",
+    "es": "El lanzamiento global es el <strong>15 de enero de 2027</strong> en PC, PS5, iOS y Android. La hora exacta no se ha confirmado; cualquier horario concreto es no oficial.",
+    "pt-BR": "O lançamento global é em <strong>15 de janeiro de 2027</strong> para PC, PS5, iOS e Android. O horário exato não foi confirmado; qualquer horário específico é não oficial.",
+    "zh-Hant": "全球上市日為 <strong>2027 年 1 月 15 日</strong>，平台包含 PC、PS5、iOS 與 Android。確切時間尚未由官方公布，任何具體時段都應視為非官方資訊。"
+  },
+  {
+    "en": "Q / PRICING",
+    "ja": "Q / 料金",
+    "ko": "Q / 과금",
+    "de": "Q / PREIS",
+    "fr": "Q / PRIX",
+    "es": "P / PRECIO",
+    "pt-BR": "P / PREÇO",
+    "zh-Hant": "Q / 收費"
+  },
+  {
+    "en": "Is ANANTA free? Is there gacha?",
+    "ja": "ANANTAは無料？ガチャはある？",
+    "ko": "ANANTA는 무료인가요? 가챠가 있나요?",
+    "de": "Ist ANANTA kostenlos? Gibt es Gacha?",
+    "fr": "ANANTA est-il gratuit ? Y a-t-il un gacha ?",
+    "es": "¿ANANTA es gratis? ¿Hay gacha?",
+    "pt-BR": "ANANTA é gratuito? Há gacha?",
+    "zh-Hant": "ANANTA 免費嗎？有轉蛋嗎？"
+  },
+  {
+    "en": "Yes — free to play, and the developers say <strong>no character gacha</strong>. Google Play does list purchases containing \"random items\", which is a separate question from pulling characters.",
+    "ja": "はい、基本プレイ無料で、開発者は<strong>キャラガチャはない</strong>と説明しています。Google Playには「ランダムなアイテム」を含む購入が記載されていますが、キャラクター獲得ガチャとは別の問題です。",
+    "ko": "네, 무료 플레이이며 개발사는 <strong>캐릭터 가챠가 없다</strong>고 밝혔습니다. Google Play에는 \"무작위 아이템\" 구매가 표시되지만, 캐릭터 뽑기와는 별개입니다.",
+    "de": "Ja — free-to-play, und die Entwickler sagen, es gebe <strong>keinen Charakter-Gacha</strong>. Google Play listet Käufe mit „zufälligen Gegenständen“; das ist eine andere Frage als Charakter-Pulls.",
+    "fr": "Oui, en free-to-play, et les développeurs affirment qu’il n’y a <strong>pas de gacha de personnages</strong>. Google Play mentionne des achats contenant des « objets aléatoires », un point distinct de l’obtention des personnages.",
+    "es": "Sí: es free-to-play y los desarrolladores indican que <strong>no hay gacha de personajes</strong>. Google Play lista compras con «objetos aleatorios», algo distinto de obtener personajes.",
+    "pt-BR": "Sim — gratuito para jogar, e os desenvolvedores afirmam que <strong>não há gacha de personagens</strong>. A Google Play lista compras com “itens aleatórios”, algo separado de puxar personagens.",
+    "zh-Hant": "是，遊戲免費遊玩，開發團隊表示<strong>沒有角色轉蛋</strong>。Google Play 確實列出含「隨機物品」的購買項目，但這與抽取角色是不同問題。"
+  },
+  {
+    "en": "Q / SPECS",
+    "ja": "Q / 動作環境",
+    "ko": "Q / 사양",
+    "de": "Q / SYSTEM",
+    "fr": "Q / CONFIG",
+    "es": "P / REQUISITOS",
+    "pt-BR": "P / REQUISITOS",
+    "zh-Hant": "Q / 配備"
+  },
+  {
+    "en": "PC requirements?",
+    "ja": "PCの必要スペックは？",
+    "ko": "PC 사양은?",
+    "de": "PC-Anforderungen?",
+    "fr": "Configuration PC ?",
+    "es": "¿Requisitos de PC?",
+    "pt-BR": "Requisitos de PC?",
+    "zh-Hant": "PC 配備需求？"
+  },
+  {
+    "en": "Not officially published globally: Steam still lists CPU and GPU as <strong>TBD</strong>. Windows 10/11 64-bit and DLSS 4.5 support are confirmed. Numbers circulating from regional listings are provisional.",
+    "ja": "グローバル公式スペックは未発表で、SteamではCPU・GPUが<strong>TBD</strong>のままです。Windows 10/11 64-bitとDLSS 4.5対応は確認済み。地域ストアの数値は暫定情報です。",
+    "ko": "전 세계 공식 사양은 아직 공개되지 않았고 Steam은 CPU와 GPU를 <strong>TBD</strong>로 표시합니다. Windows 10/11 64비트와 DLSS 4.5 지원은 확인되었습니다. 지역 목록의 수치는 임시 정보입니다.",
+    "de": "Global noch nicht offiziell veröffentlicht: Steam listet CPU und GPU weiterhin als <strong>TBD</strong>. Windows 10/11 64-Bit und DLSS 4.5 sind bestätigt. Zahlen regionaler Listings sind vorläufig.",
+    "fr": "Pas encore publiées mondialement : Steam indique toujours CPU et GPU en <strong>TBD</strong>. Windows 10/11 64 bits et DLSS 4.5 sont confirmés. Les chiffres régionaux sont provisoires.",
+    "es": "No publicados globalmente: Steam sigue marcando CPU y GPU como <strong>TBD</strong>. Windows 10/11 de 64 bits y DLSS 4.5 están confirmados. Las cifras regionales son provisionales.",
+    "pt-BR": "Ainda não publicados globalmente: a Steam mantém CPU e GPU como <strong>TBD</strong>. Windows 10/11 64 bits e DLSS 4.5 estão confirmados. Números regionais são provisórios.",
+    "zh-Hant": "全球官方規格尚未公布，Steam 的 CPU 與 GPU 仍標示為 <strong>TBD</strong>。已確認支援 Windows 10/11 64 位元與 DLSS 4.5；各地區列表流傳的數值皆為暫定。"
+  },
+  {
+    "en": "Q / PLATFORMS",
+    "ja": "Q / 対応機種",
+    "ko": "Q / 플랫폼",
+    "de": "Q / PLATTFORMEN",
+    "fr": "Q / PLATEFORMES",
+    "es": "P / PLATAFORMAS",
+    "pt-BR": "P / PLATAFORMAS",
+    "zh-Hant": "Q / 平台"
+  },
+  {
+    "en": "Which platforms?",
+    "ja": "対応プラットフォームは？",
+    "ko": "어떤 플랫폼인가요?",
+    "de": "Welche Plattformen?",
+    "fr": "Quelles plateformes ?",
+    "es": "¿Qué plataformas?",
+    "pt-BR": "Quais plataformas?",
+    "zh-Hant": "支援哪些平台？"
+  },
+  {
+    "en": "Confirmed for <strong>PC, PlayStation 5, iOS and Android</strong>. No Xbox version has been announced. Cross-platform play details are still pending official confirmation.",
+    "ja": "<strong>PC、PlayStation 5、iOS、Android</strong>が確認済み。Xbox版は発表されていません。クロスプラットフォームプレイの詳細は公式確認待ちです。",
+    "ko": "<strong>PC, PlayStation 5, iOS, Android</strong>가 확인되었습니다. Xbox 버전은 발표되지 않았습니다. 크로스플레이 세부 정보는 아직 공식 확인이 필요합니다.",
+    "de": "Bestätigt für <strong>PC, PlayStation 5, iOS und Android</strong>. Eine Xbox-Version wurde nicht angekündigt. Crossplay-Details warten noch auf offizielle Bestätigung.",
+    "fr": "Confirmé sur <strong>PC, PlayStation 5, iOS et Android</strong>. Aucune version Xbox n’a été annoncée. Les détails du jeu multiplateforme restent à confirmer.",
+    "es": "Confirmado para <strong>PC, PlayStation 5, iOS y Android</strong>. No se ha anunciado versión para Xbox. Los detalles del juego cruzado están pendientes.",
+    "pt-BR": "Confirmado para <strong>PC, PlayStation 5, iOS e Android</strong>. Nenhuma versão Xbox foi anunciada. Detalhes de jogo cruzado ainda aguardam confirmação.",
+    "zh-Hant": "已確認登陸 <strong>PC、PlayStation 5、iOS 與 Android</strong>，尚未公布 Xbox 版本；跨平台連線細節仍待官方確認。"
+  },
+  {
+    "en": "Q / CHARACTERS",
+    "ja": "Q / キャラ",
+    "ko": "Q / 캐릭터",
+    "de": "Q / CHARAKTERE",
+    "fr": "Q / PERSONNAGES",
+    "es": "P / PERSONAJES",
+    "pt-BR": "P / PERSONAGENS",
+    "zh-Hant": "Q / 角色"
+  },
+  {
+    "en": "How many characters?",
+    "ja": "キャラクターは何人？",
+    "ko": "캐릭터는 몇 명인가요?",
+    "de": "Wie viele Charaktere?",
+    "fr": "Combien de personnages ?",
+    "es": "¿Cuántos personajes hay?",
+    "pt-BR": "Quantos personagens?",
+    "zh-Hant": "有多少角色？"
+  },
+  {
+    "en": "Six characters are profiled on the official site. <strong>Captain, Taffy, Richie and Seymour</strong> are confirmed playable; Shi Ye and Wei Yinglong have no announced playable status yet.",
+    "ja": "公式サイトでは6人が紹介されています。<strong>キャプテン、タフィー、リキ、セモア</strong>はプレイアブル確定。時夜と魏瓔瓏のプレイアブル可否は未発表です。",
+    "ko": "공식 사이트에 6명이 소개되어 있습니다. <strong>캡틴, 타피, 리키, 세이머</strong>는 플레이 가능이 확인되었고, Shi Ye와 Wei Yinglong은 아직 플레이 상태가 발표되지 않았습니다.",
+    "de": "Sechs Charaktere werden auf der offiziellen Seite vorgestellt. <strong>Captain, Taffy, Richie und Seymour</strong> sind spielbar; Shi Ye und Wei Yinglong haben keinen angekündigten Spielstatus.",
+    "fr": "Six personnages sont présentés sur le site officiel. <strong>Captain, Taffy, Richie et Seymour</strong> sont jouables ; Shi Ye et Wei Yinglong n’ont pas de statut jouable annoncé.",
+    "es": "Se presentan seis personajes en el sitio oficial. <strong>Captain, Taffy, Richie y Seymour</strong> son jugables; Shi Ye y Wei Yinglong aún no tienen estado jugable anunciado.",
+    "pt-BR": "Seis personagens aparecem no site oficial. <strong>Captain, Taffy, Richie e Seymour</strong> são jogáveis; Shi Ye e Wei Yinglong ainda não têm status jogável anunciado.",
+    "zh-Hant": "官方網站介紹了六名角色。<strong>隊長、塔菲、里希、賽默</strong>已確認可操作；時夜與魏瓔瓏的可操作狀態尚未公布。"
+  },
+  {
+    "en": "Q / WORLD",
+    "ja": "Q / 世界",
+    "ko": "Q / 세계",
+    "de": "Q / WELT",
+    "fr": "Q / MONDE",
+    "es": "P / MUNDO",
+    "pt-BR": "P / MUNDO",
+    "zh-Hant": "Q / 世界"
+  },
+  {
+    "en": "What is the map?",
+    "ja": "マップはどんな世界？",
+    "ko": "지도는 어떻게 되나요?",
+    "de": "Wie ist die Karte?",
+    "fr": "Comment est la carte ?",
+    "es": "¿Cómo es el mapa?",
+    "pt-BR": "Como é o mapa?",
+    "zh-Hant": "地圖是什麼樣子？"
+  },
+  {
+    "en": "Two cities: <strong>Nova City</strong> (Downtown, Veluxity Zone) and <strong>Chongxiao</strong> (Lingyun, Mingpu District, Weilan Lake, Longqi Village).",
+    "ja": "2つの都市です。<strong>新啓</strong>（ダウンタウン、Veluxity Zone）と<strong>重霄</strong>（凌雲、Mingpu District、Weilan Lake、Longqi Village）。",
+    "ko": "두 도시: <strong>신계</strong>(다운타운, Veluxity Zone)와 <strong>중소</strong>(능운, Mingpu District, Weilan Lake, Longqi Village).",
+    "de": "Zwei Städte: <strong>Nova City</strong> (Downtown, Veluxity Zone) und <strong>Chongxiao</strong> (Lingyun, Mingpu District, Weilan Lake, Longqi Village).",
+    "fr": "Deux villes : <strong>Nova City</strong> (Downtown, Veluxity Zone) et <strong>Chongxiao</strong> (Lingyun, Mingpu District, Weilan Lake, Longqi Village).",
+    "es": "Dos ciudades: <strong>Nova City</strong> (Downtown, Veluxity Zone) y <strong>Chongxiao</strong> (Lingyun, Mingpu District, Weilan Lake, Longqi Village).",
+    "pt-BR": "Duas cidades: <strong>Nova City</strong> (Downtown, Veluxity Zone) e <strong>Chongxiao</strong> (Lingyun, Mingpu District, Weilan Lake, Longqi Village).",
+    "zh-Hant": "兩座城市：<strong>新啟</strong>（市中心、Veluxity Zone）與<strong>重霄</strong>（凌雲、明浦區、蔚藍湖、龍崎村）。"
+  },
+  {
+    "en": "Quick fact",
+    "ja": "クイック事実",
+    "ko": "핵심 정보",
+    "de": "Kurzfakt",
+    "fr": "Info rapide",
+    "es": "Dato rápido",
+    "pt-BR": "Fato rápido",
+    "zh-Hant": "快速重點"
+  }
+]

@@ -1,0 +1,283 @@
+{
+  "source": "contact.html",
+  "meta": {
+    "en": {
+      "title": "Contact — ANANTA Guide Hub",
+      "description": "How to send corrections, suggestions or credit issues to ANANTA Guide Hub, and which questions belong with the official game support instead.",
+      "ogTitle": "Contact — ANANTA Guide Hub",
+      "ogDescription": "Send corrections, suggestions and credit reports; see which account and game-support questions belong to official channels.",
+      "headline": "Contact"
+    },
+    "ja": {
+      "title": "お問い合わせ — ANANTA Guide Hub",
+      "description": "ANANTA Guide Hubへの修正、提案、クレジットに関する連絡方法と、公式サポートへ問い合わせるべき内容を説明します。",
+      "ogTitle": "お問い合わせ — ANANTA Guide Hub",
+      "ogDescription": "修正、提案、クレジットの報告方法と、公式チャンネルで扱うアカウント・ゲームサポートの質問を確認できます。",
+      "headline": "お問い合わせ"
+    },
+    "ko": {
+      "title": "문의 — ANANTA Guide Hub",
+      "description": "ANANTA Guide Hub에 수정, 제안, 출처 표기 문제를 보내는 방법과 공식 게임 지원으로 문의해야 하는 질문을 안내합니다.",
+      "ogTitle": "문의 — ANANTA Guide Hub",
+      "ogDescription": "수정, 제안, 출처 표기 문제를 보내는 방법과 계정 및 게임 지원 문의 경로를 확인하세요.",
+      "headline": "문의"
+    },
+    "de": {
+      "title": "Kontakt — ANANTA Guide Hub",
+      "description": "So sendest du Korrekturen, Vorschläge oder Urheberrechts-Hinweise an ANANTA Guide Hub und welche Fragen zum offiziellen Support gehören.",
+      "ogTitle": "Kontakt — ANANTA Guide Hub",
+      "ogDescription": "Korrekturen, Vorschläge und Quellenhinweise senden; offizielle Kanäle für Konto- und Spielsupport finden.",
+      "headline": "Kontakt"
+    },
+    "fr": {
+      "title": "Contact — ANANTA Guide Hub",
+      "description": "Comment envoyer des corrections, suggestions ou questions de crédits à ANANTA Guide Hub, et quelles demandes relèvent du support officiel.",
+      "ogTitle": "Contact — ANANTA Guide Hub",
+      "ogDescription": "Envoyez corrections, suggestions et signalements de crédits ; identifiez les demandes de compte et de support à adresser aux canaux officiels.",
+      "headline": "Contact"
+    },
+    "es": {
+      "title": "Contacto — ANANTA Guide Hub",
+      "description": "Cómo enviar correcciones, sugerencias o problemas de atribución a ANANTA Guide Hub, y qué preguntas corresponden al soporte oficial del juego.",
+      "ogTitle": "Contacto — ANANTA Guide Hub",
+      "ogDescription": "Envía correcciones, sugerencias y avisos de créditos; consulta las vías oficiales para cuentas y soporte del juego.",
+      "headline": "Contacto"
+    },
+    "pt-BR": {
+      "title": "Contato — ANANTA Guide Hub",
+      "description": "Como enviar correções, sugestões ou problemas de créditos ao ANANTA Guide Hub, e quais questões devem ir ao suporte oficial do jogo.",
+      "ogTitle": "Contato — ANANTA Guide Hub",
+      "ogDescription": "Envie correções, sugestões e avisos de créditos; veja os canais oficiais para conta e suporte do jogo.",
+      "headline": "Contato"
+    },
+    "zh-Hant": {
+      "title": "聯絡我們 — ANANTA Guide Hub",
+      "description": "說明如何向 ANANTA Guide Hub 回報修正、建議或署名問題，以及哪些問題應交由官方遊戲支援處理。",
+      "ogTitle": "聯絡我們 — ANANTA Guide Hub",
+      "ogDescription": "回報修正、建議與署名問題，並確認帳號及遊戲支援問題應使用的官方管道。",
+      "headline": "聯絡我們"
+    }
+  },
+  "rows": [
+    {
+      "en": "Get in touch · Corrections and suggestions",
+      "ja": "お問い合わせ · 修正と提案",
+      "ko": "연락하기 · 수정 및 제안",
+      "de": "Kontakt · Korrekturen und Vorschläge",
+      "fr": "Nous écrire · Corrections et suggestions",
+      "es": "Contacto · Correcciones y sugerencias",
+      "pt-BR": "Fale conosco · Correções e sugestões",
+      "zh-Hant": "聯絡我們 · 修正與建議"
+    },
+    {
+      "en": "Contact us",
+      "ja": "お問い合わせ",
+      "ko": "문의하기",
+      "de": "Kontaktiere uns",
+      "fr": "Contactez-nous",
+      "es": "Contáctanos",
+      "pt-BR": "Fale conosco",
+      "zh-Hant": "聯絡我們"
+    },
+    {
+      "en": "Found a wrong date, a broken link or a missing character? Send it our way. This page also explains what this fan project can and cannot help with.",
+      "ja": "日付の誤り、リンク切れ、未掲載のキャラクターを見つけたらお知らせください。このページでは、このファンプロジェクトが対応できること・できないことも説明します。",
+      "ko": "잘못된 날짜, 끊긴 링크, 빠진 캐릭터를 발견하면 알려주세요. 이 팬 프로젝트가 도울 수 있는 일과 없는 일도 함께 안내합니다.",
+      "de": "Falsches Datum, defekter Link oder fehlender Charakter? Schick es uns. Diese Seite erklärt auch, wobei dieses Fanprojekt helfen kann und wobei nicht.",
+      "fr": "Une date incorrecte, un lien mort ou un personnage manquant ? Envoyez-le-nous. Cette page explique aussi ce que ce projet de fan peut faire ou non.",
+      "es": "¿Una fecha incorrecta, un enlace roto o falta un personaje? Envíanoslo. Esta página también explica en qué puede ayudar este proyecto de fans y en qué no.",
+      "pt-BR": "Encontrou uma data errada, um link quebrado ou um personagem ausente? Envie para nós. Esta página também explica o que este projeto de fãs pode ou não fazer.",
+      "zh-Hant": "發現日期錯誤、連結失效或缺少角色？歡迎告訴我們。本頁也說明這個粉絲專案能協助與無法協助的範圍。"
+    },
+    {
+      "en": "Corrections welcome",
+      "ja": "修正歓迎",
+      "ko": "수정 환영",
+      "de": "Korrekturen willkommen",
+      "fr": "Corrections bienvenues",
+      "es": "Correcciones bienvenidas",
+      "pt-BR": "Correções são bem-vindas",
+      "zh-Hant": "歡迎回報修正"
+    },
+    {
+      "en": "Independent fan project",
+      "ja": "独立したファンプロジェクト",
+      "ko": "독립 팬 프로젝트",
+      "de": "Unabhängiges Fanprojekt",
+      "fr": "Projet de fan indépendant",
+      "es": "Proyecto de fans independiente",
+      "pt-BR": "Projeto de fãs independente",
+      "zh-Hant": "獨立粉絲專案"
+    },
+    {
+      "en": "On this page",
+      "ja": "このページの内容",
+      "ko": "이 페이지의 내용",
+      "de": "Auf dieser Seite",
+      "fr": "Sur cette page",
+      "es": "En esta página",
+      "pt-BR": "Nesta página",
+      "zh-Hant": "本頁內容"
+    },
+    {
+      "en": "Email address",
+      "ja": "メールアドレス",
+      "ko": "이메일 주소",
+      "de": "E-Mail-Adresse",
+      "fr": "Adresse e-mail",
+      "es": "Correo electrónico",
+      "pt-BR": "Endereço de e-mail",
+      "zh-Hant": "電子郵件地址"
+    },
+    {
+      "en": "What to send",
+      "ja": "送る内容",
+      "ko": "보낼 내용",
+      "de": "Was du senden kannst",
+      "fr": "Que envoyer",
+      "es": "Qué enviar",
+      "pt-BR": "O que enviar",
+      "zh-Hant": "可回報的內容"
+    },
+    {
+      "en": "What we cannot do",
+      "ja": "対応できないこと",
+      "ko": "할 수 없는 일",
+      "de": "Was wir nicht können",
+      "fr": "Ce que nous ne pouvons pas faire",
+      "es": "Qué no podemos hacer",
+      "pt-BR": "O que não podemos fazer",
+      "zh-Hant": "無法協助的事項"
+    },
+    {
+      "en": "Before you write",
+      "ja": "連絡前に",
+      "ko": "문의하기 전에",
+      "de": "Bevor du schreibst",
+      "fr": "Avant d’écrire",
+      "es": "Antes de escribir",
+      "pt-BR": "Antes de escrever",
+      "zh-Hant": "來信前"
+    },
+    {
+      "en": "Check the <a href=\"corrections-sources.html\">Corrections &amp; sources</a> page first — your question may already be answered there.",
+      "ja": "まず<a href=\"corrections-sources.html\">修正と情報源</a>ページを確認してください。質問の答えがすでにあるかもしれません。",
+      "ko": "먼저 <a href=\"corrections-sources.html\">수정 및 출처</a> 페이지를 확인하세요. 답이 이미 있을 수 있습니다.",
+      "de": "Sieh zuerst auf der Seite <a href=\"corrections-sources.html\">Korrekturen &amp; Quellen</a> nach — vielleicht beantwortet sie deine Frage bereits.",
+      "fr": "Consultez d’abord la page <a href=\"corrections-sources.html\">Corrections et sources</a> : votre question s’y trouve peut-être déjà.",
+      "es": "Revisa primero la página de <a href=\"corrections-sources.html\">Correcciones y fuentes</a>; puede que tu pregunta ya tenga respuesta.",
+      "pt-BR": "Confira primeiro a página de <a href=\"corrections-sources.html\">Correções e fontes</a>; sua pergunta pode já estar respondida.",
+      "zh-Hant": "建議先查看<a href=\"corrections-sources.html\">修正與來源</a>頁面，你的問題可能已有答案。"
+    },
+    {
+      "en": "No forms or accounts",
+      "ja": "フォーム・アカウント不要",
+      "ko": "양식 또는 계정 없음",
+      "de": "Keine Formulare oder Konten",
+      "fr": "Aucun formulaire ni compte",
+      "es": "Sin formularios ni cuentas",
+      "pt-BR": "Sem formulários ou contas",
+      "zh-Hant": "無表單或帳號"
+    },
+    {
+      "en": "If you run into any problems, please get in touch by email:",
+      "ja": "問題がある場合は、メールでご連絡ください。",
+      "ko": "문제가 발생하면 이메일로 연락해 주세요.",
+      "de": "Bei Problemen erreichst du uns per E-Mail:",
+      "fr": "En cas de problème, écrivez-nous par e-mail :",
+      "es": "Si tienes algún problema, contáctanos por correo:",
+      "pt-BR": "Se encontrar algum problema, fale conosco por e-mail:",
+      "zh-Hant": "如遇到任何問題，請透過電子郵件聯絡："
+    },
+    {
+      "en": "Open in your email app",
+      "ja": "メールアプリで開く",
+      "ko": "이메일 앱에서 열기",
+      "de": "In der E-Mail-App öffnen",
+      "fr": "Ouvrir dans votre application e-mail",
+      "es": "Abrir en tu aplicación de correo",
+      "pt-BR": "Abrir no app de e-mail",
+      "zh-Hant": "在電子郵件應用程式中開啟"
+    },
+    {
+      "en": "Copy address",
+      "ja": "アドレスをコピー",
+      "ko": "주소 복사",
+      "de": "Adresse kopieren",
+      "fr": "Copier l’adresse",
+      "es": "Copiar dirección",
+      "pt-BR": "Copiar endereço",
+      "zh-Hant": "複製地址"
+    },
+    {
+      "en": "Address copied.",
+      "ja": "アドレスをコピーしました。",
+      "ko": "주소가 복사되었습니다.",
+      "de": "Adresse kopiert.",
+      "fr": "Adresse copiée.",
+      "es": "Dirección copiada.",
+      "pt-BR": "Endereço copiado.",
+      "zh-Hant": "地址已複製。"
+    },
+    {
+      "en": "<strong>Corrections</strong> — a wrong date, number, character status or broken link. Include the page URL and the source you are relying on.",
+      "ja": "<strong>修正情報</strong> — 日付、数値、キャラクターの状態、リンク切れの誤り。ページURLと参考にした情報源を含めてください。",
+      "ko": "<strong>수정 제보</strong> — 잘못된 날짜, 수치, 캐릭터 상태 또는 끊긴 링크. 페이지 URL과 근거로 삼은 출처를 포함해 주세요.",
+      "de": "<strong>Korrekturen</strong> — falsche Daten, Zahlen, Charakterstatus oder defekte Links. Bitte Seiten-URL und verwendete Quelle angeben.",
+      "fr": "<strong>Corrections</strong> — date, chiffre, statut de personnage ou lien mort incorrect. Incluez l’URL de la page et la source utilisée.",
+      "es": "<strong>Correcciones</strong> — una fecha, cifra, estado de personaje o enlace roto incorrecto. Incluye la URL de la página y la fuente en la que te basas.",
+      "pt-BR": "<strong>Correções</strong> — data, número, status de personagem ou link quebrado incorreto. Inclua a URL da página e a fonte usada.",
+      "zh-Hant": "<strong>錯誤修正</strong>：錯誤的日期、數字、角色狀態或失效連結。請附上頁面 URL 與你依據的來源。"
+    },
+    {
+      "en": "<strong>Missing information</strong> — a question you could not answer on the site, especially about platforms, accounts or city areas.",
+      "ja": "<strong>不足している情報</strong> — サイトで答えを見つけられなかった質問。特にプラットフォーム、アカウント、都市エリアに関するもの。",
+      "ko": "<strong>누락된 정보</strong> — 사이트에서 답을 찾지 못한 질문, 특히 플랫폼, 계정 또는 도시 구역에 관한 내용.",
+      "de": "<strong>Fehlende Informationen</strong> — eine Frage, die auf der Seite nicht beantwortet wird, besonders zu Plattformen, Konten oder Stadtgebieten.",
+      "fr": "<strong>Informations manquantes</strong> — une question sans réponse sur le site, notamment sur les plateformes, les comptes ou les quartiers.",
+      "es": "<strong>Información faltante</strong> — una pregunta que no pudiste resolver en el sitio, especialmente sobre plataformas, cuentas o zonas de la ciudad.",
+      "pt-BR": "<strong>Informações ausentes</strong> — uma pergunta não respondida no site, especialmente sobre plataformas, contas ou áreas da cidade.",
+      "zh-Hant": "<strong>缺少的資訊</strong>：你在網站上找不到答案的問題，尤其是平台、帳號或城市區域相關內容。"
+    },
+    {
+      "en": "<strong>Permission and credit issues</strong> — if you believe an image or text credit is inaccurate, tell us which page and which asset.",
+      "ja": "<strong>権限・クレジットの問題</strong> — 画像やテキストのクレジットが不正確だと思われる場合は、ページと素材をお知らせください。",
+      "ko": "<strong>권한 및 출처 표기 문제</strong> — 이미지나 텍스트 출처가 부정확하다고 판단되면 페이지와 자산을 알려주세요.",
+      "de": "<strong>Genehmigungs- und Urheberhinweise</strong> — wenn ein Bild- oder Textnachweis deiner Meinung nach ungenau ist, nenne Seite und Asset.",
+      "fr": "<strong>Questions d’autorisation et de crédit</strong> — si un crédit d’image ou de texte vous semble incorrect, indiquez la page et l’élément concerné.",
+      "es": "<strong>Permisos y créditos</strong> — si crees que la atribución de una imagen o un texto es incorrecta, indícanos la página y el recurso.",
+      "pt-BR": "<strong>Permissões e créditos</strong> — se um crédito de imagem ou texto estiver incorreto, informe a página e o recurso.",
+      "zh-Hant": "<strong>授權與署名問題</strong>：如果你認為圖片或文字署名有誤，請告知具體頁面與素材。"
+    },
+    {
+      "en": "We are an independent fan-made guide, not the game developer or publisher. We cannot answer questions about your NetEase account, purchases, bans, pre-registration rewards or technical support for the game itself — use the <a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">official website</a> or the storefront where you play for those.",
+      "ja": "当サイトは独立したファン制作のガイドであり、ゲームの開発元またはパブリッシャーではありません。NetEaseアカウント、購入、BAN、事前登録報酬、ゲーム自体の技術サポートには回答できません。それらについては<a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">公式サイト</a>またはプレイしているストアを利用してください。",
+      "ko": "저희는 독립 팬 제작 가이드이며 게임 개발사나 퍼블리셔가 아닙니다. NetEase 계정, 결제, 차단, 사전 등록 보상 또는 게임 자체 기술 지원에 답할 수 없습니다. 해당 문제는 <a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">공식 웹사이트</a>나 이용 중인 스토어를 통해 문의하세요.",
+      "de": "Wir sind ein unabhängiger Fan-Guide, nicht Entwickler oder Publisher. Wir können keine Fragen zu deinem NetEase-Konto, Käufen, Sperren, Vorregistrierungsbelohnungen oder technischem Support beantworten — nutze dafür die <a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">offizielle Website</a> oder den jeweiligen Store.",
+      "fr": "Nous sommes un guide de fan indépendant, et non le développeur ou l’éditeur. Nous ne pouvons pas répondre aux questions sur votre compte NetEase, les achats, les bannissements, les récompenses de préinscription ou le support technique du jeu ; utilisez le <a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">site officiel</a> ou la boutique de votre plateforme.",
+      "es": "Somos una guía de fans independiente, no el desarrollador ni el editor. No podemos responder sobre tu cuenta de NetEase, compras, sanciones, recompensas de preregistro ni soporte técnico del juego; usa el <a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">sitio oficial</a> o la tienda donde juegues.",
+      "pt-BR": "Somos um guia de fãs independente, não a desenvolvedora ou publicadora. Não podemos responder sobre sua conta NetEase, compras, banimentos, recompensas de pré-registro ou suporte técnico do jogo; use o <a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">site oficial</a> ou a loja onde você joga.",
+      "zh-Hant": "我們是獨立的粉絲製作攻略站，不是遊戲開發商或發行商，無法回答 NetEase 帳號、購買、封禁、預先註冊獎勵或遊戲本身技術支援等問題；這些請使用<a href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener\">官方網站</a>或你遊玩平台的商店管道。"
+    },
+    {
+      "en": "<span class=\"ntitle\">Please note</span>We read every message, but this is a small side project. We cannot promise a reply to every email, and we do not run a newsletter.",
+      "ja": "<span class=\"ntitle\">ご注意</span>すべてのメッセージに目を通しますが、小規模な個人プロジェクトです。すべてのメールへの返信を保証できず、ニュースレターも運営していません。",
+      "ko": "<span class=\"ntitle\">참고</span>모든 메시지를 읽고 있지만 소규모 사이드 프로젝트입니다. 모든 이메일에 답변을 보장할 수 없으며 뉴스레터도 운영하지 않습니다.",
+      "de": "<span class=\"ntitle\">Hinweis</span>Wir lesen jede Nachricht, aber dies ist ein kleines Nebenprojekt. Wir können keine Antwort auf jede E-Mail versprechen und betreiben keinen Newsletter.",
+      "fr": "<span class=\"ntitle\">Remarque</span>Nous lisons chaque message, mais il s’agit d’un petit projet annexe. Nous ne pouvons pas garantir une réponse à chaque e-mail et n’envoyons pas de newsletter.",
+      "es": "<span class=\"ntitle\">Nota</span>Leemos todos los mensajes, pero este es un pequeño proyecto secundario. No podemos prometer respuesta a todos los correos y no tenemos boletín.",
+      "pt-BR": "<span class=\"ntitle\">Observação</span>Lemos todas as mensagens, mas este é um pequeno projeto paralelo. Não podemos prometer resposta a todos os e-mails e não temos newsletter.",
+      "zh-Hant": "<span class=\"ntitle\">請注意</span>我們會閱讀每則訊息，但這是小型副業專案，無法保證回覆每封郵件，也不經營電子報。"
+    },
+    {
+      "en": "Copy this address manually:",
+      "ja": "このアドレスを手動でコピーしてください: ",
+      "ko": "이 주소를 수동으로 복사하세요: ",
+      "de": "Diese Adresse manuell kopieren: ",
+      "fr": "Copiez cette adresse manuellement : ",
+      "es": "Copia esta dirección manualmente: ",
+      "pt-BR": "Copie este endereço manualmente: ",
+      "zh-Hant": "請手動複製此地址："
+    }
+  ]
+}

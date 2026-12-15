@@ -1,0 +1,74 @@
+{
+  "en": {
+    "title": "ANANTA Guide Hub — Release Date, Characters, Cities & Factions",
+    "description": "An independent guide and database for ANANTA players: release date, 18 characters, both cities, factions, maps and practical guides.",
+    "ogTitle": "ANANTA Guide Hub — Release Date, Characters, Cities & Factions",
+    "ogDescription": "An independent guide and database for ANANTA players: release date, 18 characters, both cities, factions, maps and practical guides.",
+    "jsonDescription": "Independent fan-made guide and database for ANANTA players.",
+    "faq1q": "When does ANANTA release?",
+    "faq1a": "ANANTA launches globally on 15 January 2027 on PC, PS5, iOS and Android."
+  },
+  "ja": {
+    "title": "ANANTA（無限大）攻略ガイド — リリース日・キャラ・都市・勢力",
+    "description": "ANANTAプレイヤー向けの独立攻略・データベース。リリース日、18人のキャラクター、2つの都市、勢力、マップ、実用ガイドをまとめています。",
+    "ogTitle": "ANANTA（無限大）攻略ガイド — リリース日・キャラ・都市・勢力",
+    "ogDescription": "ANANTAのリリース日、キャラクター、都市、勢力、マップ、攻略情報をまとめた独立ファンサイト。",
+    "jsonDescription": "ANANTAプレイヤー向けの独立したファン制作攻略・データサイト。",
+    "faq1q": "ANANTAのリリース日はいつですか？",
+    "faq1a": "ANANTAは2027年1月15日にPC、PS5、iOS、Androidでグローバルリリースされます。"
+  },
+  "ko": {
+    "title": "ANANTA(무한대) 가이드 허브 — 출시일, 캐릭터, 도시, 세력",
+    "description": "ANANTA 플레이어를 위한 독립 가이드 및 데이터베이스: 출시일, 18명의 캐릭터, 두 도시, 세력, 지도와 실용 가이드.",
+    "ogTitle": "ANANTA(무한대) 가이드 허브 — 출시일, 캐릭터, 도시, 세력",
+    "ogDescription": "ANANTA 출시일, 캐릭터, 도시, 세력, 지도와 공략을 모은 독립 팬 사이트.",
+    "jsonDescription": "ANANTA 플레이어를 위한 독립 팬 제작 가이드 및 데이터베이스.",
+    "faq1q": "ANANTA는 언제 출시되나요?",
+    "faq1a": "ANANTA는 2027년 1월 15일 PC, PS5, iOS, Android로 전 세계 출시됩니다."
+  },
+  "de": {
+    "title": "ANANTA Guide Hub — Release-Datum, Charaktere, Städte & Fraktionen",
+    "description": "Unabhängiger Guide und Datenbank für ANANTA-Spieler: Release-Datum, 18 Charaktere, beide Städte, Fraktionen, Karten und praktische Anleitungen.",
+    "ogTitle": "ANANTA Guide Hub — Release-Datum, Charaktere, Städte & Fraktionen",
+    "ogDescription": "Unabhängiger Guide und Datenbank für ANANTA: Release-Datum, Charaktere, Städte, Fraktionen, Karten und Anleitungen.",
+    "jsonDescription": "Unabhängige, von Fans erstellte Guide- und Datenbankseite für ANANTA-Spieler.",
+    "faq1q": "Wann erscheint ANANTA?",
+    "faq1a": "ANANTA erscheint weltweit am 15. Januar 2027 für PC, PS5, iOS und Android."
+  },
+  "fr": {
+    "title": "ANANTA Guide Hub — Date de sortie, personnages, villes et factions",
+    "description": "Un guide et une base de données indépendants pour les joueurs d’ANANTA : date de sortie, 18 personnages, deux villes, factions, cartes et guides pratiques.",
+    "ogTitle": "ANANTA Guide Hub — Date de sortie, personnages, villes et factions",
+    "ogDescription": "Date de sortie, personnages, villes, factions, cartes et guides dans un site de fans indépendant.",
+    "jsonDescription": "Site indépendant de guides et de base de données créé par des fans pour les joueurs d’ANANTA.",
+    "faq1q": "Quand ANANTA sort-il ?",
+    "faq1a": "ANANTA sortira mondialement le 15 janvier 2027 sur PC, PS5, iOS et Android."
+  },
+  "es": {
+    "title": "ANANTA Guide Hub — Fecha de lanzamiento, personajes, ciudades y facciones",
+    "description": "Guía y base de datos independientes para jugadores de ANANTA: fecha de lanzamiento, 18 personajes, ambas ciudades, facciones, mapas y guías prácticas.",
+    "ogTitle": "ANANTA Guide Hub — Fecha de lanzamiento, personajes, ciudades y facciones",
+    "ogDescription": "Fecha de lanzamiento, personajes, ciudades, facciones, mapas y guías en un sitio de fans independiente.",
+    "jsonDescription": "Guía y base de datos independientes creadas por fans para jugadores de ANANTA.",
+    "faq1q": "¿Cuándo se lanza ANANTA?",
+    "faq1a": "ANANTA se lanzará globalmente el 15 de enero de 2027 en PC, PS5, iOS y Android."
+  },
+  "pt-BR": {
+    "title": "ANANTA Guide Hub — Data de lançamento, personagens, cidades e facções",
+    "description": "Guia e banco de dados independentes para jogadores de ANANTA: data de lançamento, 18 personagens, as duas cidades, facções, mapas e guias práticos.",
+    "ogTitle": "ANANTA Guide Hub — Data de lançamento, personagens, cidades e facções",
+    "ogDescription": "Data de lançamento, personagens, cidades, facções, mapas e guias em um site de fãs independente.",
+    "jsonDescription": "Guia e banco de dados independentes feitos por fãs para jogadores de ANANTA.",
+    "faq1q": "Quando ANANTA será lançado?",
+    "faq1a": "ANANTA será lançado globalmente em 15 de janeiro de 2027 para PC, PS5, iOS e Android."
+  },
+  "zh-Hant": {
+    "title": "ANANTA 攻略中心 — 上市日期、角色、城市與陣營",
+    "description": "獻給 ANANTA 玩家的獨立攻略與資料庫：上市日期、18 名角色、兩座城市、陣營、地圖與實用指南。",
+    "ogTitle": "ANANTA 攻略中心 — 上市日期、角色、城市與陣營",
+    "ogDescription": "上市日期、角色、城市、陣營、地圖與實用攻略，皆整理於獨立粉絲攻略站。",
+    "jsonDescription": "獻給 ANANTA 玩家的獨立粉絲攻略與資料庫。",
+    "faq1q": "ANANTA 什麼時候上市？",
+    "faq1a": "ANANTA 將於 2027 年 1 月 15 日在 PC、PS5、iOS 與 Android 全球上市。"
+  }
+}

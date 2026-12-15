@@ -1,0 +1,423 @@
+{
+  "source": "guides/glossary.html",
+  "meta": {
+    "en": {
+      "title": "Terminology and glossary — ANANTA Guide Hub",
+      "description": "Chaos, Espers, the ACD and the NCCA: short practical definitions for ANANTA's recurring terms, organisations and progression language.",
+      "ogTitle": "ANANTA terminology and glossary",
+      "ogDescription": "Chaos, Espers, ACD, NCCA, Cat Express, jobs, affinity and cosmetic terms.",
+      "headline": "Terminology and glossary"
+    },
+    "ja": {
+      "title": "ANANTA 用語集 — カオス・エスパー・組織",
+      "description": "カオス、エスパー、ACD、NCCAなど、ANANTAで繰り返し登場する用語・組織・成長システムを短く解説します。",
+      "ogTitle": "ANANTA用語集",
+      "ogDescription": "カオス、エスパー、ACD、NCCA、Cat Express、職業、親密度、コスメ。",
+      "headline": "用語とグロッサリー"
+    },
+    "ko": {
+      "title": "ANANTA 용어 및 용어집 — 카오스, 에스퍼, 기관",
+      "description": "카오스, 에스퍼, ACD, NCCA 등 ANANTA에 반복 등장하는 용어, 조직, 성장 시스템을 짧게 정리했습니다.",
+      "ogTitle": "ANANTA 용어집",
+      "ogDescription": "카오스, 에스퍼, ACD, NCCA, Cat Express, 직업, 호감도, 꾸미기 용어.",
+      "headline": "용어 및 용어집"
+    },
+    "de": {
+      "title": "Begriffe und Glossar — ANANTA Guide Hub",
+      "description": "Chaos, Espers, ACD und NCCA: kurze praktische Definitionen der wiederkehrenden Begriffe, Organisationen und Fortschrittssysteme.",
+      "ogTitle": "ANANTA-Glossar",
+      "ogDescription": "Chaos, Espers, ACD, NCCA, Cat Express, Jobs, Zuneigung und Kosmetik.",
+      "headline": "Terminologie und Glossar"
+    },
+    "fr": {
+      "title": "Terminologie et glossaire — ANANTA Guide Hub",
+      "description": "Chaos, Espers, ACD et NCCA : des définitions courtes et pratiques des termes, organisations et systèmes de progression récurrents.",
+      "ogTitle": "Glossaire ANANTA",
+      "ogDescription": "Chaos, Espers, ACD, NCCA, Cat Express, métiers, affinité et cosmétiques.",
+      "headline": "Terminologie et glossaire"
+    },
+    "es": {
+      "title": "Terminología y glosario — ANANTA Guide Hub",
+      "description": "Chaos, Espers, ACD y NCCA: definiciones breves y prácticas de los términos, organizaciones y sistemas de progresión recurrentes.",
+      "ogTitle": "Glosario de ANANTA",
+      "ogDescription": "Chaos, Espers, ACD, NCCA, Cat Express, trabajos, afinidad y cosméticos.",
+      "headline": "Terminología y glosario"
+    },
+    "pt-BR": {
+      "title": "Terminologia e glossário — ANANTA Guide Hub",
+      "description": "Chaos, Espers, ACD e NCCA: definições curtas e práticas para os termos, organizações e sistemas de progressão recorrentes.",
+      "ogTitle": "Glossário de ANANTA",
+      "ogDescription": "Chaos, Espers, ACD, NCCA, Cat Express, empregos, afinidade e cosméticos.",
+      "headline": "Terminologia e glossário"
+    },
+    "zh-Hant": {
+      "title": "ANANTA 術語與詞彙表 — 混厄、異能者與組織",
+      "description": "混厄、異能者、ACD 與 NCCA：以簡短實用的方式解釋 ANANTA 常見術語、組織與培養用語。",
+      "ogTitle": "ANANTA 術語與詞彙表",
+      "ogDescription": "混厄、異能者、ACD、NCCA、藍貓物流、職業、好感與外觀用語。",
+      "headline": "術語與詞彙表"
+    }
+  },
+  "rows": [
+    {
+      "en": "Reference · Terminology",
+      "ja": "リファレンス · 用語",
+      "ko": "참고 · 용어",
+      "de": "Referenz · Terminologie",
+      "fr": "Référence · Terminologie",
+      "es": "Referencia · Terminología",
+      "pt-BR": "Referência · Terminologia",
+      "zh-Hant": "參考 · 術語"
+    },
+    {
+      "en": "ANANTA Terminology and glossary",
+      "ja": "ANANTA 用語とグロッサリー",
+      "ko": "ANANTA 용어 및 용어집",
+      "de": "ANANTA Terminologie und Glossar",
+      "fr": "ANANTA : terminologie et glossaire",
+      "es": "ANANTA: terminología y glosario",
+      "pt-BR": "ANANTA: terminologia e glossário",
+      "zh-Hant": "ANANTA 術語與詞彙表"
+    },
+    {
+      "en": "Chaos, Espers, the ACD and the NCCA — ANANTA uses a handful of recurring terms. This glossary gives each one a short, practical definition.",
+      "ja": "カオス、エスパー、ACD、NCCA——ANANTAには繰り返し登場する用語があります。この用語集では、それぞれを短く実践的に解説します。",
+      "ko": "카오스, 에스퍼, ACD, NCCA — ANANTA에는 반복 등장하는 용어가 있습니다. 이 용어집은 각 용어를 짧고 실용적으로 정의합니다.",
+      "de": "Chaos, Espers, ACD und NCCA – ANANTA nutzt eine Reihe wiederkehrender Begriffe. Dieses Glossar gibt kurze, praktische Definitionen.",
+      "fr": "Chaos, Espers, ACD et NCCA : ANANTA emploie quelques termes récurrents. Ce glossaire en donne une définition courte et pratique.",
+      "es": "Chaos, Espers, ACD y NCCA: ANANTA usa varios términos recurrentes. Este glosario ofrece definiciones breves y prácticas.",
+      "pt-BR": "Chaos, Espers, ACD e NCCA — ANANTA usa alguns termos recorrentes. Este glossário dá uma definição curta e prática para cada um.",
+      "zh-Hant": "混厄、異能者、ACD 與 NCCA——ANANTA 有幾個反覆出現的術語。本詞彙表提供簡短且實用的定義。"
+    },
+    {
+      "en": "15 terms",
+      "ja": "15用語",
+      "ko": "용어 15개",
+      "de": "15 Begriffe",
+      "fr": "15 termes",
+      "es": "15 términos",
+      "pt-BR": "15 termos",
+      "zh-Hant": "15 個術語"
+    },
+    {
+      "en": "Quick reference",
+      "ja": "クイック参照",
+      "ko": "빠른 참고",
+      "de": "Schnellreferenz",
+      "fr": "Référence rapide",
+      "es": "Referencia rápida",
+      "pt-BR": "Referência rápida",
+      "zh-Hant": "快速參考"
+    },
+    {
+      "en": "World & systems",
+      "ja": "世界観とシステム",
+      "ko": "세계관과 시스템",
+      "de": "Welt & Systeme",
+      "fr": "Univers et systèmes",
+      "es": "Mundo y sistemas",
+      "pt-BR": "Mundo e sistemas",
+      "zh-Hant": "世界觀與系統"
+    },
+    {
+      "en": "Chaos is the supernatural force; Espers are people who channel it; the ACD investigates it and the NCCA is the official police force that inherited that role.",
+      "ja": "カオスは超常的な力であり、エスパーはそれを扱う人々。ACDはその事件を調査し、NCCAはその役割を引き継いだ公式警察です。",
+      "ko": "카오스는 초자연적 힘이고, 에스퍼는 그 힘을 다루는 사람이며, ACD는 이를 조사하고 NCCA는 그 역할을 이어받은 공식 경찰입니다.",
+      "de": "Chaos ist die übernatürliche Kraft; Espers sind Menschen, die sie kanalisieren; die ACD untersucht sie, und die NCCA ist die offizielle Polizei, die diese Aufgabe übernahm.",
+      "fr": "Le Chaos est la force surnaturelle ; les Espers sont les personnes qui le canalisent ; l’ACD l’enquête et la NCCA est la police officielle qui a repris ce rôle.",
+      "es": "Chaos es la fuerza sobrenatural; los Espers son quienes la canalizan; la ACD la investiga y la NCCA es la policía oficial que heredó esa función.",
+      "pt-BR": "Chaos é a força sobrenatural; os Espers são pessoas que a canalizam; a ACD a investiga e a NCCA é a polícia oficial que herdou esse papel.",
+      "zh-Hant": "混厄是超常力量；異能者是能夠運用它的人；ACD 負責調查，NCCA 則是承接該職責的官方警察機構。"
+    },
+    {
+      "en": "World and forces",
+      "ja": "世界と力",
+      "ko": "세계와 힘",
+      "de": "Welt und Kräfte",
+      "fr": "Monde et forces",
+      "es": "Mundo y fuerzas",
+      "pt-BR": "Mundo e forças",
+      "zh-Hant": "世界與力量"
+    },
+    {
+      "en": "Organisations",
+      "ja": "組織",
+      "ko": "조직",
+      "de": "Organisationen",
+      "fr": "Organisations",
+      "es": "Organizaciones",
+      "pt-BR": "Organizações",
+      "zh-Hant": "組織"
+    },
+    {
+      "en": "Gameplay terms",
+      "ja": "ゲームプレイ用語",
+      "ko": "게임플레이 용어",
+      "de": "Gameplay-Begriffe",
+      "fr": "Termes de jeu",
+      "es": "Términos de juego",
+      "pt-BR": "Termos de gameplay",
+      "zh-Hant": "玩法用語"
+    },
+    {
+      "en": "How to read our labels",
+      "ja": "ラベルの読み方",
+      "ko": "표시 해석 방법",
+      "de": "So sind unsere Labels zu verstehen",
+      "fr": "Comment lire nos étiquettes",
+      "es": "Cómo leer nuestras etiquetas",
+      "pt-BR": "Como ler nossos rótulos",
+      "zh-Hant": "如何解讀本站標籤"
+    },
+    {
+      "en": "The urban open-world RPG by Naked Rain and NetEase Games, formerly known as Project Mugen.",
+      "ja": "Naked RainとNetEase Gamesによる都市型オープンワールドRPG。以前はProject Mugenとして知られていました。",
+      "ko": "Naked Rain과 NetEase Games의 도시 오픈월드 RPG로, 이전에는 Project Mugen으로 알려졌습니다.",
+      "de": "Das urbane Open-World-RPG von Naked Rain und NetEase Games, früher bekannt als Project Mugen.",
+      "fr": "Le RPG urbain en monde ouvert de Naked Rain et NetEase Games, anciennement connu sous le nom de Project Mugen.",
+      "es": "El RPG urbano de mundo abierto de Naked Rain y NetEase Games, antes conocido como Project Mugen.",
+      "pt-BR": "O RPG urbano de mundo aberto da Naked Rain e NetEase Games, antes conhecido como Project Mugen.",
+      "zh-Hant": "Naked Rain 與網易遊戲開發的都市開放世界 RPG，前身為《Project Mugen》。"
+    },
+    {
+      "en": "Officially Nova Inception Urbs. The first playable city: a coastal metropolis inspired by Japanese and East Asian urban design.",
+      "ja": "正式名称はNova Inception Urbs。日本や東アジアの都市デザインから着想を得た沿岸大都市で、最初のプレイアブル都市です。",
+      "ko": "공식 명칭은 Nova Inception Urbs. 일본과 동아시아 도시 디자인에서 영감을 받은 해안 대도시로, 첫 번째 플레이 가능 도시입니다.",
+      "de": "Offiziell Nova Inception Urbs. Die erste spielbare Stadt: eine Küstenmetropole mit Anleihen an japanische und ostasiatische Stadtgestaltung.",
+      "fr": "Nom officiel Nova Inception Urbs. Première ville jouable : une métropole côtière inspirée de l’urbanisme japonais et est-asiatique.",
+      "es": "Su nombre oficial es Nova Inception Urbs. Es la primera ciudad jugable: una metrópolis costera inspirada en el diseño urbano japonés y asiático oriental.",
+      "pt-BR": "O nome oficial é Nova Inception Urbs. A primeira cidade jogável: uma metrópole costeira inspirada no design urbano japonês e do leste asiático.",
+      "zh-Hant": "正式名稱為 Nova Inception Urbs。第一座可遊玩城市，是受日本與東亞城市設計啟發的濱海大都會。"
+    },
+    {
+      "en": "Human emotion and imagination given physical form. It ranges from comic anomalies to large-scale threats.",
+      "ja": "人間の感情と想像力が物理的な形を得たもの。コミカルな異変から大規模な脅威まで幅があります。",
+      "ko": "인간의 감정과 상상력이 물리적 형태를 얻은 것. 코믹한 이상 현상부터 대규모 위협까지 다양합니다.",
+      "de": "Menschliche Emotionen und Vorstellungskraft erhalten eine physische Form. Die Bandbreite reicht von komischen Anomalien bis zu großen Bedrohungen.",
+      "fr": "Des émotions et de l’imagination humaines ayant pris une forme physique. Le spectre va d’anomalies comiques à des menaces à grande échelle.",
+      "es": "Emociones e imaginación humanas que toman forma física. Va de anomalías cómicas a amenazas a gran escala.",
+      "pt-BR": "Emoções e imaginação humanas em forma física. Vai de anomalias cômicas a ameaças em grande escala.",
+      "zh-Hant": "人類情感與想像獲得物理形態後的產物，範圍從詼諧異常到大規模威脅都有。"
+    },
+    {
+      "en": "Esper",
+      "ja": "エスパー",
+      "ko": "에스퍼",
+      "de": "Esper",
+      "fr": "Esper",
+      "es": "Esper",
+      "pt-BR": "Esper",
+      "zh-Hant": "異能者"
+    },
+    {
+      "en": "Also called an Infinite Trigger. A person with abilities tied to Chaos. The Captain is one.",
+      "ja": "Infinite Triggerとも呼ばれる、カオスに関連する能力を持つ人物。キャプテンもその一人です。",
+      "ko": "Infinite Trigger라고도 불리며, 카오스와 연결된 능력을 가진 사람입니다. 캡틴이 그중 한 명입니다.",
+      "de": "Auch Infinite Trigger genannt. Eine Person mit Chaos-Fähigkeiten; der Captain ist eine solche.",
+      "fr": "Aussi appelé Infinite Trigger. Une personne dotée de capacités liées au Chaos. Le Captain en est un.",
+      "es": "También llamado Infinite Trigger. Una persona con habilidades vinculadas al Chaos. El Captain es uno.",
+      "pt-BR": "Também chamado de Infinite Trigger. Uma pessoa com habilidades ligadas ao Chaos. O Captain é um deles.",
+      "zh-Hant": "又稱 Infinite Trigger，指能力與混厄相連的人；隊長也是其中之一。"
+    },
+    {
+      "en": "Chaos incident",
+      "ja": "カオス事件",
+      "ko": "카오스 사건",
+      "de": "Chaos-Vorfall",
+      "fr": "Incident Chaos",
+      "es": "Incidente de Chaos",
+      "pt-BR": "Incidente de Chaos",
+      "zh-Hant": "混厄事件"
+    },
+    {
+      "en": "A supernatural disruption in the city, from moving street objects to hostile entities.",
+      "ja": "動く街の物から敵対的な存在まで、街で起きる超常的な混乱。",
+      "ko": "움직이는 거리의 물건부터 적대적 존재까지 도시의 초자연적 교란.",
+      "de": "Eine übernatürliche Störung in der Stadt, von bewegten Straßenobjekten bis zu feindlichen Entitäten.",
+      "fr": "Une perturbation surnaturelle en ville, des objets urbains animés aux entités hostiles.",
+      "es": "Una alteración sobrenatural en la ciudad, desde objetos callejeros en movimiento hasta entidades hostiles.",
+      "pt-BR": "Uma perturbação sobrenatural na cidade, de objetos de rua em movimento a entidades hostis.",
+      "zh-Hant": "城市中的超常失序現象，範圍從會移動的街頭物品到敵對存在都有。"
+    },
+    {
+      "en": "ACD",
+      "ja": "ACD",
+      "ko": "ACD",
+      "de": "ACD",
+      "fr": "ACD",
+      "es": "ACD",
+      "pt-BR": "ACD",
+      "zh-Hant": "ACD"
+    },
+    {
+      "en": "The non-governmental task force investigating Chaos, led by the Captain.",
+      "ja": "カオスを調査する非政府のタスクフォースで、キャプテンが率います。",
+      "ko": "카오스를 조사하는 비정부 태스크포스로, 캡틴이 이끕니다.",
+      "de": "Die nichtstaatliche Task Force zur Untersuchung von Chaos, geführt vom Captain.",
+      "fr": "Le groupe d’intervention non gouvernemental enquêtant sur le Chaos, dirigé par le Captain.",
+      "es": "El grupo de trabajo no gubernamental que investiga el Chaos, liderado por el Captain.",
+      "pt-BR": "A força-tarefa não governamental que investiga o Chaos, liderada pelo Captain.",
+      "zh-Hant": "負責調查混厄的非政府特遣組織，由隊長領導。"
+    },
+    {
+      "en": "NCCA",
+      "ja": "NCCA",
+      "ko": "NCCA",
+      "de": "NCCA",
+      "fr": "NCCA",
+      "es": "NCCA",
+      "pt-BR": "NCCA",
+      "zh-Hant": "NCCA"
+    },
+    {
+      "en": "Nova City’s official police force, which absorbed Chaos-response duties after the ACD was restructured.",
+      "ja": "新啓の公式警察組織。ACDの再編後、カオス対応業務を引き継ぎました。",
+      "ko": "신계의 공식 경찰 조직으로, ACD 재편 이후 카오스 대응 임무를 흡수했습니다.",
+      "de": "Die offizielle Polizei von Nova City, die nach der Umstrukturierung der ACD die Chaos-Einsätze übernahm.",
+      "fr": "La police officielle de Nova City, qui a repris les missions de réponse au Chaos après la restructuration de l’ACD.",
+      "es": "La policía oficial de Nova City, que absorbió las funciones de respuesta al Chaos tras la reestructuración de la ACD.",
+      "pt-BR": "A polícia oficial de Nova City, que absorveu as funções de resposta ao Chaos após a reestruturação da ACD.",
+      "zh-Hant": "新啟的官方警察機構；ACD 改組後，承接其混厄應對職責。"
+    },
+    {
+      "en": "An underground delivery network and Taffy’s employer.",
+      "ja": "地下の配送ネットワークで、タフィーの勤務先です。",
+      "ko": "지하 배송 네트워크이자 타피의 소속입니다.",
+      "de": "Ein unterirdisches Liefernetzwerk und Taffys Arbeitgeber.",
+      "fr": "Un réseau de livraison clandestin et l’employeur de Taffy.",
+      "es": "Una red de entregas subterránea y empleadora de Taffy.",
+      "pt-BR": "Uma rede de entregas subterrânea e empregadora de Taffy.",
+      "zh-Hant": "地下配送網絡，也是塔菲的任職機構。"
+    },
+    {
+      "en": "A shadowy technology organisation connected to Seymour’s hacking work.",
+      "ja": "セモアのハッキング活動と関連する、謎の技術組織。",
+      "ko": "세이머의 해킹 작업과 연결된 정체불명의 기술 조직.",
+      "de": "Eine undurchsichtige Technologieorganisation mit Verbindung zu Seymours Hackerarbeit.",
+      "fr": "Une organisation technologique mystérieuse liée au travail de hacker de Seymour.",
+      "es": "Una organización tecnológica sombría conectada con el trabajo de hacker de Seymour.",
+      "pt-BR": "Uma organização tecnológica misteriosa ligada ao trabalho de hacker de Seymour.",
+      "zh-Hant": "與賽默駭客工作有關的神秘科技組織。"
+    },
+    {
+      "en": "A major criminal gang and one of Nova City’s hostile factions.",
+      "ja": "主要な犯罪ギャングで、新啓の敵対勢力の一つです。",
+      "ko": "주요 범죄 조직이자 신계의 적대 세력 중 하나입니다.",
+      "de": "Eine große kriminelle Gang und eine der feindlichen Fraktionen in Nova City.",
+      "fr": "Un important gang criminel et l’une des factions hostiles de Nova City.",
+      "es": "Una importante banda criminal y una de las facciones hostiles de Nova City.",
+      "pt-BR": "Uma grande gangue criminosa e uma das facções hostis de Nova City.",
+      "zh-Hant": "大型犯罪幫派，也是新啟的敵對陣營之一。"
+    },
+    {
+      "en": "Core roster",
+      "ja": "コアロスター",
+      "ko": "핵심 명단",
+      "de": "Kernkader",
+      "fr": "Roster principal",
+      "es": "Plantilla principal",
+      "pt-BR": "Elenco principal",
+      "zh-Hant": "核心陣容"
+    },
+    {
+      "en": "The six characters currently profiled on the official site.",
+      "ja": "現在の公式サイトでプロフィールが公開されている6人のキャラクター。",
+      "ko": "현재 공식 사이트에 프로필이 있는 여섯 캐릭터.",
+      "de": "Die sechs Figuren, die aktuell auf der offiziellen Seite vorgestellt werden.",
+      "fr": "Les six personnages actuellement présentés sur le site officiel.",
+      "es": "Los seis personajes con perfil actual en el sitio oficial.",
+      "pt-BR": "Os seis personagens atualmente perfilados no site oficial.",
+      "zh-Hant": "目前官網列出檔案的六名角色。"
+    },
+    {
+      "en": "Additional cast",
+      "ja": "追加キャスト",
+      "ko": "추가 등장인물",
+      "de": "Weitere Besetzung",
+      "fr": "Casting additionnel",
+      "es": "Reparto adicional",
+      "pt-BR": "Elenco adicional",
+      "zh-Hant": "其他登場角色"
+    },
+    {
+      "en": "Characters announced through trailers, earlier profiles and community reference.",
+      "ja": "トレイラー、過去のプロフィール、コミュニティ資料で確認されたキャラクター。",
+      "ko": "트레일러, 이전 프로필, 커뮤니티 자료를 통해 알려진 캐릭터.",
+      "de": "Figuren aus Trailern, früheren Profilen und Community-Referenzen.",
+      "fr": "Personnages annoncés via les bandes-annonces, d’anciens profils et des références communautaires.",
+      "es": "Personajes anunciados en tráilers, perfiles anteriores y referencias de la comunidad.",
+      "pt-BR": "Personagens anunciados em trailers, perfis anteriores e referências da comunidade.",
+      "zh-Hant": "透過預告、早期檔案與社群資料公布的角色。"
+    },
+    {
+      "en": "Job",
+      "ja": "ジョブ",
+      "ko": "직업",
+      "de": "Job",
+      "fr": "Métier",
+      "es": "Trabajo",
+      "pt-BR": "Emprego",
+      "zh-Hant": "職業"
+    },
+    {
+      "en": "A character-specific activity that doubles as progression — deliveries for Taffy, police work for Richie.",
+      "ja": "成長要素を兼ねたキャラクター固有の活動。タフィーの配送、リキの警察業務など。",
+      "ko": "성장을 겸하는 캐릭터별 활동. 타피의 배송, 리키의 경찰 업무 등.",
+      "de": "Eine charakterspezifische Aktivität, die gleichzeitig dem Fortschritt dient – Lieferungen für Taffy, Polizeiarbeit für Richie.",
+      "fr": "Une activité propre au personnage qui sert aussi de progression : livraisons pour Taffy, travail policier pour Richie.",
+      "es": "Una actividad específica del personaje que también supone progresión: repartos para Taffy, trabajo policial para Richie.",
+      "pt-BR": "Uma atividade específica do personagem que também gera progressão: entregas para Taffy, trabalho policial para Richie.",
+      "zh-Hant": "兼具成長功能的角色專屬活動，例如塔菲的配送、里希的警務工作。"
+    },
+    {
+      "en": "Affinity",
+      "ja": "親密度",
+      "ko": "호감도",
+      "de": "Zuneigung",
+      "fr": "Affinité",
+      "es": "Afinidad",
+      "pt-BR": "Afinidade",
+      "zh-Hant": "好感度"
+    },
+    {
+      "en": "The relationship track through which some characters can be recruited.",
+      "ja": "一部キャラクターの加入解放に使われる関係性の育成ルート。",
+      "ko": "일부 캐릭터를 영입할 수 있는 관계 성장 경로.",
+      "de": "Der Beziehungspfad, über den manche Figuren rekrutiert werden können.",
+      "fr": "La piste relationnelle permettant de recruter certains personnages.",
+      "es": "La ruta de relación mediante la que se puede reclutar a algunos personajes.",
+      "pt-BR": "A trilha de relacionamento pela qual alguns personagens podem ser recrutados.",
+      "zh-Hant": "用於招募部分角色的關係培養路線。"
+    },
+    {
+      "en": "Cosmetic",
+      "ja": "コスメティック",
+      "ko": "꾸미기 아이템",
+      "de": "Kosmetik",
+      "fr": "Cosmétique",
+      "es": "Cosmético",
+      "pt-BR": "Cosmético",
+      "zh-Hant": "外觀道具"
+    },
+    {
+      "en": "Paid customisation such as clothing or vehicle styling, rather than gameplay power.",
+      "ja": "ゲームプレイ上の性能ではなく、衣装や乗り物の見た目などの有料カスタマイズ。",
+      "ko": "게임플레이 성능이 아니라 의상이나 탈것 스타일 같은 유료 꾸미기 요소.",
+      "de": "Kostenpflichtige Anpassung wie Kleidung oder Fahrzeugdesign, keine spielerische Stärke.",
+      "fr": "Personnalisation payante comme les vêtements ou le style des véhicules, sans puissance de jeu.",
+      "es": "Personalización de pago, como ropa o estilo del vehículo, no poder de juego.",
+      "pt-BR": "Personalização paga, como roupas ou estilo do veículo, e não poder de gameplay.",
+      "zh-Hant": "服裝、載具造型等付費自訂內容，而非遊玩強度。"
+    },
+    {
+      "en": "<strong>Confirmed</strong> means the detail appears in official material. <strong>Announced</strong> means it was shown in an official trailer or earlier profile but is not on the current six-character page. <strong>Unconfirmed</strong> means the name comes from press or community coverage and should not be treated as canon yet.",
+      "ja": "<strong>確認済み</strong>は公式資料にある情報を指します。<strong>発表済み</strong>は公式トレイラーや過去プロフィールで示されたが、現在の6キャラクターページにはない情報です。<strong>未確認</strong>はメディアやコミュニティ由来の名前で、現時点で正史として扱うべきではありません。",
+      "ko": "<strong>확인됨</strong>은 공식 자료에 등장한 내용입니다. <strong>발표됨</strong>은 공식 트레일러나 이전 프로필에 나왔지만 현재 6인 페이지에는 없는 경우입니다. <strong>미확인</strong>은 언론이나 커뮤니티 보도에서 온 이름으로 아직 정사로 취급해서는 안 됩니다.",
+      "de": "<strong>Bestätigt</strong> bedeutet, dass das Detail in offiziellem Material steht. <strong>Angekündigt</strong> bedeutet, dass es in einem offiziellen Trailer oder früheren Profil gezeigt wurde, aber nicht auf der aktuellen Sechs-Figuren-Seite steht. <strong>Unbestätigt</strong> bedeutet, dass der Name aus Presse oder Community-Berichten stammt und noch nicht als Kanon gilt.",
+      "fr": "<strong>Confirmé</strong> signifie que le détail apparaît dans un document officiel. <strong>Annoncé</strong> signifie qu’il a été montré dans une bande-annonce officielle ou un ancien profil, mais qu’il n’est pas sur la page actuelle des six personnages. <strong>Non confirmé</strong> signifie que le nom vient de la presse ou de la communauté et ne doit pas encore être traité comme canon.",
+      "es": "<strong>Confirmado</strong> significa que el detalle aparece en material oficial. <strong>Anunciado</strong> significa que se mostró en un tráiler oficial o perfil anterior, pero no está en la página actual de seis personajes. <strong>Sin confirmar</strong> significa que el nombre procede de prensa o comunidad y aún no debe tratarse como canon.",
+      "pt-BR": "<strong>Confirmado</strong> significa que o detalhe aparece em material oficial. <strong>Anunciado</strong> significa que foi mostrado em trailer oficial ou perfil anterior, mas não está na página atual dos seis personagens. <strong>Não confirmado</strong> significa que o nome vem da imprensa ou da comunidade e ainda não deve ser tratado como cânone.",
+      "zh-Hant": "<strong>已確認</strong>表示細節出現於官方資料；<strong>已公布</strong>表示曾在官方預告或早期檔案中展示，但不在目前的六名角色頁面；<strong>未確認</strong>表示名稱來自媒體或社群報導，尚不能視為正式設定。"
+    }
+  ]
+}
