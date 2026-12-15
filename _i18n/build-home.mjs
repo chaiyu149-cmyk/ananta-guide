@@ -406,7 +406,7 @@ function buildPage(locale) {
     `<link rel="canonical" href="${pageUrl(locale)}">\n${buildHreflang()}`
   );
 
-  const assetVersion = '20261215-clean-url-6';
+  const assetVersion = '20261215-img-fix-7';
   const dictionarySrc = `js/i18n/home.${locale.code}.js?v=${assetVersion}`;
   if (!html.includes(`js/i18n/home.${locale.code}.js`)) {
     html = html.replace(

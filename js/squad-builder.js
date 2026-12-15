@@ -23,7 +23,11 @@
 
   var siteRootMeta = document.querySelector('meta[name="site-root"]');
   var ASSET_BASE = siteRootMeta ? siteRootMeta.getAttribute('content') || '' : '';
-  function asset(path) { return ASSET_BASE + path; }
+  function asset(path) {
+    // CSS custom-property URLs are resolved against the stylesheet URL.
+    // Resolve asset paths against the page URL first so /css/ is never used.
+    return new URL(ASSET_BASE + path, document.baseURI).href;
+  }
 
   /* id, concept element, verifiable role-tag keys and face crop.
      --px/--py/--size control the square face crop of wide source

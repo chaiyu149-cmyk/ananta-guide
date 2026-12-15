@@ -185,7 +185,7 @@ function buildPage(locale) {
     `<div id="langSwitcher" class="lang-switch">${buildLanguageSwitcher(locale)}</div>`
   );
 
-  const assetVersion = '20261215-clean-url-6';
+  const assetVersion = '20261215-img-fix-7';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`
