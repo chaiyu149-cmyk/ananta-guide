@@ -6,6 +6,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   applySeoHead,
+  cleanAbsolutePageUrl,
+  cleanInternalPageLinks,
   ensureAboutFooterLink,
   injectImageDimensions,
   strengthenStructuredData
@@ -19,7 +21,7 @@ const templatePath = path.join(__dirname, 'templates', 'tools.html');
 const template = fs.readFileSync(templatePath, 'utf8');
 
 const BASE_URL = config.baseUrl.replace(/\/$/, '');
-const EN_PAGE_URL = `${BASE_URL}/tools.html`;
+const EN_PAGE_URL = cleanAbsolutePageUrl(`${BASE_URL}/tools.html`);
 const pagesDir = path.join(__dirname, 'translations', 'pages');
 const localizedSitePaths = new Set(['index.html', 'tools.html']);
 for (const file of fs.readdirSync(pagesDir).filter((name) => name.endsWith('.json') && !name.startsWith('_'))) {
@@ -52,7 +54,7 @@ function escapeRegExp(value) {
 }
 
 function pageUrl(locale) {
-  return locale.dir ? `${BASE_URL}/${locale.dir}/tools.html` : EN_PAGE_URL;
+  return cleanAbsolutePageUrl(locale.dir ? `${BASE_URL}/${locale.dir}/tools.html` : EN_PAGE_URL);
 }
 
 function localHref(locale, targetLocale) {
@@ -183,7 +185,7 @@ function buildPage(locale) {
     `<div id="langSwitcher" class="lang-switch">${buildLanguageSwitcher(locale)}</div>`
   );
 
-  const assetVersion = '20261215-home-search5';
+  const assetVersion = '20261215-clean-url-6';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`
@@ -204,6 +206,7 @@ function buildPage(locale) {
     console.warn(`Image dimensions skipped for ${path.relative(root, outputPath)}: ${imageResult.missing.slice(0, 10).join(', ')}`);
   }
 
+  html = cleanInternalPageLinks(html);
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
   fs.writeFileSync(outputPath, html, 'utf8');
   return outputPath;

@@ -7,6 +7,8 @@ import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import {
   applySeoHead,
+  cleanAbsolutePageUrl,
+  cleanInternalPageLinks,
   ensureAboutFooterLink,
   injectImageDimensions,
   strengthenStructuredData
@@ -104,7 +106,7 @@ function stripSearchHtml(value) {
 }
 
 function pageUrl(locale) {
-  return locale.dir ? `${BASE_URL}/${locale.dir}/` : EN_HOME_URL;
+  return cleanAbsolutePageUrl(locale.dir ? `${BASE_URL}/${locale.dir}/index.html` : EN_HOME_URL);
 }
 
 function switcherHref(current, target) {
@@ -404,7 +406,7 @@ function buildPage(locale) {
     `<link rel="canonical" href="${pageUrl(locale)}">\n${buildHreflang()}`
   );
 
-  const assetVersion = '20261215-search-i18n-5';
+  const assetVersion = '20261215-clean-url-6';
   const dictionarySrc = `js/i18n/home.${locale.code}.js?v=${assetVersion}`;
   if (!html.includes(`js/i18n/home.${locale.code}.js`)) {
     html = html.replace(
@@ -435,6 +437,7 @@ function buildPage(locale) {
     console.warn(`Image dimensions skipped for ${path.relative(root, outputPath)}: ${imageResult.missing.slice(0, 10).join(', ')}`);
   }
 
+  html = cleanInternalPageLinks(html);
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
   fs.writeFileSync(outputPath, html, 'utf8');
 

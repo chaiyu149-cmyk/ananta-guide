@@ -18,7 +18,7 @@ for (const locale of config.locales) {
 function walkHtml(dir) {
   const out = [];
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name.startsWith('.') || entry.name === 'node_modules' || entry.name === '_i18n') continue;
+    if (entry.name.startsWith('.') || ['node_modules', '_i18n', 'backups', 'dist'].includes(entry.name)) continue;
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) out.push(...walkHtml(full));
     else if (entry.isFile() && entry.name.endsWith('.html')) out.push(full);
@@ -58,7 +58,11 @@ function urlToFile(url) {
   } catch {
     return null;
   }
-  if (pathname.endsWith('/')) pathname += 'index.html';
+  if (pathname.endsWith('/')) {
+    pathname += 'index.html';
+  } else if (!path.extname(pathname)) {
+    pathname += '.html';
+  }
   const relative = pathname.replace(/^\/+/, '');
   return path.join(root, relative);
 }

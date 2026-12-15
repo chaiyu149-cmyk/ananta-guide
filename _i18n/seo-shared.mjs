@@ -8,6 +8,69 @@ export const SITE_BRAND = 'ANANTA Guide Hub';
 export const SITE_URL = 'https://anantacompass.com';
 export const SITE_LOGO = `${SITE_URL}/assets/logo.png`;
 
+export function cleanPagePathname(pathname) {
+  let next = String(pathname || '');
+  const wasIndex = /(^|\/)index\.html?$/i.test(next);
+  next = next.replace(/(^|\/)index\.html?$/i, '$1');
+  next = next.replace(/\.html?$/i, '');
+  if (wasIndex && next === '') next = './';
+  return next;
+}
+
+function splitUrlSuffix(value) {
+  const match = String(value).match(/^([^?#]*)([?#][\s\S]*)?$/);
+  return { pathname: match?.[1] || '', suffix: match?.[2] || '' };
+}
+
+export function cleanRelativePageUrl(value) {
+  const raw = String(value || '');
+  if (
+    !raw ||
+    /^(?:https?:|mailto:|tel:|data:|javascript:|#)/i.test(raw) ||
+    !/\.html?(?:[?#]|$)/i.test(raw)
+  ) {
+    return raw;
+  }
+  const { pathname, suffix } = splitUrlSuffix(raw);
+  return `${cleanPagePathname(pathname)}${suffix}`;
+}
+
+export function cleanAbsolutePageUrl(value) {
+  try {
+    const url = new URL(String(value));
+    if (url.origin === SITE_URL) url.pathname = cleanPagePathname(url.pathname);
+    return url.toString();
+  } catch {
+    return value;
+  }
+}
+
+export function cleanInternalPageLinks(html) {
+  return String(html).replace(
+    /\b(href|action)=(["'])([^"']*)\2/gi,
+    (match, attribute, quote, url) => {
+      const next = cleanRelativePageUrl(url);
+      return next === url ? match : `${attribute}=${quote}${next}${quote}`;
+    }
+  );
+}
+
+function cleanStructuredDataUrls(value) {
+  if (typeof value === 'string') {
+    if (value.startsWith(SITE_URL) && /\.html?(?:[?#]|$)/i.test(value)) {
+      return cleanAbsolutePageUrl(value);
+    }
+    return value;
+  }
+  if (Array.isArray(value)) return value.map(cleanStructuredDataUrls);
+  if (value && typeof value === 'object') {
+    for (const [key, child] of Object.entries(value)) {
+      value[key] = cleanStructuredDataUrls(child);
+    }
+  }
+  return value;
+}
+
 function escapeHtml(value) {
   return String(value)
     .replace(/&/g, '&amp;')
@@ -160,7 +223,7 @@ export function strengthenStructuredData(nodes) {
     }
   }
 
-  return nodes;
+  return cleanStructuredDataUrls(nodes);
 }
 
 function inferRemoteImageDimensions(src) {

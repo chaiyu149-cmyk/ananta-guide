@@ -6,6 +6,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   applySeoHead,
+  cleanAbsolutePageUrl,
+  cleanInternalPageLinks,
   ensureAboutFooterLink,
   injectImageDimensions,
   strengthenStructuredData
@@ -61,9 +63,10 @@ function rootPrefix(sourcePath, locale) {
 
 function pageUrl(sourcePath, locale) {
   const normalized = sourcePath.replace(/\\/g, '/');
-  return locale.dir
+  const absolute = locale.dir
     ? `${BASE_URL}/${locale.dir}/${normalized}`
     : `${BASE_URL}/${normalized}`;
+  return cleanAbsolutePageUrl(absolute);
 }
 
 function switcherHref(sourcePath, current, target) {
@@ -363,7 +366,7 @@ function buildPage(page, template, locale) {
     `<script src="${dictionarySrc}"></script>\n<script src="${prefix}/js/data.js"></script>`
   );
 
-  const assetVersion = '20261215-home-search5';
+  const assetVersion = '20261215-clean-url-6';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`
@@ -384,6 +387,7 @@ function buildPage(page, template, locale) {
     imageDimensionWarnings.add(`${path.relative(root, outputPath)}: ${src}`);
   }
 
+  html = cleanInternalPageLinks(html);
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
   fs.writeFileSync(outputPath, html, 'utf8');
   return outputPath;

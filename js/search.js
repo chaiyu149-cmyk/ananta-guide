@@ -89,6 +89,13 @@
     return score(visibleText, terms, q);
   }
 
+  function cleanTargetUrl(target) {
+    return String(target || '')
+      .replace(/\/index\.html(?=[?#]|$)/i, '/')
+      .replace(/(^|\/)index\.html(?=[?#]|$)/i, '$1')
+      .replace(/\.html(?=[?#]|$)/i, '');
+  }
+
   function find(q) {
     var terms = norm(q).split(' ').filter(Boolean);
     if (!terms.length || !idx) return [];
@@ -109,7 +116,7 @@
           sc: s,
           name: localized.n || r[0],
           meta: localized.m || r[1],
-          url: SEARCH_BASE + target
+          url: SEARCH_BASE + cleanTargetUrl(target)
         });
       });
     });
