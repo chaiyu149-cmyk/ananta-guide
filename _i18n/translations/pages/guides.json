@@ -2,57 +2,57 @@
   "source": "guides.html",
   "meta": {
     "en": {
-      "title": "Guides — ANANTA Guide Hub",
-      "description": "Independent ANANTA guides for release status, platforms, accounts, systems, PC requirements, pre-registration and terminology.",
+      "title": "ANANTA Guides: Beginner, PC & Release Info — ANANTA Guide Hub",
+      "description": "Independent ANANTA guides for release date and platforms, beginner prep, accounts, cross-save, PC requirements, pre-registration, beta tests, character unlocks and terminology.",
       "ogTitle": "ANANTA Guides",
       "ogDescription": "Answer-first guides for release, platforms, accounts, systems, PC setup and terminology.",
       "headline": "ANANTA Guides"
     },
     "ja": {
-      "title": "攻略ガイド一覧 — ANANTA Guide Hub",
-      "description": "リリース状況、プラットフォーム、アカウント、システム、PC要件、事前登録、用語を扱う独立したANANTA攻略ガイド。",
+      "title": "ANANTA攻略ガイド：初心者・PC要件・リリース情報 — ANANTA Guide Hub",
+      "description": "リリース日・対応機種、初心者準備、アカウント、クロスセーブ、PC要件、事前登録、ベータテスト、キャラ解放、用語をまとめた独立したANANTA攻略ガイド。",
       "ogTitle": "ANANTA攻略ガイド",
       "ogDescription": "リリース、プラットフォーム、アカウント、システム、PC設定、用語をすばやく確認。",
       "headline": "ANANTA攻略ガイド"
     },
     "ko": {
-      "title": "가이드 모음 — ANANTA Guide Hub",
-      "description": "출시 상태, 플랫폼, 계정, 시스템, PC 사양, 사전 등록과 용어를 다루는 독립 ANANTA 가이드.",
+      "title": "ANANTA 가이드: 초보자·PC 사양·출시 정보 — ANANTA Guide Hub",
+      "description": "출시일·플랫폼, 초보자 준비, 계정, 크로스 세이브, PC 사양, 사전 등록, 베타 테스트, 캐릭터 해금과 용어를 다루는 독립 ANANTA 가이드.",
       "ogTitle": "ANANTA 가이드",
       "ogDescription": "출시, 플랫폼, 계정, 시스템, PC 설정, 용어를 빠르게 확인하세요.",
       "headline": "ANANTA 가이드"
     },
     "de": {
-      "title": "Guides — ANANTA Guide Hub",
-      "description": "Unabhängige ANANTA-Guides zu Release-Status, Plattformen, Konten, Systemen, PC-Anforderungen, Vorregistrierung und Begriffen.",
+      "title": "ANANTA Guides: Einstieg, PC-Specs & Release — ANANTA Guide Hub",
+      "description": "Unabhängige ANANTA-Guides zu Release-Datum, Plattformen, Einstieg, Konto, Cross-Save, PC-Anforderungen, Vorregistrierung, Beta, Charakter-Freischaltung und Begriffen.",
       "ogTitle": "ANANTA Guides",
       "ogDescription": "Antwortorientierte Guides zu Release, Plattformen, Konten, Systemen, PC-Setup und Begriffen.",
       "headline": "ANANTA Guides"
     },
     "fr": {
-      "title": "Guides — ANANTA Guide Hub",
-      "description": "Guides ANANTA indépendants sur la sortie, les plateformes, les comptes, les systèmes, la config PC, la préinscription et la terminologie.",
+      "title": "Guides ANANTA : débutant, PC et sortie — ANANTA Guide Hub",
+      "description": "Guides ANANTA indépendants sur la date de sortie, les plateformes, le démarrage, les comptes, la sauvegarde croisée, les configs PC, la préinscription, les bêtas, le déblocage des personnages et la terminologie.",
       "ogTitle": "Guides ANANTA",
       "ogDescription": "Des guides directs sur la sortie, les plateformes, les comptes, les systèmes, le PC et les termes du jeu.",
       "headline": "Guides ANANTA"
     },
     "es": {
-      "title": "Guías — ANANTA Guide Hub",
-      "description": "Guías independientes de ANANTA sobre lanzamiento, plataformas, cuentas, sistemas, requisitos de PC, preregistro y terminología.",
+      "title": "Guías de ANANTA: inicio, PC y lanzamiento — ANANTA Guide Hub",
+      "description": "Guías independientes de ANANTA sobre fecha de lanzamiento, plataformas, inicio, cuentas, guardado cruzado, requisitos de PC, preregistro, betas, desbloqueo de personajes y terminología.",
       "ogTitle": "Guías de ANANTA",
       "ogDescription": "Guías directas sobre lanzamiento, plataformas, cuentas, sistemas, configuración de PC y terminología.",
       "headline": "Guías de ANANTA"
     },
     "pt-BR": {
-      "title": "Guias — ANANTA Guide Hub",
-      "description": "Guias independentes de ANANTA sobre lançamento, plataformas, contas, sistemas, requisitos de PC, pré-registro e terminologia.",
+      "title": "Guias de ANANTA: iniciante, PC e lançamento — ANANTA Guide Hub",
+      "description": "Guias independentes de ANANTA sobre data de lançamento, plataformas, início, contas, progresso cruzado, requisitos de PC, pré-registro, betas, desbloqueio de personagens e terminologia.",
       "ogTitle": "Guias do ANANTA",
       "ogDescription": "Guias diretos sobre lançamento, plataformas, contas, sistemas, PC e terminologia.",
       "headline": "Guias do ANANTA"
     },
     "zh-Hant": {
-      "title": "攻略總覽 — ANANTA Guide Hub",
-      "description": "獨立 ANANTA 攻略，涵蓋上市狀態、平台、帳號、系統、PC 配備、預先註冊與術語。",
+      "title": "ANANTA 攻略總覽：新手、PC配備與上市資訊 — ANANTA Guide Hub",
+      "description": "獨立 ANANTA 攻略，涵蓋上市日期與平台、新手準備、帳號、跨平台存檔、PC 配備、預先註冊、測試資訊、角色解鎖與術語。",
       "ogTitle": "ANANTA 攻略總覽",
       "ogDescription": "優先提供答案的上市、平台、帳號、系統、PC 設定與術語攻略。",
       "headline": "ANANTA 攻略總覽"
