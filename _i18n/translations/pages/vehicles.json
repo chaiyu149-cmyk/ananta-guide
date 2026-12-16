@@ -2,66 +2,66 @@
   "source": "vehicles.html",
   "meta": {
     "en": {
-      "title": "ANANTA Vehicles List — ANANTA Guide Hub",
-      "description": "Every ANANTA vehicle type confirmed so far: sports cars, flying cars, SUVs and off-road, motorbikes and boats. Full model names and stats at launch.",
-      "ogTitle": "ANANTA Vehicles List — ANANTA Guide Hub",
-      "ogDescription": "Sports cars, flying cars, off-road vehicles, bikes, boats and other mobility options.",
-      "headline": "ANANTA Vehicles List"
+      "title": "ANANTA Cars & Vehicles List — ANANTA Guide Hub",
+      "description": "ANANTA cars and vehicles list: sports cars, flying cars, SUVs and off-road vehicles, motorbikes, boats and more confirmed types. Full names and stats at launch.",
+      "ogTitle": "ANANTA Cars & Vehicles List",
+      "ogDescription": "Cars, flying cars, SUVs, bikes, boats and other confirmed ANANTA vehicles.",
+      "headline": "ANANTA Cars & Vehicles List"
     },
     "ja": {
-      "title": "ANANTA 乗り物一覧 — ANANTA Guide Hub",
-      "description": "これまでに確認されたANANTAの乗り物タイプ：スポーツカー、空飛ぶ車、SUV・オフロード、バイク、ボートなど。正式な車名と性能は発売時に追加。",
-      "ogTitle": "ANANTA 乗り物一覧",
-      "ogDescription": "スポーツカー、空飛ぶ車、オフロード、バイク、ボートなどの移動手段。",
-      "headline": "ANANTA 乗り物一覧"
+      "title": "ANANTA 車・乗り物一覧 — ANANTA Guide Hub",
+      "description": "ANANTAの車・乗り物一覧。スポーツカー、空飛ぶ車、SUV・オフロード、バイク、ボートなど、これまでに確認された移動手段をまとめています。正式な車名と性能は発売時に追加予定。",
+      "ogTitle": "ANANTA 車・乗り物一覧",
+      "ogDescription": "車、スポーツカー、空飛ぶ車、オフロード車、バイク、ボートなどのANANTAの乗り物。",
+      "headline": "ANANTA 車・乗り物一覧"
     },
     "ko": {
-      "title": "ANANTA 탈것 목록 — ANANTA Guide Hub",
-      "description": "지금까지 확인된 ANANTA 탈것 유형: 스포츠카, 플라잉카, SUV·오프로드, 오토바이, 보트 등. 정식 모델명과 스탯은 출시 후 추가됩니다.",
-      "ogTitle": "ANANTA 탈것 목록",
-      "ogDescription": "스포츠카, 플라잉카, 오프로드, 바이크, 보트 등 이동 수단.",
-      "headline": "ANANTA 탈것 목록"
+      "title": "ANANTA 자동차·탈것 목록 — ANANTA Guide Hub",
+      "description": "ANANTA 자동차와 탈것 목록: 스포츠카, 플라잉카, SUV·오프로드, 오토바이, 보트 등 지금까지 확인된 이동 수단을 정리했습니다. 정식 모델명과 스탯은 출시 후 추가됩니다.",
+      "ogTitle": "ANANTA 자동차·탈것 목록",
+      "ogDescription": "자동차, 플라잉카, SUV, 바이크, 보트 등 확인된 ANANTA 탈것.",
+      "headline": "ANANTA 자동차·탈것 목록"
     },
     "de": {
-      "title": "ANANTA Fahrzeuge-Liste — ANANTA Guide Hub",
-      "description": "Alle bisher bestätigten Fahrzeugtypen in ANANTA: Sportwagen, Flugautos, SUVs und Offroad-Fahrzeuge, Motorräder und Boote. Modellnamen und Werte folgen zum Launch.",
-      "ogTitle": "ANANTA Fahrzeuge-Liste",
-      "ogDescription": "Sportwagen, Flugautos, Offroad-Fahrzeuge, Bikes, Boote und mehr.",
-      "headline": "ANANTA Fahrzeuge-Liste"
+      "title": "ANANTA Autos & Fahrzeuge: Liste — ANANTA Guide Hub",
+      "description": "ANANTA Autos- und Fahrzeugliste: Sportwagen, Flugautos, SUVs und Offroad-Fahrzeuge, Motorräder, Boote und weitere bestätigte Transportmittel. Modellnamen und Werte folgen zum Launch.",
+      "ogTitle": "ANANTA Autos & Fahrzeuge: Liste",
+      "ogDescription": "Autos, Flugautos, SUVs, Bikes, Boote und weitere bestätigte Fahrzeuge.",
+      "headline": "ANANTA Autos & Fahrzeuge: Liste"
     },
     "fr": {
-      "title": "Liste des véhicules ANANTA — ANANTA Guide Hub",
-      "description": "Tous les types de véhicules ANANTA confirmés : voitures de sport, voitures volantes, SUV et tout-terrain, motos et bateaux. Les noms et stats complets viendront au lancement.",
-      "ogTitle": "Liste des véhicules ANANTA",
-      "ogDescription": "Voitures de sport, voitures volantes, tout-terrain, deux-roues, bateaux et autres moyens de transport.",
-      "headline": "Liste des véhicules ANANTA"
+      "title": "Liste des voitures et véhicules ANANTA — ANANTA Guide Hub",
+      "description": "Liste des voitures et véhicules ANANTA : voitures de sport, voitures volantes, SUV et tout-terrain, motos, bateaux et autres moyens de transport confirmés. Les noms et stats complets viendront au lancement.",
+      "ogTitle": "Liste des voitures et véhicules ANANTA",
+      "ogDescription": "Voitures, voitures volantes, SUV, deux-roues, bateaux et autres véhicules confirmés.",
+      "headline": "Liste des voitures et véhicules ANANTA"
     },
     "es": {
-      "title": "Lista de vehículos de ANANTA — ANANTA Guide Hub",
-      "description": "Todos los tipos de vehículos confirmados en ANANTA: deportivos, coches voladores, SUV y todoterreno, motos y barcos. Los nombres y estadísticas completos llegarán en el lanzamiento.",
-      "ogTitle": "Lista de vehículos de ANANTA",
-      "ogDescription": "Deportivos, coches voladores, todoterrenos, motos, barcos y más opciones de movilidad.",
-      "headline": "Lista de vehículos de ANANTA"
+      "title": "Coches y vehículos de ANANTA: lista — ANANTA Guide Hub",
+      "description": "Lista de coches y vehículos de ANANTA: deportivos, coches voladores, SUV y todoterreno, motos, barcos y otros medios confirmados. Los nombres y estadísticas completos llegarán en el lanzamiento.",
+      "ogTitle": "Coches y vehículos de ANANTA: lista",
+      "ogDescription": "Coches, coches voladores, SUV, motos, barcos y otros vehículos confirmados.",
+      "headline": "Coches y vehículos de ANANTA: lista"
     },
     "pt-BR": {
-      "title": "Lista de veículos de ANANTA — ANANTA Guide Hub",
-      "description": "Todos os tipos de veículos confirmados em ANANTA: esportivos, carros voadores, SUVs e off-road, motos e barcos. Nomes e atributos completos chegam no lançamento.",
-      "ogTitle": "Lista de veículos de ANANTA",
-      "ogDescription": "Esportivos, carros voadores, off-road, motos, barcos e outras opções de locomoção.",
-      "headline": "Lista de veículos de ANANTA"
+      "title": "Carros e veículos de ANANTA: lista — ANANTA Guide Hub",
+      "description": "Lista de carros e veículos de ANANTA: esportivos, carros voadores, SUVs e off-road, motos, barcos e outros transportes confirmados. Nomes e atributos completos chegam no lançamento.",
+      "ogTitle": "Carros e veículos de ANANTA: lista",
+      "ogDescription": "Carros, carros voadores, SUVs, motos, barcos e outros veículos confirmados.",
+      "headline": "Carros e veículos de ANANTA: lista"
     },
     "zh-Hant": {
-      "title": "ANANTA 載具列表 — ANANTA Guide Hub",
-      "description": "目前已確認的 ANANTA 載具類型：跑車、飛行汽車、SUV 與越野車、摩托車和船隻等。完整型號名稱與數值將於上市後補充。",
-      "ogTitle": "ANANTA 載具列表",
-      "ogDescription": "跑車、飛行汽車、越野車、摩托車、船隻等移動方式。",
-      "headline": "ANANTA 載具列表"
+      "title": "ANANTA 汽車與載具列表 — ANANTA Guide Hub",
+      "description": "ANANTA 汽車與載具列表，整理目前已確認的跑車、飛行汽車、SUV、越野車、摩托車與船隻等移動方式；完整型號名稱與數值將於上市後補充。",
+      "ogTitle": "ANANTA 汽車與載具列表",
+      "ogDescription": "汽車、飛行汽車、越野車、摩托車、船隻等已確認載具。",
+      "headline": "ANANTA 汽車與載具列表"
     }
   },
   "rows": [
     {"en":"Vehicles","ja":"乗り物","ko":"탈것","de":"Fahrzeuge","fr":"Véhicules","es":"Vehículos","pt-BR":"Veículos","zh-Hant":"載具"},
     {"en":"World · Mobility","ja":"世界 · 移動","ko":"세계 · 이동","de":"Welt · Mobilität","fr":"Univers · Mobilité","es":"Mundo · Movilidad","pt-BR":"Mundo · Mobilidade","zh-Hant":"世界 · 移動"},
-    {"en":"ANANTA Vehicles List","ja":"ANANTA 乗り物一覧","ko":"ANANTA 탈것 목록","de":"ANANTA Fahrzeuge-Liste","fr":"Liste des véhicules ANANTA","es":"Lista de vehículos de ANANTA","pt-BR":"Lista de veículos de ANANTA","zh-Hant":"ANANTA 載具列表"},
+    {"en":"ANANTA Cars & Vehicles List","ja":"ANANTA 車・乗り物一覧","ko":"ANANTA 자동차·탈것 목록","de":"ANANTA Autos & Fahrzeuge: Liste","fr":"Liste des voitures et véhicules ANANTA","es":"Coches y vehículos de ANANTA: lista","pt-BR":"Carros e veículos de ANANTA: lista","zh-Hant":"ANANTA 汽車與載具列表"},
     {"en":"Every vehicle type confirmed for ANANTA so far — sports cars, flying cars, SUVs and off-road, motorbikes and boats. Full model names and stats will be added at launch.","ja":"これまでに確認されたANANTAの乗り物タイプ——スポーツカー、空飛ぶ車、SUV・オフロード、バイク、ボート。正式な車名と性能は発売時に追加されます。","ko":"지금까지 확인된 ANANTA 탈것 유형 — 스포츠카, 플라잉카, SUV·오프로드, 오토바이, 보트. 정식 모델명과 스탯은 출시 후 추가됩니다.","de":"Alle bisher bestätigten Fahrzeugtypen in ANANTA – Sportwagen, Flugautos, SUVs und Offroad-Fahrzeuge, Motorräder und Boote. Vollständige Modellnamen und Werte werden zum Launch ergänzt.","fr":"Tous les types de véhicules confirmés pour ANANTA à ce jour : voitures de sport, voitures volantes, SUV et tout-terrain, motos et bateaux. Les noms de modèles et stats complets seront ajoutés au lancement.","es":"Todos los tipos de vehículos confirmados hasta ahora en ANANTA: deportivos, coches voladores, SUV y todoterreno, motos y barcos. Los nombres de modelo y estadísticas completos se añadirán en el lanzamiento.","pt-BR":"Todos os tipos de veículos confirmados até agora em ANANTA: esportivos, carros voadores, SUVs e off-road, motos e barcos. Nomes de modelos e atributos completos serão adicionados no lançamento.","zh-Hant":"目前已確認的 ANANTA 載具類型——跑車、飛行汽車、SUV 與越野車、摩托車和船隻。完整型號名稱與數值將於上市時補充。"},
     {"en":"5 categories","ja":"5カテゴリー","ko":"5개 분류","de":"5 Kategorien","fr":"5 catégories","es":"5 categorías","pt-BR":"5 categorias","zh-Hant":"5 大類"},
     {"en":"Two cities","ja":"2つの都市","ko":"두 도시","de":"Zwei Städte","fr":"Deux villes","es":"Dos ciudades","pt-BR":"Duas cidades","zh-Hant":"兩座城市"},

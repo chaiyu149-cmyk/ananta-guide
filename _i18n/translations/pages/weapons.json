@@ -2,66 +2,66 @@
   "source": "weapons.html",
   "meta": {
     "en": {
-      "title": "ANANTA Weapons List — ANANTA Guide Hub",
-      "description": "ANANTA weapons confirmed from official gameplay: Trident 17, TCU 45, NAV and more, plus melee and martial arts. Full list at launch.",
-      "ogTitle": "ANANTA Weapons List — ANANTA Guide Hub",
-      "ogDescription": "Named firearms, transcribed shop stats, melee weapons and martial arts.",
-      "headline": "ANANTA Weapons List"
+      "title": "ANANTA Guns & Weapons List — ANANTA Guide Hub",
+      "description": "ANANTA guns and weapons list: named pistols, SMGs and rifles such as Trident 17, TCU 45 and NAV, plus melee weapons and martial arts. Full list at launch.",
+      "ogTitle": "ANANTA Guns & Weapons List",
+      "ogDescription": "Named guns and firearms, transcribed shop stats, melee weapons and martial arts.",
+      "headline": "ANANTA Guns & Weapons List"
     },
     "ja": {
-      "title": "ANANTA 武器一覧 — ANANTA Guide Hub",
-      "description": "公式ゲームプレイで確認されたANANTAの武器：Trident 17、TCU 45、NAVなど。近接武器と武術も紹介。完全な一覧は発売時。",
-      "ogTitle": "ANANTA 武器一覧",
-      "ogDescription": "命名された銃器、ショップ画面の性能、近接武器と武術。",
-      "headline": "ANANTA 武器一覧"
+      "title": "ANANTA 銃・武器一覧 — ANANTA Guide Hub",
+      "description": "ANANTAの銃・武器一覧。Trident 17、TCU 45、NAVなどの命名された銃器に加え、近接武器や武術も紹介。完全な一覧は発売時に公開されます。",
+      "ogTitle": "ANANTA 銃・武器一覧",
+      "ogDescription": "命名された銃・火器、ショップ画面の性能、近接武器と武術。",
+      "headline": "ANANTA 銃・武器一覧"
     },
     "ko": {
-      "title": "ANANTA 무기 목록 — ANANTA Guide Hub",
-      "description": "공식 게임플레이에서 확인된 ANANTA 무기: Trident 17, TCU 45, NAV 등과 근접 무기, 무술. 전체 목록은 출시 후 제공됩니다.",
-      "ogTitle": "ANANTA 무기 목록",
+      "title": "ANANTA 총·무기 목록 — ANANTA Guide Hub",
+      "description": "ANANTA 총과 무기 목록: Trident 17, TCU 45, NAV 등 이름이 공개된 총기와 근접 무기, 무술을 정리했습니다. 전체 목록은 출시 후 제공됩니다.",
+      "ogTitle": "ANANTA 총·무기 목록",
       "ogDescription": "이름이 공개된 총기, 상점 스탯, 근접 무기와 무술.",
-      "headline": "ANANTA 무기 목록"
+      "headline": "ANANTA 총·무기 목록"
     },
     "de": {
-      "title": "ANANTA Waffenliste — ANANTA Guide Hub",
-      "description": "Aus offiziellem Gameplay bestätigte Waffen in ANANTA: Trident 17, TCU 45, NAV und mehr, plus Nahkampf und Kampfkunst. Die vollständige Liste folgt zum Launch.",
-      "ogTitle": "ANANTA Waffenliste",
-      "ogDescription": "Benannte Schusswaffen, übertragene Shop-Werte, Nahkampfwaffen und Kampfkunst.",
-      "headline": "ANANTA Waffenliste"
+      "title": "ANANTA Waffen & Schusswaffen: Liste — ANANTA Guide Hub",
+      "description": "ANANTA Waffen- und Schusswaffen-Liste: benannte Pistolen, MPs und Gewehre wie Trident 17, TCU 45 und NAV sowie Nahkampfwaffen und Kampfkunst. Die vollständige Liste folgt zum Launch.",
+      "ogTitle": "ANANTA Waffen & Schusswaffen: Liste",
+      "ogDescription": "Benannte Schusswaffen, Shop-Werte, Nahkampfwaffen und Kampfkunst.",
+      "headline": "ANANTA Waffen & Schusswaffen: Liste"
     },
     "fr": {
-      "title": "Liste des armes ANANTA — ANANTA Guide Hub",
-      "description": "Armes ANANTA confirmées dans le gameplay officiel : Trident 17, TCU 45, NAV et d’autres, plus mêlée et arts martiaux. Liste complète au lancement.",
-      "ogTitle": "Liste des armes ANANTA",
-      "ogDescription": "Armes à feu nommées, stats transcrites en boutique, mêlée et arts martiaux.",
-      "headline": "Liste des armes ANANTA"
+      "title": "Armes à feu et armes ANANTA : liste — ANANTA Guide Hub",
+      "description": "Liste des armes à feu et armes ANANTA : pistolets, SMG et fusils nommés, dont Trident 17, TCU 45 et NAV, ainsi que les armes de mêlée et les arts martiaux. Liste complète au lancement.",
+      "ogTitle": "Armes à feu et armes ANANTA : liste",
+      "ogDescription": "Armes à feu nommées, stats de la boutique, mêlée et arts martiaux.",
+      "headline": "Armes à feu et armes ANANTA : liste"
     },
     "es": {
-      "title": "Lista de armas de ANANTA — ANANTA Guide Hub",
-      "description": "Armas de ANANTA confirmadas en el gameplay oficial: Trident 17, TCU 45, NAV y más, además de cuerpo a cuerpo y artes marciales. Lista completa en el lanzamiento.",
-      "ogTitle": "Lista de armas de ANANTA",
-      "ogDescription": "Armas de fuego con nombre, estadísticas de tienda, combate cuerpo a cuerpo y artes marciales.",
-      "headline": "Lista de armas de ANANTA"
+      "title": "Armas y armas de fuego de ANANTA: lista — ANANTA Guide Hub",
+      "description": "Lista de armas y armas de fuego de ANANTA: pistolas, subfusiles y rifles con nombre, como Trident 17, TCU 45 y NAV, además de armas cuerpo a cuerpo y artes marciales. Lista completa en el lanzamiento.",
+      "ogTitle": "Armas y armas de fuego de ANANTA: lista",
+      "ogDescription": "Armas de fuego con nombre, estadísticas de tienda, cuerpo a cuerpo y artes marciales.",
+      "headline": "Armas y armas de fuego de ANANTA: lista"
     },
     "pt-BR": {
-      "title": "Lista de armas de ANANTA — ANANTA Guide Hub",
-      "description": "Armas de ANANTA confirmadas no gameplay oficial: Trident 17, TCU 45, NAV e mais, além de corpo a corpo e artes marciais. Lista completa no lançamento.",
-      "ogTitle": "Lista de armas de ANANTA",
-      "ogDescription": "Armas de fogo nomeadas, atributos transcritos da loja, corpo a corpo e artes marciais.",
-      "headline": "Lista de armas de ANANTA"
+      "title": "Armas e armas de fogo de ANANTA: lista — ANANTA Guide Hub",
+      "description": "Lista de armas e armas de fogo de ANANTA: pistolas, SMGs e rifles nomeados, como Trident 17, TCU 45 e NAV, além de armas brancas e artes marciais. Lista completa no lançamento.",
+      "ogTitle": "Armas e armas de fogo de ANANTA: lista",
+      "ogDescription": "Armas de fogo nomeadas, atributos da loja, corpo a corpo e artes marciais.",
+      "headline": "Armas e armas de fogo de ANANTA: lista"
     },
     "zh-Hant": {
-      "title": "ANANTA 武器列表 — ANANTA Guide Hub",
-      "description": "官方實機已確認的 ANANTA 武器：Trident 17、TCU 45、NAV 等，以及近戰武器與武術。完整清單將於上市時補充。",
-      "ogTitle": "ANANTA 武器列表",
+      "title": "ANANTA 槍械與武器列表 — ANANTA Guide Hub",
+      "description": "ANANTA 槍械與武器列表，整理官方實機已確認的 Trident 17、TCU 45、NAV 等槍械，以及近戰武器與武術；完整清單將於上市時公布。",
+      "ogTitle": "ANANTA 槍械與武器列表",
       "ogDescription": "已命名槍械、商店數值、近戰武器與武術。",
-      "headline": "ANANTA 武器列表"
+      "headline": "ANANTA 槍械與武器列表"
     }
   },
   "rows": [
     {"en":"Weapons","ja":"武器","ko":"무기","de":"Waffen","fr":"Armes","es":"Armas","pt-BR":"Armas","zh-Hant":"武器"},
     {"en":"Combat · Arsenal","ja":"戦闘 · 武装","ko":"전투 · 무기고","de":"Kampf · Arsenal","fr":"Combat · Arsenal","es":"Combate · Arsenal","pt-BR":"Combate · Arsenal","zh-Hant":"戰鬥 · 軍火"},
-    {"en":"ANANTA Weapons List","ja":"ANANTA 武器一覧","ko":"ANANTA 무기 목록","de":"ANANTA Waffenliste","fr":"Liste des armes ANANTA","es":"Lista de armas de ANANTA","pt-BR":"Lista de armas de ANANTA","zh-Hant":"ANANTA 武器列表"},
+    {"en":"ANANTA Guns & Weapons List","ja":"ANANTA 銃・武器一覧","ko":"ANANTA 총·무기 목록","de":"ANANTA Waffen & Schusswaffen: Liste","fr":"Armes à feu et armes ANANTA : liste","es":"Armas y armas de fuego de ANANTA: lista","pt-BR":"Armas e armas de fogo de ANANTA: lista","zh-Hant":"ANANTA 槍械與武器列表"},
     {"en":"Guns, melee weapons and martial arts confirmed for ANANTA. Names and stats come from the in-game shop shown in official footage; the full list arrives at launch.","ja":"ANANTAで確認された銃、近接武器、武術。名前と性能は公式映像に登場するゲーム内ショップから引用しています。完全な一覧は発売時に公開されます。","ko":"ANANTA에서 확인된 총기, 근접 무기, 무술. 이름과 스탯은 공식 영상의 인게임 상점에서 가져왔으며, 전체 목록은 출시 후 제공됩니다.","de":"Schusswaffen, Nahkampfwaffen und Kampfkunst in ANANTA. Namen und Werte stammen aus dem im offiziellen Material gezeigten Ingame-Shop; die vollständige Liste folgt zum Launch.","fr":"Armes à feu, armes de mêlée et arts martiaux confirmés pour ANANTA. Les noms et stats proviennent de la boutique en jeu montrée dans les images officielles ; la liste complète arrivera au lancement.","es":"Armas de fuego, armas cuerpo a cuerpo y artes marciales confirmadas para ANANTA. Los nombres y estadísticas proceden de la tienda del juego mostrada en imágenes oficiales; la lista completa llegará en el lanzamiento.","pt-BR":"Armas de fogo, armas brancas e artes marciais confirmadas para ANANTA. Nomes e atributos vêm da loja do jogo mostrada nas imagens oficiais; a lista completa chega no lançamento.","zh-Hant":"ANANTA 已確認的槍械、近戰武器與武術。名稱與數值來自官方畫面中的遊戲內商店；完整清單將於上市時公布。"},
     {"en":"12 guns named","ja":"銃器12種の名称","ko":"총기 12종 이름 공개","de":"12 benannte Schusswaffen","fr":"12 armes nommées","es":"12 armas con nombre","pt-BR":"12 armas nomeadas","zh-Hant":"12 把已命名槍械"},
     {"en":"Martial arts","ja":"武術","ko":"무술","de":"Kampfkünste","fr":"Arts martiaux","es":"Artes marciales","pt-BR":"Artes marciais","zh-Hant":"武術"},
