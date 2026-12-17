@@ -192,7 +192,7 @@ function applyChrome(html, locale, t, runtime) {
   html = localizeLinksInSection(html, /<nav id="nav">[\s\S]*?<\/nav>/, {
     'guides.html': 'nav.guides',
     'characters.html': 'nav.characters',
-    'world.html': 'nav.world',
+    'map.html': 'nav.world',
     'vehicles.html': 'nav.vehicles',
     'weapons.html': 'nav.weapons',
     'tools.html': 'nav.tools',
@@ -202,7 +202,7 @@ function applyChrome(html, locale, t, runtime) {
   html = localizeLinksInSection(html, /<footer>[\s\S]*?<\/footer>/, {
     'guides.html': 'footer.guides',
     'characters.html': 'footer.characters',
-    'world.html': 'footer.map',
+    'map.html': 'footer.map',
     'videos.html': 'footer.videos',
     'vehicles.html': 'footer.vehicles',
     'weapons.html': 'footer.weapons',

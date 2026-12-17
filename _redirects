@@ -1,0 +1,25 @@
+# Permanent map URL migration: /world -> /map
+/world /map 301
+/world/ /map 301
+/world.html /map 301
+/ja/world /ja/map 301
+/ja/world/ /ja/map 301
+/ja/world.html /ja/map 301
+/ko/world /ko/map 301
+/ko/world/ /ko/map 301
+/ko/world.html /ko/map 301
+/de/world /de/map 301
+/de/world/ /de/map 301
+/de/world.html /de/map 301
+/fr/world /fr/map 301
+/fr/world/ /fr/map 301
+/fr/world.html /fr/map 301
+/es/world /es/map 301
+/es/world/ /es/map 301
+/es/world.html /es/map 301
+/pt-br/world /pt-br/map 301
+/pt-br/world/ /pt-br/map 301
+/pt-br/world.html /pt-br/map 301
+/zh-hant/world /zh-hant/map 301
+/zh-hant/world/ /zh-hant/map 301
+/zh-hant/world.html /zh-hant/map 301
