@@ -162,23 +162,106 @@ export function ensureOgSiteName(html) {
   return ensureMetaTag(html, 'property', 'og:site_name', SITE_BRAND);
 }
 
-export function ensureAboutFooterLink(html, label = 'About this site', href = 'corrections-sources.html#about') {
-  const aboutHrefPattern = /(?:\.\.\/)*corrections-sources\.html#about/i;
-  if (new RegExp(`<a\\b[^>]*href=["']${aboutHrefPattern.source}["'][^>]*>`, 'i').test(html)) {
-    return html;
-  }
+export function ensureAboutFooterLink(html, label = 'About this site') {
+  let next = String(html);
 
-  const correctionsLink = new RegExp(
-    `(<a\\b[^>]*href=["']((?:\\.\\./)*corrections-sources\\.html)(?:#[^"']*)?["'][^>]*>[\\s\\S]*?</a>)\\s*(?:<br\\s*/?>)?`,
-    'i'
+  // Migrate legacy same-page anchors wherever they appear in body copy.
+  next = next.replace(
+    /<a\b[^>]*href=["']((?:\.\.\/)*)corrections-sources\.html#about["'][^>]*>[\s\S]*?<\/a>/gi,
+    (_match, prefix) => `<a href="${prefix}about.html">${escapeHtml(label)}</a>`
   );
 
-  if (!correctionsLink.test(html)) return html;
+  const footerMatch = next.match(/<footer\b[\s\S]*?<\/footer>/i);
+  if (!footerMatch) return next;
 
-  return html.replace(correctionsLink, (_match, anchor, correctionsPath) => {
-    const aboutHref = `${correctionsPath}#about`;
-    return `${anchor}<br><a href="${aboutHref}">${escapeHtml(label)}</a><br>`;
+  const originalFooter = footerMatch[0];
+  const aboutHrefPattern = /(?:\.\.\/)*about\.html/i;
+  if (new RegExp(`<a\\b[^>]*href=["']${aboutHrefPattern.source}["'][^>]*>`, 'i').test(originalFooter)) {
+    return next;
+  }
+
+  let footer = originalFooter;
+  const correctionsPattern = /(<a\b[^>]*href=["']((?:\.\.\/)*corrections-sources\.html)(?:#[^"']*)?["'][^>]*>[\s\S]*?<\/a>)/i;
+  const contactPattern = /(<a\b[^>]*href=["']((?:\.\.\/)*contact\.html)["'][^>]*>[\s\S]*?<\/a>)/i;
+  const correctionsMatch = footer.match(correctionsPattern);
+  const contactMatch = footer.match(contactPattern);
+  const reference = correctionsMatch || contactMatch;
+
+  if (!reference) return next;
+
+  const prefix = reference[2].includes('corrections-sources')
+    ? reference[2].replace(/corrections-sources\.html$/i, '')
+    : reference[2].replace(/contact\.html$/i, '');
+  const aboutAnchor = `<a href="${prefix}about.html">${escapeHtml(label)}</a>`;
+
+  if (correctionsMatch) {
+    footer = footer.replace(correctionsPattern, `$1<br>${aboutAnchor}`);
+  } else {
+    footer = footer.replace(contactPattern, `${aboutAnchor}<br>$1`);
+  }
+
+  return next.replace(originalFooter, () => footer);
+}
+
+function anchorListFromBlock(block, listClass = '') {
+  const anchors = [...String(block).matchAll(/<a\b[\s\S]*?<\/a>/gi)].map((match) => match[0]);
+  if (anchors.length < 2) return block;
+  const classAttr = listClass ? ` class="${listClass}"` : '';
+  return `<ul${classAttr}>${anchors.map((anchor) => `<li>${anchor}</li>`).join('')}</ul>`;
+}
+
+export function normalizeSemanticHtml(html) {
+  let next = String(html);
+
+  // Footer navigation groups are lists rather than link sequences separated by <br>.
+  next = next.replace(/<footer\b[\s\S]*?<\/footer>/gi, (footer) => {
+    let normalized = footer.replace(/<h4\b[^>]*>([\s\S]*?)<\/h4>/gi, '<h2 class="f-title">$1</h2>');
+    normalized = normalized.replace(
+      /<p>\s*(<a\b[\s\S]*?<\/a>(?:\s*<br\s*\/?>\s*<a\b[\s\S]*?<\/a>)+)\s*<\/p>/gi,
+      (_match, block) => anchorListFromBlock(block, 'footer-link-list')
+    );
+    return normalized;
   });
+
+  // Table-of-contents link groups are also navigation lists.
+  next = next.replace(
+    /<div\b([^>]*\bclass="[^"]*\btoc\b[^"]*"[^>]*)>([\s\S]*?)<\/div>/gi,
+    (match, attributes, block) => {
+      if (!/<a\b/i.test(block)) return match;
+      return `<ul${attributes}>${[...block.matchAll(/<a\b[\s\S]*?<\/a>/gi)]
+        .map((anchor) => `<li>${anchor[0]}</li>`)
+        .join('')}</ul>`;
+    }
+  );
+
+  // Sidebar card titles are separate navigation/complementary landmarks.
+  next = next.replace(/<aside\b[^>]*>[\s\S]*?<\/aside>/gi, (aside) =>
+    aside.replace(/<h4\b[^>]*>([\s\S]*?)<\/h4>/gi, '<h2 class="aside-title">$1</h2>')
+  );
+
+  // The answer-first callout can be the first content heading after h1.
+  next = next.replace(/<div\b[^>]*class="[^"]*\bqbox\b[^"]*"[^>]*>[\s\S]*?<\/div>/gi, (box) =>
+    box.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/gi, '<h2 class="q-title">$1</h2>')
+  );
+
+  // News index rows are top-level entries when the page has no section h2.
+  next = next.replace(/<a\b[^>]*class="[^"]*\bnews-row\b[^"]*"[^>]*>[\s\S]*?<\/a>/gi, (row) =>
+    row.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/gi, '<h2 class="news-title">$1</h2>')
+  );
+
+  // Character profile key/value rows are a description list.
+  next = next.replace(
+    /<div class="meta">((?:\s*<div class="statline">[\s\S]*?<\/div>\s*)+)<\/div>/gi,
+    (_match, rows) => {
+      const terms = rows.replace(
+        /<div class="statline">\s*<span>([\s\S]*?)<\/span>\s*<span>([\s\S]*?)<\/span>\s*<\/div>/gi,
+        '<div class="statline"><dt>$1</dt><dd>$2</dd></div>'
+      );
+      return `<dl class="meta">${terms}</dl>`;
+    }
+  );
+
+  return next;
 }
 
 export function strengthenStructuredData(nodes) {

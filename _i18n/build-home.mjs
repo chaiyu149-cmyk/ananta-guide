@@ -11,6 +11,7 @@ import {
   cleanInternalPageLinks,
   ensureAboutFooterLink,
   injectImageDimensions,
+  normalizeSemanticHtml,
   strengthenStructuredData
 } from './seo-shared.mjs';
 
@@ -238,7 +239,7 @@ function applyChrome(html, locale, t, runtime) {
     /(<h3>)ANANTA Squad Builder(<\/h3>)/,
     `$1${escapeHtml(t['builder.h2'])}$2`
   );
-  return html;
+  return normalizeSemanticHtml(html);
 }
 
 function applyRows(html, locale) {
@@ -407,7 +408,7 @@ function buildPage(locale) {
     `<link rel="canonical" href="${pageUrl(locale)}">\n${buildHreflang()}`
   );
 
-  const assetVersion = '20261217-video-embed-1';
+  const assetVersion = '20261217-seo-semantic-2';
   const dictionarySrc = `js/i18n/home.${locale.code}.js?v=${assetVersion}`;
   if (!html.includes(`js/i18n/home.${locale.code}.js`)) {
     html = html.replace(

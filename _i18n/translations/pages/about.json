@@ -1,0 +1,73 @@
+{
+  "source": "about.html",
+  "meta": {
+    "en": {
+      "title": "About ANANTA Guide Hub — Independent Fan Guide",
+      "description": "Learn about ANANTA Guide Hub, an independent fan-made reference with source-aware guides, corrections and clear separation from official game support.",
+      "ogTitle": "About ANANTA Guide Hub",
+      "ogDescription": "Editorial approach, corrections policy and independence notice for ANANTA Guide Hub.",
+      "headline": "About ANANTA Guide Hub"
+    },
+    "ja": {
+      "title": "ANANTA Guide Hubについて — 独立ファンガイド",
+      "description": "ANANTA Guide Hubは、出典と修正を重視する独立したファン制作リファレンスです。公式サポートとの違いも説明します。",
+      "ogTitle": "ANANTA Guide Hubについて",
+      "ogDescription": "編集方針、修正ポリシー、独立性に関する案内。",
+      "headline": "ANANTA Guide Hubについて"
+    },
+    "ko": {
+      "title": "ANANTA Guide Hub 소개 — 독립 팬 가이드",
+      "description": "ANANTA Guide Hub는 출처와 수정을 중시하는 독립 팬 제작 참고 사이트이며 공식 게임 지원과의 차이를 안내합니다.",
+      "ogTitle": "ANANTA Guide Hub 소개",
+      "ogDescription": "편집 접근 방식, 수정 정책, 독립성 안내.",
+      "headline": "ANANTA Guide Hub 소개"
+    },
+    "de": {
+      "title": "Über ANANTA Guide Hub — Unabhängiger Fan-Guide",
+      "description": "ANANTA Guide Hub ist eine unabhängige Fan-Referenz mit Quellenhinweisen, Korrekturen und klarer Trennung vom offiziellen Support.",
+      "ogTitle": "Über ANANTA Guide Hub",
+      "ogDescription": "Redaktionsansatz, Korrekturrichtlinie und Unabhängigkeitshinweis.",
+      "headline": "Über ANANTA Guide Hub"
+    },
+    "fr": {
+      "title": "À propos d’ANANTA Guide Hub — Guide de fans indépendant",
+      "description": "ANANTA Guide Hub est une référence indépendante créée par des fans, avec sources, corrections et une distinction claire avec le support officiel.",
+      "ogTitle": "À propos d’ANANTA Guide Hub",
+      "ogDescription": "Approche éditoriale, politique de correction et avis d’indépendance.",
+      "headline": "À propos d’ANANTA Guide Hub"
+    },
+    "es": {
+      "title": "Acerca de ANANTA Guide Hub — Guía de fans independiente",
+      "description": "ANANTA Guide Hub es una referencia independiente de fans con fuentes, correcciones y separación clara del soporte oficial.",
+      "ogTitle": "Acerca de ANANTA Guide Hub",
+      "ogDescription": "Enfoque editorial, política de correcciones y aviso de independencia.",
+      "headline": "Acerca de ANANTA Guide Hub"
+    },
+    "pt-BR": {
+      "title": "Sobre o ANANTA Guide Hub — Guia de fãs independente",
+      "description": "O ANANTA Guide Hub é uma referência independente feita por fãs, com fontes, correções e separação clara do suporte oficial.",
+      "ogTitle": "Sobre o ANANTA Guide Hub",
+      "ogDescription": "Abordagem editorial, política de correções e aviso de independência.",
+      "headline": "Sobre o ANANTA Guide Hub"
+    },
+    "zh-Hant": {
+      "title": "關於 ANANTA Guide Hub — 獨立粉絲攻略站",
+      "description": "ANANTA Guide Hub 是重視來源與修正的獨立粉絲參考站，並清楚區分官方遊戲支援範圍。",
+      "ogTitle": "關於 ANANTA Guide Hub",
+      "ogDescription": "編輯方式、修正政策與獨立性聲明。",
+      "headline": "關於 ANANTA Guide Hub"
+    }
+  },
+  "rows": [
+    {
+      "en": "About — ANANTA Guide Hub",
+      "ja": "ANANTA Guide Hubについて — ANANTA Guide Hub",
+      "ko": "ANANTA Guide Hub 소개 — ANANTA Guide Hub",
+      "de": "Über ANANTA Guide Hub — ANANTA Guide Hub",
+      "fr": "À propos d’ANANTA Guide Hub — ANANTA Guide Hub",
+      "es": "Acerca de ANANTA Guide Hub — ANANTA Guide Hub",
+      "pt-BR": "Sobre o ANANTA Guide Hub — ANANTA Guide Hub",
+      "zh-Hant": "關於 ANANTA Guide Hub — ANANTA Guide Hub"
+    }
+  ]
+}

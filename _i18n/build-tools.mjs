@@ -10,6 +10,7 @@ import {
   cleanInternalPageLinks,
   ensureAboutFooterLink,
   injectImageDimensions,
+  normalizeSemanticHtml,
   strengthenStructuredData
 } from './seo-shared.mjs';
 
@@ -171,6 +172,7 @@ function buildPage(locale) {
 
   html = localizeJsonLd(html, locale, dictionary);
   html = ensureAboutFooterLink(html, dictionary['footer.aboutTitle']);
+  html = normalizeSemanticHtml(html);
   html = html.replace(/\s+data-i18n(?:-[a-z]+)?="[^"]*"/g, '');
 
   const canonical = pageUrl(locale);
@@ -185,7 +187,7 @@ function buildPage(locale) {
     `<div id="langSwitcher" class="lang-switch">${buildLanguageSwitcher(locale)}</div>`
   );
 
-  const assetVersion = '20261217-video-embed-1';
+  const assetVersion = '20261217-seo-semantic-2';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`

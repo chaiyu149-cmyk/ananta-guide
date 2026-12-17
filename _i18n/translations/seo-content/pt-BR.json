@@ -1,0 +1,78 @@
+{
+  "map": {
+    "facts": [
+      "<strong>Status:</strong> antes do lançamento não existe um mapa interativo oficial completo; filtros de marcadores e pins compartilháveis continuam planejados para depois do lançamento.",
+      "<strong>Cenário confirmado:</strong> Nova City e a região de Chongxiao, incluindo a cidade menor de Lingyun, com cinco áreas nomeadas documentadas até agora.",
+      "<strong>Uso atual:</strong> confira distritos e pontos turísticos nas páginas das cidades até o mapa de marcadores ser lançado."
+    ]
+  },
+  "guide": {
+    "orientationTitle": "Como escolher um guia de ANANTA",
+    "orientationBody": "Comece pela pergunta que bloqueia sua próxima sessão: status de lançamento, plataformas, contas, configuração inicial ou desempenho no PC. Cada guia separa informações oficiais de observações de beta e especulação.",
+    "pathTitle": "Ordem de leitura prática",
+    "paths": [
+      "Novo por aqui? Leia o <a href=\"guides/release-date-platforms.html\">rastreador de lançamento e plataformas</a> e depois o <a href=\"guides/beginner-guide.html\">guia para iniciantes</a>.",
+      "Planejando conta ou gastos? Veja <a href=\"guides/crossplay-cross-save.html\">crossplay e progresso cruzado</a>, <a href=\"guides/reroll-guide.html\">limites de reroll</a> e <a href=\"guides/gacha-monetization.html\">monetização</a>.",
+      "Hardware ou termos? Use o <a href=\"guides/pc-requirements.html\">guia de PC</a> e o <a href=\"guides/glossary.html\">glossário</a>."
+    ],
+    "faqTitle": "FAQ dos guias de ANANTA",
+    "faqSubtitle": "Respostas curtas sobre escolha e atualização dos guias.",
+    "faqs": [
+      {"q": "Qual guia devo ler primeiro?", "a": "Comece pelo rastreador de lançamento e plataformas e depois pelo guia para iniciantes. Eles cobrem status de lançamento, plataformas, sistemas iniciais e planejamento de conta."},
+      {"q": "Os códigos de presente ficam aqui?", "a": "Os códigos são mantidos no <a href=\"codes.html\">rastreador de códigos de ANANTA</a>, com recompensas, validade e limites de resgate separados."},
+      {"q": "Afirmações de beta não verificadas são publicadas como fato?", "a": "Não. Observações de beta, relatos da comunidade e especulação não são apresentados como fatos finais. Mecânicas e valores incertos permanecem marcados até serem verificados."},
+      {"q": "Com que frequência os guias são atualizados?", "a": "As páginas são revisadas quando anúncios oficiais, mudanças de versão ou correções verificadas afetam a resposta. As fontes ficam na página de <a href=\"corrections-sources.html\">correções e fontes</a>."}
+    ]
+  },
+  "character": {
+    "faqTitle": "Respostas rápidas sobre {name}",
+    "faqSubtitle": "Um FAQ curto baseado apenas nos detalhes já exibidos neste perfil.",
+    "whoQ": "Quem é {name} em ANANTA?",
+    "statusQ": "{name} é confirmado como jogável?",
+    "sourcesQ": "Para onde enviar correções sobre {name}?",
+    "sourcesA": "Envie correções, links de fontes ou informações de crédito pela <a href=\"../contact.html\">página de contato</a>. A política editorial está na página de <a href=\"../corrections-sources.html\">correções e fontes</a>.",
+    "statusFallback": "O rótulo atual do perfil é “{status}”. Status jogável, habilidades e detalhes de armas devem ser verificados em revelações oficiais de gameplay; alegações não confirmadas não são apresentadas como finais."
+  },
+  "about": {
+    "kicker": "Sobre o ANANTA Guide Hub",
+    "h1": "Um projeto de guia de ANANTA independente e focado em respostas",
+    "lede": "O ANANTA Guide Hub é uma referência feita por fãs para jogadores que se preparam para o jogo urbano sobrenatural da NetEase e da Naked Rain. Organizamos datas confirmadas, sistemas, personagens, códigos, mapas e dúvidas de plataforma sem transformar rumores em promessas.",
+    "chips": ["Site de fãs independente", "Correções bem-vindas", "Sem afiliação oficial"],
+    "tocTitle": "Nesta página",
+    "toc": [
+      {"id": "mission", "label": "Nossa abordagem"},
+      {"id": "editorial", "label": "O que publicamos"},
+      {"id": "independence", "label": "Independência"},
+      {"id": "corrections", "label": "Correções"}
+    ],
+    "missionTitle": "Nossa abordagem",
+    "missionParagraphs": [
+      "O site é construído em torno de perguntas diretas: data de lançamento, plataformas, contas, progressão, cidades e personagens confirmados, códigos e ferramentas disponíveis.",
+      "Antes do lançamento, muitas mecânicas mudam. Separamos anúncios oficiais e observações verificadas por versão da especulação, e não apresentamos vazamentos ou datas estimadas como fatos finais."
+    ],
+    "editorialTitle": "O que os guias priorizam",
+    "editorialIntro": "Cada página deve ajudar o jogador a decidir ou concluir uma tarefa. As principais áreas são:",
+    "editorialItems": [
+      "Informações de lançamento, plataformas, contas e pré-registro com rótulos claros de status.",
+      "Sistemas iniciais, progressão, monetização e referência de hardware para PC.",
+      "Páginas de personagens, facções, veículos, armas e cidades baseadas em material oficial.",
+      "Um rastreador de códigos que separa recompensas relatadas, entradas expiradas e limites de resgate."
+    ],
+    "independenceTitle": "Independência e marcas",
+    "independenceParagraphs": [
+      "O ANANTA Guide Hub não é operado pela NetEase, Naked Rain ou qualquer distribuidora e não possui endosso, patrocínio ou licença oficial. Nomes, logotipos, imagens, vídeos e marcas de ANANTA pertencem aos seus respectivos titulares.",
+      "Recuperação de conta, compras, banimentos, entrega de recompensas e suporte do jogo continuam controlados pela distribuidora e pela plataforma; este site não acessa nem altera esses sistemas."
+    ],
+    "correctionsTitle": "Correções, fontes e contato",
+    "correctionsParagraphs": [
+      "Datas, traduções, status e fontes incertos permanecem qualificados e são atualizados quando evidências mais fortes aparecem. Notas de fonte são mantidas na página de <a href=\"corrections-sources.html\">correções e fontes</a>.",
+      "Para informar erro, link quebrado, crédito ausente ou questão de direitos autorais, use a <a href=\"contact.html\">página de contato</a>. Veja também a <a href=\"privacy-policy.html\">política de privacidade</a> e os <a href=\"terms-of-service.html\">termos de serviço</a>."
+    ],
+    "faqTitle": "FAQ do projeto",
+    "faqs": [
+      {"q": "O ANANTA Guide Hub é oficial?", "a": "Não. É um guia de fãs independente, sem afiliação, endosso ou patrocínio da NetEase ou Naked Rain."},
+      {"q": "Como detalhes não verificados são tratados?", "a": "Rumores, observações exclusivas de beta e mecânicas não anunciadas são marcados como não confirmados ou especulativos. Informações oficiais e verificações na versão ao vivo têm prioridade."},
+      {"q": "Posso enviar uma correção?", "a": "Sim. Inclua a URL da página e uma fonte oficial ou contexto da captura pela página de contato. Correções verificadas são priorizadas."}
+    ]
+  }
+}

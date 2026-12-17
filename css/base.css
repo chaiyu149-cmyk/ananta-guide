@@ -253,7 +253,7 @@ section{padding:52px 0}
 .news-type{justify-self:start;font-family:"Oxanium",sans-serif;font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:4px;background:color-mix(in srgb,var(--cyan) 15%,transparent);color:var(--cyan);border:1px solid color-mix(in srgb,var(--cyan) 30%,transparent)}
 .news-type.update{color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
 .news-type.media{color:#b8a4ff;background:rgba(184,164,255,.1);border-color:rgba(184,164,255,.25)}
-.news-row h3{font-family:"Oxanium",sans-serif;font-size:14px;font-weight:600;line-height:1.45;letter-spacing:-.01em}
+.news-row h3,.news-row h2{font-family:"Oxanium",sans-serif;font-size:14px;font-weight:600;line-height:1.45;letter-spacing:-.01em;margin:0}
 .news-new{display:inline-block;margin-left:8px;vertical-align:2px;font-size:8px;letter-spacing:.1em;color:var(--accent-ink);background:var(--accent);padding:2px 5px;border-radius:3px;font-weight:800}
 .news-arrow{color:var(--muted);font-size:15px}
 .glance{border:1px solid var(--line2);border-radius:10px;background:var(--surface);padding:23px;position:sticky;top:90px}
@@ -316,9 +316,11 @@ details p{padding:0 22px 20px;color:var(--ink2);font-size:13.5px;line-height:1.7
 /* Footer is always dark navy in both themes, matching night mode. */
 footer{border-top:1px solid rgba(150,170,255,.18);background:#0d0f22;padding:52px 0 34px;color:#9ea9d0}
 .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
-footer h4{font-family:"Oxanium",sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#809fff;margin-bottom:14px}
+footer h4,footer .f-title{font-family:"Oxanium",sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#809fff;margin:0 0 14px}
 footer p,footer a{font-size:12.5px;color:#9ea9d0;line-height:1.8}
 footer a:hover{color:#809fff}
+.footer-link-list{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.footer-link-list li{margin:0;padding:0}
 .fbot{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.10);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:11px;color:#9ea9d0}
 
 /* modal */
@@ -391,7 +393,7 @@ html.js-ready .rv.in{opacity:1;transform:none}
   .sec-action{height:36px;padding-inline:12px}
   .news-row{grid-template-columns:58px 66px minmax(0,1fr);gap:10px;padding:16px 0}
   .news-arrow{display:none}
-  .news-row h3{font-size:13px}
+  .news-row h3,.news-row h2{font-size:13px}
   .news-date{font-size:10px}
   .road::before{display:none}
   .fgrid{grid-template-columns:1fr;gap:26px}
@@ -476,13 +478,14 @@ body.codes-page{--codes-gold:#e8c775;--codes-reward-green:#65d8a5}
 /* sidebar */
 .aside{position:sticky;top:90px;display:grid;gap:16px}
 .card{border:1px solid var(--line2);border-radius:10px;background:var(--surface);padding:22px}
-.card h4{font-family:"Oxanium",sans-serif;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.card h4,.card .aside-title{font-family:"Oxanium",sans-serif;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
 .card .kv{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line2);font-size:12px}
 .card .kv:last-child{border:0}
 .card .kv dt{color:var(--muted)}
 .card .kv dd{font-family:"Oxanium",sans-serif;font-weight:700;text-align:right;color:var(--ink)}
-.toc{display:grid;gap:2px}
-.toc a{font-size:12.5px;color:var(--ink2);padding:7px 10px;border-left:2px solid var(--line2);transition:border-color .2s,color .2s}
+.toc{display:grid;gap:2px;list-style:none;margin:0;padding:0}
+.toc li{margin:0;padding:0;list-style:none}
+.toc a{display:block;font-size:12.5px;color:var(--ink2);padding:7px 10px;border-left:2px solid var(--line2);transition:border-color .2s,color .2s}
 .toc a:hover{border-color:var(--accent);color:var(--accent)}
 .minichars{display:grid;gap:8px}
 .minichars a{display:flex;align-items:center;gap:10px;padding:6px;border-radius:7px;border:1px solid transparent;transition:border-color .2s}
@@ -499,9 +502,9 @@ body.codes-page{--codes-gold:#e8c775;--codes-reward-green:#65d8a5}
 .portrait .badge{position:absolute;z-index:2;left:14px;bottom:14px;font-family:"Oxanium",sans-serif;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:4px;background:var(--cyan);color:#04231f}
 .portrait .badge.tba{background:var(--pink);color:#2a0716}
 .portrait .meta{margin-top:14px}
-.statline{display:flex;justify-content:space-between;font-size:11.5px;padding:8px 0;border-bottom:1px solid var(--line2)}
-.statline span:first-child{color:var(--muted)}
-.statline span:last-child{font-family:"Oxanium",sans-serif;font-weight:700;text-align:right;max-width:62%}
+.statline{display:flex;justify-content:space-between;gap:16px;font-size:11.5px;padding:8px 0;border-bottom:1px solid var(--line2)}
+.statline dt,.statline span:first-child{color:var(--muted)}
+.statline dd,.statline span:last-child{margin:0;font-family:"Oxanium",sans-serif;font-weight:700;text-align:right;max-width:62%}
 
 /* roster listing + tabs */
 .tabs-row{display:flex;align-items:flex-start;gap:8px;margin-bottom:26px;border-bottom:1px solid var(--line2);padding-bottom:14px}
@@ -597,9 +600,12 @@ body.codes-page{--codes-gold:#e8c775;--codes-reward-green:#65d8a5}
 .artmeta .chip2{letter-spacing:.08em}
 .artmeta .when{font-family:"Oxanium",sans-serif;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .qbox{border:1px solid var(--line2);border-radius:9px;background:var(--surface);padding:19px 22px;margin:22px 0}
-.qbox h3{font-family:"Oxanium",sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 9px}
+.qbox h3,.qbox .q-title{font-family:"Oxanium",sans-serif;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 9px}
 .qbox p{margin:0;font-size:14px;line-height:1.7;color:var(--ink)}
 .qbox a{color:var(--accent);border-bottom:1px solid color-mix(in srgb,var(--accent) 40%,transparent)}
+.qbox .quick-facts{margin:14px 0 0}
+.seo-orientation{padding-bottom:8px}
+.seo-faq .answers{align-items:start}
 
 /* guides + news directories */
 .guidegrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}

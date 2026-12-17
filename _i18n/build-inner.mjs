@@ -10,8 +10,10 @@ import {
   cleanInternalPageLinks,
   ensureAboutFooterLink,
   injectImageDimensions,
+  normalizeSemanticHtml,
   strengthenStructuredData
 } from './seo-shared.mjs';
+import { enhanceSeoContent } from './seo-content.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -150,20 +152,174 @@ function extractFaqNodes(html) {
   return items.length ? [{ '@type': 'FAQPage', mainEntity: items }] : [];
 }
 
-function breadcrumbNode(locale, meta, canonical) {
+function breadcrumbNode(locale, meta, canonical, sourcePath = '') {
   if (!canonical) return null;
-  const homeName = toolsByLocale[locale.code]?.['footer.home'] || 'Home';
+  const t = toolsByLocale[locale.code] || {};
+  const homeName = t['footer.home'] || 'Home';
   const homeUrl = `${BASE_URL}${locale.dir ? `/${locale.dir}/` : '/'}`;
+  const items = [
+    { '@type': 'ListItem', position: 1, name: homeName, item: homeUrl }
+  ];
+
+  if (sourcePath.startsWith('characters/')) {
+    const charactersName = t['nav.characters'] || 'Characters';
+    const charactersPath = locale.dir ? `/${locale.dir}/characters` : '/characters';
+    items.push({
+      '@type': 'ListItem',
+      position: 2,
+      name: charactersName,
+      item: cleanAbsolutePageUrl(`${BASE_URL}${charactersPath}`)
+    });
+    items.push({ '@type': 'ListItem', position: 3, name: meta.headline || meta.title, item: canonical });
+  } else {
+    items.push({ '@type': 'ListItem', position: 2, name: meta.headline || meta.title, item: canonical });
+  }
+
+  return { '@type': 'BreadcrumbList', itemListElement: items };
+}
+
+function extractVisibleBreadcrumb(html, locale, meta, canonical, sourcePath) {
+  const navMatch = html.match(/<nav\b[^>]*class="[^"]*\bcrumb\b[^"]*"[^>]*>([\s\S]*?)<\/nav>/i);
+  if (!navMatch || !canonical) return null;
+
+  const basePath = [BASE_URL, locale.dir, sourcePath].filter(Boolean).join('/');
+  const items = [];
+  const anchorPattern = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+  let match;
+
+  while ((match = anchorPattern.exec(navMatch[1]))) {
+    const href = match[1];
+    if (/^(?:https?:|mailto:|tel:|data:|javascript:|#)/i.test(href)) continue;
+
+    let item;
+    try {
+      const url = new URL(href, basePath);
+      url.hash = '';
+      url.search = '';
+      item = cleanAbsolutePageUrl(url.href);
+    } catch {
+      continue;
+    }
+
+    const name = plainTextFromHtml(match[2]);
+    if (name && item) items.push({ name, item });
+  }
+
+  if (!items.length) return null;
+  items.push({ name: meta.headline || meta.title, item: canonical });
+
   return {
     '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: homeName, item: homeUrl },
-      { '@type': 'ListItem', position: 2, name: meta.headline || meta.title, item: canonical },
-    ],
+    itemListElement: items.map((entry, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: entry.name,
+      item: entry.item
+    }))
   };
 }
 
-function localizeJsonLd(html, locale, meta, canonical) {
+function extractGuideItemList(html, canonical, meta) {
+  if (!canonical || !/class="[^"]*\bguidegrid\b/.test(html)) return null;
+
+  const cards = [];
+  const cardPattern = /<a\b[^>]*class="[^"]*\bgcard\b[^"]*"[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi;
+  let match;
+  while ((match = cardPattern.exec(html))) {
+    const href = match[1];
+    const body = match[2];
+    const title = body.match(/<h3[^>]*>([\s\S]*?)<\/h3>/i);
+    if (!title) continue;
+
+    let url;
+    try {
+      url = cleanAbsolutePageUrl(new URL(href, canonical).href);
+    } catch {
+      continue;
+    }
+
+    cards.push({
+      '@type': 'ListItem',
+      position: cards.length + 1,
+      url,
+      name: plainTextFromHtml(title[1])
+    });
+  }
+
+  if (!cards.length) return null;
+  return {
+    '@type': 'ItemList',
+    name: meta?.headline || 'ANANTA Guides',
+    itemListOrder: 'https://schema.org/ItemListOrderAscending',
+    numberOfItems: cards.length,
+    itemListElement: cards
+  };
+}
+
+function extractListingItemList(html, locale, meta, canonical, sourcePath) {
+  const configs = {
+    'characters.html': { href: /^characters\/[^/]+\.html(?:[?#]|$)/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i },
+    'news.html': { href: /^news\/[^/]+\.html(?:[?#]|$)/i, heading: /<h[23][^>]*>([\s\S]*?)<\/h[23]>/i }
+  };
+  const config = configs[sourcePath];
+  if (!config || !canonical) return null;
+
+  const basePath = [BASE_URL, locale.dir, sourcePath].filter(Boolean).join('/');
+  const items = [];
+  const seen = new Set();
+  const anchorPattern = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+  let match;
+
+  while ((match = anchorPattern.exec(html))) {
+    const rawHref = match[1].split('#')[0].split('?')[0];
+    if (!config.href.test(rawHref)) continue;
+
+    let url;
+    try {
+      url = cleanAbsolutePageUrl(new URL(match[1], basePath).href);
+    } catch {
+      continue;
+    }
+    if (seen.has(url)) continue;
+
+    const heading = match[2].match(config.heading);
+    const name = heading ? plainTextFromHtml(heading[1]) : '';
+    if (!name) continue;
+
+    seen.add(url);
+    items.push({ '@type': 'ListItem', position: items.length + 1, url, name });
+  }
+
+  if (items.length < 3) return null;
+  return {
+    '@type': 'ItemList',
+    name: meta?.headline || meta?.title || sourcePath,
+    itemListOrder: 'https://schema.org/ItemListOrderAscending',
+    numberOfItems: items.length,
+    itemListElement: items
+  };
+}
+
+function extractCharacterPerson(html, meta, canonical, sourcePath) {
+  if (!canonical || !/\/characters\//.test(canonical)) return null;
+
+  const slug = path.basename(sourcePath || '', '.html');
+  const localImage = slug ? path.join(root, 'assets', `${slug}.webp`) : '';
+  const image = localImage && fs.existsSync(localImage)
+    ? `${BASE_URL}/assets/${slug}.webp`
+    : undefined;
+
+  return {
+    '@type': 'Person',
+    name: meta.headline || meta.title,
+    description: meta.description,
+    url: canonical,
+    ...(image ? { image } : {}),
+    knowsAbout: ['ANANTA']
+  };
+}
+
+function localizeJsonLd(html, locale, meta, canonical, sourcePath = '') {
   const websiteDescription = toolsByLocale[locale.code]['json.websiteDescription'];
   return html.replace(
     /(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/,
@@ -183,8 +339,29 @@ function localizeJsonLd(html, locale, meta, canonical) {
       }
       const faqNodes = extractFaqNodes(html);
       nodes.push(...faqNodes);
-      if (faqNodes.length) {
-        const breadcrumb = breadcrumbNode(locale, meta, canonical);
+
+      const guideList = extractGuideItemList(html, canonical, meta);
+      if (guideList) nodes.push(guideList);
+
+      const listingList = extractListingItemList(html, locale, meta, canonical, sourcePath);
+      if (listingList) nodes.push(listingList);
+
+      if (sourcePath === 'contact.html') {
+        for (const node of nodes) {
+          if (node?.['@type'] === 'WebPage') node['@type'] = 'ContactPage';
+        }
+      }
+
+      const person = extractCharacterPerson(html, meta, canonical, sourcePath);
+      if (person) nodes.push(person);
+
+      const hasBreadcrumb = nodes.some((node) => node?.['@type'] === 'BreadcrumbList');
+      if (!hasBreadcrumb) {
+        const visibleBreadcrumb = extractVisibleBreadcrumb(html, locale, meta, canonical, sourcePath);
+        const fallbackBreadcrumb = (faqNodes.length || sourcePath === 'about.html' || sourcePath.startsWith('characters/'))
+          ? breadcrumbNode(locale, meta, canonical, sourcePath)
+          : null;
+        const breadcrumb = visibleBreadcrumb || fallbackBreadcrumb;
         if (breadcrumb) nodes.push(breadcrumb);
       }
       return `${open}${JSON.stringify(nodes)}${close}`;
@@ -274,7 +451,7 @@ function applyChrome(html, locale) {
     (tag) => tag.replace(/aria-label="[^"]*"/, `aria-label="${escapeHtml(t['video.dialog'] || 'Video player')}"`)
   );
 
-  return html;
+  return normalizeSemanticHtml(html);
 }
 
 function applyRows(html, rows, locale) {
@@ -396,8 +573,16 @@ function buildPage(page, template, locale) {
     if (!block) throw new Error(`Missing protected inline script block: ${index}`);
     return block;
   });
+
+  html = enhanceSeoContent(html, {
+    sourcePath,
+    locale,
+    meta,
+    homeLabel: toolsByLocale[locale.code]?.['crumb.home'] || 'Home'
+  });
+
   const canonical = pageUrl(sourcePath, locale);
-  html = localizeJsonLd(html, locale, meta, canonical);
+  html = localizeJsonLd(html, locale, meta, canonical, sourcePath);
 
   html = html.replace(
     /<link rel="canonical" href="[^"]*">/,
@@ -424,7 +609,7 @@ function buildPage(page, template, locale) {
     `<script src="${dictionarySrc}"></script>\n<script src="${prefix}/js/data.js"></script>`
   );
 
-  const assetVersion = '20261217-video-embed-1';
+  const assetVersion = '20261217-seo-semantic-2';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`

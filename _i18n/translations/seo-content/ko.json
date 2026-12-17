@@ -1,0 +1,78 @@
+{
+  "map": {
+    "facts": [
+      "<strong>상태:</strong> 출시 전 완전한 공식 인터랙티브 지도는 없으며, 마커 필터와 공유 핀은 출시 후 제공될 예정입니다.",
+      "<strong>확인된 무대:</strong> 신계와 중소 지역, 그 안의 작은 도시 능운이며 현재 다섯 개의 명명된 구역이 확인되었습니다.",
+      "<strong>현재 사용법:</strong> 마커 지도가 나올 때까지 도시 페이지에서 구역과 랜드마크를 확인하세요."
+    ]
+  },
+  "guide": {
+    "orientationTitle": "ANANTA 가이드 선택 방법",
+    "orientationBody": "다음 플레이를 막는 질문부터 시작하세요. 출시 상태, 플랫폼, 계정, 첫 시간 설정 또는 PC 성능입니다. 각 가이드는 공식 확인 정보와 베타 관찰·출시 전 추측을 구분합니다.",
+    "pathTitle": "추천 읽기 순서",
+    "paths": [
+      "처음이라면 <a href=\"guides/release-date-platforms.html\">출시 및 플랫폼 추적</a>과 <a href=\"guides/beginner-guide.html\">초보자 가이드</a>를 읽어보세요.",
+      "계정이나 과금을 계획 중이라면 <a href=\"guides/crossplay-cross-save.html\">크로스플레이·크로스세이브</a>, <a href=\"guides/reroll-guide.html\">리롤 제한</a>, <a href=\"guides/gacha-monetization.html\">과금 구조</a>를 확인하세요.",
+      "하드웨어나 용어는 <a href=\"guides/pc-requirements.html\">PC 요구 사항 가이드</a>와 <a href=\"guides/glossary.html\">용어집</a>을 사용하세요."
+    ],
+    "faqTitle": "ANANTA 가이드 FAQ",
+    "faqSubtitle": "가이드 선택과 업데이트 방식에 대한 짧은 답변입니다.",
+    "faqs": [
+      {"q": "어떤 가이드를 먼저 읽어야 하나요?", "a": "출시 및 플랫폼 추적을 먼저 읽은 뒤 초보자 가이드를 보세요. 출시 상태, 지원 플랫폼, 초반 시스템과 계정 계획을 다룹니다."},
+      {"q": "쿠폰 코드도 여기 있나요?", "a": "코드는 별도의 <a href=\"codes.html\">ANANTA 코드 추적 페이지</a>에서 보상, 만료 상태, 교환 제한과 함께 관리됩니다."},
+      {"q": "검증되지 않은 베타 주장도 사실로 올리나요?", "a": "아니요. 베타 관찰, 커뮤니티 제보, 추측을 최종 출시 사실로 제시하지 않습니다. 불명확한 시스템과 수치는 검증될 때까지 미확인으로 표시합니다."},
+      {"q": "가이드는 얼마나 자주 업데이트되나요?", "a": "공식 발표, 버전 변경 또는 검증된 수정이 답변에 영향을 줄 때 개정합니다. 출처는 <a href=\"corrections-sources.html\">수정 및 출처 페이지</a>에 보관됩니다."}
+    ]
+  },
+  "character": {
+    "faqTitle": "{name} 빠른 답변",
+    "faqSubtitle": "이 프로필에 이미 표시된 정보만 사용한 짧은 FAQ입니다.",
+    "whoQ": "ANANTA에서 {name}은(는) 누구인가요?",
+    "statusQ": "{name}의 플레이 가능 여부가 확인되었나요?",
+    "sourcesQ": "{name} 수정 사항은 어디로 보내나요?",
+    "sourcesA": "<a href=\"../contact.html\">문의 페이지</a>로 수정, 출처 링크, 크레딧 정보를 보내주세요. 편집 정책은 <a href=\"../corrections-sources.html\">수정 및 출처 페이지</a>에 있습니다.",
+    "statusFallback": "현재 프로필 라벨은 “{status}”입니다. 플레이 가능 상태, 능력, 무기 세부 정보는 공식 게임플레이 공개에서 확인하세요. 미확인 주장을 최종 내용으로 제시하지 않습니다."
+  },
+  "about": {
+    "kicker": "ANANTA Guide Hub 소개",
+    "h1": "답변 우선의 독립 ANANTA 가이드 프로젝트",
+    "lede": "ANANTA Guide Hub는 NetEase와 Naked Rain의 도시 초자연 게임을 준비하는 플레이어를 위한 팬 제작 참고 사이트입니다. 소문을 약속으로 바꾸지 않고 확인된 날짜, 시스템, 캐릭터, 코드, 지도와 플랫폼 질문을 정리합니다.",
+    "chips": ["독립 팬 사이트", "수정 환영", "공식 제휴 없음"],
+    "tocTitle": "이 페이지 내용",
+    "toc": [
+      {"id": "mission", "label": "접근 방식"},
+      {"id": "editorial", "label": "주요 콘텐츠"},
+      {"id": "independence", "label": "독립성과 상표"},
+      {"id": "corrections", "label": "수정 및 문의"}
+    ],
+    "missionTitle": "접근 방식",
+    "missionParagraphs": [
+      "사이트는 출시 시기, 플랫폼, 계정, 진행, 확인된 도시와 캐릭터, 코드, 도구 같은 직접적인 질문을 중심으로 구성됩니다.",
+      "출시 전에는 많은 시스템이 바뀝니다. 공식 발표와 버전 검증 관찰을 추측과 구분하며, 유출이나 예상 날짜를 최종 사실로 제시하지 않습니다."
+    ],
+    "editorialTitle": "가이드의 우선순위",
+    "editorialIntro": "각 페이지는 플레이어가 결정을 내리거나 작업을 완료하도록 돕는 것을 목표로 합니다. 주요 영역은 다음과 같습니다.",
+    "editorialItems": [
+      "명확한 상태 라벨과 함께 제공되는 출시, 플랫폼, 계정, 사전 등록 정보.",
+      "초보 시스템, 진행, 과금 구조, PC 하드웨어 참고 자료.",
+      "공식 자료 기반의 캐릭터, 세력, 탈것, 무기, 도시 페이지.",
+      "보고된 보상, 만료 항목, 교환 제한을 구분하는 코드 추적기."
+    ],
+    "independenceTitle": "독립성과 상표",
+    "independenceParagraphs": [
+      "ANANTA Guide Hub는 NetEase, Naked Rain 또는 퍼블리셔가 운영하지 않으며 공식 보증, 후원, 라이선스를 받지 않았습니다. ANANTA 이름, 로고, 이미지, 영상과 상표는 각 권리자에게 있습니다.",
+      "계정 복구, 구매, 차단, 보상 지급과 게임 지원은 퍼블리셔와 플랫폼 사업자가 관리합니다. 이 사이트는 해당 시스템에 접근하거나 변경할 수 없습니다."
+    ],
+    "correctionsTitle": "수정, 출처와 문의",
+    "correctionsParagraphs": [
+      "불확실한 날짜, 번역, 상태와 출처는 명시적으로 남기고 더 강한 증거가 나온 뒤 업데이트합니다. 출처 메모는 <a href=\"corrections-sources.html\">수정 및 출처 페이지</a>에서 관리합니다.",
+      "오류, 깨진 링크, 누락된 크레딧이나 저작권 문제는 <a href=\"contact.html\">문의 페이지</a>를 이용하세요. <a href=\"privacy-policy.html\">개인정보 처리방침</a>과 <a href=\"terms-of-service.html\">이용약관</a>도 확인할 수 있습니다."
+    ],
+    "faqTitle": "소개 FAQ",
+    "faqs": [
+      {"q": "ANANTA Guide Hub는 공식 사이트인가요?", "a": "아니요. 독립 팬 가이드이며 NetEase 또는 Naked Rain과 제휴, 보증, 후원 관계가 없습니다."},
+      {"q": "미확인 정보는 어떻게 다루나요?", "a": "소문, 베타 전용 관찰, 미발표 시스템은 미확인 또는 추측으로 표시하고 공식 정보와 라이브 버전 검증을 우선합니다."},
+      {"q": "수정을 제출할 수 있나요?", "a": "네. 문의 페이지에 페이지 URL과 공식 출처 또는 스크린샷 맥락을 포함해 보내주세요. 검증된 수정을 우선 처리합니다."}
+    ]
+  }
+}
