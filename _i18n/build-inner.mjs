@@ -424,7 +424,7 @@ function buildPage(page, template, locale) {
     `<script src="${dictionarySrc}"></script>\n<script src="${prefix}/js/data.js"></script>`
   );
 
-  const assetVersion = '20261217-codes-table-4';
+  const assetVersion = '20261217-image-brightness-1';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`
