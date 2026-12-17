@@ -196,6 +196,7 @@ function applyChrome(html, locale, t, runtime) {
     'vehicles.html': 'nav.vehicles',
     'weapons.html': 'nav.weapons',
     'tools.html': 'nav.tools',
+    'codes.html': 'nav.codes',
     'news.html': 'nav.news'
   });
 

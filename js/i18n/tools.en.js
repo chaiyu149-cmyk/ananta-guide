@@ -14,6 +14,7 @@ window.ANANTA_TOOLS_I18N = {
   "nav.vehicles": "Vehicles",
   "nav.weapons": "Weapons",
   "nav.tools": "Tools",
+  "nav.codes": "Codes",
   "nav.news": "News",
   "search.placeholder": "Search ANANTA…",
   "search.aria": "Search ANANTA Guide Hub",

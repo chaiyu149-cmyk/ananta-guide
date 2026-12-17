@@ -14,6 +14,7 @@ window.ANANTA_TOOLS_I18N = {
   "nav.vehicles": "탈것",
   "nav.weapons": "무기",
   "nav.tools": "도구",
+  "nav.codes": "코드",
   "nav.news": "뉴스",
   "search.placeholder": "ANANTA 검색…",
   "search.aria": "ANANTA Guide Hub 검색",

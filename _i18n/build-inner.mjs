@@ -210,6 +210,7 @@ function applyChrome(html, locale) {
     'vehicles.html': 'nav.vehicles',
     'weapons.html': 'nav.weapons',
     'tools.html': 'nav.tools',
+    'codes.html': 'nav.codes',
     'news.html': 'nav.news'
   };
   html = replaceInSection(html, /<nav id="nav">[\s\S]*?<\/nav>/, (section) => {
