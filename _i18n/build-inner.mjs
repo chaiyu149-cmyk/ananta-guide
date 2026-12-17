@@ -112,7 +112,58 @@ function setAnchorByHrefSuffix(section, hrefSuffix, text) {
   return section.replace(re, `$1${escapeHtml(text)}$2`);
 }
 
-function localizeJsonLd(html, locale, meta) {
+function plainTextFromHtml(value) {
+  return String(value || '')
+    .replace(/<br\s*\/?>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function extractFaqNodes(html) {
+  const sectionMatch = html.match(/<section\b[^>]*id=["']faq-preview["'][^>]*>([\s\S]*?)<\/section>/i);
+  if (!sectionMatch) return [];
+
+  const items = [];
+  const answerPattern = /<div\b[^>]*class=["'][^"']*\bans\b[^"']*["'][^>]*>([\s\S]*?)<\/div>/gi;
+  let answerMatch;
+  while ((answerMatch = answerPattern.exec(sectionMatch[0]))) {
+    const block = answerMatch[1];
+    const question = block.match(/<h3[^>]*>([\s\S]*?)<\/h3>/i);
+    const answer = block.match(/<p[^>]*>([\s\S]*?)<\/p>/i);
+    if (question && answer) {
+      items.push({
+        '@type': 'Question',
+        name: plainTextFromHtml(question[1]),
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: plainTextFromHtml(answer[1]),
+        },
+      });
+    }
+  }
+
+  return items.length ? [{ '@type': 'FAQPage', mainEntity: items }] : [];
+}
+
+function breadcrumbNode(locale, meta, canonical) {
+  if (!canonical) return null;
+  const homeName = toolsByLocale[locale.code]?.['footer.home'] || 'Home';
+  const homeUrl = `${BASE_URL}${locale.dir ? `/${locale.dir}/` : '/'}`;
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: homeName, item: homeUrl },
+      { '@type': 'ListItem', position: 2, name: meta.headline || meta.title, item: canonical },
+    ],
+  };
+}
+
+function localizeJsonLd(html, locale, meta, canonical) {
   const websiteDescription = toolsByLocale[locale.code]['json.websiteDescription'];
   return html.replace(
     /(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/,
@@ -129,6 +180,12 @@ function localizeJsonLd(html, locale, meta) {
           node.description = meta.description;
           node.inLanguage = locale.code === 'zh-Hant' ? 'zh-Hant' : locale.code;
         }
+      }
+      const faqNodes = extractFaqNodes(html);
+      nodes.push(...faqNodes);
+      if (faqNodes.length) {
+        const breadcrumb = breadcrumbNode(locale, meta, canonical);
+        if (breadcrumb) nodes.push(breadcrumb);
       }
       return `${open}${JSON.stringify(nodes)}${close}`;
     }
@@ -338,9 +395,9 @@ function buildPage(page, template, locale) {
     if (!block) throw new Error(`Missing protected inline script block: ${index}`);
     return block;
   });
-  html = localizeJsonLd(html, locale, meta);
-
   const canonical = pageUrl(sourcePath, locale);
+  html = localizeJsonLd(html, locale, meta, canonical);
+
   html = html.replace(
     /<link rel="canonical" href="[^"]*">/,
     `<link rel="canonical" href="${canonical}">\n${buildHreflang(sourcePath)}`

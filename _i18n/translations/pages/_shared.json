@@ -358,5 +358,15 @@
     "es": "Política",
     "pt-BR": "Política",
     "zh-Hant": "政策"
+  },
+  {
+    "en": "For a compact overview of confirmed districts and landmarks, see the <a class=\"inline\" href=\"../map.html\">ANANTA map and city index</a>.",
+    "ja": "確認済みの地区とランドマークをコンパクトにまとめた<a class=\"inline\" href=\"../map.html\">ANANTAマップ・都市索引</a>もご覧ください。",
+    "ko": "확인된 지역과 랜드마크를 간결하게 정리한 <a class=\"inline\" href=\"../map.html\">ANANTA 지도 및 도시 색인</a>도 확인하세요.",
+    "de": "Eine kompakte Übersicht bestätigter Viertel und Wahrzeichen bietet der <a class=\"inline\" href=\"../map.html\">ANANTA-Karten- und Stadtindex</a>.",
+    "fr": "Pour un aperçu compact des quartiers et monuments confirmés, consultez l’<a class=\"inline\" href=\"../map.html\">index des cartes et villes ANANTA</a>.",
+    "es": "Para ver un resumen compacto de distritos y lugares confirmados, consulta el <a class=\"inline\" href=\"../map.html\">índice de mapas y ciudades de ANANTA</a>.",
+    "pt-BR": "Para um resumo compacto de distritos e pontos confirmados, veja o <a class=\"inline\" href=\"../map.html\">índice de mapas e cidades da ANANTA</a>.",
+    "zh-Hant": "若想快速瀏覽已確認的地區與地標，可查看 <a class=\"inline\" href=\"../map.html\">ANANTA 地圖與城市索引</a>。"
   }
 ]
