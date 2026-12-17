@@ -77,7 +77,7 @@
     });
   }
 
-  /* ---- official videos: open in an on-site modal, "Watch on YouTube" goes to source ---- */
+  /* ---- official videos: lightweight YouTube embed in an on-site modal ---- */
   (function () {
     var modal = document.getElementById('videoModal');
     if (!modal || typeof modal.showModal !== 'function') return;
@@ -87,57 +87,6 @@
     var watchEl = modal.querySelector('[data-vm-watch]');
     var closeBtn = modal.querySelector('[data-vm-close]');
     var opener = null;
-    var currentHref = '';
-    var currentPoster = null;
-    var pendingTimer = null;
-    var playToken = 0;
-
-    /* YouTube refuses embeds from file://, localhost and private-network hosts
-       (error 153). On those, skip the iframe entirely and show a clean poster. */
-    function isLocalHost() {
-      return location.protocol === 'file:' ||
-        /^(localhost|127\.|10\.|192\.168\.|172\.)/i.test(location.hostname) ||
-        location.hostname === '';
-    }
-
-    function showFallback() {
-      if (pendingTimer) { clearTimeout(pendingTimer); pendingTimer = null; }
-      frame.replaceChildren();
-      var box = document.createElement('div');
-      box.className = 'vm-fallback';
-      if (currentPoster) {
-        var img = currentPoster.cloneNode(true);
-        img.removeAttribute('data-yt-fallback');
-        img.removeAttribute('data-local');
-        img.removeAttribute('loading');
-        img.alt = '';
-        box.appendChild(img);
-      }
-      var p = document.createElement('p');
-      p.textContent = i18n['video.unavailable'] || 'This video can’t play here. Watch the original on YouTube:';
-      var a = document.createElement('a');
-      a.href = currentHref;
-      a.target = '_blank';
-      a.rel = 'noopener';
-      a.textContent = i18n['video.watchYouTube'] || 'Watch on YouTube ↗';
-      box.appendChild(p);
-      box.appendChild(a);
-      frame.appendChild(box);
-    }
-
-    window.addEventListener('message', function (e) {
-      if (!modal.open) return;
-      if (e.origin !== 'https://www.youtube-nocookie.com' &&
-          e.origin !== 'https://www.youtube.com') return;
-      var d = e.data;
-      if (typeof d === 'string') { try { d = JSON.parse(d); } catch (x) { return; } }
-      if (!d) return;
-      if (d.event === 'onReady') {
-        if (pendingTimer) { clearTimeout(pendingTimer); pendingTimer = null; }
-      } else if (d.event === 'onError') {
-        showFallback();
-      }
-    });
 
     function closeModal() {
       if (modal.open) modal.close();
@@ -147,10 +96,7 @@
       if (e.target === modal) closeModal();
     });
     modal.addEventListener('close', function () {
-      if (pendingTimer) { clearTimeout(pendingTimer); pendingTimer = null; }
       frame.replaceChildren();
-      currentHref = '';
-      currentPoster = null;
       if (opener && opener.isConnected) opener.focus();
       opener = null;
     });
@@ -168,27 +114,17 @@
       channelEl.textContent = ch;
       channelEl.hidden = !ch;
       watchEl.href = link.href;
-      currentHref = link.href;
-      currentPoster = link.querySelector('img');
       opener = link;
       if (!modal.open) modal.showModal();
 
-      /* Local / private preview: no iframe — show poster + source link straight away. */
-      if (isLocalHost()) { showFallback(); return; }
-
-      /* Public domain: try the on-site embed, with a timeout safety net. */
-      var token = ++playToken;
       var f = document.createElement('iframe');
       f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) +
-        '?autoplay=1&rel=0&enablejsapi=1';
+        '?autoplay=1&rel=0';
       f.title = t;
-      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
       f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
       f.allowFullscreen = true;
       frame.replaceChildren(f);
-      pendingTimer = setTimeout(function () {
-        if (token === playToken) showFallback();
-      }, 8000);
     });
   })();
 

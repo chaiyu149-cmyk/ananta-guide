@@ -10,6 +10,7 @@ dist/
 *.log
 node_modules/
 _i18n/backups/
+ui-design-runs/
 
 # Local environment files
 .env

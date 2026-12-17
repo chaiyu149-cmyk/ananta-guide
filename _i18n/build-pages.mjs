@@ -37,7 +37,8 @@ const excludedNames = new Set([
   '.git',
   '_i18n',
   'dist',
-  'node_modules'
+  'node_modules',
+  'ui-design-runs'
 ]);
 
 for (const entry of fs.readdirSync(root, { withFileTypes: true })) {

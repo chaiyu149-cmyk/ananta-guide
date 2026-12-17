@@ -185,9 +185,13 @@ function buildPage(locale) {
     `<div id="langSwitcher" class="lang-switch">${buildLanguageSwitcher(locale)}</div>`
   );
 
-  const assetVersion = '20261217-image-brightness-1';
+  const assetVersion = '20261217-video-embed-1';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
+    `$1="$2?v=${assetVersion}"`
+  );
+  html = html.replace(
+    /\b(src)="((?:\.\.\/)*js\/main\.js)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`
   );
   html = html.replace(

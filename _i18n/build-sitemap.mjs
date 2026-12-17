@@ -13,7 +13,7 @@ const TODAY = '2026-12-15';
 function walkHtml(dir) {
   const out = [];
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name.startsWith('.') || ['node_modules', '_i18n', 'backups', 'dist'].includes(entry.name)) continue;
+    if (entry.name.startsWith('.') || ['node_modules', '_i18n', 'backups', 'dist', 'ui-design-runs'].includes(entry.name)) continue;
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) out.push(...walkHtml(full));
     else if (entry.isFile() && entry.name.endsWith('.html')) out.push(full);
