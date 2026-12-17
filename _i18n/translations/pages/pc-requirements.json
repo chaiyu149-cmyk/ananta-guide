@@ -2,10 +2,10 @@
   "source": "guides/pc-requirements.html",
   "meta": {
     "en": {
-      "title": "PC requirements and settings — TapTap reference specs — ANANTA Guide Hub",
-      "description": "ANANTA’s Chinese TapTap listing lists GTX 1060/16 GB/40 GB minimum and RTX 3080/32 GB/100 GB recommended. Steam remains TBD; read these as reference specs.",
-      "ogTitle": "ANANTA PC requirements and settings",
-      "ogDescription": "TapTap reference specs, Steam TBD fields, DLSS 4.5, storage advice and pre-launch hardware checks.",
+      "title": "ANANTA PC Requirements, Settings & Steam Deck — ANANTA Guide Hub",
+      "description": "Reference ANANTA PC specs from TapTap and test listings, Steam TBD fields, DLSS 4.5, controllers, Steam Deck status and launch-week checks.",
+      "ogTitle": "ANANTA PC Requirements, Settings and Compatibility",
+      "ogDescription": "TapTap reference specs, unresolved Steam fields, DLSS 4.5, controller support, Steam Deck status and practical pre-launch hardware checks.",
       "headline": "PC requirements and settings"
     },
     "ja": {

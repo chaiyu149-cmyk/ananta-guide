@@ -14,6 +14,7 @@ import {
   strengthenStructuredData
 } from './seo-shared.mjs';
 import { enhanceSeoContent } from './seo-content.mjs';
+import { enhanceLaunchRefresh } from './launch-refresh-content.mjs';
 import { applyNewsJsonLd, applyNewsMetaOverrides, enhanceNewsArticle } from './news-content.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -603,6 +604,7 @@ function buildPage(page, template, locale) {
     homeLabel: toolsByLocale[locale.code]?.['crumb.home'] || 'Home'
   });
   html = enhanceNewsArticle(html, { sourcePath, locale });
+  html = enhanceLaunchRefresh(html, { sourcePath, locale, meta });
 
   const canonical = pageUrl(sourcePath, locale);
   html = localizeJsonLd(html, locale, meta, canonical, sourcePath);
