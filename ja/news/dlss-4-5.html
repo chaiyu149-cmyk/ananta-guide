@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="site-root" content="../../">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PC版でDLSS 4.5対応が発表 — ANANTA Guide Hub</title>
+<title>ANANTA DLSS 4.5対応とPC要件の注意点｜超解像・フレーム生成 — ANANTA Guide Hub</title>
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon.png">
 <link rel="icon" type="image/x-icon" href="../../favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../../assets/android-chrome-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="../../assets/android-chrome-512.png">
-<meta name="description" content="Gamescomの資料とともにPC向けの技術情報が公開され、ANANTAはNVIDIA DLSS 4.5に対応することが明らかになりました。">
+<meta name="description" content="ANANTAはDLSS 4から4.5へ更新し、Super ResolutionとDynamic Multi Frame Generation、レイトレーシングを予定。GPU要件と未確認のPCスペックを解説。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" content="PC版でDLSS 4.5対応を発表 — ANANTA Guide Hub">
-<meta property="og:description" content="PC版にNVIDIA DLSS 4.5が搭載される予定ですが、設定や対応ハードウェアは未確認です。">
+<meta property="og:title" content="ANANTA DLSS 4.5対応とPC要件の注意点｜超解像・フレーム生成 — ANANTA Guide Hub">
+<meta property="og:description" content="ANANTAはDLSS 4から4.5へ更新し、Super ResolutionとDynamic Multi Frame Generation、レイトレーシングを予定。GPU要件と未確認のPCスペックを解説。">
 <meta property="og:image" content="https://anantacompass.com/assets/kv.webp">
 <link rel="canonical" href="https://anantacompass.com/ja/news/dlss-4-5">
 <link rel="alternate" hreflang="en" href="https://anantacompass.com/news/dlss-4-5">
@@ -33,7 +33,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../css/base.css?v=20261217-seo-semantic-2">
 <link rel="stylesheet" href="../../css/i18n.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTAプレイヤー向けの独立したファン制作攻略・データサイト。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"PC版でのDLSS 4.5対応が発表","description":"Gamescomの資料とともにPC向けの技術情報が公開され、ANANTAはNVIDIA DLSS 4.5に対応することが明らかになりました。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"PC版でのDLSS 4.5対応が発表","datePublished":"2026-08-27","dateModified":"2026-12-17"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://anantacompass.com/ja/"},{"@type":"ListItem","position":2,"name":"ニュース","item":"https://anantacompass.com/ja/news"},{"@type":"ListItem","position":3,"name":"PC版でのDLSS 4.5対応が発表","item":"https://anantacompass.com/ja/news/dlss-4-5"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTAプレイヤー向けの独立したファン制作攻略・データサイト。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"ANANTAのDLSS 4.5対応とPCグラフィック情報","description":"ANANTAはDLSS 4から4.5へ更新し、Super ResolutionとDynamic Multi Frame Generation、レイトレーシングを予定。GPU要件と未確認のPCスペックを解説。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"ANANTAのDLSS 4.5対応とPCグラフィック情報","datePublished":"2026-08-27","dateModified":"2026-12-17"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ANANTAはDLSS 4.5に対応しますか？","acceptedAnswer":{"@type":"Answer","text":"はい。2026年8月27日の公式発表でSuper ResolutionとDynamic Multi Frame Generationを含むDLSS 4.5へ更新すると案内されました。"}},{"@type":"Question","name":"FPSはどれくらい上がりますか？","acceptedAnswer":{"@type":"Answer","text":"ANANTA固有の数値は未発表です。GPU、解像度、DLSSモード、レイトレ設定、CPU性能によって変わります。"}},{"@type":"Question","name":"Dynamic MFGはどのGPUで使えますか？","acceptedAnswer":{"@type":"Answer","text":"NVIDIA AppのオーバーライドはRTX 50シリーズ向けと説明されています。ANANTAのネイティブ実装範囲は最終発表を待つ必要があります。"}},{"@type":"Question","name":"レイトレーシングはありますか？","acceptedAnswer":{"@type":"Answer","text":"公式発表はレイトレーシング効果のある世界を説明していますが、個別効果とプリセットは未公開です。"}},{"@type":"Question","name":"ネットのPC要件は公式ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。サードパーティの最小・推奨表は推測を含むため、Steamや公式クライアントの最終情報を優先してください。"}},{"@type":"Question","name":"DLSS 4.5は発売日に使えますか？","acceptedAnswer":{"@type":"Answer","text":"NVIDIAは将来の追加として説明しています。2027年1月15日の発売日に全機能が揃うかは開発元の案内が必要です。"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://anantacompass.com/ja/"},{"@type":"ListItem","position":2,"name":"ニュース","item":"https://anantacompass.com/ja/news"},{"@type":"ListItem","position":3,"name":"ANANTAのDLSS 4.5対応とPCグラフィック情報","item":"https://anantacompass.com/ja/news/dlss-4-5"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/ja/news/dlss-4-5">
   <script>
@@ -86,8 +86,8 @@
   <div class="wrap">
     <nav class="crumb"><a href="../">ホーム</a><span>›</span><a href="../news">ニュース</a><span>›</span><span>PC版でのDLSS 4.5対応が発表</span></nav>
     <div class="kicker">アップデート · 2026年8月27日</div>
-    <h1>ANANTAのPC版でDLSS 4.5対応が発表</h1>
-    <p class="lede">Gamescomの資料とともにPCプレイヤー向けの技術情報が公開され、ANANTAがNVIDIA DLSS 4.5に対応することが示されました。</p>
+    <h1>ANANTAのDLSS 4.5対応とPCグラフィック情報</h1>
+    <p class="lede">2026年8月27日の公式発表とNVIDIA資料をもとに、機能内容、ハードウェアの注意点、未公開のベンチマークを整理します。</p>
     <div class="chips"><span class="chip2 hi">DLSS 4.5</span><span class="chip2">PC版</span><span class="chip2 warn">設定は後日発表</span></div>
   </div>
 </section>
@@ -96,26 +96,71 @@
   <div class="wrap article">
     <aside class="aside">
       <div class="card"><h2 class="aside-title">クイック回答</h2><p style="font-size:13px;line-height:1.7;color:var(--ink2);margin:0">PC版でのDLSS 4.5対応が発表されました。正確な設定、対応ハードウェア、パフォーマンス目標はまだ公開されていません。</p></div>
-      <div class="card"><h2 class="aside-title">このページの内容</h2><ul class="toc"><li><a href="#notice">発表された内容</a></li><li><a href="#practical">プレイヤーが準備できること</a></li><li><a href="#open">不明な点</a></li></ul></div>
+      <div class="card"><h2 class="aside-title">このページの内容</h2><ul class="toc"><li><a href="#answer">要点</a></li><li><a href="#announcement">公式発表</a></li><li><a href="#features">機能解説</a></li><li><a href="#hardware">GPUと要件</a></li><li><a href="#settings">設定準備</a></li><li><a href="#sources">出典</a></li></ul></div>
       <div class="card"><h2 class="aside-title">ハブの他の記事</h2><div class="minichars"><a href="global-launch-date"><span><b>グローバルリリースは2027年1月15日に正式決定</b><small>リリース</small></span></a><a href="gamescom-2026"><span><b>Gamescom 2026：ANANTAの新しいプレゼンで見えたもの</b><small>イベント</small></span></a><a href="key-visual-city"><span><b>キービジュアルと都市概要をガイドハブに追加</b><small>メディア</small></span></a><a href="../guides/pc-requirements"><span><b>PC動作要件と設定</b><small>ハードウェア確認</small></span></a></div></div>
     </aside>
     <article class="prose">
-      <div class="artmeta"><span class="chip2 hi">News</span><span class="chip2">PCアップデート</span><span class="when">2026年8月27日更新</span></div>
-      <h2 id="notice">発表された内容</h2>
+      <div class="artmeta"><span class="chip2 hi">News</span><span class="chip2">PCアップデート</span><span class="when">公開：2026-08-27 · ガイド更新：2026-12-17</span></div>
+<div data-news-longform="true">
+<figure class="figure"><img width="1600" height="900" src="../../assets/news-dlss-street.jpg" alt="DLSS 4.5発表に使われたANANTAの街並みスクリーンショット" loading="lazy"><figcaption>ANANTA公式のDLSS 4.5告知画像。高密度な都市シーンは超解像やフレーム生成の活用が想定される場面です。</figcaption></figure>
+<h2 id="answer">DLSS 4.5対応の要点</h2>
+<p>ANANTA公式サイトは<strong>2026年8月27日</strong>、PC版が以前発表されたDLSS 4から<strong>DLSS 4.5</strong>へ対応を更新すると発表しました。発表文には<strong>Super Resolution</strong>と<strong>Dynamic Multi Frame Generation</strong>が挙げられ、レイトレーシング効果を持つ世界をより高フレームレートと高画質で描画すると説明されています。</p>
+<p>ただし、ANANTA専用のFPS値、解像度ターゲット、GPU別ベンチマーク、最終PC要件は同時に公開されていません。</p>
+<div class="tblwrap"><table class="dt"><thead><tr><th>項目</th><th>確認できた内容</th><th>注意点</th></tr></thead><tbody>
+<tr><td><b>DLSS版数</b></td><td>DLSS 4から4.5へ更新。</td><td>最終実装は発売ビルドで変わる可能性があります。</td></tr>
+<tr><td><b>超解像</b></td><td>Super Resolutionを含む。</td><td>品質モードや内部解像度は未公開です。</td></tr>
+<tr><td><b>フレーム生成</b></td><td>Dynamic Multi Frame Generationと明記。</td><td>対応GPU、倍率、ゲーム内スイッチは最終クライアントで確認が必要。</td></tr>
+<tr><td><b>レイトレーシング</b></td><td>レイトレーシング効果のある世界と説明。</td><td>反射・影・大域照明など個別効果は列挙されていません。</td></tr>
+</tbody></table></div>
+<figure class="figure"><img width="1600" height="900" src="../../assets/news-dlss-skyline.jpg" alt="DLSS 4.5告知のANANTA都市スカイライン" loading="lazy"><figcaption>同じ公式告知に含まれる都市パノラマ。光と建物密度がGPU負荷を高める可能性があります。</figcaption></figure>
 
-<p>ANANTAのPC版にはDLSS 4.5対応が予定されています。人混みやネオン街でGPU負荷が急上昇しやすい高密度都市ゲームでは、アップスケーリングは自然な選択肢です。</p>
-<h2 id="practical">プレイヤーが準備できること</h2>
+<h2 id="announcement">公式発表の文言</h2>
+<p>中国公式ニュースは、ANANTAが都市型オープンワールドRPGであり、ChongxiaoからNovaまでの街を移動することを紹介した後、DLSS 4対応からDLSS 4.5へ強化し、超解像とダイナミック・マルチフレーム生成を含めると説明しています。NVIDIAのGamescom記事も将来のDLSS 4.5とレイトレーシング対応としてANANTAを掲載しました。</p>
 
+<h2 id="features">3つの技術の違い</h2>
+<h3>Super Resolution</h3>
+<p>出力解像度より低い内部解像度で描画し、AIモデルで高解像度へ再構築します。建物、交通、群衆、反射が多い都市でのGPU負荷軽減が期待されますが、最終的な鮮明さはゲーム実装と品質モードに依存します。</p>
+<h3>Dynamic Multi Frame Generation</h3>
+<p>通常描画フレームの間に生成フレームを追加し、負荷や目標リフレッシュレートに応じて倍率を調整する仕組みです。表示FPSが上がっても、操作遅延や高速カメラ移動の見え方が常に改善するとは限りません。</p>
+<h3>レイトレーシング</h3>
+<p>光、反射、影の表現を強化できますが、GPU計算コストも増えます。ANANTAでどの効果を選べるか、各プリセットの負荷がどの程度かは未発表です。</p>
+
+<h2 id="hardware">GPUとPC要件の既知・未知</h2>
+<div class="tblwrap"><table class="dt"><thead><tr><th>テーマ</th><th>NVIDIAの一般的説明</th><th>ANANTA固有の状況</th></tr></thead><tbody>
+<tr><td><b>Super Resolution</b></td><td>DLSS Super ResolutionはGeForce RTX GPU向け機能として説明されています。</td><td>最低GPU、VRAM、推奨解像度は未確定。</td></tr>
+<tr><td><b>Dynamic MFG</b></td><td>NVIDIA AppのDynamic Multi Frame GenerationオーバーライドはRTX 50シリーズ向けと案内されています。</td><td>ゲームネイティブ実装の対応範囲や倍率は未確認。</td></tr>
+<tr><td><b>CPU・メモリ・容量</b></td><td>DLSSとは別に都市ストリーミングやCPU性能が影響します。</td><td>サードパーティ製スペック表はSteamや公式クライアントの最終情報待ちです。</td></tr>
+</tbody></table></div>
+<p>詳細は<a href="../guides/pc-requirements">PC要件・設定ガイド</a>で追跡します。</p>
+
+<h2 id="settings">リリース前の準備</h2>
+<ol>
+<li>この発表だけでGPUを購入せず、最終要件と独立ベンチマークを待つ。</li>
+<li>製品版でDLSS無効時の平均FPS、1% Low、フレームタイムを記録する。</li>
+<li>解像度スケール、DLSSモード、レイトレベル、群衆密度、フレーム生成を一度に変えない。</li>
+<li>FPSだけでなく操作遅延とカメラ移動時の滑らかさを比較する。</li>
+<li>NVIDIAドライバとNVIDIA AppのDLSSモデル情報を確認する。</li>
+</ol>
+<p>プラットフォームと日程は<a href="../guides/release-date-platforms">リリースガイド</a>、事前登録は<a href="../guides/pre-registration">事前登録ガイド</a>を参照してください。</p>
+
+<h2 id="sources">出典</h2>
 <ul>
-<li>NVIDIAとパブリッシャーが対応リストを公開したら、使用中のGPUが含まれるか確認してください。</li>
-<li>アップスケーリングを有効にする前に、基準フレームレートを計測してください。</li>
-<li>群衆密度や影の品質を変更できるよう、設定に余裕を残しておきましょう。</li>
+<li><a href="https://ananta.163.com/news/official/20260827/41313_1312457.html" target="_blank" rel="noopener noreferrer">ANANTA公式：DLSS 4.5対応追加</a></li>
+<li><a href="https://www.nvidia.com/en-us/geforce/news/gamescom-2026-dlss-4-5-ray-reconstruction-release-announcements-trailers/" target="_blank" rel="noopener noreferrer">NVIDIA Gamescom 2026</a></li>
+<li><a href="https://www.nvidia.com/en-us/geforce/news/nvidia-app-dlss-4-5-dynamic-multi-frame-generation-available-now/" target="_blank" rel="noopener noreferrer">NVIDIA DLSS 4.5 Dynamic MFG解説</a></li>
+<li><a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer">Steamストアページ</a></li>
 </ul>
-<p>完全なPC要件表は公開されていないため、この発表だけを理由にPCを組んだりハードウェアを購入したりしないでください。</p>
-<h2 id="open">不明な点</h2>
+</div>
+</article>
+  </div>
+</section>
 
-<p>ローンチ時にどのDLSS機能が有効になるか、フレーム生成とどう連携するか、推奨解像度やフレームレート目標が何かはまだ分かっていません。最終的なストア情報が公開されたらPCガイドを更新します。</p>
-    </article>
+<section id="faq-preview" class="catblock seo-faq">
+  <div class="wrap">
+    <div class="sec-head rv"><div><h2>DLSS 4.5 FAQ</h2><p>公式技術発表とハードウェアの一般的条件を整理します。</p></div></div>
+    <div class="answers">
+      <div class="ans rv"><h3>ANANTAはDLSS 4.5に対応しますか？</h3><p>はい。2026年8月27日の公式発表でSuper ResolutionとDynamic Multi Frame Generationを含むDLSS 4.5へ更新すると案内されました。</p></div><div class="ans rv"><h3>FPSはどれくらい上がりますか？</h3><p>ANANTA固有の数値は未発表です。GPU、解像度、DLSSモード、レイトレ設定、CPU性能によって変わります。</p></div><div class="ans rv"><h3>Dynamic MFGはどのGPUで使えますか？</h3><p>NVIDIA AppのオーバーライドはRTX 50シリーズ向けと説明されています。ANANTAのネイティブ実装範囲は最終発表を待つ必要があります。</p></div><div class="ans rv"><h3>レイトレーシングはありますか？</h3><p>公式発表はレイトレーシング効果のある世界を説明していますが、個別効果とプリセットは未公開です。</p></div><div class="ans rv"><h3>ネットのPC要件は公式ですか？</h3><p>いいえ。サードパーティの最小・推奨表は推測を含むため、Steamや公式クライアントの最終情報を優先してください。</p></div><div class="ans rv"><h3>DLSS 4.5は発売日に使えますか？</h3><p>NVIDIAは将来の追加として説明しています。2027年1月15日の発売日に全機能が揃うかは開発元の案内が必要です。</p></div>
+    </div>
   </div>
 </section>
 </main>

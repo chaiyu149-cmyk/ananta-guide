@@ -5,6 +5,18 @@ import path from 'node:path';
 import overviewCopy from './news-overview-content.mjs';
 import dlssCopy from './news-dlss-content.mjs';
 import batchCopy from './news-batch-content.mjs';
+import jaCopyA from './news-ja-a.mjs';
+import jaCopyB from './news-ja-b.mjs';
+import koCopyA from './news-ko-a.mjs';
+import koCopyB from './news-ko-b.mjs';
+import deCopyA from './news-de-a.mjs';
+import deCopyB from './news-de-b.mjs';
+import frCopyA from './news-fr-a.mjs';
+import frCopyB from './news-fr-b.mjs';
+import esCopyA from './news-es-a.mjs';
+import esCopyB from './news-es-b.mjs';
+import ptCopyA from './news-pt-a.mjs';
+import ptCopyB from './news-pt-b.mjs';
 
 export const NEWS_DATES = {
   'shanghai-playtest.html': {
@@ -313,8 +325,21 @@ const COPY = {
   }
 };
 
+COPY.ja = {};
+COPY.ko = {};
+COPY.de = {};
+COPY.fr = {};
+COPY.es = {};
+COPY['pt-BR'] = {};
+
 Object.assign(COPY.en, overviewCopy.en, dlssCopy.en, batchCopy.en);
 Object.assign(COPY['zh-Hant'], overviewCopy['zh-Hant'], dlssCopy['zh-Hant'], batchCopy['zh-Hant']);
+Object.assign(COPY.ja, jaCopyA, jaCopyB);
+Object.assign(COPY.ko, koCopyA, koCopyB);
+Object.assign(COPY.de, deCopyA, deCopyB);
+Object.assign(COPY.fr, frCopyA, frCopyB);
+Object.assign(COPY.es, esCopyA, esCopyB);
+Object.assign(COPY['pt-BR'], ptCopyA, ptCopyB);
 
 function faqSection(title, subtitle, faqs) {
   return `<section id="faq-preview" class="catblock seo-faq">
