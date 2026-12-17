@@ -68,7 +68,7 @@ window.ANANTA_HOME_I18N = {
       "p:7": "Política de Privacidade",
       "p:8": "Termos de Serviço",
       "p:10": "Vídeos",
-      "p:12": "Mapa interativo",
+      "p:13": "Mapa interativo",
       "q:0": "Quando ANANTA será lançado?",
       "q:1": "ANANTA é gratuito? Há gacha?",
       "q:2": "Requisitos de PC?",
@@ -142,7 +142,8 @@ window.ANANTA_HOME_I18N = {
       "e:4": "Video official",
       "e:5": "Video official",
       "e:6": "Video official",
-      "e:7": "Video official"
+      "e:7": "Video official",
+      "p:12": "Page Codes & rewards"
     }
   }
 };

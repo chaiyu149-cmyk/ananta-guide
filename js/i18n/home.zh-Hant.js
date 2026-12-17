@@ -85,7 +85,7 @@ window.ANANTA_HOME_I18N = {
       "p:7": "隱私權政策",
       "p:8": "服務條款",
       "p:10": "影片",
-      "p:12": "互動地圖",
+      "p:13": "互動地圖",
       "q:0": "ANANTA 什麼時候上市？",
       "q:1": "ANANTA 免費嗎？有轉蛋嗎？",
       "q:2": "PC 配備需求？",
@@ -159,7 +159,8 @@ window.ANANTA_HOME_I18N = {
       "e:4": "Video official",
       "e:5": "Video official",
       "e:6": "Video official",
-      "e:7": "Video official"
+      "e:7": "Video official",
+      "p:12": "Page Codes & rewards"
     }
   }
 };

@@ -75,7 +75,7 @@ window.ANANTA_HOME_I18N = {
       "p:7": "개인정보 처리방침",
       "p:8": "이용약관",
       "p:10": "영상",
-      "p:12": "인터랙티브 지도",
+      "p:13": "인터랙티브 지도",
       "q:0": "ANANTA는 언제 출시되나요?",
       "q:1": "ANANTA는 무료인가요? 가챠가 있나요?",
       "q:2": "PC 사양은?",
@@ -149,7 +149,8 @@ window.ANANTA_HOME_I18N = {
       "e:4": "Video official",
       "e:5": "Video official",
       "e:6": "Video official",
-      "e:7": "Video official"
+      "e:7": "Video official",
+      "p:12": "Page Codes & rewards"
     }
   }
 };

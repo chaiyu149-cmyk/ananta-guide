@@ -79,7 +79,7 @@ window.ANANTA_HOME_I18N = {
       "p:7": "プライバシーポリシー",
       "p:8": "利用規約",
       "p:10": "動画",
-      "p:12": "インタラクティブマップ",
+      "p:13": "インタラクティブマップ",
       "q:0": "ANANTAのリリース日はいつですか？",
       "q:1": "ANANTAは無料？ガチャはある？",
       "q:2": "PCの必要スペックは？",
@@ -153,7 +153,8 @@ window.ANANTA_HOME_I18N = {
       "e:4": "Video official",
       "e:5": "Video official",
       "e:6": "Video official",
-      "e:7": "Video official"
+      "e:7": "Video official",
+      "p:12": "Page Codes & rewards"
     }
   }
 };

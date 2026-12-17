@@ -428,6 +428,22 @@ table.dt td{padding:13px 16px;border-bottom:1px solid var(--line2);color:var(--i
 table.dt tr:last-child td{border-bottom:0}
 table.dt td b{color:var(--ink)}
 
+/* codes page: compact status meta and solid tables */
+body.codes-page{background-image:none;--codes-gold:#f6cd5b;--codes-reward-green:#43d17a}
+:root[data-theme="day"] body.codes-page{--codes-gold:#a9740a;--codes-reward-green:#16803c}
+.codes-shell{padding-top:24px}
+.codes-page .artmeta{margin-bottom:0}
+.codes-page #codes{margin-top:20px;padding-top:0}
+.codes-page #codes::before{margin-bottom:10px}
+.codes-page .tblwrap{background:var(--surface-solid);box-shadow:var(--shadow)}
+.codes-page .chip2{display:inline-block;white-space:nowrap}
+.codes-page .code-table th:nth-child(3),
+.codes-page .code-table td:nth-child(3),
+.codes-page .reward-table th:nth-child(3),
+.codes-page .reward-table td:nth-child(3){white-space:nowrap}
+.codes-page .code-table code{color:var(--codes-gold);font-weight:800}
+.codes-page .reward-table tbody td:nth-child(2){color:var(--codes-reward-green);font-weight:700}
+
 /* sidebar */
 .aside{position:sticky;top:90px;display:grid;gap:16px}
 .card{border:1px solid var(--line2);border-radius:10px;background:var(--surface);padding:22px}

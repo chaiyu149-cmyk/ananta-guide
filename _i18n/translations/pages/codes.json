@@ -1,0 +1,713 @@
+{
+  "source": "codes.html",
+  "meta": {
+    "en": {
+      "title": "Ananta Codes: Redeem Codes, Rewards & FAQ — ANANTA Guide Hub",
+      "description": "ANANTA code list with available, expired and pending-verification status, pre-registration rewards, redemption steps and FAQ.",
+      "ogTitle": "Ananta Codes: Redeem Codes, Rewards & FAQ",
+      "ogDescription": "A concise ANANTA code list, reward tracker and redemption guide.",
+      "headline": "Ananta Codes"
+    },
+    "ja": {
+      "title": "Ananta Codes：交換コード・報酬・FAQ — ANANTA Guide Hub",
+      "description": "利用可否・期限切れ・検証待ちのANANTAコード一覧、事前登録報酬、交換手順とFAQ。",
+      "ogTitle": "Ananta Codes：交換コード・報酬・FAQ",
+      "ogDescription": "ANANTAのコード状況、報酬、交換方法をコンパクトにまとめたページ。",
+      "headline": "Ananta Codes"
+    },
+    "ko": {
+      "title": "Ananta Codes: 교환 코드, 보상 및 FAQ — ANANTA Guide Hub",
+      "description": "사용 가능·만료·검증 대기 상태의 ANANTA 코드 목록, 사전 등록 보상, 교환 방법과 FAQ.",
+      "ogTitle": "Ananta Codes: 교환 코드, 보상 및 FAQ",
+      "ogDescription": "ANANTA 코드 상태, 보상, 교환 방법을 간결하게 정리했습니다.",
+      "headline": "Ananta Codes"
+    },
+    "de": {
+      "title": "Ananta Codes: Einlösecodes, Belohnungen & FAQ — ANANTA Guide Hub",
+      "description": "ANANTA-Codeliste mit verfügbaren, abgelaufenen und ungeprüften Codes, Vorregistrierungsbelohnungen und Einlöse-Schritten.",
+      "ogTitle": "Ananta Codes: Einlösecodes, Belohnungen & FAQ",
+      "ogDescription": "Kompakte ANANTA-Codeliste, Belohnungsübersicht und Einlöseanleitung.",
+      "headline": "Ananta Codes"
+    },
+    "fr": {
+      "title": "Ananta Codes : codes, récompenses et FAQ — ANANTA Guide Hub",
+      "description": "Liste des codes ANANTA disponibles, expirés ou en attente de vérification, récompenses de préinscription et procédure d’échange.",
+      "ogTitle": "Ananta Codes : codes, récompenses et FAQ",
+      "ogDescription": "Liste concise des codes ANANTA, suivi des récompenses et guide d’échange.",
+      "headline": "Ananta Codes"
+    },
+    "es": {
+      "title": "Ananta Codes: códigos, recompensas y FAQ — ANANTA Guide Hub",
+      "description": "Lista de códigos de ANANTA disponibles, caducados y pendientes de verificación, recompensas de preregistro y pasos de canje.",
+      "ogTitle": "Ananta Codes: códigos, recompensas y FAQ",
+      "ogDescription": "Lista concisa de códigos de ANANTA, recompensas y guía de canje.",
+      "headline": "Ananta Codes"
+    },
+    "pt-BR": {
+      "title": "Ananta Codes: códigos, recompensas e FAQ — ANANTA Guide Hub",
+      "description": "Lista de códigos ANANTA disponíveis, expirados e pendentes de verificação, recompensas de pré-registro e passos de resgate.",
+      "ogTitle": "Ananta Codes: códigos, recompensas e FAQ",
+      "ogDescription": "Lista concisa de códigos ANANTA, recompensas e guia de resgate.",
+      "headline": "Ananta Codes"
+    },
+    "zh-Hant": {
+      "title": "Ananta Codes：兌換碼、預約獎勵與常見問題 — ANANTA Guide Hub",
+      "description": "ANANTA 兌換碼列表，區分可用、已失效與待驗證，並整理預約獎勵、兌換步驟與常見問題。",
+      "ogTitle": "Ananta Codes：兌換碼、預約獎勵與常見問題",
+      "ogDescription": "簡潔的 ANANTA 兌換碼、獎勵與兌換教學頁面。",
+      "headline": "Ananta Codes"
+    }
+  },
+  "rows": [
+    {
+      "en": "Code and reward tracker",
+      "ja": "コード＆報酬トラッカー",
+      "ko": "코드 및 보상 추적",
+      "de": "Code- und Belohnungs-Tracker",
+      "fr": "Suivi des codes et récompenses",
+      "es": "Seguimiento de códigos y recompensas",
+      "pt-BR": "Rastreador de códigos e recompensas",
+      "zh-Hant": "兌換碼與獎勵追蹤"
+    },
+    {
+      "en": "Ananta Codes",
+      "ja": "Ananta Codes",
+      "ko": "Ananta Codes",
+      "de": "Ananta Codes",
+      "fr": "Ananta Codes",
+      "es": "Ananta Codes",
+      "pt-BR": "Ananta Codes",
+      "zh-Hant": "Ananta Codes"
+    },
+    {
+      "en": "Reported gift codes, pre-registration rewards and redemption steps.",
+      "ja": "報告されたギフトコード、事前登録報酬、交換手順。",
+      "ko": "제보된 선물 코드, 사전 등록 보상과 교환 방법.",
+      "de": "Gemeldete Geschenkcodes, Vorregistrierungsbelohnungen und Einlöseschritte.",
+      "fr": "Codes cadeaux signalés, récompenses de préinscription et procédure d’échange.",
+      "es": "Códigos de regalo notificados, recompensas de preregistro y pasos de canje.",
+      "pt-BR": "Códigos de presente relatados, recompensas de pré-registro e passos de resgate.",
+      "zh-Hant": "整理回報兌換碼、預約獎勵與兌換步驟。"
+    },
+    {
+      "en": "Updated 17 Dec 2026",
+      "ja": "更新：2026年12月17日",
+      "ko": "업데이트: 2026년 12월 17일",
+      "de": "Aktualisiert: 17. Dez. 2026",
+      "fr": "Mis à jour le 17 déc. 2026",
+      "es": "Actualizado el 17 dic 2026",
+      "pt-BR": "Atualizado em 17 de dez. de 2026",
+      "zh-Hant": "更新於 2026 年 12 月 17 日"
+    },
+    {
+      "en": "Launch pending",
+      "ja": "リリース待ち",
+      "ko": "출시 대기 중",
+      "de": "Launch ausstehend",
+      "fr": "Lancement à venir",
+      "es": "Lanzamiento pendiente",
+      "pt-BR": "Lançamento pendente",
+      "zh-Hant": "等待上市"
+    },
+    {
+      "en": "Codes",
+      "ja": "コード",
+      "ko": "코드",
+      "de": "Codes",
+      "fr": "Codes",
+      "es": "Códigos",
+      "pt-BR": "Códigos",
+      "zh-Hant": "兌換碼"
+    },
+    {
+      "en": "ANANTA code list",
+      "ja": "ANANTAコード一覧",
+      "ko": "ANANTA 코드 목록",
+      "de": "ANANTA-Codeliste",
+      "fr": "Liste des codes ANANTA",
+      "es": "Lista de códigos de ANANTA",
+      "pt-BR": "Lista de códigos ANANTA",
+      "zh-Hant": "ANANTA 兌換碼列表"
+    },
+    {
+      "en": "Redemption results are subject to the actual in-game system. If a code has expired or changed, send feedback and we will update the list.",
+      "ja": "交換結果はゲーム内システムの実際の判定に準じます。期限切れや変更を見つけた場合はご報告ください。リストを更新します。",
+      "ko": "교환 결과는 실제 게임 내 시스템을 따릅니다. 만료되거나 변경된 코드는 제보해 주시면 목록을 업데이트하겠습니다.",
+      "de": "Das Einlöseergebnis richtet sich nach dem tatsächlichen Spielsystem. Wenn ein Code abgelaufen ist oder sich ändert, melde es uns; wir aktualisieren die Liste.",
+      "fr": "Le résultat d’échange dépend du système en jeu. Si un code est expiré ou modifié, signalez-le et nous mettrons la liste à jour.",
+      "es": "El resultado del canje depende del sistema real del juego. Si un código caducó o cambió, envíanos tu comentario y actualizaremos la lista.",
+      "pt-BR": "O resgate está sujeito ao sistema real do jogo. Se um código expirou ou mudou, envie feedback e atualizaremos a lista.",
+      "zh-Hant": "兌換碼以遊戲內實際兌換結果為準，失效碼請及時回饋，我們會同步更新。"
+    },
+    {
+      "en": "Code",
+      "ja": "コード",
+      "ko": "코드",
+      "de": "Code",
+      "fr": "Code",
+      "es": "Código",
+      "pt-BR": "Código",
+      "zh-Hant": "兌換碼"
+    },
+    {
+      "en": "Reward",
+      "ja": "報酬",
+      "ko": "보상",
+      "de": "Belohnung",
+      "fr": "Récompense",
+      "es": "Recompensa",
+      "pt-BR": "Recompensa",
+      "zh-Hant": "獎勵"
+    },
+    {
+      "en": "Status",
+      "ja": "状態",
+      "ko": "상태",
+      "de": "Status",
+      "fr": "Statut",
+      "es": "Estado",
+      "pt-BR": "Status",
+      "zh-Hant": "狀態"
+    },
+    {
+      "en": "Notes",
+      "ja": "備考",
+      "ko": "비고",
+      "de": "Hinweise",
+      "fr": "Notes",
+      "es": "Notas",
+      "pt-BR": "Notas",
+      "zh-Hant": "備註"
+    },
+    {
+      "en": "Beginner enhancement material pack ×1",
+      "ja": "初級強化素材パック ×1",
+      "ko": "초급 강화 재료 팩 ×1",
+      "de": "Anfänger-Verstärkungsmaterialpaket ×1",
+      "fr": "Pack de matériaux d’amélioration débutant ×1",
+      "es": "Paquete de materiales de mejora para principiantes ×1",
+      "pt-BR": "Pacote de materiais de fortalecimento para iniciantes ×1",
+      "zh-Hant": "初級強化材料禮包 ×1"
+    },
+    {
+      "en": "Available",
+      "ja": "利用可能",
+      "ko": "사용 가능",
+      "de": "Verfügbar",
+      "fr": "Disponible",
+      "es": "Disponible",
+      "pt-BR": "Disponível",
+      "zh-Hant": "可用"
+    },
+    {
+      "en": "Listed as a beginner welfare code; verify after the redemption system opens.",
+      "ja": "初心者福利コードとして掲載。交換システム開始後に検証してください。",
+      "ko": "초보자 복지 코드로 등록됨; 교환 시스템 오픈 후 확인하세요.",
+      "de": "Als Anfänger-Wohlfühlcode gelistet; nach Öffnung des Einlösesystems prüfen.",
+      "fr": "Listé comme code débutant ; à vérifier à l’ouverture du système d’échange.",
+      "es": "Listado como código de bienvenida; verificar al abrir el sistema de canje.",
+      "pt-BR": "Listado como código de boas-vindas; verifique após o sistema de resgate abrir.",
+      "zh-Hant": "列表標示為新手福利碼，待兌換系統開放後驗證。"
+    },
+    {
+      "en": "Character EXP books ×10",
+      "ja": "キャラクター経験値本 ×10",
+      "ko": "캐릭터 경험치 책 ×10",
+      "de": "Charakter-EP-Bücher ×10",
+      "fr": "Livres d’EXP de personnage ×10",
+      "es": "Libros de EXP de personaje ×10",
+      "pt-BR": "Livros de EXP de personagem ×10",
+      "zh-Hant": "角色經驗書 ×10"
+    },
+    {
+      "en": "Pending verification",
+      "ja": "検証待ち",
+      "ko": "검증 대기",
+      "de": "Prüfung ausstehend",
+      "fr": "Vérification en attente",
+      "es": "Pendiente de verificación",
+      "pt-BR": "Pendente de verificação",
+      "zh-Hant": "待驗證"
+    },
+    {
+      "en": "Reported for selected channels; official terms and expiry are unconfirmed.",
+      "ja": "一部チャンネル限定の可能性。公式条件と期限は未確認。",
+      "ko": "일부 채널 배포 제보; 공식 조건과 만료일 미확인.",
+      "de": "Für ausgewählte Kanäle gemeldet; offizielle Bedingungen und Frist unbestätigt.",
+      "fr": "Signalé sur certains canaux ; conditions et expiration officielles non confirmées.",
+      "es": "Reportado para canales seleccionados; condiciones y caducidad oficiales sin confirmar.",
+      "pt-BR": "Relatado para canais selecionados; termos e validade oficiais não confirmados.",
+      "zh-Hant": "傳為部分渠道發放，官方規則與期限尚未確認。"
+    },
+    {
+      "en": "Chaos Crystals ×100, Golvent ×5,000",
+      "ja": "カオスクリスタル ×100、Golvent ×5,000",
+      "ko": "카오스 크리스털 ×100, Golvent ×5,000",
+      "de": "Chaos-Kristalle ×100, Golvent ×5.000",
+      "fr": "Cristaux du Chaos ×100, Golvent ×5 000",
+      "es": "Cristales del Caos ×100, Golvent ×5000",
+      "pt-BR": "Cristais do Caos ×100, Golvent ×5.000",
+      "zh-Hant": "混沌結晶 ×100、金約幣 ×5,000"
+    },
+    {
+      "en": "Expired",
+      "ja": "期限切れ",
+      "ko": "만료됨",
+      "de": "Abgelaufen",
+      "fr": "Expiré",
+      "es": "Caducado",
+      "pt-BR": "Expirado",
+      "zh-Hant": "已失效"
+    },
+    {
+      "en": "Listed expiry: 31 Jul 2026.",
+      "ja": "掲載された期限：2026年7月31日。",
+      "ko": "표시된 만료일: 2026년 7월 31일.",
+      "de": "Gelistetes Ablaufdatum: 31. Juli 2026.",
+      "fr": "Expiration indiquée : 31 juil. 2026.",
+      "es": "Caducidad indicada: 31 jul 2026.",
+      "pt-BR": "Validade listada: 31 de jul. de 2026.",
+      "zh-Hant": "列表標示期限：2026 年 7 月 31 日。"
+    },
+    {
+      "en": "Pre-registration rewards",
+      "ja": "事前登録報酬",
+      "ko": "사전 등록 보상",
+      "de": "Vorregistrierungsbelohnungen",
+      "fr": "Récompenses de préinscription",
+      "es": "Recompensas de preregistro",
+      "pt-BR": "Recompensas de pré-registro",
+      "zh-Hant": "預約獎勵"
+    },
+    {
+      "en": "The milestone ladder is separate from gift codes. Global pre-registrations passed 30 million in December 2026; the 35 million outfit tier remains the final goal.",
+      "ja": "マイルストーン報酬はギフトコードとは別です。2026年12月に世界事前登録が3,000万を突破し、3,500万の衣装段階が最後の目標として残っています。",
+      "ko": "마일스톤 보상은 선물 코드와 별개입니다. 2026년 12월 글로벌 사전 등록이 3,000만을 넘었고, 3,500만 의상 단계가 마지막 목표로 남았습니다.",
+      "de": "Die Meilensteinbelohnungen sind von Geschenkcodes getrennt. Die globalen Vorregistrierungen überschritten im Dezember 2026 30 Millionen; die Outfit-Stufe bei 35 Millionen bleibt das letzte Ziel.",
+      "fr": "Les récompenses par paliers sont distinctes des codes cadeaux. Les préinscriptions mondiales ont dépassé 30 millions en décembre 2026 ; le palier de tenue à 35 millions reste l’objectif final.",
+      "es": "Las recompensas por hitos son independientes de los códigos. Los preregistros globales superaron los 30 millones en diciembre de 2026; el nivel de traje de 35 millones sigue siendo la meta final.",
+      "pt-BR": "As recompensas por metas são separadas dos códigos. Os pré-registros globais passaram de 30 milhões em dezembro de 2026; o nível de roupa de 35 milhões segue como meta final.",
+      "zh-Hant": "里程碑獎勵與兌換碼分開計算。2026 年 12 月全球預約突破 3,000 萬，3,500 萬角色服裝階段仍是最終目標。"
+    },
+    {
+      "en": "Milestone",
+      "ja": "目標",
+      "ko": "마일스톤",
+      "de": "Meilenstein",
+      "fr": "Palier",
+      "es": "Hito",
+      "pt-BR": "Meta",
+      "zh-Hant": "預約門檻"
+    },
+    {
+      "en": "Golvent ×10,000",
+      "ja": "Golvent ×10,000",
+      "ko": "Golvent ×10,000",
+      "de": "Golvent ×10.000",
+      "fr": "Golvent ×10 000",
+      "es": "Golvent ×10 000",
+      "pt-BR": "Golvent ×10.000",
+      "zh-Hant": "金約幣 ×10,000"
+    },
+    {
+      "en": "Unlocked",
+      "ja": "達成済み",
+      "ko": "잠금 해제",
+      "de": "Freigeschaltet",
+      "fr": "Débloqué",
+      "es": "Desbloqueado",
+      "pt-BR": "Desbloqueado",
+      "zh-Hant": "已解鎖"
+    },
+    {
+      "en": "Clothing Dye ×10",
+      "ja": "衣装用染料 ×10",
+      "ko": "의상 염색약 ×10",
+      "de": "Kleiderfarbe ×10",
+      "fr": "Teinture de vêtement ×10",
+      "es": "Tinte de ropa ×10",
+      "pt-BR": "Tintura de roupa ×10",
+      "zh-Hant": "服飾染色劑 ×10"
+    },
+    {
+      "en": "Profile Card ×1",
+      "ja": "個人空間名刺 ×1",
+      "ko": "개인 공간 프로필 카드 ×1",
+      "de": "Profilkarte ×1",
+      "fr": "Carte de profil ×1",
+      "es": "Tarjeta de perfil ×1",
+      "pt-BR": "Cartão de perfil ×1",
+      "zh-Hant": "個人空間名片 ×1"
+    },
+    {
+      "en": "Jillion Vouchers ×100",
+      "ja": "Jillion Vouchers ×100",
+      "ko": "Jillion Vouchers ×100",
+      "de": "Jillion-Gutscheine ×100",
+      "fr": "Coupons Jillion ×100",
+      "es": "Cupones Jillion ×100",
+      "pt-BR": "Vouchers Jillion ×100",
+      "zh-Hant": "萬象券 ×100"
+    },
+    {
+      "en": "Character Outfit Set",
+      "ja": "キャラクター衣装セット",
+      "ko": "캐릭터 의상 세트",
+      "de": "Charakter-Outfit-Set",
+      "fr": "Ensemble de tenue de personnage",
+      "es": "Conjunto de traje de personaje",
+      "pt-BR": "Conjunto de roupa de personagem",
+      "zh-Hant": "角色服飾套裝"
+    },
+    {
+      "en": "Next goal",
+      "ja": "次の目標",
+      "ko": "다음 목표",
+      "de": "Nächstes Ziel",
+      "fr": "Prochain objectif",
+      "es": "Próxima meta",
+      "pt-BR": "Próxima meta",
+      "zh-Hant": "下一目標"
+    },
+    {
+      "en": "Car Paint Selector ×1",
+      "ja": "痛車塗装選択パック ×1",
+      "ko": "카 래핑 선택 팩 ×1",
+      "de": "Autolack-Auswahlpaket ×1",
+      "fr": "Sélecteur de peinture de voiture ×1",
+      "es": "Selector de pintura de coche ×1",
+      "pt-BR": "Seletor de pintura de carro ×1",
+      "zh-Hant": "痛車塗裝自選包 ×1"
+    },
+    {
+      "en": "Separate track",
+      "ja": "別枠目標",
+      "ko": "별도 트랙",
+      "de": "Separater Pfad",
+      "fr": "Objectif distinct",
+      "es": "Meta separada",
+      "pt-BR": "Meta separada",
+      "zh-Hant": "獨立目標"
+    },
+    {
+      "en": "See the <a class=\"inline\" href=\"guides/pre-registration.html\">pre-registration guide</a> for registration routes and account safety.",
+      "ja": "登録方法とアカウント保護については、<a class=\"inline\" href=\"guides/pre-registration.html\">事前登録ガイド</a>を参照してください。",
+      "ko": "등록 경로와 계정 보안은 <a class=\"inline\" href=\"guides/pre-registration.html\">사전 등록 가이드</a>를 참고하세요.",
+      "de": "Informationen zu Registrierungswegen und Kontosicherheit findest du im <a class=\"inline\" href=\"guides/pre-registration.html\">Vorregistrierungs-Guide</a>.",
+      "fr": "Pour les canaux d’inscription et la sécurité du compte, consultez le <a class=\"inline\" href=\"guides/pre-registration.html\">guide de préinscription</a>.",
+      "es": "Consulta la <a class=\"inline\" href=\"guides/pre-registration.html\">guía de preregistro</a> para conocer las rutas de registro y la seguridad de la cuenta.",
+      "pt-BR": "Veja o <a class=\"inline\" href=\"guides/pre-registration.html\">guia de pré-registro</a> para rotas de registro e segurança da conta.",
+      "zh-Hant": "註冊流程與帳號安全，請參閱<a class=\"inline\" href=\"guides/pre-registration.html\">預先註冊指南</a>。"
+    },
+    {
+      "en": "Pre-register on the official website: <a class=\"inline\" href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.anantagame.com/</a>.",
+      "ja": "公式サイトで事前登録できます：<a class=\"inline\" href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.anantagame.com/</a>。",
+      "ko": "공식 웹사이트에서 사전 등록하세요: <a class=\"inline\" href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.anantagame.com/</a>.",
+      "de": "Registriere dich auf der offiziellen Website vor: <a class=\"inline\" href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.anantagame.com/</a>.",
+      "fr": "Préinscrivez-vous sur le site officiel : <a class=\"inline\" href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.anantagame.com/</a>.",
+      "es": "Preregístrate en el sitio oficial: <a class=\"inline\" href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.anantagame.com/</a>.",
+      "pt-BR": "Faça o pré-registro no site oficial: <a class=\"inline\" href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.anantagame.com/</a>.",
+      "zh-Hant": "也可前往官方網站預約：<a class=\"inline\" href=\"https://www.anantagame.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.anantagame.com/</a>。"
+    },
+    {
+      "en": "How to redeem",
+      "ja": "交換方法",
+      "ko": "교환 방법",
+      "de": "So löst du Codes ein",
+      "fr": "Comment échanger",
+      "es": "Cómo canjear",
+      "pt-BR": "Como resgatar",
+      "zh-Hant": "如何兌換"
+    },
+    {
+      "en": "The launch menu may differ, but the standard flow is:",
+      "ja": "ローンチ時のメニューは異なる可能性がありますが、標準的な流れは次のとおりです。",
+      "ko": "출시 메뉴는 달라질 수 있지만 기본 흐름은 다음과 같습니다.",
+      "de": "Das Launch-Menü kann abweichen; der Standardablauf ist:",
+      "fr": "Le menu de lancement peut différer, mais le parcours standard est :",
+      "es": "El menú de lanzamiento puede cambiar, pero el flujo estándar es:",
+      "pt-BR": "O menu de lançamento pode mudar, mas o fluxo padrão é:",
+      "zh-Hant": "正式版選單可能不同，標準流程如下："
+    },
+    {
+      "en": "Open the main profile or settings menu.",
+      "ja": "プロフィールまたは設定のメインメニューを開く。",
+      "ko": "프로필 또는 설정 메인 메뉴를 여세요.",
+      "de": "Öffne das Profil- oder Einstellungsmenü.",
+      "fr": "Ouvrez le menu principal du profil ou des paramètres.",
+      "es": "Abre el menú principal de perfil o ajustes.",
+      "pt-BR": "Abra o menu principal de perfil ou configurações.",
+      "zh-Hant": "打開個人檔案或設定主選單。"
+    },
+    {
+      "en": "Find <strong>Redeem Code</strong> or <strong>Gift Pack Redemption</strong>.",
+      "ja": "<strong>Redeem Code</strong>または<strong>Gift Pack Redemption</strong>を探す。",
+      "ko": "<strong>Redeem Code</strong> 또는 <strong>Gift Pack Redemption</strong>을 찾으세요.",
+      "de": "Finde <strong>Redeem Code</strong> oder <strong>Gift Pack Redemption</strong>.",
+      "fr": "Cherchez <strong>Redeem Code</strong> ou <strong>Gift Pack Redemption</strong>.",
+      "es": "Busca <strong>Redeem Code</strong> o <strong>Gift Pack Redemption</strong>.",
+      "pt-BR": "Procure <strong>Redeem Code</strong> ou <strong>Gift Pack Redemption</strong>.",
+      "zh-Hant": "找到<strong>兌換碼</strong>或<strong>禮包兌換</strong>入口。"
+    },
+    {
+      "en": "Enter the code exactly as shown; codes are usually case-sensitive.",
+      "ja": "コードは表示通りに入力する。通常は大文字・小文字を区別します。",
+      "ko": "코드를 표시된 그대로 입력하세요; 보통 대소문자를 구분합니다.",
+      "de": "Gib den Code genau wie angezeigt ein; er ist meist groß-/kleinschreibungsabhängig.",
+      "fr": "Saisissez le code exactement ; la casse est généralement prise en compte.",
+      "es": "Introduce el código exactamente como se muestra; normalmente distingue mayúsculas.",
+      "pt-BR": "Digite o código exatamente como mostrado; geralmente diferencia maiúsculas.",
+      "zh-Hant": "按照顯示內容精確輸入，兌換碼通常區分大小寫。"
+    },
+    {
+      "en": "Confirm and claim the reward from in-game mail.",
+      "ja": "確認し、ゲーム内メールで報酬を受け取る。",
+      "ko": "확인한 뒤 게임 내 우편에서 보상을 수령하세요.",
+      "de": "Bestätige und hole die Belohnung über die In-Game-Post ab.",
+      "fr": "Confirmez et récupérez la récompense dans le courrier en jeu.",
+      "es": "Confirma y reclama la recompensa en el correo del juego.",
+      "pt-BR": "Confirme e resgate a recompensa no correio do jogo.",
+      "zh-Hant": "確認後至遊戲內郵件領取獎勵。"
+    },
+    {
+      "en": "For launch timing and platform details, see the <a class=\"inline\" href=\"guides/release-date-platforms.html\">release date and platforms tracker</a>.",
+      "ja": "リリース時間とプラットフォーム情報は<a class=\"inline\" href=\"guides/release-date-platforms.html\">リリース日とプラットフォーム追跡</a>を確認してください。",
+      "ko": "출시 시간과 플랫폼 정보는 <a class=\"inline\" href=\"guides/release-date-platforms.html\">출시일 및 플랫폼 추적</a>을 확인하세요.",
+      "de": "Launch-Zeit und Plattformdetails bietet der <a class=\"inline\" href=\"guides/release-date-platforms.html\">Release-Tracker</a>.",
+      "fr": "Pour l’heure de sortie et les plateformes, voir le <a class=\"inline\" href=\"guides/release-date-platforms.html\">suivi de sortie</a>.",
+      "es": "Para horarios y plataformas, consulta el <a class=\"inline\" href=\"guides/release-date-platforms.html\">seguimiento de lanzamiento</a>.",
+      "pt-BR": "Para horário e plataformas, veja o <a class=\"inline\" href=\"guides/release-date-platforms.html\">rastreador de lançamento</a>.",
+      "zh-Hant": "上市時間與平台資訊請見<a class=\"inline\" href=\"guides/release-date-platforms.html\">上市日期與平台追蹤</a>。"
+    },
+    {
+      "en": "Codes FAQ",
+      "ja": "コードFAQ",
+      "ko": "코드 FAQ",
+      "de": "Codes-FAQ",
+      "fr": "FAQ des codes",
+      "es": "FAQ de códigos",
+      "pt-BR": "FAQ de códigos",
+      "zh-Hant": "兌換碼常見問題"
+    },
+    {
+      "en": "Are there verified codes before launch?",
+      "ja": "リリース前に検証済みコードはありますか？",
+      "ko": "출시 전 검증된 코드가 있나요?",
+      "de": "Gibt es verifizierte Codes vor dem Launch?",
+      "fr": "Existe-t-il des codes vérifiés avant le lancement ?",
+      "es": "¿Hay códigos verificados antes del lanzamiento?",
+      "pt-BR": "Há códigos verificados antes do lançamento?",
+      "zh-Hant": "上市前有已驗證的兌換碼嗎？"
+    },
+    {
+      "en": "The game launches on 15 January 2027 and the redemption menu is not available yet. Pre-launch labels cannot be tested in-game, so actual redemption results take priority.",
+      "ja": "ゲームは2027年1月15日にリリースされ、交換メニューはまだ利用できません。リリース前の表示はゲーム内で検証できないため、実際の交換結果を優先してください。",
+      "ko": "게임은 2027년 1월 15일 출시되며 교환 메뉴는 아직 없습니다. 출시 전 상태 표시는 게임에서 테스트할 수 없으므로 실제 교환 결과를 우선하세요.",
+      "de": "Das Spiel startet am 15. Januar 2027; das Einlösemenü ist noch nicht verfügbar. Vorab-Labels lassen sich nicht im Spiel testen; maßgeblich ist das tatsächliche Einlöseergebnis.",
+      "fr": "Le jeu sort le 15 janvier 2027 et le menu d’échange n’est pas encore disponible. Les statuts affichés avant le lancement ne peuvent pas être testés ; le résultat réel prime.",
+      "es": "El juego se lanza el 15 de enero de 2027 y el menú de canje aún no está disponible. Las etiquetas previas no pueden probarse; el resultado real del canje es prioritario.",
+      "pt-BR": "O jogo será lançado em 15 de janeiro de 2027 e o menu de resgate ainda não está disponível. Rótulos de pré-lançamento não podem ser testados; o resultado real do resgate prevalece.",
+      "zh-Hant": "遊戲將於 2027 年 1 月 15 日上市，目前尚無兌換選單。上市前的狀態標籤無法在遊戲內測試，請以實際兌換結果為準。"
+    },
+    {
+      "en": "Where do I enter a code?",
+      "ja": "コードはどこで入力しますか？",
+      "ko": "코드는 어디에 입력하나요?",
+      "de": "Wo gebe ich einen Code ein?",
+      "fr": "Où saisir un code ?",
+      "es": "¿Dónde introduzco un código?",
+      "pt-BR": "Onde insiro um código?",
+      "zh-Hant": "兌換碼要在哪裡輸入？"
+    },
+    {
+      "en": "After launch, use the redemption entry in the profile, settings or gift-pack center. Rewards are usually delivered through in-game mail.",
+      "ja": "リリース後、プロフィール、設定、ギフトパックセンターの交換入口を使用してください。報酬は通常ゲーム内メールで届きます。",
+      "ko": "출시 후 프로필, 설정 또는 선물 팩 센터의 교환 입구를 이용하세요. 보상은 보통 게임 내 우편으로 지급됩니다.",
+      "de": "Nach dem Launch den Einlösebereich in Profil, Einstellungen oder Geschenkpaket-Center nutzen. Belohnungen kommen meist per In-Game-Post.",
+      "fr": "Après le lancement, utilisez l’entrée d’échange du profil, des paramètres ou du centre de packs. Les récompenses arrivent généralement par courrier en jeu.",
+      "es": "Tras el lanzamiento, usa la opción de canje en perfil, ajustes o centro de paquetes. Las recompensas suelen enviarse por correo del juego.",
+      "pt-BR": "Após o lançamento, use a entrada de resgate no perfil, configurações ou central de pacotes. As recompensas geralmente chegam pelo correio do jogo.",
+      "zh-Hant": "上市後可從個人檔案、設定或禮包中心的兌換入口輸入，獎勵通常經由遊戲內郵件發放。"
+    },
+    {
+      "en": "Why does a code fail?",
+      "ja": "コードが失敗するのはなぜですか？",
+      "ko": "코드가 실패하는 이유는?",
+      "de": "Warum schlägt ein Code fehl?",
+      "fr": "Pourquoi un code échoue-t-il ?",
+      "es": "¿Por qué falla un código?",
+      "pt-BR": "Por que um código falha?",
+      "zh-Hant": "兌換碼為什麼無法使用？"
+    },
+    {
+      "en": "It may be expired, region- or platform-limited, already used, entered with incorrect capitalization, or tied to an ineligible account.",
+      "ja": "期限切れ、地域・プラットフォーム制限、使用済み、大文字・小文字の入力ミス、または対象外アカウントの可能性があります。",
+      "ko": "만료, 지역·플랫폼 제한, 이미 사용됨, 대소문자 입력 오류 또는 자격 없는 계정 때문일 수 있습니다.",
+      "de": "Möglich sind Ablauf, Regional- oder Plattformbeschränkung, vorherige Nutzung, falsche Schreibweise oder ein nicht berechtigtes Konto.",
+      "fr": "Il peut être expiré, limité par région ou plateforme, déjà utilisé, mal saisi au niveau de la casse ou lié à un compte non éligible.",
+      "es": "Puede estar caducado, limitado por región o plataforma, usado, mal escrito en mayúsculas o vinculado a una cuenta no elegible.",
+      "pt-BR": "Pode estar expirado, limitado por região ou plataforma, já usado, digitado com capitalização incorreta ou vinculado a uma conta inelegível.",
+      "zh-Hant": "可能原因包括已過期、地區或平台限制、已使用、大小寫輸入錯誤，或帳號不符合資格。"
+    },
+    {
+      "en": "How often is the list updated?",
+      "ja": "リストはどのくらいの頻度で更新されますか？",
+      "ko": "목록은 얼마나 자주 업데이트되나요?",
+      "de": "Wie oft wird die Liste aktualisiert?",
+      "fr": "La liste est-elle mise à jour souvent ?",
+      "es": "¿Con qué frecuencia se actualiza la lista?",
+      "pt-BR": "Com que frequência a lista é atualizada?",
+      "zh-Hant": "列表多久更新一次？"
+    },
+    {
+      "en": "New codes usually appear around version updates, official streams, events and platform promotions. Expired or invalid entries remain marked for reference.",
+      "ja": "新しいコードはバージョン更新、公式配信、イベント、プラットフォーム施策の前後に公開されることが多いです。期限切れ・無効な項目も参考用に残します。",
+      "ko": "새 코드는 보통 버전 업데이트, 공식 방송, 이벤트, 플랫폼 프로모션 주변에 등장합니다. 만료 또는 무효 항목도 참고용으로 표시해 둡니다.",
+      "de": "Neue Codes erscheinen meist zu Updates, offiziellen Streams, Events oder Plattformaktionen. Abgelaufene Einträge bleiben zur Referenz markiert.",
+      "fr": "Les nouveaux codes apparaissent souvent lors des mises à jour, directs officiels, événements ou promotions plateforme. Les entrées expirées restent marquées.",
+      "es": "Los códigos nuevos suelen aparecer en actualizaciones, directos oficiales, eventos y promociones. Las entradas caducadas permanecen marcadas como referencia.",
+      "pt-BR": "Novos códigos costumam aparecer em atualizações, transmissões oficiais, eventos e promoções. Entradas expiradas permanecem marcadas como referência.",
+      "zh-Hant": "新碼通常伴隨版本更新、官方直播、活動或平台促銷出現；失效記錄會保留標示以供參考。"
+    },
+    {
+      "en": "Do old Project Mugen codes work?",
+      "ja": "旧Project Mugenコードは使えますか？",
+      "ko": "구 Project Mugen 코드가 작동하나요?",
+      "de": "Funktionieren alte Project-Mugen-Codes?",
+      "fr": "Les anciens codes Project Mugen fonctionnent-ils ?",
+      "es": "¿Funcionan los códigos antiguos de Project Mugen?",
+      "pt-BR": "Os códigos antigos de Project Mugen funcionam?",
+      "zh-Hant": "舊 Project Mugen 代碼還能用嗎？"
+    },
+    {
+      "en": "There is no reliable migration announcement. Treat rename-era codes as expired unless NetEase publishes an official transfer notice.",
+      "ja": "信頼できる移行発表はありません。NetEaseの公式移行告知がない限り、改名前のコードは期限切れとして扱ってください。",
+      "ko": "신뢰할 만한 이전 공지는 없습니다. NetEase의 공식 전환 안내가 없다면 이름 변경 시기의 코드를 만료된 것으로 보세요.",
+      "de": "Es gibt keine verlässliche Migrationsankündigung. Ohne offizielle NetEase-Transfermitteilung gelten Codes aus der Namensänderung als abgelaufen.",
+      "fr": "Aucune annonce de migration fiable n’existe. Sans avis officiel de NetEase, considérez les codes de l’ère du renommage comme expirés.",
+      "es": "No hay un aviso de migración fiable. Sin un aviso oficial de transferencia de NetEase, trata los códigos de la etapa anterior como caducados.",
+      "pt-BR": "Não há anúncio confiável de migração. Sem aviso oficial de transferência da NetEase, trate códigos da era do renome como expirados.",
+      "zh-Hant": "目前沒有可靠的轉移公告；除非網易發布官方轉換通知，否則改名時期的舊碼請視為失效。"
+    },
+    {
+      "en": "On this page",
+      "ja": "このページ",
+      "ko": "목차",
+      "de": "Auf dieser Seite",
+      "fr": "Sur cette page",
+      "es": "En esta página",
+      "pt-BR": "Nesta página",
+      "zh-Hant": "本頁"
+    },
+    {
+      "en": "Code list",
+      "ja": "コード一覧",
+      "ko": "코드 목록",
+      "de": "Codeliste",
+      "fr": "Liste des codes",
+      "es": "Lista de códigos",
+      "pt-BR": "Lista de códigos",
+      "zh-Hant": "代碼列表"
+    },
+    {
+      "en": "Rewards",
+      "ja": "報酬",
+      "ko": "보상",
+      "de": "Belohnungen",
+      "fr": "Récompenses",
+      "es": "Recompensas",
+      "pt-BR": "Recompensas",
+      "zh-Hant": "獎勵"
+    },
+    {
+      "en": "FAQ",
+      "ja": "FAQ",
+      "ko": "FAQ",
+      "de": "FAQ",
+      "fr": "FAQ",
+      "es": "FAQ",
+      "pt-BR": "FAQ",
+      "zh-Hant": "常見問題"
+    },
+    {
+      "en": "Launch status",
+      "ja": "リリース状況",
+      "ko": "출시 상태",
+      "de": "Launch-Status",
+      "fr": "Statut du lancement",
+      "es": "Estado de lanzamiento",
+      "pt-BR": "Status de lançamento",
+      "zh-Hant": "上市狀態"
+    },
+    {
+      "en": "Global release is scheduled for 15 January 2027.",
+      "ja": "世界同時リリースは2027年1月15日予定です。",
+      "ko": "글로벌 출시는 2027년 1월 15일로 예정되어 있습니다.",
+      "de": "Der globale Release ist für den 15. Januar 2027 geplant.",
+      "fr": "La sortie mondiale est prévue le 15 janvier 2027.",
+      "es": "El lanzamiento global está programado para el 15 de enero de 2027.",
+      "pt-BR": "O lançamento global está marcado para 15 de janeiro de 2027.",
+      "zh-Hant": "全球上市預定為 2027 年 1 月 15 日。"
+    },
+    {
+      "en": "Release tracker",
+      "ja": "リリース追跡",
+      "ko": "출시 추적",
+      "de": "Release-Tracker",
+      "fr": "Suivi de sortie",
+      "es": "Seguimiento de lanzamiento",
+      "pt-BR": "Rastreador de lançamento",
+      "zh-Hant": "上市追蹤"
+    },
+    {
+      "en": "Related guides",
+      "ja": "関連ガイド",
+      "ko": "관련 가이드",
+      "de": "Weitere Guides",
+      "fr": "Guides associés",
+      "es": "Guías relacionadas",
+      "pt-BR": "Guias relacionados",
+      "zh-Hant": "相關指南"
+    },
+    {
+      "en": "Pre-registration",
+      "ja": "事前登録",
+      "ko": "사전 등록",
+      "de": "Vorregistrierung",
+      "fr": "Préinscription",
+      "es": "Preregistro",
+      "pt-BR": "Pré-registro",
+      "zh-Hant": "預先註冊"
+    },
+    {
+      "en": "Reward tiers",
+      "ja": "報酬段階",
+      "ko": "보상 단계",
+      "de": "Belohnungsstufen",
+      "fr": "Paliers de récompenses",
+      "es": "Niveles de recompensa",
+      "pt-BR": "Níveis de recompensa",
+      "zh-Hant": "獎勵階梯"
+    },
+    {
+      "en": "Beginner checklist",
+      "ja": "初心者チェックリスト",
+      "ko": "초보자 체크리스트",
+      "de": "Einsteiger-Checkliste",
+      "fr": "Check-list débutant",
+      "es": "Lista para principiantes",
+      "pt-BR": "Checklist de iniciante",
+      "zh-Hant": "新手檢查清單"
+    },
+    {
+      "en": "Prepare for day one",
+      "ja": "初日の準備",
+      "ko": "출시 첫날 준비",
+      "de": "Vorbereitung auf Tag 1",
+      "fr": "Préparer le premier jour",
+      "es": "Prepárate para el primer día",
+      "pt-BR": "Prepare-se para o primeiro dia",
+      "zh-Hant": "上市首日準備"
+    }
+  ]
+}

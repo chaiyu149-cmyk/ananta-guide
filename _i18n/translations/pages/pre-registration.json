@@ -300,6 +300,16 @@
       "zh-Hant": "保留確認信；若獎勵延遲，這是最簡單的註冊證明。"
     },
     {
+      "en": "Looking for gift codes instead of milestone rewards? See the <a class=\"inline\" href=\"../codes.html\">ANANTA codes tracker</a> for reported codes, verification status, redemption steps and the official reward ladder.",
+      "ja": "マイルストーン報酬ではなく交換コードを探していますか？ <a class=\"inline\" href=\"../codes.html\">ANANTAコード追跡</a>で、報告されたコード、検証状況、交換手順、公式報酬一覧を確認できます。",
+      "ko": "마일스톤 보상이 아니라 교환 코드를 찾고 계신가요? <a class=\"inline\" href=\"../codes.html\">ANANTA 코드 추적</a>에서 제보 코드, 검증 상태, 교환 단계와 공식 보상 목록을 확인하세요.",
+      "de": "Suchst du statt Meilensteinbelohnungen nach Geschenkcodes? Im <a class=\"inline\" href=\"../codes.html\">ANANTA-Code-Tracker</a> findest du gemeldete Codes, Prüfstatus, Einlöseschritte und die offizielle Belohnungsliste.",
+      "fr": "Vous cherchez des codes cadeaux plutôt que des récompenses par paliers ? Consultez le <a class=\"inline\" href=\"../codes.html\">suivi des codes ANANTA</a> pour les codes signalés, leur statut, la procédure d’échange et la liste officielle des récompenses.",
+      "es": "¿Buscas códigos de regalo en lugar de recompensas por hitos? Consulta el <a class=\"inline\" href=\"../codes.html\">seguimiento de códigos de ANANTA</a> con códigos notificados, estado de verificación, pasos de canje y la escala oficial de recompensas.",
+      "pt-BR": "Procurando códigos de presente em vez de recompensas por metas? Veja o <a class=\"inline\" href=\"../codes.html\">rastreador de códigos ANANTA</a> com códigos relatados, status de verificação, passos de resgate e a lista oficial de recompensas.",
+      "zh-Hant": "想找的是兌換碼而不是里程碑獎勵？請查看 <a class=\"inline\" href=\"../codes.html\">ANANTA 兌換碼追蹤頁</a>，整理了回報代碼、驗證狀態、兌換步驟與官方獎勵階梯。"
+    },
+    {
       "en": "Never share credentials",
       "ja": "認証情報を絶対に共有しない",
       "ko": "로그인 정보를 공유하지 마세요",

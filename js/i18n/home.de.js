@@ -66,7 +66,7 @@ window.ANANTA_HOME_I18N = {
       "p:4": "Anleitungen",
       "p:7": "Datenschutzerklärung",
       "p:8": "Nutzungsbedingungen",
-      "p:12": "Interaktive Karte",
+      "p:13": "Interaktive Karte",
       "q:0": "Wann erscheint ANANTA?",
       "q:1": "Ist ANANTA kostenlos? Gibt es Gacha?",
       "q:2": "PC-Anforderungen?",
@@ -140,7 +140,8 @@ window.ANANTA_HOME_I18N = {
       "e:4": "Video official",
       "e:5": "Video official",
       "e:6": "Video official",
-      "e:7": "Video official"
+      "e:7": "Video official",
+      "p:12": "Page Codes & rewards"
     }
   }
 };
