@@ -14,6 +14,7 @@ import {
   strengthenStructuredData
 } from './seo-shared.mjs';
 import { enhanceSeoContent } from './seo-content.mjs';
+import { applyNewsJsonLd, applyNewsMetaOverrides, enhanceNewsArticle } from './news-content.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -336,6 +337,7 @@ function localizeJsonLd(html, locale, meta, canonical, sourcePath = '') {
           node.description = meta.description;
           node.inLanguage = locale.code === 'zh-Hant' ? 'zh-Hant' : locale.code;
         }
+        applyNewsJsonLd(node, sourcePath);
       }
       const faqNodes = extractFaqNodes(html);
       nodes.push(...faqNodes);
@@ -426,6 +428,25 @@ function applyChrome(html, locale) {
       } else {
         next = setAnchorByHrefSuffix(next, href, t[key]);
       }
+    }
+    return next;
+  });
+
+  const crumbLinks = {
+    'index.html': 'crumb.home',
+    'guides.html': 'nav.guides',
+    'characters.html': 'nav.characters',
+    'map.html': 'nav.world',
+    'vehicles.html': 'nav.vehicles',
+    'weapons.html': 'nav.weapons',
+    'tools.html': 'nav.tools',
+    'codes.html': 'nav.codes',
+    'news.html': 'nav.news'
+  };
+  html = replaceInSection(html, /<nav\b[^>]*class="[^"]*\bcrumb\b[^"]*"[^>]*>[\s\S]*?<\/nav>/i, (section) => {
+    let next = section;
+    for (const [href, key] of Object.entries(crumbLinks)) {
+      next = setAnchorByHrefSuffix(next, href, t[key]);
     }
     return next;
   });
@@ -537,6 +558,7 @@ function buildPage(page, template, locale) {
   const sourcePath = page.source.replace(/\\/g, '/');
   const meta = page.meta[locale.code];
   if (!meta) throw new Error(`Missing meta.${locale.code} for ${sourcePath}`);
+  applyNewsMetaOverrides(meta, sourcePath, locale.code);
 
   let html = template;
   const prefix = rootPrefix(sourcePath, locale);
@@ -580,6 +602,7 @@ function buildPage(page, template, locale) {
     meta,
     homeLabel: toolsByLocale[locale.code]?.['crumb.home'] || 'Home'
   });
+  html = enhanceNewsArticle(html, { sourcePath, locale });
 
   const canonical = pageUrl(sourcePath, locale);
   html = localizeJsonLd(html, locale, meta, canonical, sourcePath);

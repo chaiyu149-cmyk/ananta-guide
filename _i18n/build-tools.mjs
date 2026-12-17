@@ -13,6 +13,7 @@ import {
   normalizeSemanticHtml,
   strengthenStructuredData
 } from './seo-shared.mjs';
+import { enhanceToolsContent } from './tools-content.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -173,6 +174,7 @@ function buildPage(locale) {
   html = localizeJsonLd(html, locale, dictionary);
   html = ensureAboutFooterLink(html, dictionary['footer.aboutTitle']);
   html = normalizeSemanticHtml(html);
+  html = enhanceToolsContent(html, { locale });
   html = html.replace(/\s+data-i18n(?:-[a-z]+)?="[^"]*"/g, '');
 
   const canonical = pageUrl(locale);
