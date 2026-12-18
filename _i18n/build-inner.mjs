@@ -15,6 +15,7 @@ import {
 } from './seo-shared.mjs';
 import { enhanceSeoContent } from './seo-content.mjs';
 import { enhanceLaunchRefresh } from './launch-refresh-content.mjs';
+import { enhanceCharacterDossier, enhanceStoreOffer } from './launch-dossier-content.mjs';
 import { applyNewsJsonLd, applyNewsMetaOverrides, enhanceNewsArticle } from './news-content.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -605,6 +606,8 @@ function buildPage(page, template, locale) {
   });
   html = enhanceNewsArticle(html, { sourcePath, locale });
   html = enhanceLaunchRefresh(html, { sourcePath, locale, meta });
+  html = enhanceStoreOffer(html, { sourcePath, locale });
+  html = enhanceCharacterDossier(html, { sourcePath, locale, meta });
 
   const canonical = pageUrl(sourcePath, locale);
   html = localizeJsonLd(html, locale, meta, canonical, sourcePath);
