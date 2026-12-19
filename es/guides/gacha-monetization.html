@@ -31,9 +31,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../css/base.css?v=20261219-mobile-density-1">
+<link rel="stylesheet" href="../../css/base.css?v=20261219-hero-context-8">
 <link rel="stylesheet" href="../../css/i18n.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Sitio independiente de guías y base de datos creado por fans para jugadores de ANANTA.","inLanguage":"es","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"Seguimiento de gacha y monetización","description":"La gran pregunta antes del lanzamiento es si ANANTA tendrá gacha de personajes. La respuesta anunciada es no, pero aún hay extras de pago.","inLanguage":"es","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"Seguimiento de gacha y monetización"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://anantacompass.com/es/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://anantacompass.com/es/guides"},{"@type":"ListItem","position":3,"name":"Seguimiento de gacha y monetización","item":"https://anantacompass.com/es/guides/gacha-monetization"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Sitio independiente de guías y base de datos creado por fans para jugadores de ANANTA.","inLanguage":"es","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"Seguimiento de gacha y monetización","description":"La gran pregunta antes del lanzamiento es si ANANTA tendrá gacha de personajes. La respuesta anunciada es no, pero aún hay extras de pago.","inLanguage":"es","datePublished":"2026-12-13T00:00:00+08:00","dateModified":"2026-12-19T00:00:00+08:00","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"Seguimiento de gacha y monetización"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿ANANTA es un juego gacha?","acceptedAnswer":{"@type":"Answer","text":"Las entrevistas indican que no hay gacha de personajes. Esto no prueba que todos los objetos futuros sean no aleatorios ni que no existan paquetes."}},{"@type":"Question","name":"¿Todos los personajes son gratuitos?","acceptedAnswer":{"@type":"Answer","text":"El modelo reportado es desbloqueo jugando. Las misiones y excepciones deben confirmarse en la versión global."}},{"@type":"Question","name":"¿Habrá pase de batalla?","acceptedAnswer":{"@type":"Answer","text":"Se reportó un pase de temporada en estudio, sin precio ni calendario confirmado."}},{"@type":"Question","name":"¿El Supply Pack de PlayStation es pay-to-win?","acceptedAnswer":{"@type":"Answer","text":"Incluye recursos iniciales y consumibles, no un personaje exclusivo confirmado. Es un paquete de conveniencia, no acceso obligatorio."}},{"@type":"Question","name":"¿Hay que rerollear por personajes?","acceptedAnswer":{"@type":"Answer","text":"Sin banner de personajes, el reroll no funciona como en un RPG gacha."}}]},{"@type":"HowTo","name":"Lista antes de comprar","description":"Úsala cuando estén disponibles la tienda real y los paquetes de plataforma.","step":[{"@type":"HowToStep","text":"Identifica si es cosmético, consumible, moneda, pase o paquete."},{"@type":"HowToStep","text":"Verifica plataforma y propiedad con progresión cruzada."},{"@type":"HowToStep","text":"Lee probabilidades y duplicados si hay recompensas aleatorias."},{"@type":"HowToStep","text":"Compara consumibles de pago con códigos y recompensas gratuitas."},{"@type":"HowToStep","text":"Evita vendedores externos y compartir cuentas."},{"@type":"HowToStep","text":"Guarda recibo, descripción y marca de tiempo."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://anantacompass.com/es/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://anantacompass.com/es/guides"},{"@type":"ListItem","position":3,"name":"Seguimiento de gacha y monetización","item":"https://anantacompass.com/es/guides/gacha-monetization"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/es/guides/gacha-monetization">
   <script>
@@ -62,18 +62,32 @@
       <span class="brand-txt">ANANTA<small>Guide Hub · Terminal de campo</small></span>
     </a>
     <button class="menubtn" id="menuBtn" aria-label="Alternar menú">☰</button>
-    <nav id="nav">
+    <nav id="nav" aria-label="Primary">
       <a href="../guides">Guías</a>
-      <a href="../characters">Personajes y facciones</a>
-      <a href="../map">Mapa interactivo</a>
-      <a href="../vehicles">Vehículos</a>
-      <a href="../weapons">Armas</a>
-      <a href="../tools">Herramientas</a>
+      <div class="nav-menu" id="navDatabase">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../database">Base de datos</a>
+        <button class="nav-caret" type="button" aria-label="Base de datos" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navDatabase-panel">
+        <div class="nav-simple-grid"><a href="../characters">Personajes y facciones</a><a href="../vehicles">Vehículos</a><a href="../weapons">Armas</a></div>
+      </div>
+    </div>
+      <div class="nav-menu" id="navTools">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../tools">Herramientas</a>
+        <button class="nav-caret" type="button" aria-label="Herramientas" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navTools-panel">
+        <div class="nav-simple-grid"><a href="../map">Mapa interactivo</a><a href="../team-builder">Squad Builder</a><a href="../tier-list">Tablero de evidencia</a></div>
+      </div>
+    </div>
       <a href="../codes">Códigos</a>
       <a href="../news">Noticias</a>
     </nav>
     <div class="htools">
       <div id="langSwitcher" class="lang-switch"><details><summary>Español</summary><div class="lang-list"><a href="../../guides/gacha-monetization" hreflang="en">English</a><a href="../../ja/guides/gacha-monetization" hreflang="ja">日本語</a><a href="../../ko/guides/gacha-monetization" hreflang="ko">한국어</a><a href="../../de/guides/gacha-monetization" hreflang="de">Deutsch</a><a href="../../fr/guides/gacha-monetization" hreflang="fr">Français</a><a href="gacha-monetization" hreflang="es" aria-current="page">Español</a><a href="../../pt-br/guides/gacha-monetization" hreflang="pt-BR">Português (Brasil)</a><a href="../../zh-hant/guides/gacha-monetization" hreflang="zh-TW">繁體中文</a></div></details></div>
+      <div class="search"><input id="siteSearch" type="search" placeholder="Buscar ANANTA…" aria-label="Buscar en ANANTA Guide Hub" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="srchPop"></div>
       <button class="tbtn" id="themeBtn" aria-label="Cambiar al modo diurno" title="Cambiar al modo diurno">
         <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
         <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -123,6 +137,29 @@
     </article>
   </div>
 </section>
+
+<section class="catblock guide-depth" data-guide-depth="monetization">
+ <div class="wrap"><div class="prose">
+  <h2 id="spending-map">Qué se sabe sobre la monetización de ANANTA</h2>
+  <figure style="margin:22px 0"><img src="../../assets/guide-gacha.webp" alt="Pantalla de personalización de trajes y tienda de ANANTA." width="1280" height="720" loading="lazy" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line2)"></figure>
+  <p>El dato más claro es que los personajes jugables no se obtienen en banners. Esto no significa que no haya artículos de pago: cosméticos, posibles pases, paquetes de plataforma y consumibles deben evaluarse por separado.</p>
+  <div class="tblwrap"><table class="dt"><thead><tr><th>Categoría</th><th>Información pública</th><th>Qué comprobar</th></tr></thead><tbody><tr><td><strong>Personajes</strong></td><td>Las entrevistas describen desbloqueo por historia, encuentros urbanos y relaciones, no por gacha de personajes.</td><td>Verifica misiones exactas, exclusividad de eventos y reglas posteriores al lanzamiento.</td></tr><tr><td><strong>Cosméticos</strong></td><td>Se mencionan ropa, muebles, personalización de vehículos y posible contenido de vivienda.</td><td>Comprueba si afecta al juego, vinculación a cuenta o plataforma, duración e intercambio.</td></tr><tr><td><strong>Pase de temporada</strong></td><td>Se mencionó como algo en estudio, no como función final confirmada.</td><td>No des por confirmados precio, duración o recompensas antes de la tienda oficial.</td></tr><tr><td><strong>Paquetes y consumibles</strong></td><td>Las tiendas pueden incluir consumibles, moneda o mejoras. El Pre-Order Supply Pack de PlayStation es un ejemplo de pago y no es necesario para jugar.</td><td>Separa conveniencia de poder permanente, personajes exclusivos o acceso a historia.</td></tr><tr><td><strong>Compras aleatorias</strong></td><td>No hay banner de personajes, pero otros objetos pueden usar probabilidades.</td><td>Lee probabilidades, piedad, conversión de duplicados y reembolsos.</td></tr></tbody></table></div>
+  <h3 id="purchase-checklist">Lista antes de comprar</h3>
+  <p>Úsala cuando estén disponibles la tienda real y los paquetes de plataforma.</p>
+  <ol data-howto="Lista antes de comprar" data-howto-description="Úsala cuando estén disponibles la tienda real y los paquetes de plataforma."><li>Identifica si es cosmético, consumible, moneda, pase o paquete.</li><li>Verifica plataforma y propiedad con progresión cruzada.</li><li>Lee probabilidades y duplicados si hay recompensas aleatorias.</li><li>Compara consumibles de pago con códigos y recompensas gratuitas.</li><li>Evita vendedores externos y compartir cuentas.</li><li>Guarda recibo, descripción y marca de tiempo.</li></ol>
+  <p>Reclutamiento: <a class="inline" href="character-unlocks">guía de desbloqueo</a>; reroll: <a class="inline" href="reroll-guide">explicación de reroll</a>; recompensas: <a class="inline" href="../codes">códigos y recompensas</a>; propiedad entre plataformas: <a class="inline" href="crossplay-cross-save">guía de progresión cruzada</a>.</p>
+  <h2 id="monetization-sources">Fuentes y notas de verificación</h2>
+  <p>Fuentes: resúmenes de entrevistas, sitio oficial y página verificada de PlayStation Store. Precios, contenidos y disponibilidad regional pueden cambiar.</p>
+  <p class="launch-sources"><strong>Fuentes y notas de verificación:</strong>
+   <a href="https://www.icy-veins.com/other-games/news/ananta-devs-reveal-new-details-in-tgs-2025-interviews/" target="_blank" rel="noopener noreferrer">Resumen de entrevista</a> ·
+   <a href="https://www.anantagame.com/" target="_blank" rel="noopener noreferrer">Sitio oficial</a> ·
+   <a href="https://store.playstation.com/en-us/product/HP7588-PPSA18051_00-0779737801174498" target="_blank" rel="noopener noreferrer">Ficha de PlayStation Store</a>
+  </p>
+ </div></div>
+</section>
+<section id="faq-preview" class="catblock seo-faq" data-guide-depth="monetization-faq">
+ <div class="wrap"><div class="sec-head rv"><div><h2 id="monetization-faq">FAQ de gacha y gasto</h2><p>Separamos los sistemas declarados de los términos de tienda que pueden cambiar.</p></div></div><div class="answers"><div class="ans rv"><h3>¿ANANTA es un juego gacha?</h3><p>Las entrevistas indican que no hay gacha de personajes. Esto no prueba que todos los objetos futuros sean no aleatorios ni que no existan paquetes.</p></div><div class="ans rv"><h3>¿Todos los personajes son gratuitos?</h3><p>El modelo reportado es desbloqueo jugando. Las misiones y excepciones deben confirmarse en la versión global.</p></div><div class="ans rv"><h3>¿Habrá pase de batalla?</h3><p>Se reportó un pase de temporada en estudio, sin precio ni calendario confirmado.</p></div><div class="ans rv"><h3>¿El Supply Pack de PlayStation es pay-to-win?</h3><p>Incluye recursos iniciales y consumibles, no un personaje exclusivo confirmado. Es un paquete de conveniencia, no acceso obligatorio.</p></div><div class="ans rv"><h3>¿Hay que rerollear por personajes?</h3><p>Sin banner de personajes, el reroll no funciona como en un RPG gacha.</p></div></div></div>
+</section>
 </main>
 <footer>
   <div class="wrap">
@@ -140,7 +177,7 @@
         <ul class="footer-link-list"><li><a href="../">Inicio</a></li><li><a href="https://www.anantagame.com/" target="_blank" rel="noopener">Sitio web oficial</a></li><li><a href="../corrections-sources">Correcciones y fuentes</a></li><li><a href="../about">Acerca de este sitio</a></li><li><a href="../privacy-policy">Política de privacidad</a></li><li><a href="../terms-of-service">Términos del servicio</a></li><li><a href="../contact">Contáctanos</a></li></ul>
       </div>
     </div>
-    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contacto: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Última actualización: 13 de diciembre de 2026.</span></div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contacto: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Última actualización: 19 de diciembre de 2026.</span></div>
   </div>
 </footer>
 <dialog class="vm" id="videoModal" aria-label="Video player">
@@ -153,8 +190,8 @@
 </dialog>
 <script src="../../js/i18n/home.es.js"></script>
 <script src="../../js/data.js"></script>
-<script src="../../js/main.js?v=20261219-mobile-density-1"></script>
+<script src="../../js/main.js?v=20261219-hero-context-8"></script>
 <script src="../../js/search-index.js"></script>
-<script src="../../js/search.js?v=20261219-mobile-density-1"></script>
+<script src="../../js/search.js?v=20261219-hero-context-8"></script>
 </body>
 </html>

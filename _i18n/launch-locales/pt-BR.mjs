@@ -40,7 +40,7 @@ export default {
 <section class="catblock launch-refresh" data-launch-refresh="release-time">
   <div class="wrap"><div class="prose">
     <h2 id="launch-time">Horário de lançamento, pré-download e espaço de instalação</h2>
-    <div class="note warn"><span class="ntitle">O horário da loja não é necessariamente a abertura dos servidores</span>Na verificação de 17 de dezembro de 2026, a página da PlayStation Store exibia 15 de janeiro de 2027, 02:00 UTC. Outras lojas ou páginas regionais podem mostrar horários locais diferentes, e a abertura final dos servidores ainda não foi confirmada. A tabela converte o horário atual da PlayStation, mas não é um anúncio garantido de desbloqueio.</div>
+    <div class="note warn"><span class="ntitle">O horário da loja não é necessariamente a abertura dos servidores</span>Na verificação de 19 de dezembro de 2026, a página da PlayStation Store exibia 15 de janeiro de 2027, 02:00 UTC. Outras lojas ou páginas regionais podem mostrar horários locais diferentes, e a abertura final dos servidores ainda não foi confirmada. A tabela converte o horário atual da PlayStation, mas não é um anúncio garantido de desbloqueio.</div>
     <div class="tblwrap"><table class="dt">
       <thead><tr><th>Fuso</th><th>Conversão de 02:00 UTC</th></tr></thead>
       <tbody>
@@ -59,12 +59,12 @@ export default {
       <tbody>
         <tr><td><strong>Steam/instalador oficial de PC</strong></td><td>A página da Steam consultada não informa data de pré-download.</td><td>Os campos de CPU e GPU seguem TBD. Fontes terceiras/TapTap citam como referência 40 GB mínimo e 100 GB recomendado; reserve espaço para o patch do primeiro dia.</td></tr>
         <tr><td><strong>PS5</strong></td><td>A página da PlayStation não mostra horário de pré-download.</td><td>O jogo base é gratuito e o pacote de suprimentos é opcional. A página indica melhoria para PS5 Pro e conexão obrigatória, mas não o tamanho final.</td></tr>
-        <tr><td><strong>iPhone/iPad</strong></td><td>A pré-venda na App Store pode variar por região.</td><td>O pacote inicial tem cerca de 1,3–1,4 GB; recursos e atualizações adicionais podem ser baixados depois.</td></tr>
+        <tr><td><strong>iPhone/iPad</strong></td><td>A pré-venda na App Store pode variar por região.</td><td>O valor na App Store pode corresponder ao pacote inicial; recursos adicionais no primeiro início e atualizações podem aumentar o tamanho final. Nenhum tamanho final do iOS foi confirmado oficialmente.</td></tr>
         <tr><td><strong>Android</strong></td><td>O pré-registro está disponível em regiões compatíveis; o pré-download não foi confirmado.</td><td>Requisitos finais de aparelhos, versão do Android e tamanho não foram publicados.</td></tr>
       </tbody>
     </table></div>
     <p>Hardware e ajustes: <a href="pc-requirements.html">requisitos de PC</a>; conta e salvamento: <a href="crossplay-cross-save.html">rastreador cross-save</a>; recompensas: <a href="../codes.html">códigos</a>.</p>
-    <p class="launch-sources"><strong>Fontes principais:</strong> <a href="https://www.playstation.com/zh-hans-cn/games/ananta/" target="_blank" rel="noopener noreferrer">PlayStation Store</a> · <a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer">Steam</a> · <a href="https://www.anantagame.com/" target="_blank" rel="noopener noreferrer">Site oficial</a></p>
+    <p class="launch-sources"><strong>Fontes principais:</strong> <a href="https://store.playstation.com/en-us/product/HP7588-PPSA18051_00-0779737801174498" target="_blank" rel="noopener noreferrer">PlayStation Store</a> · <a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer">Steam</a> · <a href="https://www.anantagame.com/" target="_blank" rel="noopener noreferrer">Site oficial</a></p>
   </div></div>
 </section>
 <section id="faq-preview" class="catblock seo-faq" data-launch-refresh="faq">
@@ -84,7 +84,7 @@ export default {
     <h2 id="launch-week-check">Verificação de compatibilidade na semana de lançamento</h2>
     <p>A tabela de especificações continua sendo uma referência, não um benchmark final. Antes de comprar hardware ou concluir algo sobre Steam Deck, confira os status abaixo.</p>
     <div class="tblwrap"><table class="dt">
-      <thead><tr><th>Pergunta</th><th>Status em 17 de dezembro de 2026</th><th>O que conferir no lançamento</th></tr></thead>
+      <thead><tr><th>Pergunta</th><th>Status em 19 de dezembro de 2026</th><th>O que conferir no lançamento</th></tr></thead>
       <tbody>
         <tr><td><strong>Requisitos finais da Steam</strong></td><td>A Steam mostra Windows 10/11 64-bit, mas CPU e GPU seguem TBD.</td><td>Especificações da Steam, notas de drivers e tamanho real do patch.</td></tr>
         <tr><td><strong>Dados do TapTap/testes</strong></td><td>Terceiros citam como referência GTX 1060/16 GB/40 GB mínimo e RTX 3080/32 GB/100 GB recomendado.</td><td>Correspondência com a versão global e exigência explícita de SSD.</td></tr>
@@ -123,7 +123,7 @@ export default {
     </table></div>
     <div class="note warn"><span class="ntitle">Uma tag multiplayer não prova transferência de salvamento</span>A categoria da Steam indica possíveis funções online, mas não transferência de progresso, personagens, visuais ou moeda paga.</div>
     <p>Antes de escolher a plataforma: <a href="release-date-platforms.html">rastreador de lançamento</a>; recompensas com possíveis limites: <a href="../codes.html">códigos</a>.</p>
-    <p class="launch-sources"><strong>Fontes principais:</strong> <a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer">Steam</a> · <a href="https://www.playstation.com/zh-hans-cn/games/ananta/" target="_blank" rel="noopener noreferrer">PlayStation Store</a></p>
+    <p class="launch-sources"><strong>Fontes principais:</strong> <a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer">Steam</a> · <a href="https://store.playstation.com/en-us/product/HP7588-PPSA18051_00-0779737801174498" target="_blank" rel="noopener noreferrer">PlayStation Store</a></p>
   </div></div>
 </section>
 <section id="faq-preview" class="catblock seo-faq" data-launch-refresh="faq">
@@ -140,7 +140,7 @@ export default {
 <section class="catblock launch-refresh" id="verification-policy" data-launch-refresh="codes-policy">
   <div class="wrap"><div class="prose">
     <h2>Política de verificação de códigos</h2>
-    <div class="note warn"><span class="ntitle">Sem teste no jogo antes do lançamento</span>Em 17 de dezembro de 2026, o cliente público ainda não inclui um sistema de resgate. Códigos marcados como disponíveis em sites terceiros não são oficialmente verificados; eles permanecem como relatos até confirmação oficial ou resgate bem-sucedido no jogo ao vivo.</div>
+    <div class="note warn"><span class="ntitle">Sem teste no jogo antes do lançamento</span>Em 19 de dezembro de 2026, o cliente público ainda não inclui um sistema de resgate. Códigos marcados como disponíveis em sites terceiros não são oficialmente verificados; eles permanecem como relatos até confirmação oficial ou resgate bem-sucedido no jogo ao vivo.</div>
     <p>Um código passa a verificado após resgate bem-sucedido no jogo ao vivo ou publicação em um canal oficial da ANANTA. Expiração, limite regional, uso anterior ou restrição de plataforma podem causar falha.</p>
     <p>Horário de lançamento e pré-download: <a href="guides/release-date-platforms.html">rastreador de lançamento</a>; pré-registro seguro: <a href="guides/pre-registration.html">guia de pré-registro</a>.</p>
   </div></div>

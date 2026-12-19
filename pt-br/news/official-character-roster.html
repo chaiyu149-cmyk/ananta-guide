@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../css/base.css?v=20261219-mobile-density-1">
+<link rel="stylesheet" href="../../css/base.css?v=20261219-hero-context-8">
 <link rel="stylesheet" href="../../css/i18n.css">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Site independente de guias e banco de dados criado por fãs para jogadores de ANANTA.","inLanguage":"pt-BR","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"Gacha de personagens em ANANTA: o que foi dito","description":"O produtor Ash explica por que personagens jogáveis não devem ficar presos a gacha aleatório. Skins, compras possíveis e sistemas não confirmados.","inLanguage":"pt-BR","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"Gacha de personagens em ANANTA: o que foi dito","datePublished":"2026-12-13","dateModified":"2026-12-17"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Haverá gacha de personagens?","acceptedAnswer":{"@type":"Answer","text":"O produtor descreveu a intenção de não bloquear personagens em sorteios aleatórios e oferecer caminhos alternativos."}},{"@type":"Question","name":"Como os personagens serão desbloqueados?","acceptedAnswer":{"@type":"Answer","text":"Por conteúdo ligado à história e à vida dos personagens; condições exatas estão pendentes."}},{"@type":"Question","name":"O jogo é gratuito?","acceptedAnswer":{"@type":"Answer","text":"O gameplay básico foi descrito como gratuito, com cosméticos e conteúdo limitado pagos."}},{"@type":"Question","name":"O que pode ser vendido?","acceptedAnswer":{"@type":"Answer","text":"Skins, trajes limitados e conteúdos especiais de moradia ou veículos."}},{"@type":"Question","name":"Gacha de armas ou veículos foi confirmado?","acceptedAnswer":{"@type":"Answer","text":"Não nas entrevistas citadas."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://anantacompass.com/pt-br/"},{"@type":"ListItem","position":2,"name":"Notícias","item":"https://anantacompass.com/pt-br/news"},{"@type":"ListItem","position":3,"name":"Gacha de personagens em ANANTA: o que foi dito","item":"https://anantacompass.com/pt-br/news/official-character-roster"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
@@ -62,18 +62,32 @@
       <span class="brand-txt">ANANTA<small>Guide Hub · Terminal de campo</small></span>
     </a>
     <button class="menubtn" id="menuBtn" aria-label="Alternar menu">☰</button>
-    <nav id="nav">
+    <nav id="nav" aria-label="Primary">
       <a href="../guides">Guias</a>
-      <a href="../characters">Personagens e facções</a>
-      <a href="../map">Mapa interativo</a>
-      <a href="../vehicles">Veículos</a>
-      <a href="../weapons">Armas</a>
-      <a href="../tools">Ferramentas</a>
+      <div class="nav-menu" id="navDatabase">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../database">Banco de dados</a>
+        <button class="nav-caret" type="button" aria-label="Banco de dados" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navDatabase-panel">
+        <div class="nav-simple-grid"><a href="../characters">Personagens e facções</a><a href="../vehicles">Veículos</a><a href="../weapons">Armas</a></div>
+      </div>
+    </div>
+      <div class="nav-menu" id="navTools">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../tools">Ferramentas</a>
+        <button class="nav-caret" type="button" aria-label="Ferramentas" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navTools-panel">
+        <div class="nav-simple-grid"><a href="../map">Mapa interativo</a><a href="../team-builder">Squad Builder</a><a href="../tier-list">Quadro de evidências</a></div>
+      </div>
+    </div>
       <a href="../codes">Códigos</a>
       <a href="../news">Notícias</a>
     </nav>
     <div class="htools">
       <div id="langSwitcher" class="lang-switch"><details><summary>Português (Brasil)</summary><div class="lang-list"><a href="../../news/official-character-roster" hreflang="en">English</a><a href="../../ja/news/official-character-roster" hreflang="ja">日本語</a><a href="../../ko/news/official-character-roster" hreflang="ko">한국어</a><a href="../../de/news/official-character-roster" hreflang="de">Deutsch</a><a href="../../fr/news/official-character-roster" hreflang="fr">Français</a><a href="../../es/news/official-character-roster" hreflang="es">Español</a><a href="official-character-roster" hreflang="pt-BR" aria-current="page">Português (Brasil)</a><a href="../../zh-hant/news/official-character-roster" hreflang="zh-TW">繁體中文</a></div></details></div>
+      <div class="search"><input id="siteSearch" type="search" placeholder="Pesquisar ANANTA…" aria-label="Pesquisar no ANANTA Guide Hub" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="srchPop"></div>
       <button class="tbtn" id="themeBtn" aria-label="Mudar para o modo diurno" title="Mudar para o modo diurno">
         <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
         <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -169,8 +183,8 @@
 </dialog>
 <script src="../../js/i18n/home.pt-BR.js"></script>
 <script src="../../js/data.js"></script>
-<script src="../../js/main.js?v=20261219-mobile-density-1"></script>
+<script src="../../js/main.js?v=20261219-hero-context-8"></script>
 <script src="../../js/search-index.js"></script>
-<script src="../../js/search.js?v=20261219-mobile-density-1"></script>
+<script src="../../js/search.js?v=20261219-hero-context-8"></script>
 </body>
 </html>

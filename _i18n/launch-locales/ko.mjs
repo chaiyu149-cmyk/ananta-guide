@@ -40,7 +40,7 @@ export default {
 <section class="catblock launch-refresh" data-launch-refresh="release-time">
   <div class="wrap"><div class="prose">
     <h2 id="launch-time">출시 시간, 사전 다운로드 및 설치 용량 상태</h2>
-    <div class="note warn"><span class="ntitle">스토어 시간이 서버 오픈 시간은 아닙니다</span>2026년 12월 17일 확인 시 PlayStation Store 페이지는 2027년 1월 15일 02:00 UTC를 표시했습니다. 다른 스토어나 지역 페이지의 현지 시간은 다를 수 있으며, 최종 서버 오픈 시각은 아직 공지되지 않았습니다. 아래 표는 현재 PlayStation 표시를 변환한 것으로 확정된 해제 공지가 아닙니다.</div>
+    <div class="note warn"><span class="ntitle">스토어 시간이 서버 오픈 시간은 아닙니다</span>2026년 12월 19일 확인 시 PlayStation Store 페이지는 2027년 1월 15일 02:00 UTC를 표시했습니다. 다른 스토어나 지역 페이지의 현지 시간은 다를 수 있으며, 최종 서버 오픈 시각은 아직 공지되지 않았습니다. 아래 표는 현재 PlayStation 표시를 변환한 것으로 확정된 해제 공지가 아닙니다.</div>
     <div class="tblwrap"><table class="dt">
       <thead><tr><th>시간대</th><th>02:00 UTC 변환</th></tr></thead>
       <tbody>
@@ -59,12 +59,12 @@ export default {
       <tbody>
         <tr><td><strong>Steam/공식 PC 런처</strong></td><td>확인한 Steam 페이지에 사전 다운로드 일정이 없습니다.</td><td>Steam CPU·GPU 항목은 TBD입니다. 제3자/TapTap 참고 정보는 최소 40GB, 권장 100GB를 제시하며 첫날 패치 공간도 필요합니다.</td></tr>
         <tr><td><strong>PS5</strong></td><td>PlayStation 페이지에 사전 다운로드 시간이 없습니다.</td><td>기본 게임은 무료이며 유료 보급 팩은 선택 사항입니다. PS5 Pro 강화와 온라인 연결이 표시되지만 최종 용량은 미공개입니다.</td></tr>
-        <tr><td><strong>iPhone/iPad</strong></td><td>지역별 App Store 사전주문 가능 여부가 다를 수 있습니다.</td><td>초기 스토어 패키지는 약 1.3–1.4GB이며 이후 추가 리소스나 업데이트로 더 커질 수 있습니다.</td></tr>
+        <tr><td><strong>iPhone/iPad</strong></td><td>지역별 App Store 사전주문 가능 여부가 다를 수 있습니다.</td><td>App Store에 표시되는 것은 초기 앱 패키지일 수 있으며, 첫 실행 후 추가 리소스와 업데이트로 최종 용량이 늘어날 수 있습니다. 최종 iOS 용량은 공식적으로 확인되지 않았습니다.</td></tr>
         <tr><td><strong>Android</strong></td><td>지원 지역에서 사전등록이 가능하지만 사전 다운로드는 미확정입니다.</td><td>최종 기기 요구사항, Android 버전 및 용량이 공개되지 않았습니다.</td></tr>
       </tbody>
     </table></div>
     <p>하드웨어와 설정은 <a href="pc-requirements.html">PC 사양 가이드</a>, 계정과 저장 진행은 <a href="crossplay-cross-save.html">크로스 세이브 추적</a>, 출시 보상은 <a href="../codes.html">코드 페이지</a>를 확인하세요.</p>
-    <p class="launch-sources"><strong>주요 출처:</strong> <a href="https://www.playstation.com/zh-hans-cn/games/ananta/" target="_blank" rel="noopener noreferrer">PlayStation Store</a> · <a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer">Steam</a> · <a href="https://www.anantagame.com/" target="_blank" rel="noopener noreferrer">공식 사이트</a></p>
+    <p class="launch-sources"><strong>주요 출처:</strong> <a href="https://store.playstation.com/en-us/product/HP7588-PPSA18051_00-0779737801174498" target="_blank" rel="noopener noreferrer">PlayStation Store</a> · <a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer">Steam</a> · <a href="https://www.anantagame.com/" target="_blank" rel="noopener noreferrer">공식 사이트</a></p>
   </div></div>
 </section>
 <section id="faq-preview" class="catblock seo-faq" data-launch-refresh="faq">
@@ -84,7 +84,7 @@ export default {
     <h2 id="launch-week-check">출시 주간 호환성 체크</h2>
     <p>기존 사양표는 최종 벤치마크가 아니라 참고 자료입니다. 하드웨어 업그레이드나 Steam Deck 지원을 판단하기 전에 다음 상태를 확인하세요.</p>
     <div class="tblwrap"><table class="dt">
-      <thead><tr><th>질문</th><th>2026년 12월 17일 상태</th><th>출시 시 재확인 항목</th></tr></thead>
+      <thead><tr><th>질문</th><th>2026년 12월 19일 상태</th><th>출시 시 재확인 항목</th></tr></thead>
       <tbody>
         <tr><td><strong>최종 Steam PC 사양</strong></td><td>Steam은 64비트 Windows 10/11을 표시하지만 CPU와 GPU는 TBD입니다.</td><td>출시일 Steam 사양, 드라이버 안내, 실제 업데이트 용량.</td></tr>
         <tr><td><strong>TapTap/테스트 사양</strong></td><td>제3자가 정리한 참고값은 최소 GTX 1060·16GB·40GB, 권장 RTX 3080·32GB·100GB입니다.</td><td>글로벌 정식 버전 일치 여부와 SSD 필수 표기.</td></tr>
@@ -123,7 +123,7 @@ export default {
     </table></div>
     <div class="note warn"><span class="ntitle">스토어 멀티플레이 태그가 저장 이전을 증명하지 않습니다</span>온라인 기능 표시만으로 스토리 진행, 캐릭터, 스킨, 유료 재화의 기기 간 이동이 보장되지 않습니다.</div>
     <p>플랫폼 선택 전 <a href="release-date-platforms.html">출시 추적 페이지</a>를, 지역이나 플랫폼 제한이 있을 수 있는 보상은 <a href="../codes.html">코드 페이지</a>를 확인하세요.</p>
-    <p class="launch-sources"><strong>주요 출처:</strong> <a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer">Steam</a> · <a href="https://www.playstation.com/zh-hans-cn/games/ananta/" target="_blank" rel="noopener noreferrer">PlayStation Store</a></p>
+    <p class="launch-sources"><strong>주요 출처:</strong> <a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer">Steam</a> · <a href="https://store.playstation.com/en-us/product/HP7588-PPSA18051_00-0779737801174498" target="_blank" rel="noopener noreferrer">PlayStation Store</a></p>
   </div></div>
 </section>
 <section id="faq-preview" class="catblock seo-faq" data-launch-refresh="faq">
@@ -140,7 +140,7 @@ export default {
 <section class="catblock launch-refresh" id="verification-policy" data-launch-refresh="codes-policy">
   <div class="wrap"><div class="prose">
     <h2>출시 코드 검증 원칙</h2>
-    <div class="note warn"><span class="ntitle">출시 전 게임 내 검증은 불가능합니다</span>2026년 12월 17일 현재 공개 출시 클라이언트에 코드 입력 기능이 없습니다. 제3자 페이지에서 “사용 가능”으로 표시된 코드도 공식 확인을 받은 것은 아니며, 공식 발표나 실제 게임 내 입력 성공 전까지는 보고된 추적 정보로만 취급합니다.</div>
+    <div class="note warn"><span class="ntitle">출시 전 게임 내 검증은 불가능합니다</span>2026년 12월 19일 현재 공개 출시 클라이언트에 코드 입력 기능이 없습니다. 제3자 페이지에서 “사용 가능”으로 표시된 코드도 공식 확인을 받은 것은 아니며, 공식 발표나 실제 게임 내 입력 성공 전까지는 보고된 추적 정보로만 취급합니다.</div>
     <p>코드가 “검증됨”으로 이동하는 기준은 라이브 게임에서 성공적으로 입력되었거나 ANANTA 공식 채널에서 공개된 경우입니다. 만료, 지역 제한, 사용됨, 플랫폼 제한으로 입력이 실패할 수 있습니다.</p>
     <p>출시 시간과 사전 다운로드는 <a href="guides/release-date-platforms.html">출시 추적 페이지</a>, 안전한 사전등록 절차는 <a href="guides/pre-registration.html">사전등록 가이드</a>를 확인하세요.</p>
   </div></div>

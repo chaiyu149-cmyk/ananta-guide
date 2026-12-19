@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../css/base.css?v=20261219-mobile-density-1">
+<link rel="stylesheet" href="../../css/base.css?v=20261219-hero-context-8">
 <link rel="stylesheet" href="../../css/i18n.css">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"由粉絲製作的獨立 ANANTA 玩家攻略與資料網站。","inLanguage":"zh-Hant","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"PC 版宣布支援 DLSS 4.5","description":"Gamescom 宣傳資料同時附上 PC 技術說明：ANANTA 將支援 NVIDIA DLSS 4.5。","inLanguage":"zh-Hant","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"PC 版宣布支援 DLSS 4.5","datePublished":"2026-08-27","dateModified":"2026-12-17"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ANANTA 會支援 DLSS 4.5 嗎？","acceptedAnswer":{"@type":"Answer","text":"會。ANANTA 官方於 2026 年 8 月 27 日宣布，遊戲將從 DLSS 4 升級為 DLSS 4.5，包含超解析度與動態多影格生成。"}},{"@type":"Question","name":"DLSS 4.5 能保證 ANANTA 提高多少 FPS 嗎？","acceptedAnswer":{"@type":"Answer","text":"公告沒有提供具體增幅。實際效果會隨顯卡、解析度、DLSS 模式、光追設定、CPU 效能與遊戲最佳化程度而變化。"}},{"@type":"Question","name":"哪些顯卡可以使用動態多影格生成？","acceptedAnswer":{"@type":"Answer","text":"ANANTA 最終功能矩陣尚未公布。NVIDIA 將其 App 中的動態多影格生成覆蓋功能描述為 RTX 50 系列功能；一般 DLSS 超解析度則對應 GeForce RTX GPU。"}},{"@type":"Question","name":"ANANTA 會有光線追蹤嗎？","acceptedAnswer":{"@type":"Answer","text":"官方公告提到具備光線追蹤效果的遊戲世界，但沒有逐項說明具體光追效果、開關或效能預設。"}},{"@type":"Question","name":"網路上的 ANANTA PC 配備表是官方的嗎？","acceptedAnswer":{"@type":"Answer","text":"在本次更新時，第三方整理的最低與建議配備仍應視為推測。最終規格應以 Steam、官方 PC 啟動器或後續開發商公告為準。"}},{"@type":"Question","name":"DLSS 4.5 會在上市當天推出嗎？","acceptedAnswer":{"@type":"Answer","text":"NVIDIA 以未來加入來描述該整合。雖然全球上市日期目前為 2027 年 1 月 15 日，但開發商尚未確認所有 DLSS 4.5 組件都會在首日提供。"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://anantacompass.com/zh-hant/"},{"@type":"ListItem","position":2,"name":"新聞","item":"https://anantacompass.com/zh-hant/news"},{"@type":"ListItem","position":3,"name":"PC 版宣布支援 DLSS 4.5","item":"https://anantacompass.com/zh-hant/news/dlss-4-5"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
@@ -62,18 +62,32 @@
       <span class="brand-txt">ANANTA<small>攻略中心 · 現場終端</small></span>
     </a>
     <button class="menubtn" id="menuBtn" aria-label="切換選單">☰</button>
-    <nav id="nav">
+    <nav id="nav" aria-label="Primary">
       <a href="../guides">攻略</a>
-      <a href="../characters">角色與陣營</a>
-      <a href="../map">互動地圖</a>
-      <a href="../vehicles">載具</a>
-      <a href="../weapons">武器</a>
-      <a href="../tools">工具</a>
+      <div class="nav-menu" id="navDatabase">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../database">資料庫</a>
+        <button class="nav-caret" type="button" aria-label="資料庫" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navDatabase-panel">
+        <div class="nav-simple-grid"><a href="../characters">角色與陣營</a><a href="../vehicles">載具</a><a href="../weapons">武器</a></div>
+      </div>
+    </div>
+      <div class="nav-menu" id="navTools">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../tools">工具</a>
+        <button class="nav-caret" type="button" aria-label="工具" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navTools-panel">
+        <div class="nav-simple-grid"><a href="../map">互動地圖</a><a href="../team-builder">配隊模擬器</a><a href="../tier-list">角色證據排行</a></div>
+      </div>
+    </div>
       <a href="../codes">兌換碼</a>
       <a href="../news">新聞</a>
     </nav>
     <div class="htools">
       <div id="langSwitcher" class="lang-switch"><details><summary>繁體中文</summary><div class="lang-list"><a href="../../news/dlss-4-5" hreflang="en">English</a><a href="../../ja/news/dlss-4-5" hreflang="ja">日本語</a><a href="../../ko/news/dlss-4-5" hreflang="ko">한국어</a><a href="../../de/news/dlss-4-5" hreflang="de">Deutsch</a><a href="../../fr/news/dlss-4-5" hreflang="fr">Français</a><a href="../../es/news/dlss-4-5" hreflang="es">Español</a><a href="../../pt-br/news/dlss-4-5" hreflang="pt-BR">Português (Brasil)</a><a href="dlss-4-5" hreflang="zh-TW" aria-current="page">繁體中文</a></div></details></div>
+      <div class="search"><input id="siteSearch" type="search" placeholder="搜尋 ANANTA…" aria-label="搜尋 ANANTA Guide Hub" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="srchPop"></div>
       <button class="tbtn" id="themeBtn" aria-label="切換為日間模式" title="切換為日間模式">
         <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
         <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -231,8 +245,8 @@
 </dialog>
 <script src="../../js/i18n/home.zh-Hant.js"></script>
 <script src="../../js/data.js"></script>
-<script src="../../js/main.js?v=20261219-mobile-density-1"></script>
+<script src="../../js/main.js?v=20261219-hero-context-8"></script>
 <script src="../../js/search-index.js"></script>
-<script src="../../js/search.js?v=20261219-mobile-density-1"></script>
+<script src="../../js/search.js?v=20261219-hero-context-8"></script>
 </body>
 </html>

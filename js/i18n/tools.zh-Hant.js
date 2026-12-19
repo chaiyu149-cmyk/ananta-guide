@@ -159,5 +159,12 @@ window.ANANTA_TOOLS_I18N = {
   "bonus.diverse.title": "多元行動團隊",
   "bonus.diverse.desc": "擁有三種以上不同屬性。小隊傷害減免提高 8%。",
   "nav.menu": "切換選單",
-  "footer.contactLabel": "聯絡："
+  "footer.contactLabel": "聯絡：",
+  "nav.database": "資料庫",
+  "db.characters.desc": "可操作角色、勢力與官方設定資料。",
+  "db.vehicles.desc": "汽車、機車、船艇與未來城市運輸工具。",
+  "db.weapons.desc": "槍械、近戰裝備與戰鬥裝備。",
+  "nav.toolsHub": "所有工具",
+  "nav.squadBuilder": "配隊模擬器",
+  "nav.evidenceBoard": "角色證據排行"
 };

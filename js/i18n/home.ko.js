@@ -19,7 +19,7 @@ window.ANANTA_HOME_I18N = {
     "version": 5,
     "names": {
       "g:0": "출시일 및 지원 플랫폼",
-      "g:1": "초보자 가이드: 출시일 전 준비",
+      "g:1": "초보자 가이드: 출시 전 준비",
       "g:2": "리세마라 및 계정 초기화 가이드",
       "g:3": "크로스플레이 및 크로스세이브 추적",
       "g:4": "PC 사양 및 설정",
@@ -76,6 +76,7 @@ window.ANANTA_HOME_I18N = {
       "p:8": "이용약관",
       "p:10": "영상",
       "p:13": "인터랙티브 지도",
+      "p:14": "ANANTA 데이터베이스",
       "q:0": "ANANTA는 언제 출시되나요?",
       "q:1": "ANANTA는 무료인가요? 가챠가 있나요?",
       "q:2": "PC 사양은?",
@@ -153,9 +154,10 @@ window.ANANTA_HOME_I18N = {
       "e:6": "Video official",
       "e:7": "Video official",
       "p:12": "Page Codes & rewards",
-      "p:14": "Page Tools",
-      "p:15": "Tool Team planner",
-      "p:16": "Tool Pre-launch ranking"
+      "p:14": "Page 데이터베이스",
+      "p:15": "Page Tools",
+      "p:16": "Tool Team planner",
+      "p:17": "Tool Pre-launch ranking"
     }
   }
 };

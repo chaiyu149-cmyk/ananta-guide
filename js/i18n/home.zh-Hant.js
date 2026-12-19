@@ -19,7 +19,7 @@ window.ANANTA_HOME_I18N = {
     "version": 5,
     "names": {
       "g:0": "上市日期與平台",
-      "g:1": "新手指南：上市前先了解",
+      "g:1": "新手攻略：上市前準備",
       "g:2": "首抽重刷與帳號重置指南",
       "g:3": "跨平台連線與進度互通追蹤",
       "g:4": "PC 配備需求與設定",
@@ -86,6 +86,7 @@ window.ANANTA_HOME_I18N = {
       "p:8": "服務條款",
       "p:10": "影片",
       "p:13": "互動地圖",
+      "p:14": "ANANTA 資料庫",
       "q:0": "ANANTA 什麼時候上市？",
       "q:1": "ANANTA 免費嗎？有轉蛋嗎？",
       "q:2": "PC 配備需求？",
@@ -95,7 +96,7 @@ window.ANANTA_HOME_I18N = {
     },
     "metas": {
       "g:0": "攻略 上市與平台",
-      "g:1": "攻略 入門",
+      "g:1": "攻略 入門指南",
       "g:2": "攻略 帳號規劃",
       "g:3": "攻略 平台",
       "g:4": "攻略 Performance",
@@ -163,9 +164,10 @@ window.ANANTA_HOME_I18N = {
       "e:6": "Video official",
       "e:7": "Video official",
       "p:12": "Page Codes & rewards",
-      "p:14": "Page Tools",
-      "p:15": "Tool Team planner",
-      "p:16": "Tool Pre-launch ranking"
+      "p:14": "Page 資料庫",
+      "p:15": "Page Tools",
+      "p:16": "Tool Team planner",
+      "p:17": "Tool Pre-launch ranking"
     }
   }
 };

@@ -31,8 +31,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261219-mobile-density-8">
-<link rel="stylesheet" href="../css/squad.css?v=20261219-mobile-density-8">
+<link rel="stylesheet" href="../css/base.css?v=20261219-hero-context-8">
+<link rel="stylesheet" href="../css/squad.css?v=20261219-hero-context-8">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTAプレイヤー向けの独立したファン制作攻略・データサイト。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@context":"https://schema.org","@type":"WebApplication","name":"ANANTAスクワッドビルダー — 4人編成プランナー","description":"4人のANANTA編成を作り、役割範囲とファン制作のコンセプト相性を確認。ローカル保存のみ。","url":"https://anantacompass.com/ja/team-builder","applicationCategory":"GameApplication","operatingSystem":"Web"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://anantacompass.com/ja/"},{"@type":"ListItem","position":2,"name":"ツール","item":"https://anantacompass.com/ja/tools"},{"@type":"ListItem","position":3,"name":"編成ビルダー","item":"https://anantacompass.com/ja/team-builder"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/ja/team-builder">
@@ -62,13 +62,26 @@
       <span class="brand-txt">ANANTA<small>ガイドハブ · フィールドターミナル</small></span>
     </a>
     <button class="menubtn" id="menuBtn" aria-label="メニューを切り替え">☰</button>
-    <nav id="nav">
+    <nav id="nav" aria-label="Primary">
       <a href="guides">ガイド</a>
-      <a href="characters">キャラクター＆勢力</a>
-      <a href="map">インタラクティブマップ</a>
-      <a href="vehicles">乗り物</a>
-      <a href="weapons">武器</a>
-      <a href="tools">ツール</a>
+      <div class="nav-menu" id="navDatabase">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="database">データベース</a>
+        <button class="nav-caret" type="button" aria-label="データベース" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navDatabase-panel">
+        <div class="nav-simple-grid"><a href="characters">キャラクター＆勢力</a><a href="vehicles">乗り物</a><a href="weapons">武器</a></div>
+      </div>
+    </div>
+      <div class="nav-menu" id="navTools">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="tools">ツール</a>
+        <button class="nav-caret" type="button" aria-label="ツール" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navTools-panel">
+        <div class="nav-simple-grid"><a href="map">インタラクティブマップ</a><a href="team-builder">スクワッドビルダー</a><a href="tier-list">キャラクター証拠ボード</a></div>
+      </div>
+    </div>
       <a href="codes">コード</a>
       <a href="news">ニュース</a>
     </nav>
@@ -238,9 +251,9 @@
 </dialog>
 <script src="../js/i18n/tools.ja.js"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261219-mobile-density-8"></script>
+<script src="../js/main.js?v=20261219-hero-context-8"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261219-mobile-density-8"></script>
+<script src="../js/search.js?v=20261219-hero-context-8"></script>
 <script src="../js/squad-builder.js?v=20261215-img-fix-7"></script>
 </body>
 </html>

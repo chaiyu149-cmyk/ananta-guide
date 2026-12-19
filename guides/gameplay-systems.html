@@ -31,9 +31,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261219-mobile-density-1">
+<link rel="stylesheet" href="../css/base.css?v=20261219-hero-context-8">
 <link rel="stylesheet" href="../css/i18n.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Independent fan-made guide and database for ANANTA players.","inLanguage":"en","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"Core systems guide","description":"How traversal, combat, jobs, progression and living-city systems connect in ANANTA, with a practical route for your first hours.","inLanguage":"en","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"Core systems guide"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://anantacompass.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://anantacompass.com/guides"},{"@type":"ListItem","position":3,"name":"Core systems guide","item":"https://anantacompass.com/guides/gameplay-systems"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Independent fan-made guide and database for ANANTA players.","inLanguage":"en","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"Core systems guide","description":"How traversal, combat, jobs, progression and living-city systems connect in ANANTA, with a practical route for your first hours.","inLanguage":"en","datePublished":"2026-12-13T00:00:00+08:00","dateModified":"2026-12-19T00:00:00+08:00","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"Core systems guide"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is ANANTA only an action game?","acceptedAnswer":{"@type":"Answer","text":"No. The official pitch combines urban action with jobs, relationships, city activities and RPG progression. Some loops are combat-focused, while others are exploration, service or social content."}},{"@type":"Question","name":"Can you switch characters during combat?","acceptedAnswer":{"@type":"Answer","text":"PlayStation materials describe collaboration and character swapping during missions. Exact limits, cooldowns and permitted encounters should be checked in the release version."}},{"@type":"Question","name":"Do jobs matter if I mainly care about combat?","acceptedAnswer":{"@type":"Answer","text":"Jobs are tied to character identities, stories and progression in official materials, so they can matter beyond optional role-play. Exact combat rewards and rank gates still need live verification."}},{"@type":"Question","name":"Are vehicles required for traversal?","acceptedAnswer":{"@type":"Answer","text":"Vehicles and transit help with horizontal travel, but rooftop, climbing and grapple-style routes are also central. The best option depends on distance, elevation and mission conditions."}},{"@type":"Question","name":"Will preview balance be final?","acceptedAnswer":{"@type":"Answer","text":"Not necessarily. Damage, economy, job rewards, switching rules and unlock timing can change before or after launch. Treat unverified preview numbers as impressions rather than permanent rules."}}]},{"@type":"HowTo","name":"A practical first-hour systems loop","description":"Test the connected systems in this order without treating preview numbers as final.","step":[{"@type":"HowToStep","text":"Finish the opening movement and combat tutorial, then mark one vertical shortcut or rooftop route."},{"@type":"HowToStep","text":"Try an environmental weapon or one martial style in a low-risk fight."},{"@type":"HowToStep","text":"Complete one job loop tied to an available character, such as delivery, patrol or hacking."},{"@type":"HowToStep","text":"In a multi-character mission, switch to the tool matching the route, investigation or combat problem."},{"@type":"HowToStep","text":"Check the quest log for job, reputation, affinity or prerequisite gates before spending scarce materials."},{"@type":"HowToStep","text":"Revisit older areas after gaining new traversal tools; blocked routes may become reachable later."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://anantacompass.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://anantacompass.com/guides"},{"@type":"ListItem","position":3,"name":"Core systems guide","item":"https://anantacompass.com/guides/gameplay-systems"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/guides/gameplay-systems">
   <script>
@@ -62,18 +62,32 @@
       <span class="brand-txt">ANANTA<small>Guide Hub · Field Terminal</small></span>
     </a>
     <button class="menubtn" id="menuBtn" aria-label="Toggle menu">☰</button>
-    <nav id="nav">
+    <nav id="nav" aria-label="Primary">
       <a href="../guides">Guides</a>
-      <a href="../characters">Characters &amp; Factions</a>
-      <a href="../map">Interactive Map</a>
-      <a href="../vehicles">Vehicles</a>
-      <a href="../weapons">Weapons</a>
-      <a href="../tools">Tools</a>
+      <div class="nav-menu" id="navDatabase">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../database">Database</a>
+        <button class="nav-caret" type="button" aria-label="Database" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navDatabase-panel">
+        <div class="nav-simple-grid"><a href="../characters">Characters &amp; Factions</a><a href="../vehicles">Vehicles</a><a href="../weapons">Weapons</a></div>
+      </div>
+    </div>
+      <div class="nav-menu" id="navTools">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../tools">Tools</a>
+        <button class="nav-caret" type="button" aria-label="Tools" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navTools-panel">
+        <div class="nav-simple-grid"><a href="../map">Interactive Map</a><a href="../team-builder">Squad Builder</a><a href="../tier-list">Character Evidence Board</a></div>
+      </div>
+    </div>
       <a href="../codes">Codes</a>
       <a href="../news">News</a>
     </nav>
     <div class="htools">
       <div id="langSwitcher" class="lang-switch"><details><summary>English</summary><div class="lang-list"><a href="gameplay-systems" hreflang="en" aria-current="page">English</a><a href="../ja/guides/gameplay-systems" hreflang="ja">日本語</a><a href="../ko/guides/gameplay-systems" hreflang="ko">한국어</a><a href="../de/guides/gameplay-systems" hreflang="de">Deutsch</a><a href="../fr/guides/gameplay-systems" hreflang="fr">Français</a><a href="../es/guides/gameplay-systems" hreflang="es">Español</a><a href="../pt-br/guides/gameplay-systems" hreflang="pt-BR">Português (Brasil)</a><a href="../zh-hant/guides/gameplay-systems" hreflang="zh-TW">繁體中文</a></div></details></div>
+      <div class="search"><input id="siteSearch" type="search" placeholder="Search ANANTA…" aria-label="Search ANANTA Guide Hub" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="srchPop"></div>
       <button class="tbtn" id="themeBtn" aria-label="Switch to day mode" title="Switch to day mode">
         <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
         <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -100,7 +114,7 @@
       <div class="card"><h2 class="aside-title">More from the hub</h2><div class="minichars"><a href="beginner-guide"><span><b>Beginner guide: before day one</b><small>Getting started</small></span></a><a href="character-unlocks"><span><b>How characters join your crew</b><small>Roster progression</small></span></a><a href="glossary"><span><b>Terminology and glossary</b><small>Chaos, Espers, factions</small></span></a></div></div>
     </aside>
     <article class="prose">
-      <div class="artmeta"><span class="chip2 hi">Guide</span><span class="chip2">Systems</span><span class="when">Updated 13 Dec 2026</span></div>
+      <div class="artmeta"><span class="chip2 hi">Guide</span><span class="chip2">Systems</span><span class="when">Updated 19 Dec 2026</span></div>
       <h2 id="traversal">Traversal</h2>
 
 <div class="vembed">
@@ -136,6 +150,29 @@
     </article>
   </div>
 </section>
+
+<section class="catblock guide-depth" data-guide-depth="gameplay-systems">
+ <div class="wrap"><div class="prose">
+  <h2 id="systems-map">How combat, traversal, jobs and city life connect</h2>
+  <figure style="margin:22px 0"><img src="../assets/gameplay-systems-combat.jpg" alt="A character faces a large armored enemy during a night-time combat encounter in an ANANTA city district." width="1280" height="720" loading="lazy" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line2)"></figure>
+  <p>Official December 2026 gameplay materials present ANANTA as an urban RPG where movement, combat, jobs and character switching are connected. The city is not only a backdrop: delivery, patrol, hacking, exploration and social activities are playable loops tied to character roles and progression.</p>
+  <div class="tblwrap"><table class="dt"><thead><tr><th>System</th><th>Pre-release pattern</th><th>Early priority</th><th>Still version-dependent</th></tr></thead><tbody><tr><td><strong>Traversal</strong></td><td>Parkour, climbing, grapple-like movement, vehicles and transit appear throughout the city.</td><td>Learn one vertical rooftop route and one vehicle option instead of relying only on map travel.</td><td>Stamina, fast travel, vehicle ownership and loading behavior need launch-client confirmation.</td></tr><tr><td><strong>Combat styles</strong></td><td>Kung-fu-inspired combat combines dodging, counters, enemy weapons, terrain objects and character abilities.</td><td>Test environmental interactions and one character kit before committing to a style path.</td><td>Style costs, damage values and balance can change in launch or later patches.</td></tr><tr><td><strong>Character switching</strong></td><td>Missions can allow swaps between characters whose skills open routes or solve combat problems.</td><td>Match the active character to the obstacle rather than assuming constant swapping is optimal.</td><td>Mission-specific restrictions or switching cooldowns may differ from preview builds.</td></tr><tr><td><strong>Jobs and reputation</strong></td><td>Delivery, police work, hacking and other roles connect role-play activities to stories and progression.</td><td>Run the job attached to an available character before deciding they are underleveled.</td><td>Job ranks, reputation thresholds, rewards and unlock timing are not fully documented.</td></tr><tr><td><strong>City activities</strong></td><td>NPC routines, shops, cafés, photos, animals and social spaces support daily-life gameplay.</td><td>Try low-pressure activities between main quests and watch for relationship or reputation prompts.</td><td>Not every activity is a combat-power source; some are collection, cosmetic or worldbuilding content.</td></tr><tr><td><strong>Chaos incidents</strong></td><td>Supernatural disruptions and environmental encounters interrupt ordinary city routines.</td><td>Keep a balanced crew and revisit incidents after obtaining better movement or combat tools.</td><td>Spawn frequency, scaling and rewards remain unconfirmed.</td></tr></tbody></table></div>
+  <h3 id="first-hour-loop">A practical first-hour systems loop</h3>
+  <p>Test the connected systems in this order without treating preview numbers as final.</p>
+  <ol data-howto="A practical first-hour systems loop" data-howto-description="Test the connected systems in this order without treating preview numbers as final."><li>Finish the opening movement and combat tutorial, then mark one vertical shortcut or rooftop route.</li><li>Try an environmental weapon or one martial style in a low-risk fight.</li><li>Complete one job loop tied to an available character, such as delivery, patrol or hacking.</li><li>In a multi-character mission, switch to the tool matching the route, investigation or combat problem.</li><li>Check the quest log for job, reputation, affinity or prerequisite gates before spending scarce materials.</li><li>Revisit older areas after gaining new traversal tools; blocked routes may become reachable later.</li></ol>
+  <p>For the launch-day order, use the <a class="inline" href="beginner-guide">beginner checklist</a>; compare recruitment routes on <a class="inline" href="character-unlocks">character unlock guide</a>; then check <a class="inline" href="../weapons">weapons database</a>, <a class="inline" href="../vehicles">vehicles database</a> and the <a class="inline" href="../map">interactive map</a> when planning routes.</p>
+  <h2 id="gameplay-sources">Sources and verification notes</h2>
+  <p>Based on the December 2026 PlayStation.Blog gameplay announcement, the official press release and the official site. Demonstrated features are separated from numerical balance that was not final at review time.</p>
+  <p class="launch-sources"><strong>Sources and verification notes:</strong>
+   <a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/" target="_blank" rel="noopener noreferrer">PlayStation.Blog announcement</a> ·
+   <a href="https://www.gamespress.com/ja-JP/ANANTA-Unveils-Eight-Minutes-of-Urban-Open-World-Gameplay-as-PlayStati" target="_blank" rel="noopener noreferrer">Official press release</a> ·
+   <a href="https://www.anantagame.com/" target="_blank" rel="noopener noreferrer">Official ANANTA site</a>
+  </p>
+ </div></div>
+</section>
+<section id="faq-preview" class="catblock seo-faq" data-guide-depth="gameplay-systems-faq">
+ <div class="wrap"><div class="sec-head rv"><div><h2 id="gameplay-faq">Core systems FAQ</h2><p>These answers separate officially shown systems from balance details that may change after launch.</p></div></div><div class="answers"><div class="ans rv"><h3>Is ANANTA only an action game?</h3><p>No. The official pitch combines urban action with jobs, relationships, city activities and RPG progression. Some loops are combat-focused, while others are exploration, service or social content.</p></div><div class="ans rv"><h3>Can you switch characters during combat?</h3><p>PlayStation materials describe collaboration and character swapping during missions. Exact limits, cooldowns and permitted encounters should be checked in the release version.</p></div><div class="ans rv"><h3>Do jobs matter if I mainly care about combat?</h3><p>Jobs are tied to character identities, stories and progression in official materials, so they can matter beyond optional role-play. Exact combat rewards and rank gates still need live verification.</p></div><div class="ans rv"><h3>Are vehicles required for traversal?</h3><p>Vehicles and transit help with horizontal travel, but rooftop, climbing and grapple-style routes are also central. The best option depends on distance, elevation and mission conditions.</p></div><div class="ans rv"><h3>Will preview balance be final?</h3><p>Not necessarily. Damage, economy, job rewards, switching rules and unlock timing can change before or after launch. Treat unverified preview numbers as impressions rather than permanent rules.</p></div></div></div>
+</section>
 </main>
 <footer>
   <div class="wrap">
@@ -153,7 +190,7 @@
         <ul class="footer-link-list"><li><a href="../">Home</a></li><li><a href="https://www.anantagame.com/" target="_blank" rel="noopener">Official website</a></li><li><a href="../corrections-sources">Corrections &amp; sources</a></li><li><a href="../about">About this site</a></li><li><a href="../privacy-policy">Privacy policy</a></li><li><a href="../terms-of-service">Terms of service</a></li><li><a href="../contact">Contact us</a></li></ul>
       </div>
     </div>
-    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contact: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Last updated 13 December 2026.</span></div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contact: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Last updated 19 December 2026.</span></div>
   </div>
 </footer>
 <dialog class="vm" id="videoModal" aria-label="Video player">
@@ -166,8 +203,8 @@
 </dialog>
 <script src="../js/i18n/home.en.js"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261219-mobile-density-1"></script>
+<script src="../js/main.js?v=20261219-hero-context-8"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261219-mobile-density-1"></script>
+<script src="../js/search.js?v=20261219-hero-context-8"></script>
 </body>
 </html>

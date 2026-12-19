@@ -31,8 +31,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261219-mobile-density-8">
-<link rel="stylesheet" href="../css/squad.css?v=20261219-mobile-density-8">
+<link rel="stylesheet" href="../css/base.css?v=20261219-hero-context-8">
+<link rel="stylesheet" href="../css/squad.css?v=20261219-hero-context-8">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Sitio independiente de guías y base de datos creado por fans para jugadores de ANANTA.","inLanguage":"es","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@context":"https://schema.org","@type":"WebApplication","name":"Squad Builder de ANANTA — Planificador de cuatro agentes","description":"Crea un escuadrón de cuatro personajes, revisa cobertura de roles y sinergias conceptuales. Guardado local.","url":"https://anantacompass.com/es/team-builder","applicationCategory":"GameApplication","operatingSystem":"Web"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://anantacompass.com/es/"},{"@type":"ListItem","position":2,"name":"Herramientas","item":"https://anantacompass.com/es/tools"},{"@type":"ListItem","position":3,"name":"Squad Builder","item":"https://anantacompass.com/es/team-builder"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/es/team-builder">
@@ -62,13 +62,26 @@
       <span class="brand-txt">ANANTA<small>Guide Hub · Terminal de campo</small></span>
     </a>
     <button class="menubtn" id="menuBtn" aria-label="Alternar menú">☰</button>
-    <nav id="nav">
+    <nav id="nav" aria-label="Primary">
       <a href="guides">Guías</a>
-      <a href="characters">Personajes y facciones</a>
-      <a href="map">Mapa interactivo</a>
-      <a href="vehicles">Vehículos</a>
-      <a href="weapons">Armas</a>
-      <a href="tools">Herramientas</a>
+      <div class="nav-menu" id="navDatabase">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="database">Base de datos</a>
+        <button class="nav-caret" type="button" aria-label="Base de datos" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navDatabase-panel">
+        <div class="nav-simple-grid"><a href="characters">Personajes y facciones</a><a href="vehicles">Vehículos</a><a href="weapons">Armas</a></div>
+      </div>
+    </div>
+      <div class="nav-menu" id="navTools">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="tools">Herramientas</a>
+        <button class="nav-caret" type="button" aria-label="Herramientas" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navTools-panel">
+        <div class="nav-simple-grid"><a href="map">Mapa interactivo</a><a href="team-builder">Squad Builder</a><a href="tier-list">Tablero de evidencia</a></div>
+      </div>
+    </div>
       <a href="codes">Códigos</a>
       <a href="news">Noticias</a>
     </nav>
@@ -233,9 +246,9 @@
 </dialog>
 <script src="../js/i18n/tools.es.js"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261219-mobile-density-8"></script>
+<script src="../js/main.js?v=20261219-hero-context-8"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261219-mobile-density-8"></script>
+<script src="../js/search.js?v=20261219-hero-context-8"></script>
 <script src="../js/squad-builder.js?v=20261215-img-fix-7"></script>
 </body>
 </html>

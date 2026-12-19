@@ -3,7 +3,7 @@
 
 import { LAUNCH_LOCALIZED_COPY } from './launch-locales/index.mjs';
 
-const LAST_VERIFIED = '17 December 2026';
+const LAST_VERIFIED = '19 December 2026';
 
 function insertBeforeMain(html, section) {
   if (/data-launch-refresh=/.test(html)) return html;
@@ -20,8 +20,9 @@ function insertBeforeFaqOrMain(html, section) {
 
 function refreshVisibleDate(html) {
   return html
-    .replace(/Updated 13 Dec 2026/g, 'Updated 17 Dec 2026')
-    .replace(/Last updated 13 December 2026\./g, `Last updated ${LAST_VERIFIED}.`);
+    .replace(/Updated (?:13|17) Dec 2026/g, 'Updated 19 Dec 2026')
+    .replace(/Last updated (?:13|17) December 2026\./g, `Last updated ${LAST_VERIFIED}.`)
+    .replace(/\b17 December 2026\b/g, LAST_VERIFIED);
 }
 
 function faqSection(title, subtitle, items) {
@@ -57,7 +58,7 @@ function releaseRefresh() {
   <div class="wrap">
     <div class="prose">
       <h2 id="launch-time">Release time, preload and download-size status</h2>
-      <div class="note warn"><span class="ntitle">Store time is not necessarily server unlock time</span>The PlayStation Store page checked on 17 December 2026 displayed 15 January 2027 at 02:00 UTC. Other storefronts and regional pages can show a different local default, and NetEase had not published a final server-open schedule. Treat the table below as a conversion of the current PlayStation listing, not a guaranteed unlock announcement.</div>
+      <div class="note warn"><span class="ntitle">Store time is not necessarily server unlock time</span>The PlayStation Store page checked on 19 December 2026 displayed 15 January 2027 at 02:00 UTC. Other storefronts and regional pages can show a different local default, and NetEase had not published a final server-open schedule. Treat the table below as a conversion of the current PlayStation listing, not a guaranteed unlock announcement.</div>
       <div class="tblwrap">
         <table class="dt">
           <thead><tr><th>Time zone</th><th>Current 02:00 UTC conversion</th></tr></thead>
@@ -72,14 +73,14 @@ function releaseRefresh() {
           <tbody>
             <tr><td><strong>Steam / official PC launcher</strong></td><td>No official preload date found in the checked Steam listing.</td><td>Steam still showed TBD processor and graphics fields. Third-party/TapTap reference material lists 40 GB minimum and 100 GB recommended storage; leave extra room for day-one patches.</td></tr>
             <tr><td><strong>PS5</strong></td><td>Preload timing had not been announced in the checked PlayStation page.</td><td>The base game is free; the paid supply pack is optional. The page lists PS5 Pro enhancement and online play required, but not the final install size.</td></tr>
-            <tr><td><strong>iPhone / iPad</strong></td><td>App Store pre-order availability can vary by region.</td><td>The store package is roughly 1.3–1.4 GB before additional in-game assets or patches; it is not the final complete PC-scale install size.</td></tr>
+            <tr><td><strong>iPhone / iPad</strong></td><td>App Store pre-order availability can vary by region.</td><td>The App Store listing may show an initial application package, but first-launch assets and updates can increase the final download size. No final iOS size was officially confirmed.</td></tr>
             <tr><td><strong>Android</strong></td><td>Pre-registration was available in supported regions; preload timing was not confirmed.</td><td>Final device, Android version and download-size requirements remain to be published.</td></tr>
           </tbody>
         </table>
       </div>
       <p>For hardware planning, use the separate <a href="pc-requirements.html">PC requirements and settings guide</a>. For account and progress questions, check the <a href="crossplay-cross-save.html">cross-save tracker</a>; launch rewards are tracked on the <a href="../codes.html">codes page</a>.</p>
       ${sourceLinks([
-        ['PlayStation Store listing', 'https://www.playstation.com/zh-hans-cn/games/ananta/'],
+        ['PlayStation Store listing', 'https://store.playstation.com/en-us/product/HP7588-PPSA18051_00-0779737801174498'],
         ['Steam page', 'https://store.steampowered.com/app/4814120/ANANTA/'],
         ['Official ANANTA site', 'https://www.anantagame.com/']
       ])}
@@ -119,7 +120,7 @@ function pcRefresh() {
       <p>The existing specification table is a reference point, not a final benchmark. Use the following status matrix before upgrading hardware or claiming Steam Deck support.</p>
       <div class="tblwrap">
         <table class="dt">
-          <thead><tr><th>Question</th><th>Status on 17 December 2026</th><th>What to verify at launch</th></tr></thead>
+          <thead><tr><th>Question</th><th>Status on 19 December 2026</th><th>What to verify at launch</th></tr></thead>
           <tbody>
             <tr><td><strong>Final Steam PC specs</strong></td><td>Steam listed Windows 10/11 64-bit but still showed processor and graphics fields as TBD.</td><td>The launch-day Steam system-requirements block, driver notes and actual patch size.</td></tr>
             <tr><td><strong>TapTap/test specs</strong></td><td>Reference listings circulated a GTX 1060/16 GB/40 GB minimum and RTX 3080/32 GB/100 GB recommended configuration.</td><td>Whether the final global client matches those targets and whether SSD storage is explicitly required.</td></tr>
@@ -182,7 +183,7 @@ function crossplayRefresh() {
       <p>Check the <a href="release-date-platforms.html">release tracker</a> before choosing a launch platform and the <a href="../codes.html">codes page</a> for rewards that may be platform- or region-limited.</p>
       ${sourceLinks([
         ['Steam page', 'https://store.steampowered.com/app/4814120/ANANTA/'],
-        ['PlayStation Store listing', 'https://www.playstation.com/zh-hans-cn/games/ananta/']
+        ['PlayStation Store listing', 'https://store.playstation.com/en-us/product/HP7588-PPSA18051_00-0779737801174498']
       ])}
     </div>
   </div>
@@ -222,28 +223,141 @@ function codesVerification() {
 }
 
 const LOCALE_DATES = {
-  ja: '2026年12月17日',
-  ko: '2026년 12월 17일',
-  de: '17. Dez. 2026',
-  fr: '17 déc. 2026',
-  es: '17 dic. 2026',
-  'pt-BR': '17 de dez. de 2026',
-  'zh-Hant': '2026年12月17日'
+  ja: '2026年12月19日',
+  ko: '2026년 12월 19일',
+  de: '19. Dez. 2026',
+  fr: '19 déc. 2026',
+  es: '19 dic. 2026',
+  'pt-BR': '19 de dez. de 2026',
+  'zh-Hant': '2026年12月19日'
 };
 
 function replaceLocalizedDates(html, localeCode) {
   const replacement = LOCALE_DATES[localeCode];
   if (!replacement) return html;
   const patterns = [
-    /13\s+Dec(?:ember)?\s+2026/gi,
-    /2026\s*年\s*12\s*月\s*13\s*日/g,
-    /2026\s*년\s*12\s*월\s*13\s*일/g,
-    /13\.\s*Dezember\s*2026/g,
-    /13\s+décembre\s+2026/gi,
-    /13\s+de\s+diciembre\s+de\s+2026/gi,
-    /13\s+de\s+dezembro\s+de\s+2026/gi
+    /(?:13|17)\s+Dec(?:ember)?\s+2026/gi,
+    /2026\s*年\s*12\s*月\s*(?:13|17)\s*日/g,
+    /2026\s*년\s*12\s*월\s*(?:13|17)\s*일/g,
+    /(?:13|17)\.\s*(?:Dezember|Dez\.)\s*2026/g,
+    /(?:13|17)\s+(?:décembre|déc\.)\s+2026/gi,
+    /(?:13|17)\s+(?:de\s+diciembre\s+de|dic\.?)\s*2026/gi,
+    /(?:13|17)\s+de\s+(?:dezembro|dez\.)(?:\s+de)?\s+2026/gi
   ];
   return patterns.reduce((next, pattern) => next.replace(pattern, replacement), html);
+}
+
+const LAUNCH_CHECKLIST = {
+  en: {
+    title: 'Launch-week preparation checklist',
+    description: 'A conservative checklist for accounts, storage, drivers, preload and launch-day troubleshooting.',
+    steps: [
+      'Confirm your platform account email, password, region and two-factor recovery options.',
+      'Finish pre-registration or wishlisting through official stores and enable official launch notifications.',
+      'Reserve enough free storage and wait for the official preload instead of using unverified APKs or launcher files.',
+      'On PC, compare the final Steam requirements, update GPU drivers and leave room for the day-one patch; on PS5, check storage and online requirements.',
+      'If servers are unstable, check official maintenance and patch notices before reinstalling or spending currency.',
+      'Start with the beginner guide and treat pre-launch rankings, reroll advice and cross-save claims as provisional until the live client confirms them.'
+    ]
+  },
+  ja: {
+    title: 'ローンチ週の準備チェックリスト',
+    description: 'アカウント、容量、ドライバー、プリロード、障害時の確認をまとめた保守的な手順です。',
+    steps: [
+      'プラットフォームアカウントのメールアドレス、パスワード、地域、2段階認証の復旧手段を確認する。',
+      '公式ストアで事前登録またはウィッシュリスト登録を完了し、公式のリリース通知を有効にする。',
+      '十分な空き容量を確保し、未検証のAPKやランチャーファイルを使わず、公式プリロードを待つ。',
+      'PCでは最終的なSteam要件とGPUドライバーを確認し、初日パッチ用の容量を残す。PS5では容量とオンライン要件を確認する。',
+      'サーバーが不安定な場合は、再インストールや課金の前に公式のメンテナンス・パッチ情報を確認する。',
+      '初心者ガイドから始め、ライブクライアントで確認されるまで、事前ランキング、リセマラ助言、クロスセーブ情報を暫定的なものとして扱う。'
+    ]
+  },
+  ko: {
+    title: '출시 주간 준비 체크리스트',
+    description: '계정, 저장 공간, 드라이버, 사전 다운로드와 출시일 문제 대응을 위한 보수적인 절차입니다.',
+    steps: [
+      '플랫폼 계정 이메일, 비밀번호, 지역과 2단계 인증 복구 수단을 확인하세요.',
+      '공식 스토어에서 사전등록 또는 찜하기를 완료하고 공식 출시 알림을 켜세요.',
+      '충분한 저장 공간을 확보하고 검증되지 않은 APK나 런처 파일 대신 공식 사전 다운로드를 기다리세요.',
+      'PC는 최종 Steam 요구 사항과 GPU 드라이버를 확인하고 첫날 패치 공간을 남겨두세요. PS5는 저장 공간과 온라인 요구 사항을 확인하세요.',
+      '서버가 불안정하면 재설치나 결제 전에 공식 점검 및 패치 공지를 확인하세요.',
+      '초보자 가이드부터 시작하고 실제 클라이언트에서 확인되기 전까지 출시 전 티어, 리세마라 조언, 크로스 세이브 주장을 임시 정보로 취급하세요.'
+    ]
+  },
+  de: {
+    title: 'Checkliste für die Startwoche',
+    description: 'Eine zurückhaltende Checkliste für Konten, Speicherplatz, Treiber, Preload und Probleme am Starttag.',
+    steps: [
+      'Prüfe E-Mail, Passwort, Region und die Wiederherstellungsoptionen der Zwei-Faktor-Absicherung deines Plattformkontos.',
+      'Schließe Vorregistrierung oder Wunschliste in offiziellen Stores ab und aktiviere offizielle Startbenachrichtigungen.',
+      'Reserviere genügend freien Speicher und warte auf den offiziellen Preload, statt unbestätigte APK- oder Launcher-Dateien zu verwenden.',
+      'Vergleiche auf dem PC die finalen Steam-Anforderungen, aktualisiere die GPU-Treiber und lasse Platz für den Day-One-Patch; prüfe auf PS5 Speicher- und Online-Anforderungen.',
+      'Prüfe bei Serverproblemen zuerst offizielle Wartungs- und Patch-Hinweise, bevor du neu installierst oder Währung kaufst.',
+      'Beginne mit dem Einsteiger-Guide und behandle Vorab-Rankings, Reroll-Empfehlungen und Cross-Save-Aussagen bis zur Bestätigung im Live-Client als vorläufig.'
+    ]
+  },
+  fr: {
+    title: 'Check-list de préparation pour la semaine de lancement',
+    description: 'Une liste prudente pour les comptes, l’espace de stockage, les pilotes, le préchargement et les problèmes du jour J.',
+    steps: [
+      'Vérifiez l’e-mail, le mot de passe, la région et les options de récupération à deux facteurs de votre compte de plateforme.',
+      'Terminez la préinscription ou l’ajout à la liste de souhaits dans les boutiques officielles et activez les notifications officielles.',
+      'Réservez assez d’espace libre et attendez le préchargement officiel plutôt que d’utiliser des APK ou lanceurs non vérifiés.',
+      'Sur PC, comparez les configuration Steam finales, mettez à jour les pilotes graphiques et laissez de la place pour le patch du premier jour ; sur PS5, vérifiez le stockage et les exigences en ligne.',
+      'En cas d’instabilité des serveurs, consultez les annonces officielles de maintenance et de patch avant de réinstaller ou de dépenser de la monnaie.',
+      'Commencez par le guide du débutant et considérez les classements, conseils de reroll et affirmations sur la sauvegarde croisée comme provisoires tant que le client en direct ne les confirme pas.'
+    ]
+  },
+  es: {
+    title: 'Lista de comprobación para la semana de lanzamiento',
+    description: 'Una lista conservadora para cuentas, almacenamiento, controladores, precarga y problemas del día de lanzamiento.',
+    steps: [
+      'Confirma el correo, la contraseña, la región y las opciones de recuperación en dos pasos de tu cuenta de plataforma.',
+      'Completa el preregistro o la lista de deseos en tiendas oficiales y activa los avisos oficiales de lanzamiento.',
+      'Reserva suficiente espacio libre y espera la precarga oficial en lugar de usar APK o archivos de lanzador no verificados.',
+      'En PC, compara los requisitos finales de Steam, actualiza los controladores de GPU y deja espacio para el parche del primer día; en PS5, revisa el almacenamiento y los requisitos en línea.',
+      'Si los servidores son inestables, consulta los avisos oficiales de mantenimiento y parches antes de reinstalar o gastar moneda.',
+      'Empieza por la guía para principiantes y trata las clasificaciones previas, los consejos de reroll y las afirmaciones sobre guardado cruzado como provisionales hasta que el cliente activo los confirme.'
+    ]
+  },
+  'pt-BR': {
+    title: 'Checklist de preparação para a semana de lançamento',
+    description: 'Uma lista conservadora para contas, armazenamento, drivers, pré-download e problemas no dia do lançamento.',
+    steps: [
+      'Confirme o e-mail, a senha, a região e as opções de recuperação em duas etapas da sua conta de plataforma.',
+      'Conclua o pré-registro ou a lista de desejos nas lojas oficiais e ative as notificações oficiais de lançamento.',
+      'Reserve espaço livre suficiente e aguarde o pré-download oficial em vez de usar APKs ou arquivos de inicializador não verificados.',
+      'No PC, compare os requisitos finais da Steam, atualize os drivers da GPU e deixe espaço para o patch do primeiro dia; no PS5, verifique armazenamento e requisitos online.',
+      'Se os servidores ficarem instáveis, confira os avisos oficiais de manutenção e patch antes de reinstalar ou gastar moeda.',
+      'Comece pelo guia para iniciantes e trate rankings pré-lançamento, conselhos de reroll e afirmações sobre progresso cruzado como provisórios até o cliente ao vivo confirmá-los.'
+    ]
+  },
+  'zh-Hant': {
+    title: '上市週準備清單',
+    description: '涵蓋帳號、儲存空間、驅動程式、預載與開服異常排查的保守檢查清單。',
+    steps: [
+      '確認平台帳號的信箱、密碼、地區與兩步驟驗證復原方式。',
+      '在官方商店完成預先註冊或加入願望清單，並開啟官方上市通知。',
+      '保留足夠儲存空間，等待官方預載，不要使用未經驗證的 APK 或啟動器檔案。',
+      'PC 請對照最終 Steam 需求、更新顯卡驅動程式，並預留首日更新空間；PS5 請檢查主機儲存空間與連線需求。',
+      '伺服器不穩時，先查看官方維護與更新公告，不要貿然重裝或消費。',
+      '從新手指南開始；在正式客戶端確認前，將上市前排行榜、首抽重刷建議與進度互通說法視為暫時資訊。'
+    ]
+  }
+};
+
+function launchChecklistHtml(localeCode) {
+  const copy = LAUNCH_CHECKLIST[localeCode] || LAUNCH_CHECKLIST.en;
+  const items = copy.steps.map((step) => `<li>${step}</li>`).join('');
+  return `<h3 id="launch-checklist">${copy.title}</h3>
+      <ol data-howto="${copy.title}" data-howto-description="${copy.description}">${items}</ol>`;
+}
+
+function injectReleaseChecklist(html, localeCode) {
+  if (html.includes('id="launch-checklist"')) return html;
+  const sectionPattern = /(<section\b[^>]*data-launch-refresh="release-time"[\s\S]*?)(<p class="launch-sources">)/i;
+  if (!sectionPattern.test(html)) return html;
+  return html.replace(sectionPattern, `$1${launchChecklistHtml(localeCode)}\n      $2`);
 }
 
 function setLocalizedMeta(html, meta, seo) {
@@ -374,6 +488,10 @@ function localizedRefresh(html, options) {
     }
   }
 
+  if (sourcePath === 'guides/release-date-platforms.html') {
+    next = injectReleaseChecklist(next, locale.code);
+  }
+
   return next;
 }
 
@@ -404,6 +522,7 @@ export function enhanceLaunchRefresh(html, options = {}) {
     if (!next.includes('data-launch-refresh="release-time"')) {
       next = insertBeforeMain(next, releaseRefresh());
     }
+    next = injectReleaseChecklist(next, 'en');
   }
 
   if (sourcePath === 'guides/pc-requirements.html') {
@@ -425,6 +544,7 @@ export function enhanceLaunchRefresh(html, options = {}) {
   }
 
   if (sourcePath === 'codes.html') {
+    next = refreshVisibleDate(next);
     next = next.replace(
       '<span class="chip2 hi">Available</span>',
       '<span class="chip2 warn">Unverified</span>'

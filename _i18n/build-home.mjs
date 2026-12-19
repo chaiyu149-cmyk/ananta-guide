@@ -14,6 +14,7 @@ import {
   normalizeSemanticHtml,
   strengthenStructuredData
 } from './seo-shared.mjs';
+import { replaceSiteNav } from './site-nav.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -190,16 +191,7 @@ function applyChrome(html, locale, t, runtime) {
     return source.replace(match[0], section);
   };
 
-  html = localizeLinksInSection(html, /<nav id="nav">[\s\S]*?<\/nav>/, {
-    'guides.html': 'nav.guides',
-    'characters.html': 'nav.characters',
-    'map.html': 'nav.world',
-    'vehicles.html': 'nav.vehicles',
-    'weapons.html': 'nav.weapons',
-    'tools.html': 'nav.tools',
-    'codes.html': 'nav.codes',
-    'news.html': 'nav.news'
-  });
+  html = replaceSiteNav(html, t);
 
   html = localizeLinksInSection(html, /<footer>[\s\S]*?<\/footer>/, {
     'guides.html': 'footer.guides',
@@ -408,7 +400,7 @@ function buildPage(locale) {
     `<link rel="canonical" href="${pageUrl(locale)}">\n${buildHreflang()}`
   );
 
-  const assetVersion = '20261219-mobile-density-1';
+  const assetVersion = '20261219-hero-context-8';
   const dictionarySrc = `js/i18n/home.${locale.code}.js?v=${assetVersion}`;
   if (!html.includes(`js/i18n/home.${locale.code}.js`)) {
     html = html.replace(

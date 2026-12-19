@@ -159,5 +159,12 @@ window.ANANTA_TOOLS_I18N = {
   "bonus.diverse.title": "다양한 작전팀",
   "bonus.diverse.desc": "서로 다른 속성 3가지 이상. 스쿼드 피해 감소가 8% 증가합니다.",
   "nav.menu": "메뉴 전환",
-  "footer.contactLabel": "문의:"
+  "footer.contactLabel": "문의:",
+  "nav.database": "데이터베이스",
+  "db.characters.desc": "플레이 가능한 캐릭터, 세력과 공식 설정 정보.",
+  "db.vehicles.desc": "자동차, 바이크, 보트와 미래형 도시 이동 수단.",
+  "db.weapons.desc": "총기, 근접 장비와 전투 장비.",
+  "nav.toolsHub": "전체 도구",
+  "nav.squadBuilder": "분대 빌더",
+  "nav.evidenceBoard": "캐릭터 증거 보드"
 };

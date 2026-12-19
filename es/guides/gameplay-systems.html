@@ -31,9 +31,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../css/base.css?v=20261219-mobile-density-1">
+<link rel="stylesheet" href="../../css/base.css?v=20261219-hero-context-8">
 <link rel="stylesheet" href="../../css/i18n.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Sitio independiente de guías y base de datos creado por fans para jugadores de ANANTA.","inLanguage":"es","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"Guía de sistemas principales","description":"Cómo se conectan el desplazamiento, el combate, los trabajos, la progresión y los sistemas de ciudad viva en ANANTA, con una ruta práctica para las primeras horas.","inLanguage":"es","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"Guía de sistemas principales"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://anantacompass.com/es/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://anantacompass.com/es/guides"},{"@type":"ListItem","position":3,"name":"Guía de sistemas principales","item":"https://anantacompass.com/es/guides/gameplay-systems"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Sitio independiente de guías y base de datos creado por fans para jugadores de ANANTA.","inLanguage":"es","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"Guía de sistemas principales","description":"Cómo se conectan el desplazamiento, el combate, los trabajos, la progresión y los sistemas de ciudad viva en ANANTA, con una ruta práctica para las primeras horas.","inLanguage":"es","datePublished":"2026-12-13T00:00:00+08:00","dateModified":"2026-12-19T00:00:00+08:00","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"Guía de sistemas principales"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Es solo un juego de acción?","acceptedAnswer":{"@type":"Answer","text":"No: combina acción urbana, trabajos, relaciones, actividades y progresión RPG."}},{"@type":"Question","name":"¿Se cambia de personaje en combate?","acceptedAnswer":{"@type":"Answer","text":"Los materiales de PlayStation describen el cambio en misiones; los límites exactos se verifican en la versión final."}},{"@type":"Question","name":"¿Los trabajos importan para el combate?","acceptedAnswer":{"@type":"Answer","text":"Están ligados a la identidad y progresión, pero sus recompensas exactas deben confirmarse."}},{"@type":"Question","name":"¿Los vehículos son obligatorios?","acceptedAnswer":{"@type":"Answer","text":"Ayudan en distancias horizontales, pero tejados y escalada siguen siendo centrales."}},{"@type":"Question","name":"¿El equilibrio de la demo es final?","acceptedAnswer":{"@type":"Answer","text":"No necesariamente; daño, economía y recompensas pueden cambiar."}}]},{"@type":"HowTo","name":"Bucle práctico de la primera hora","description":"Prueba los sistemas sin tratar los números de la demo como finales.","step":[{"@type":"HowToStep","text":"Completa el tutorial y marca un atajo vertical."},{"@type":"HowToStep","text":"Prueba un arma ambiental en un combate de bajo riesgo."},{"@type":"HowToStep","text":"Completa reparto, patrulla o hackeo."},{"@type":"HowToStep","text":"Cambia a la herramienta adecuada en misiones multpersonaje."},{"@type":"HowToStep","text":"Revisa requisitos de trabajo, reputación, afinidad y misiones."},{"@type":"HowToStep","text":"Vuelve a zonas antiguas con nuevas herramientas."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://anantacompass.com/es/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://anantacompass.com/es/guides"},{"@type":"ListItem","position":3,"name":"Guía de sistemas principales","item":"https://anantacompass.com/es/guides/gameplay-systems"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/es/guides/gameplay-systems">
   <script>
@@ -62,18 +62,32 @@
       <span class="brand-txt">ANANTA<small>Guide Hub · Terminal de campo</small></span>
     </a>
     <button class="menubtn" id="menuBtn" aria-label="Alternar menú">☰</button>
-    <nav id="nav">
+    <nav id="nav" aria-label="Primary">
       <a href="../guides">Guías</a>
-      <a href="../characters">Personajes y facciones</a>
-      <a href="../map">Mapa interactivo</a>
-      <a href="../vehicles">Vehículos</a>
-      <a href="../weapons">Armas</a>
-      <a href="../tools">Herramientas</a>
+      <div class="nav-menu" id="navDatabase">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../database">Base de datos</a>
+        <button class="nav-caret" type="button" aria-label="Base de datos" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navDatabase-panel">
+        <div class="nav-simple-grid"><a href="../characters">Personajes y facciones</a><a href="../vehicles">Vehículos</a><a href="../weapons">Armas</a></div>
+      </div>
+    </div>
+      <div class="nav-menu" id="navTools">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../tools">Herramientas</a>
+        <button class="nav-caret" type="button" aria-label="Herramientas" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navTools-panel">
+        <div class="nav-simple-grid"><a href="../map">Mapa interactivo</a><a href="../team-builder">Squad Builder</a><a href="../tier-list">Tablero de evidencia</a></div>
+      </div>
+    </div>
       <a href="../codes">Códigos</a>
       <a href="../news">Noticias</a>
     </nav>
     <div class="htools">
       <div id="langSwitcher" class="lang-switch"><details><summary>Español</summary><div class="lang-list"><a href="../../guides/gameplay-systems" hreflang="en">English</a><a href="../../ja/guides/gameplay-systems" hreflang="ja">日本語</a><a href="../../ko/guides/gameplay-systems" hreflang="ko">한국어</a><a href="../../de/guides/gameplay-systems" hreflang="de">Deutsch</a><a href="../../fr/guides/gameplay-systems" hreflang="fr">Français</a><a href="gameplay-systems" hreflang="es" aria-current="page">Español</a><a href="../../pt-br/guides/gameplay-systems" hreflang="pt-BR">Português (Brasil)</a><a href="../../zh-hant/guides/gameplay-systems" hreflang="zh-TW">繁體中文</a></div></details></div>
+      <div class="search"><input id="siteSearch" type="search" placeholder="Buscar ANANTA…" aria-label="Buscar en ANANTA Guide Hub" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="srchPop"></div>
       <button class="tbtn" id="themeBtn" aria-label="Cambiar al modo diurno" title="Cambiar al modo diurno">
         <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
         <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -136,6 +150,29 @@
     </article>
   </div>
 </section>
+
+<section class="catblock guide-depth" data-guide-depth="gameplay-systems">
+ <div class="wrap"><div class="prose">
+  <h2 id="systems-map">Cómo se conectan combate, desplazamiento, trabajos y cambio de personaje</h2>
+  <figure style="margin:22px 0"><img src="../../assets/gameplay-systems-combat.jpg" alt="Un personaje se enfrenta a un gran enemigo blindado en un combate nocturno en una zona urbana de ANANTA." width="1280" height="720" loading="lazy" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line2)"></figure>
+  <p>Los materiales oficiales de diciembre de 2026 presentan ANANTA como un RPG urbano donde movimiento, combate, trabajos y cambio de personajes están conectados. Reparto, patrulla, hackeo, exploración y relaciones son bucles vinculados al rol y la progresión.</p>
+  <div class="tblwrap"><table class="dt"><thead><tr><th>Sistema</th><th>Patrón</th><th>Prioridad</th><th>Por confirmar</th></tr></thead><tbody><tr><td><strong>Desplazamiento</strong></td><td>Parkour, escalada, gancho, vehículos y transporte.</td><td>Aprende una ruta de tejados y una opción de vehículo.</td><td>Resistencia, viaje rápido, posesión y cargas.</td></tr><tr><td><strong>Combate</strong></td><td>Estilo kung-fu con esquives, contraataques, armas y objetos.</td><td>Prueba el entorno y un conjunto de personaje.</td><td>Costes, daño y equilibrio cambiantes.</td></tr><tr><td><strong>Cambio</strong></td><td>Cambio de personaje en misiones para abrir rutas.</td><td>Usa el personaje adecuado en vez de cambiar sin parar.</td><td>Restricciones y reutilización por confirmar.</td></tr><tr><td><strong>Trabajos</strong></td><td>Reparto, policía y hackeo conectan historia y progreso.</td><td>Completa el trabajo del personaje antes de juzgar su nivel.</td><td>Rangos, umbrales y recompensas incompletos.</td></tr><tr><td><strong>Vida urbana</strong></td><td>Rutinas, tiendas, cafés, fotos y animales.</td><td>Prueba actividades tranquilas entre misiones.</td><td>No todas dan poder de combate.</td></tr><tr><td><strong>Incidentes Chaos</strong></td><td>Eventos sobrenaturales que rompen la rutina.</td><td>Mantén un equipo equilibrado y vuelve mejor equipado.</td><td>Frecuencia, escala y recompensas sin confirmar.</td></tr></tbody></table></div>
+  <h3 id="first-hour-loop">Bucle práctico de la primera hora</h3>
+  <p>Prueba los sistemas sin tratar los números de la demo como finales.</p>
+  <ol data-howto="Bucle práctico de la primera hora" data-howto-description="Prueba los sistemas sin tratar los números de la demo como finales."><li>Completa el tutorial y marca un atajo vertical.</li><li>Prueba un arma ambiental en un combate de bajo riesgo.</li><li>Completa reparto, patrulla o hackeo.</li><li>Cambia a la herramienta adecuada en misiones multpersonaje.</li><li>Revisa requisitos de trabajo, reputación, afinidad y misiones.</li><li>Vuelve a zonas antiguas con nuevas herramientas.</li></ol>
+  <p>Orden de inicio: <a class="inline" href="beginner-guide">lista de principiante</a>; reclutamiento: <a class="inline" href="character-unlocks">guía de desbloqueo</a>; rutas con <a class="inline" href="../weapons">base de armas</a>, <a class="inline" href="../vehicles">base de vehículos</a> y <a class="inline" href="../map">mapa interactivo</a>.</p>
+  <h2 id="gameplay-sources">Fuentes y notas de verificación</h2>
+  <p>Basado en el anuncio de PlayStation.Blog de diciembre de 2026, el comunicado oficial y el sitio oficial.</p>
+  <p class="launch-sources"><strong>Fuentes y notas de verificación:</strong>
+   <a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/" target="_blank" rel="noopener noreferrer">Anuncio de PlayStation.Blog</a> ·
+   <a href="https://www.gamespress.com/ja-JP/ANANTA-Unveils-Eight-Minutes-of-Urban-Open-World-Gameplay-as-PlayStati" target="_blank" rel="noopener noreferrer">Comunicado oficial</a> ·
+   <a href="https://www.anantagame.com/" target="_blank" rel="noopener noreferrer">Sitio oficial</a>
+  </p>
+ </div></div>
+</section>
+<section id="faq-preview" class="catblock seo-faq" data-guide-depth="gameplay-systems-faq">
+ <div class="wrap"><div class="sec-head rv"><div><h2 id="gameplay-faq">FAQ de sistemas</h2><p>Separamos funciones oficiales de valores cambiantes.</p></div></div><div class="answers"><div class="ans rv"><h3>¿Es solo un juego de acción?</h3><p>No: combina acción urbana, trabajos, relaciones, actividades y progresión RPG.</p></div><div class="ans rv"><h3>¿Se cambia de personaje en combate?</h3><p>Los materiales de PlayStation describen el cambio en misiones; los límites exactos se verifican en la versión final.</p></div><div class="ans rv"><h3>¿Los trabajos importan para el combate?</h3><p>Están ligados a la identidad y progresión, pero sus recompensas exactas deben confirmarse.</p></div><div class="ans rv"><h3>¿Los vehículos son obligatorios?</h3><p>Ayudan en distancias horizontales, pero tejados y escalada siguen siendo centrales.</p></div><div class="ans rv"><h3>¿El equilibrio de la demo es final?</h3><p>No necesariamente; daño, economía y recompensas pueden cambiar.</p></div></div></div>
+</section>
 </main>
 <footer>
   <div class="wrap">
@@ -153,7 +190,7 @@
         <ul class="footer-link-list"><li><a href="../">Inicio</a></li><li><a href="https://www.anantagame.com/" target="_blank" rel="noopener">Sitio web oficial</a></li><li><a href="../corrections-sources">Correcciones y fuentes</a></li><li><a href="../about">Acerca de este sitio</a></li><li><a href="../privacy-policy">Política de privacidad</a></li><li><a href="../terms-of-service">Términos del servicio</a></li><li><a href="../contact">Contáctanos</a></li></ul>
       </div>
     </div>
-    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contacto: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Última actualización: 13 de diciembre de 2026.</span></div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contacto: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Última actualización: 19 de diciembre de 2026.</span></div>
   </div>
 </footer>
 <dialog class="vm" id="videoModal" aria-label="Video player">
@@ -166,8 +203,8 @@
 </dialog>
 <script src="../../js/i18n/home.es.js"></script>
 <script src="../../js/data.js"></script>
-<script src="../../js/main.js?v=20261219-mobile-density-1"></script>
+<script src="../../js/main.js?v=20261219-hero-context-8"></script>
 <script src="../../js/search-index.js"></script>
-<script src="../../js/search.js?v=20261219-mobile-density-1"></script>
+<script src="../../js/search.js?v=20261219-hero-context-8"></script>
 </body>
 </html>

@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../css/base.css?v=20261219-mobile-density-1">
+<link rel="stylesheet" href="../../css/base.css?v=20261219-hero-context-8">
 <link rel="stylesheet" href="../../css/i18n.css">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Site independente de guias e banco de dados criado por fãs para jogadores de ANANTA.","inLanguage":"pt-BR","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"Guia de iniciante de ANANTA: primeiro login, configurações e primeiras horas","description":"Guia de ANANTA para iniciantes: conta, configurações, locomoção, combate, empregos, reputação, checklist da primeira sessão e recursos iniciais.","inLanguage":"pt-BR","datePublished":"2026-12-19T00:00:00+08:00","dateModified":"2026-12-19T00:00:00+08:00","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"Guia de iniciante de ANANTA: primeiro login, configurações e primeiras horas"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O ANANTA terá cross-save no lançamento?","acceptedAnswer":{"@type":"Answer","text":"Progressão cruzada e compras compartilhadas não eram totalmente garantidas antes do lançamento. Verifique o FAQ oficial de contas e o rastreador de crossplay antes de escolher a plataforma principal."}},{"@type":"Question","name":"O que priorizar na primeira sessão?","acceptedAnswer":{"@type":"Answer","text":"Conclua o desbloqueio de movimento inicial, verifique controles e legendas, pratique uma rota e uma luta e depois experimente um ciclo de emprego. Não limpe todos os ícones nem otimize um time final imediatamente."}},{"@type":"Question","name":"Quais configurações são mais importantes primeiro?","acceptedAnswer":{"@type":"Answer","text":"Ritmo de quadros estável, sensibilidade da câmera, legendas, mix de áudio e atalhos de combate confirmados são mais importantes. Nomes de menu e opções móveis podem mudar no cliente de lançamento."}},{"@type":"Question","name":"Vale a pena fazer entregas, trabalho policial e hacking?","acceptedAnswer":{"@type":"Answer","text":"Sim; segundo materiais oficiais, são ciclos de emprego e progressão pretendidos, não apenas conteúdo secundário. Ranks, moedas e limites diários exatos seguem não confirmados."}},{"@type":"Question","name":"Dá para confiar na tier list de lançamento ou nas dicas de reroll?","acceptedAnswer":{"@type":"Answer","text":"Trate rankings e valor de reroll antes do lançamento como provisórios, pois banners, equilíbrio, recuperação e economia não foram verificados. Use a tier list e o guia de reroll como referências de planejamento, não fatos de lançamento."}}]},{"@type":"HowTo","name":"Como concluir sua primeira sessão de ANANTA","description":"Lista conservadora para movimento, configurações, combate, empregos e gastos iniciais.","step":[{"@type":"HowToStep","text":"Conclua o trecho de abertura da história e confirme que o movimento livre foi liberado."},{"@type":"HowToStep","text":"Finalize as configurações de câmera, áudio, legendas, controles e desempenho."},{"@type":"HowToStep","text":"Marque um terminal, uma loja, o início de um emprego e um incidente de Chaos."},{"@type":"HowToStep","text":"Pratique uma rota vertical e uma rota de veículo."},{"@type":"HowToStep","text":"Vença uma luta usando esquiva, bloqueio, contra-ataque e uma arma do ambiente."},{"@type":"HowToStep","text":"Experimente uma entrega, atividade policial, hacking ou outra tarefa específica do personagem."},{"@type":"HowToStep","text":"Leia as descrições de melhorias iniciais antes de gastar materiais limitados."},{"@type":"HowToStep","text":"Pare em um ponto de salvamento estável se os servidores de lançamento ficarem instáveis."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://anantacompass.com/pt-br/"},{"@type":"ListItem","position":2,"name":"Guias","item":"https://anantacompass.com/pt-br/guides"},{"@type":"ListItem","position":3,"name":"Guia de iniciante de ANANTA: primeiro login, configurações e primeiras horas","item":"https://anantacompass.com/pt-br/guides/beginner-guide"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
@@ -62,18 +62,32 @@
       <span class="brand-txt">ANANTA<small>Guide Hub · Terminal de campo</small></span>
     </a>
     <button class="menubtn" id="menuBtn" aria-label="Alternar menu">☰</button>
-    <nav id="nav">
+    <nav id="nav" aria-label="Primary">
       <a href="../guides">Guias</a>
-      <a href="../characters">Personagens e facções</a>
-      <a href="../map">Mapa interativo</a>
-      <a href="../vehicles">Veículos</a>
-      <a href="../weapons">Armas</a>
-      <a href="../tools">Ferramentas</a>
+      <div class="nav-menu" id="navDatabase">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../database">Banco de dados</a>
+        <button class="nav-caret" type="button" aria-label="Banco de dados" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navDatabase-panel">
+        <div class="nav-simple-grid"><a href="../characters">Personagens e facções</a><a href="../vehicles">Veículos</a><a href="../weapons">Armas</a></div>
+      </div>
+    </div>
+      <div class="nav-menu" id="navTools">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../tools">Ferramentas</a>
+        <button class="nav-caret" type="button" aria-label="Ferramentas" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navTools-panel">
+        <div class="nav-simple-grid"><a href="../map">Mapa interativo</a><a href="../team-builder">Squad Builder</a><a href="../tier-list">Quadro de evidências</a></div>
+      </div>
+    </div>
       <a href="../codes">Códigos</a>
       <a href="../news">Notícias</a>
     </nav>
     <div class="htools">
       <div id="langSwitcher" class="lang-switch"><details><summary>Português (Brasil)</summary><div class="lang-list"><a href="../../guides/beginner-guide" hreflang="en">English</a><a href="../../ja/guides/beginner-guide" hreflang="ja">日本語</a><a href="../../ko/guides/beginner-guide" hreflang="ko">한국어</a><a href="../../de/guides/beginner-guide" hreflang="de">Deutsch</a><a href="../../fr/guides/beginner-guide" hreflang="fr">Français</a><a href="../../es/guides/beginner-guide" hreflang="es">Español</a><a href="beginner-guide" hreflang="pt-BR" aria-current="page">Português (Brasil)</a><a href="../../zh-hant/guides/beginner-guide" hreflang="zh-TW">繁體中文</a></div></details></div>
+      <div class="search"><input id="siteSearch" type="search" placeholder="Pesquisar ANANTA…" aria-label="Pesquisar no ANANTA Guide Hub" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="srchPop"></div>
       <button class="tbtn" id="themeBtn" aria-label="Mudar para o modo diurno" title="Mudar para o modo diurno">
         <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
         <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -267,8 +281,8 @@
 </footer>
 <script src="../../js/i18n/home.pt-BR.js"></script>
 <script src="../../js/data.js"></script>
-<script src="../../js/main.js?v=20261219-mobile-density-1"></script>
+<script src="../../js/main.js?v=20261219-hero-context-8"></script>
 <script src="../../js/search-index.js"></script>
-<script src="../../js/search.js?v=20261219-mobile-density-1"></script>
+<script src="../../js/search.js?v=20261219-hero-context-8"></script>
 </body>
 </html>

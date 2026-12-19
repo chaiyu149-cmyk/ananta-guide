@@ -31,9 +31,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../css/base.css?v=20261219-mobile-density-1">
+<link rel="stylesheet" href="../../css/base.css?v=20261219-hero-context-8">
 <link rel="stylesheet" href="../../css/i18n.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Sitio independiente de guías y base de datos creado por fans para jugadores de ANANTA.","inLanguage":"es","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"Terminología y glosario","description":"Chaos, Espers, ACD y NCCA: definiciones breves y prácticas de los términos, organizaciones y sistemas de progresión recurrentes.","inLanguage":"es","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"Terminología y glosario"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://anantacompass.com/es/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://anantacompass.com/es/guides"},{"@type":"ListItem","position":3,"name":"Terminología y glosario","item":"https://anantacompass.com/es/guides/glossary"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Sitio independiente de guías y base de datos creado por fans para jugadores de ANANTA.","inLanguage":"es","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"Terminología y glosario","description":"Chaos, Espers, ACD y NCCA: definiciones breves y prácticas de los términos, organizaciones y sistemas de progresión recurrentes.","inLanguage":"es","datePublished":"2026-12-13T00:00:00+08:00","dateModified":"2026-12-19T00:00:00+08:00","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"Terminología y glosario"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Esper e Infinite Trigger son sinónimos?","acceptedAnswer":{"@type":"Answer","text":"Materiales previos los relacionan, pero la versión final debe confirmar la etiqueta."}},{"@type":"Question","name":"¿Nova City y Chongxiao?","acceptedAnswer":{"@type":"Answer","text":"Son ciudades importantes separadas, no un mismo mapa."}},{"@type":"Question","name":"¿Por qué varían los nombres?","acceptedAnswer":{"@type":"Answer","text":"La localización oficial y romanizaciones antiguas pueden diferir."}},{"@type":"Question","name":"¿Las wikis son canon?","acceptedAnswer":{"@type":"Answer","text":"Son pistas; el texto oficial y entrevistas tienen prioridad."}},{"@type":"Question","name":"¿El glosario cambiará?","acceptedAnswer":{"@type":"Answer","text":"Sí, tras confirmar términos en el cliente global."}}]},{"@type":"HowTo","name":"Cómo verificar un término","description":"Revisa versión de origen y contexto antes de publicar.","step":[{"@type":"HowToStep","text":"Anota idioma, fecha y versión."},{"@type":"HowToStep","text":"Compara sitio, tráiler y tienda."},{"@type":"HowToStep","text":"Distingue organización, lugar, persona y sistema."},{"@type":"HowToStep","text":"Prefiere el término del cliente final."},{"@type":"HowToStep","text":"Marca nombres comunitarios antiguos como históricos."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://anantacompass.com/es/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://anantacompass.com/es/guides"},{"@type":"ListItem","position":3,"name":"Terminología y glosario","item":"https://anantacompass.com/es/guides/glossary"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/es/guides/glossary">
   <script>
@@ -62,18 +62,32 @@
       <span class="brand-txt">ANANTA<small>Guide Hub · Terminal de campo</small></span>
     </a>
     <button class="menubtn" id="menuBtn" aria-label="Alternar menú">☰</button>
-    <nav id="nav">
+    <nav id="nav" aria-label="Primary">
       <a href="../guides">Guías</a>
-      <a href="../characters">Personajes y facciones</a>
-      <a href="../map">Mapa interactivo</a>
-      <a href="../vehicles">Vehículos</a>
-      <a href="../weapons">Armas</a>
-      <a href="../tools">Herramientas</a>
+      <div class="nav-menu" id="navDatabase">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../database">Base de datos</a>
+        <button class="nav-caret" type="button" aria-label="Base de datos" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navDatabase-panel">
+        <div class="nav-simple-grid"><a href="../characters">Personajes y facciones</a><a href="../vehicles">Vehículos</a><a href="../weapons">Armas</a></div>
+      </div>
+    </div>
+      <div class="nav-menu" id="navTools">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../tools">Herramientas</a>
+        <button class="nav-caret" type="button" aria-label="Herramientas" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navTools-panel">
+        <div class="nav-simple-grid"><a href="../map">Mapa interactivo</a><a href="../team-builder">Squad Builder</a><a href="../tier-list">Tablero de evidencia</a></div>
+      </div>
+    </div>
       <a href="../codes">Códigos</a>
       <a href="../news">Noticias</a>
     </nav>
     <div class="htools">
       <div id="langSwitcher" class="lang-switch"><details><summary>Español</summary><div class="lang-list"><a href="../../guides/glossary" hreflang="en">English</a><a href="../../ja/guides/glossary" hreflang="ja">日本語</a><a href="../../ko/guides/glossary" hreflang="ko">한국어</a><a href="../../de/guides/glossary" hreflang="de">Deutsch</a><a href="../../fr/guides/glossary" hreflang="fr">Français</a><a href="glossary" hreflang="es" aria-current="page">Español</a><a href="../../pt-br/guides/glossary" hreflang="pt-BR">Português (Brasil)</a><a href="../../zh-hant/guides/glossary" hreflang="zh-TW">繁體中文</a></div></details></div>
+      <div class="search"><input id="siteSearch" type="search" placeholder="Buscar ANANTA…" aria-label="Buscar en ANANTA Guide Hub" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="srchPop"></div>
       <button class="tbtn" id="themeBtn" aria-label="Cambiar al modo diurno" title="Cambiar al modo diurno">
         <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
         <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -134,6 +148,23 @@
     </article>
   </div>
 </section>
+
+<section class="catblock guide-depth" data-guide-depth="glossary-depth">
+ <div class="wrap"><div class="prose">
+  <h2 id="glossary-depth-table">Cómo leer la terminología de ANANTA entre versiones</h2>
+  <figure style="margin:22px 0"><img src="../../assets/guide-glossary.webp" alt="Imagen de referencia de ciudades y facciones." width="1280" height="720" loading="lazy" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line2)"></figure>
+  <p>Tráilers antiguos, entrevistas traducidas y el cliente final pueden cambiar nombres y etiquetas. Los nombres no confirmados dependen de la versión.</p>
+  <div class="tblwrap"><table class="dt"><thead><tr><th>Grupo</th><th>Regla</th><th>Ejemplos</th></tr></thead><tbody><tr><td><strong>Ciudades</strong></td><td>Preferir la localización oficial final.</td><td>Nova City, Chongxiao y distritos.</td></tr><tr><td><strong>Organizaciones</strong></td><td>Distinguir facción, rol policial y empleador.</td><td>ACD, NCCA, Cat Express.</td></tr><tr><td><strong>Personajes</strong></td><td>No equiparar rol, arma, facción y trabajo.</td><td>Captain, Taffy, Richie, Seymour.</td></tr><tr><td><strong>Sistemas</strong></td><td>Separar sistemas de paquetes de pago.</td><td>Reclutamiento, cosméticos, Supply Pack, sin banners de personajes.</td></tr></tbody></table></div>
+  <h3 id="glossary-depth-steps">Cómo verificar un término</h3>
+  <p>Revisa versión de origen y contexto antes de publicar.</p>
+  <ol data-howto="Cómo verificar un término" data-howto-description="Revisa versión de origen y contexto antes de publicar."><li>Anota idioma, fecha y versión.</li><li>Compara sitio, tráiler y tienda.</li><li>Distingue organización, lugar, persona y sistema.</li><li>Prefiere el término del cliente final.</li><li>Marca nombres comunitarios antiguos como históricos.</li></ol>
+  <p>Sistemas: <a class="inline" href="gameplay-systems">guía de gameplay</a>; personajes: <a class="inline" href="../characters">índice de personajes</a>; reclutamiento: <a class="inline" href="character-unlocks">guía de desbloqueo</a>; correcciones: <a class="inline" href="../corrections-sources">página de fuentes</a>.</p>
+  <p class="launch-sources">Fuentes: sitio oficial, materiales de lanzamiento y cobertura a desarrolladores.</p>
+ </div></div>
+</section>
+<section id="faq-preview" class="catblock seo-faq" data-guide-depth="glossary-depth-faq">
+ <div class="wrap"><div class="sec-head rv"><div><h2 id="glossary-depth-faq-title">FAQ de terminología</h2><p>Mostramos la incertidumbre en vez de adivinar.</p></div></div><div class="answers"><div class="ans rv"><h3>¿Esper e Infinite Trigger son sinónimos?</h3><p>Materiales previos los relacionan, pero la versión final debe confirmar la etiqueta.</p></div><div class="ans rv"><h3>¿Nova City y Chongxiao?</h3><p>Son ciudades importantes separadas, no un mismo mapa.</p></div><div class="ans rv"><h3>¿Por qué varían los nombres?</h3><p>La localización oficial y romanizaciones antiguas pueden diferir.</p></div><div class="ans rv"><h3>¿Las wikis son canon?</h3><p>Son pistas; el texto oficial y entrevistas tienen prioridad.</p></div><div class="ans rv"><h3>¿El glosario cambiará?</h3><p>Sí, tras confirmar términos en el cliente global.</p></div></div></div>
+</section>
 </main>
 <footer>
   <div class="wrap">
@@ -151,7 +182,7 @@
         <ul class="footer-link-list"><li><a href="../">Inicio</a></li><li><a href="https://www.anantagame.com/" target="_blank" rel="noopener">Sitio web oficial</a></li><li><a href="../corrections-sources">Correcciones y fuentes</a></li><li><a href="../about">Acerca de este sitio</a></li><li><a href="../privacy-policy">Política de privacidad</a></li><li><a href="../terms-of-service">Términos del servicio</a></li><li><a href="../contact">Contáctanos</a></li></ul>
       </div>
     </div>
-    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contacto: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Última actualización: 13 de diciembre de 2026.</span></div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contacto: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Última actualización: 19 de diciembre de 2026.</span></div>
   </div>
 </footer>
 <dialog class="vm" id="videoModal" aria-label="Video player">
@@ -164,8 +195,8 @@
 </dialog>
 <script src="../../js/i18n/home.es.js"></script>
 <script src="../../js/data.js"></script>
-<script src="../../js/main.js?v=20261219-mobile-density-1"></script>
+<script src="../../js/main.js?v=20261219-hero-context-8"></script>
 <script src="../../js/search-index.js"></script>
-<script src="../../js/search.js?v=20261219-mobile-density-1"></script>
+<script src="../../js/search.js?v=20261219-hero-context-8"></script>
 </body>
 </html>

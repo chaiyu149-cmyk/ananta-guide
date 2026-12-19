@@ -159,5 +159,12 @@ window.ANANTA_TOOLS_I18N = {
   "bonus.diverse.title": "多様作戦チーム",
   "bonus.diverse.desc": "3種類以上の異なる属性。スクワッドのダメージ軽減が8%増加します。",
   "nav.menu": "メニューを切り替え",
-  "footer.contactLabel": "お問い合わせ："
+  "footer.contactLabel": "お問い合わせ：",
+  "nav.database": "データベース",
+  "db.characters.desc": "操作キャラクター、勢力、公式設定メモ。",
+  "db.vehicles.desc": "車、バイク、ボートと未来の都市移動手段。",
+  "db.weapons.desc": "銃器、近接装備、戦闘用装備。",
+  "nav.toolsHub": "ツール一覧",
+  "nav.squadBuilder": "スクワッドビルダー",
+  "nav.evidenceBoard": "キャラクター証拠ボード"
 };

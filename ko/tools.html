@@ -31,8 +31,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261219-mobile-density-8">
-<link rel="stylesheet" href="../css/squad.css?v=20261219-mobile-density-8">
+<link rel="stylesheet" href="../css/base.css?v=20261219-hero-context-8">
+<link rel="stylesheet" href="../css/squad.css?v=20261219-hero-context-8">
 <script type="application/ld+json" id="toolsJsonLd">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTA 플레이어를 위한 독립 팬 제작 가이드 및 데이터베이스.","inLanguage":"ko","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"ANANTA 도구","description":"팬 제작 ANANTA 계획 도구와 참고 페이지.","url":"https://anantacompass.com/ko/tools"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"공식 ANANTA 도구인가요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 독립 팬 제작 플래너입니다. 공식 시스템, 수치, 코드 입력 경로 및 지도 정보가 우선입니다."}},{"@type":"Question","name":"계정이 필요한가요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 분대는 이 브라우저에만 저장되며 ANANTA 계정이나 로그인을 요구하지 않습니다."}},{"@type":"Question","name":"출시 후 보드가 바뀌나요?","acceptedAnswer":{"@type":"Answer","text":"출시 후 같은 버전과 조건에서 비교 테스트한 뒤 가능합니다."}}]},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://anantacompass.com/ko/"},{"@type":"ListItem","position":2,"name":"도구","item":"https://anantacompass.com/ko/tools"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/ko/tools">
@@ -62,13 +62,26 @@
       <span class="brand-txt">ANANTA<small>가이드 허브 · 필드 터미널</small></span>
     </a>
     <button class="menubtn" id="menuBtn" aria-label="메뉴 전환">☰</button>
-    <nav id="nav">
+    <nav id="nav" aria-label="Primary">
       <a href="guides">가이드</a>
-      <a href="characters">캐릭터 &amp; 세력</a>
-      <a href="map">인터랙티브 지도</a>
-      <a href="vehicles">탈것</a>
-      <a href="weapons">무기</a>
-      <a href="tools">도구</a>
+      <div class="nav-menu" id="navDatabase">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="database">데이터베이스</a>
+        <button class="nav-caret" type="button" aria-label="데이터베이스" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navDatabase-panel">
+        <div class="nav-simple-grid"><a href="characters">캐릭터 &amp; 세력</a><a href="vehicles">탈것</a><a href="weapons">무기</a></div>
+      </div>
+    </div>
+      <div class="nav-menu" id="navTools">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="tools">도구</a>
+        <button class="nav-caret" type="button" aria-label="도구" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navTools-panel">
+        <div class="nav-simple-grid"><a href="map">인터랙티브 지도</a><a href="team-builder">분대 빌더</a><a href="tier-list">캐릭터 증거 보드</a></div>
+      </div>
+    </div>
       <a href="codes">코드</a>
       <a href="news">뉴스</a>
     </nav>
@@ -163,8 +176,8 @@
 </footer>
 <script src="../js/i18n/tools.ko.js"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261219-mobile-density-8"></script>
+<script src="../js/main.js?v=20261219-hero-context-8"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261219-mobile-density-8"></script>
+<script src="../js/search.js?v=20261219-hero-context-8"></script>
 </body>
 </html>

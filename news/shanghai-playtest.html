@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261219-mobile-density-1">
+<link rel="stylesheet" href="../css/base.css?v=20261219-hero-context-8">
 <link rel="stylesheet" href="../css/i18n.css">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Independent fan-made guide and database for ANANTA players.","inLanguage":"en","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"Shanghai in-person playtest registration opens for 8–9 January 2027","description":"NetEase and Naked Rain opened registration for an in-person ANANTA playtest in Shanghai, scheduled for 8–9 January 2027, one week before global release.","inLanguage":"en","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"Shanghai in-person playtest registration opens for 8–9 January 2027","datePublished":"2026-12-08","dateModified":"2026-12-17"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When is the ANANTA Shanghai playtest?","acceptedAnswer":{"@type":"Answer","text":"The official announcement schedules the offline Shanghai event for 8–9 January 2027. Exact session times and check-in arrangements are provided through the final invitation."}},{"@type":"Question","name":"How do I register for the Shanghai playtest?","acceptedAnswer":{"@type":"Answer","text":"Open the official recruitment page, complete the questionnaire and submit accurate contact details. The form is estimated to take 4–6 minutes; submission does not guarantee selection."}},{"@type":"Question","name":"Is the Shanghai playtest a global beta?","acceptedAnswer":{"@type":"Answer","text":"No. It is a limited in-person event in Shanghai. The recruitment notice does not announce a global beta, open beta, downloadable client or worldwide demo."}},{"@type":"Question","name":"When will selected players be notified?","acceptedAnswer":{"@type":"Answer","text":"The official notice says selected applicants will be contacted by SMS and email after recruitment closes. It does not provide a separate public announcement date for the selection results."}},{"@type":"Question","name":"Can attendees publish gameplay or photos immediately?","acceptedAnswer":{"@type":"Answer","text":"No. According to the event notice, material recorded at the venue may only be released after the 15 January 2027 embargo lift. Attendees must also follow the final invitation and on-site rules."}},{"@type":"Question","name":"Which platforms will be playable at the event?","acceptedAnswer":{"@type":"Answer","text":"The public announcement says the experience content and open platforms are subject to the final invitation and on-site arrangement. It does not confirm a specific platform list for the Shanghai venue."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://anantacompass.com/"},{"@type":"ListItem","position":2,"name":"News","item":"https://anantacompass.com/news"},{"@type":"ListItem","position":3,"name":"Shanghai in-person playtest registration opens for 8–9 January 2027","item":"https://anantacompass.com/news/shanghai-playtest"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
@@ -62,18 +62,32 @@
       <span class="brand-txt">ANANTA<small>Guide Hub · Field Terminal</small></span>
     </a>
     <button class="menubtn" id="menuBtn" aria-label="Toggle menu">☰</button>
-    <nav id="nav">
+    <nav id="nav" aria-label="Primary">
       <a href="../guides">Guides</a>
-      <a href="../characters">Characters &amp; Factions</a>
-      <a href="../map">Interactive Map</a>
-      <a href="../vehicles">Vehicles</a>
-      <a href="../weapons">Weapons</a>
-      <a href="../tools">Tools</a>
+      <div class="nav-menu" id="navDatabase">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../database">Database</a>
+        <button class="nav-caret" type="button" aria-label="Database" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navDatabase-panel">
+        <div class="nav-simple-grid"><a href="../characters">Characters &amp; Factions</a><a href="../vehicles">Vehicles</a><a href="../weapons">Weapons</a></div>
+      </div>
+    </div>
+      <div class="nav-menu" id="navTools">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../tools">Tools</a>
+        <button class="nav-caret" type="button" aria-label="Tools" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navTools-panel">
+        <div class="nav-simple-grid"><a href="../map">Interactive Map</a><a href="../team-builder">Squad Builder</a><a href="../tier-list">Character Evidence Board</a></div>
+      </div>
+    </div>
       <a href="../codes">Codes</a>
       <a href="../news">News</a>
     </nav>
     <div class="htools">
       <div id="langSwitcher" class="lang-switch"><details><summary>English</summary><div class="lang-list"><a href="shanghai-playtest" hreflang="en" aria-current="page">English</a><a href="../ja/news/shanghai-playtest" hreflang="ja">日本語</a><a href="../ko/news/shanghai-playtest" hreflang="ko">한국어</a><a href="../de/news/shanghai-playtest" hreflang="de">Deutsch</a><a href="../fr/news/shanghai-playtest" hreflang="fr">Français</a><a href="../es/news/shanghai-playtest" hreflang="es">Español</a><a href="../pt-br/news/shanghai-playtest" hreflang="pt-BR">Português (Brasil)</a><a href="../zh-hant/news/shanghai-playtest" hreflang="zh-TW">繁體中文</a></div></details></div>
+      <div class="search"><input id="siteSearch" type="search" placeholder="Search ANANTA…" aria-label="Search ANANTA Guide Hub" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="srchPop"></div>
       <button class="tbtn" id="themeBtn" aria-label="Switch to day mode" title="Switch to day mode">
         <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
         <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -249,8 +263,8 @@
 </dialog>
 <script src="../js/i18n/home.en.js"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261219-mobile-density-1"></script>
+<script src="../js/main.js?v=20261219-hero-context-8"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261219-mobile-density-1"></script>
+<script src="../js/search.js?v=20261219-hero-context-8"></script>
 </body>
 </html>

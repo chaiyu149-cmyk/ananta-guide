@@ -19,7 +19,7 @@ window.ANANTA_HOME_I18N = {
     "version": 5,
     "names": {
       "g:0": "リリース日と対応プラットフォーム",
-      "g:1": "初心者ガイド：リリース初日までに",
+      "g:1": "初心者ガイド：発売初日までに",
       "g:2": "リセマラとアカウントリセットガイド",
       "g:3": "クロスプレイ・クロスセーブ追跡",
       "g:4": "PC必要スペックと設定",
@@ -80,6 +80,7 @@ window.ANANTA_HOME_I18N = {
       "p:8": "利用規約",
       "p:10": "動画",
       "p:13": "インタラクティブマップ",
+      "p:14": "ANANTAデータベース",
       "q:0": "ANANTAのリリース日はいつですか？",
       "q:1": "ANANTAは無料？ガチャはある？",
       "q:2": "PCの必要スペックは？",
@@ -89,7 +90,7 @@ window.ANANTA_HOME_I18N = {
     },
     "metas": {
       "g:0": "ガイド リリースとプラットフォーム",
-      "g:1": "ガイド 始め方",
+      "g:1": "ガイド はじめに",
       "g:2": "ガイド アカウント計画",
       "g:3": "ガイド プラットフォーム",
       "g:4": "ガイド Performance",
@@ -157,9 +158,10 @@ window.ANANTA_HOME_I18N = {
       "e:6": "Video official",
       "e:7": "Video official",
       "p:12": "Page Codes & rewards",
-      "p:14": "Page Tools",
-      "p:15": "Tool Team planner",
-      "p:16": "Tool Pre-launch ranking"
+      "p:14": "Page データベース",
+      "p:15": "Page Tools",
+      "p:16": "Tool Team planner",
+      "p:17": "Tool Pre-launch ranking"
     }
   }
 };

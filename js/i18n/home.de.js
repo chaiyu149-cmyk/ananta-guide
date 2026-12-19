@@ -19,7 +19,7 @@ window.ANANTA_HOME_I18N = {
     "version": 5,
     "names": {
       "g:0": "Release-Termin und Plattformen",
-      "g:1": "Einsteiger-Guide: vor Tag eins",
+      "g:1": "Einsteiger-Guide: Vor dem ersten Tag",
       "g:2": "Reroll- und Account-Reset-Guide",
       "g:3": "Crossplay- und Cross-Save-Tracker",
       "g:4": "PC-Anforderungen und Einstellungen",
@@ -67,6 +67,7 @@ window.ANANTA_HOME_I18N = {
       "p:7": "Datenschutzerklärung",
       "p:8": "Nutzungsbedingungen",
       "p:13": "Interaktive Karte",
+      "p:14": "ANANTA-Datenbank",
       "q:0": "Wann erscheint ANANTA?",
       "q:1": "Ist ANANTA kostenlos? Gibt es Gacha?",
       "q:2": "PC-Anforderungen?",
@@ -144,9 +145,10 @@ window.ANANTA_HOME_I18N = {
       "e:6": "Video official",
       "e:7": "Video official",
       "p:12": "Page Codes & rewards",
-      "p:14": "Page Tools",
-      "p:15": "Tool Team planner",
-      "p:16": "Tool Pre-launch ranking"
+      "p:14": "Page Datenbank",
+      "p:15": "Page Tools",
+      "p:16": "Tool Team planner",
+      "p:17": "Tool Pre-launch ranking"
     }
   }
 };

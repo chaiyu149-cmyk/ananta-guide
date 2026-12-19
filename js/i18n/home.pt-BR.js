@@ -69,6 +69,7 @@ window.ANANTA_HOME_I18N = {
       "p:8": "Termos de Serviço",
       "p:10": "Vídeos",
       "p:13": "Mapa interativo",
+      "p:14": "Banco de dados ANANTA",
       "q:0": "Quando ANANTA será lançado?",
       "q:1": "ANANTA é gratuito? Há gacha?",
       "q:2": "Requisitos de PC?",
@@ -78,7 +79,7 @@ window.ANANTA_HOME_I18N = {
     },
     "metas": {
       "g:0": "Guia Lançamento e plataformas",
-      "g:1": "Guia Primeiros passos",
+      "g:1": "Guia Começando",
       "g:2": "Guia Planejamento de conta",
       "g:3": "Guia Plataformas",
       "g:4": "Guia Performance",
@@ -146,9 +147,10 @@ window.ANANTA_HOME_I18N = {
       "e:6": "Video official",
       "e:7": "Video official",
       "p:12": "Page Codes & rewards",
-      "p:14": "Page Tools",
-      "p:15": "Tool Team planner",
-      "p:16": "Tool Pre-launch ranking"
+      "p:14": "Page Banco de dados",
+      "p:15": "Page Tools",
+      "p:16": "Tool Team planner",
+      "p:17": "Tool Pre-launch ranking"
     }
   }
 };

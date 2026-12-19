@@ -16,6 +16,7 @@ import {
 import { enhanceToolsContent } from './tools-content.mjs';
 import { TOOLS_P0_COPY } from './tools-p0-copy.mjs';
 import { TIER_CARD_COPY, TIER_NAME_COPY, TIER_ROWS, TIER_TABLE_I18N } from './tier-table-content.mjs';
+import { replaceSiteNav } from './site-nav.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -418,6 +419,7 @@ function buildPage(page, locale) {
     html = applyAttribute(html, 'placeholder', 'placeholder', key, value);
     html = applyAttribute(html, 'title', 'title', key, value);
   }
+  html = replaceSiteNav(html, dictionary);
 
   html = localizeJsonLd(html, page, locale, dictionary);
   html = ensureAboutFooterLink(html, dictionary['footer.aboutTitle']);
@@ -437,7 +439,7 @@ function buildPage(page, locale) {
     `<div id="langSwitcher" class="lang-switch">${buildLanguageSwitcher(locale, page.file)}</div>`
   );
 
-  const assetVersion = '20261219-mobile-density-8';
+  const assetVersion = '20261219-hero-context-8';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/(?:base|squad)\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`

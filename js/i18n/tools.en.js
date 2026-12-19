@@ -159,5 +159,12 @@ window.ANANTA_TOOLS_I18N = {
   "bonus.diverse.title": "Diverse Operation Team",
   "bonus.diverse.desc": "Three or more distinct elements. Squad damage reduction increased by 8%.",
   "nav.menu": "Toggle menu",
-  "footer.contactLabel": "Contact:"
+  "footer.contactLabel": "Contact:",
+  "nav.database": "Database",
+  "db.characters.desc": "Playable cast, factions and official dossier notes.",
+  "db.vehicles.desc": "Cars, bikes, boats and future city transit.",
+  "db.weapons.desc": "Firearms, melee gear and combat equipment.",
+  "nav.toolsHub": "All Tools",
+  "nav.squadBuilder": "Squad Builder",
+  "nav.evidenceBoard": "Character Evidence Board"
 };

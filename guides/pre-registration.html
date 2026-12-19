@@ -31,9 +31,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261219-mobile-density-1">
+<link rel="stylesheet" href="../css/base.css?v=20261219-hero-context-8">
 <link rel="stylesheet" href="../css/i18n.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Independent fan-made guide and database for ANANTA players.","inLanguage":"en","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"Pre-registration guide","description":"Pre-registration is open on the official site. Learn where to register, how milestone rewards work, and how to protect your account before launch.","inLanguage":"en","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"Pre-registration guide"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://anantacompass.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://anantacompass.com/guides"},{"@type":"ListItem","position":3,"name":"Pre-registration guide","item":"https://anantacompass.com/guides/pre-registration"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Independent fan-made guide and database for ANANTA players.","inLanguage":"en","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"Pre-registration guide","description":"Pre-registration is open on the official site. Learn where to register, how milestone rewards work, and how to protect your account before launch.","inLanguage":"en","datePublished":"2026-12-13T00:00:00+08:00","dateModified":"2026-12-19T00:00:00+08:00","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"Pre-registration guide"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is pre-registration the same as pre-order?","acceptedAnswer":{"@type":"Answer","text":"No. Pre-registration and wishlisting are usually free reminders; a pre-order or Supply Pack is a paid platform purchase and is not required to play the free game."}},{"@type":"Question","name":"Does pre-registration guarantee beta access?","acceptedAnswer":{"@type":"Answer","text":"No. Convention demos and invited playtests use separate selection processes. See the beta tracker for the currently verified events."}},{"@type":"Question","name":"Will rewards be available immediately?","acceptedAnswer":{"@type":"Answer","text":"Not necessarily. Milestone rewards are often delivered after launch through in-game mail or an event page; the exact method has not been universally confirmed."}},{"@type":"Question","name":"Can I register on both mobile and PC?","acceptedAnswer":{"@type":"Answer","text":"You can use multiple storefronts, but reward ownership and cross-progression depend on the final account-linking system. Do not assume separate store logins share one inventory."}},{"@type":"Question","name":"Are third-party pre-registration codes safe?","acceptedAnswer":{"@type":"Answer","text":"Only use codes issued through official channels or verified redemption flows. Seller-provided codes may be expired, region-locked or fraudulent."}}]},{"@type":"HowTo","name":"Launch reward claim checklist","description":"Use the same account from registration through first login.","step":[{"@type":"HowToStep","text":"Log in with the email or platform account used for pre-registration."},{"@type":"HowToStep","text":"Finish the opening account/server selection before looking for mail rewards."},{"@type":"HowToStep","text":"Check in-game mail, event center, platform entitlement and store download pages."},{"@type":"HowToStep","text":"Keep confirmation emails, receipts and screenshots if a milestone item is missing."},{"@type":"HowToStep","text":"Do not pay for “exclusive pre-reg codes” from unofficial resellers."},{"@type":"HowToStep","text":"Contact official support with UID, platform, region and timestamp if an entitled reward does not arrive."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://anantacompass.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://anantacompass.com/guides"},{"@type":"ListItem","position":3,"name":"Pre-registration guide","item":"https://anantacompass.com/guides/pre-registration"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/guides/pre-registration">
   <script>
@@ -62,18 +62,32 @@
       <span class="brand-txt">ANANTA<small>Guide Hub · Field Terminal</small></span>
     </a>
     <button class="menubtn" id="menuBtn" aria-label="Toggle menu">☰</button>
-    <nav id="nav">
+    <nav id="nav" aria-label="Primary">
       <a href="../guides">Guides</a>
-      <a href="../characters">Characters &amp; Factions</a>
-      <a href="../map">Interactive Map</a>
-      <a href="../vehicles">Vehicles</a>
-      <a href="../weapons">Weapons</a>
-      <a href="../tools">Tools</a>
+      <div class="nav-menu" id="navDatabase">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../database">Database</a>
+        <button class="nav-caret" type="button" aria-label="Database" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navDatabase-panel">
+        <div class="nav-simple-grid"><a href="../characters">Characters &amp; Factions</a><a href="../vehicles">Vehicles</a><a href="../weapons">Weapons</a></div>
+      </div>
+    </div>
+      <div class="nav-menu" id="navTools">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../tools">Tools</a>
+        <button class="nav-caret" type="button" aria-label="Tools" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navTools-panel">
+        <div class="nav-simple-grid"><a href="../map">Interactive Map</a><a href="../team-builder">Squad Builder</a><a href="../tier-list">Character Evidence Board</a></div>
+      </div>
+    </div>
       <a href="../codes">Codes</a>
       <a href="../news">News</a>
     </nav>
     <div class="htools">
       <div id="langSwitcher" class="lang-switch"><details><summary>English</summary><div class="lang-list"><a href="pre-registration" hreflang="en" aria-current="page">English</a><a href="../ja/guides/pre-registration" hreflang="ja">日本語</a><a href="../ko/guides/pre-registration" hreflang="ko">한국어</a><a href="../de/guides/pre-registration" hreflang="de">Deutsch</a><a href="../fr/guides/pre-registration" hreflang="fr">Français</a><a href="../es/guides/pre-registration" hreflang="es">Español</a><a href="../pt-br/guides/pre-registration" hreflang="pt-BR">Português (Brasil)</a><a href="../zh-hant/guides/pre-registration" hreflang="zh-TW">繁體中文</a></div></details></div>
+      <div class="search"><input id="siteSearch" type="search" placeholder="Search ANANTA…" aria-label="Search ANANTA Guide Hub" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="srchPop"></div>
       <button class="tbtn" id="themeBtn" aria-label="Switch to day mode" title="Switch to day mode">
         <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
         <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -100,7 +114,7 @@
       <div class="card"><h2 class="aside-title">More from the hub</h2><div class="minichars"><a href="release-date-platforms"><span><b>Release date and platforms</b><small>Official status</small></span></a><a href="reroll-guide"><span><b>Reroll and account reset guide</b><small>Account planning</small></span></a><a href="beta-tests"><span><b>Beta and playtest tracker</b><small>Tests and demos</small></span></a></div></div>
     </aside>
     <article class="prose">
-      <div class="artmeta"><span class="chip2 hi">Guide</span><span class="chip2">Pre-launch</span><span class="when">Updated 13 Dec 2026</span></div>
+      <div class="artmeta"><span class="chip2 hi">Guide</span><span class="chip2">Pre-launch</span><span class="when">Updated 19 Dec 2026</span></div>
       <h2 id="where">Where to register</h2>
 
 <p>The safest route is the official ANANTA website and the official store listing for your platform. Pre-registration is described as open globally ahead of the 15 January 2027 release.</p>
@@ -128,6 +142,23 @@
 </ol>
     </article>
   </div>
+</section>
+
+<section class="catblock guide-depth" data-guide-depth="prereg-depth">
+ <div class="wrap"><div class="prose">
+  <h2 id="prereg-depth-table">Pre-registration routes, rewards and account safety</h2>
+  <figure style="margin:22px 0"><img src="../assets/guide-prereg.webp" alt="ANANTA pre-registration and wishlist planning artwork." width="1280" height="720" loading="lazy" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line2)"></figure>
+  <p>Pre-registration, store wishlisting, pre-orders and beta applications are separate actions. Official channels can send launch reminders or milestone rewards, but a sign-up does not guarantee beta access, a paid bundle, or the same reward schedule in every region.</p>
+  <div class="tblwrap"><table class="dt"><thead><tr><th>Route</th><th>What it usually means</th><th>Check before confirming</th></tr></thead><tbody><tr><td><strong>Official website</strong></td><td>The publisher-operated route for news, account entry and platform links.</td><td>Verify the domain and do not enter your password on a copied look-alike page.</td></tr><tr><td><strong>First-party stores</strong></td><td>Steam, PlayStation Store, App Store and Google Play provide wishlist, pre-order or store notification options.</td><td>Check platform, region, release time, file size and whether the listing is free-to-play.</td></tr><tr><td><strong>Regional channels</strong></td><td>China-specific services such as the domestic site or TapTap may use local accounts and campaigns.</td><td>Rewards, payment methods, eligibility and launch support can differ from global channels.</td></tr><tr><td><strong>Milestone campaigns</strong></td><td>Cumulative sign-up targets may unlock account rewards after launch.</td><td>Save the official reward image/date; old reposted tiers may be outdated or region-specific.</td></tr></tbody></table></div>
+  <h3 id="prereg-depth-steps">Launch reward claim checklist</h3>
+  <p>Use the same account from registration through first login.</p>
+  <ol data-howto="Launch reward claim checklist" data-howto-description="Use the same account from registration through first login."><li>Log in with the email or platform account used for pre-registration.</li><li>Finish the opening account/server selection before looking for mail rewards.</li><li>Check in-game mail, event center, platform entitlement and store download pages.</li><li>Keep confirmation emails, receipts and screenshots if a milestone item is missing.</li><li>Do not pay for “exclusive pre-reg codes” from unofficial resellers.</li><li>Contact official support with UID, platform, region and timestamp if an entitled reward does not arrive.</li></ol>
+  <p>For launch timing, see <a class="inline" href="release-date-platforms">release tracker</a>; for test access, see <a class="inline" href="beta-tests">beta tracker</a>; for code redemption, see <a class="inline" href="../codes">codes tracker</a>; for account linking, see <a class="inline" href="reroll-guide">account guide</a>.</p>
+  <p class="launch-sources">Sources include the official ANANTA site, first-party store listings and the beta recruitment notice. Reward tiers, regions and delivery dates can change.</p>
+ </div></div>
+</section>
+<section id="faq-preview" class="catblock seo-faq" data-guide-depth="prereg-depth-faq">
+ <div class="wrap"><div class="sec-head rv"><div><h2 id="prereg-depth-faq-title">Pre-registration FAQ</h2><p>Milestone and platform rewards remain subject to official regional rules.</p></div></div><div class="answers"><div class="ans rv"><h3>Is pre-registration the same as pre-order?</h3><p>No. Pre-registration and wishlisting are usually free reminders; a pre-order or Supply Pack is a paid platform purchase and is not required to play the free game.</p></div><div class="ans rv"><h3>Does pre-registration guarantee beta access?</h3><p>No. Convention demos and invited playtests use separate selection processes. See the beta tracker for the currently verified events.</p></div><div class="ans rv"><h3>Will rewards be available immediately?</h3><p>Not necessarily. Milestone rewards are often delivered after launch through in-game mail or an event page; the exact method has not been universally confirmed.</p></div><div class="ans rv"><h3>Can I register on both mobile and PC?</h3><p>You can use multiple storefronts, but reward ownership and cross-progression depend on the final account-linking system. Do not assume separate store logins share one inventory.</p></div><div class="ans rv"><h3>Are third-party pre-registration codes safe?</h3><p>Only use codes issued through official channels or verified redemption flows. Seller-provided codes may be expired, region-locked or fraudulent.</p></div></div></div>
 </section>
 <section class="trust-footer" data-trust-panel="2026-12-19" style="padding:8px 0 34px">
     <div class="wrap">
@@ -158,7 +189,7 @@
         <ul class="footer-link-list"><li><a href="../">Home</a></li><li><a href="https://www.anantagame.com/" target="_blank" rel="noopener">Official website</a></li><li><a href="../corrections-sources">Corrections &amp; sources</a></li><li><a href="../about">About this site</a></li><li><a href="../privacy-policy">Privacy policy</a></li><li><a href="../terms-of-service">Terms of service</a></li><li><a href="../contact">Contact us</a></li></ul>
       </div>
     </div>
-    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contact: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Last updated 13 December 2026.</span></div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span>Contact: <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a> · Last updated 19 December 2026.</span></div>
   </div>
 </footer>
 <dialog class="vm" id="videoModal" aria-label="Video player">
@@ -171,8 +202,8 @@
 </dialog>
 <script src="../js/i18n/home.en.js"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261219-mobile-density-1"></script>
+<script src="../js/main.js?v=20261219-hero-context-8"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261219-mobile-density-1"></script>
+<script src="../js/search.js?v=20261219-hero-context-8"></script>
 </body>
 </html>

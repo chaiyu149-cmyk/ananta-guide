@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../css/base.css?v=20261219-mobile-density-1">
+<link rel="stylesheet" href="../../css/base.css?v=20261219-hero-context-8">
 <link rel="stylesheet" href="../../css/i18n.css">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"由粉絲製作的獨立 ANANTA 玩家攻略與資料網站。","inLanguage":"zh-Hant","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"Article","headline":"ANANTA 新手指南：首次登入、設定與最初數小時","description":"ANANTA 新手指南，整理帳號檢查、設定、移動、戰鬥、職業、聲望、首次遊玩清單與前期資源使用判斷。","inLanguage":"zh-Hant","datePublished":"2026-12-19T00:00:00+08:00","dateModified":"2026-12-19T00:00:00+08:00","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},"author":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"},"name":"ANANTA 新手指南：首次登入、設定與最初數小時"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ANANTA 上市時會支援跨平台進度互通嗎？","acceptedAnswer":{"@type":"Answer","text":"跨平台進度與購買共享在上市前並未完全保證。選擇主要平台前，請查看官方帳號 FAQ 與跨平台連線追蹤。"}},{"@type":"Question","name":"首次遊玩應該優先做什麼？","acceptedAnswer":{"@type":"Answer","text":"先完成開場移動解鎖，檢查操作與字幕，練習一條移動路線和一場戰鬥，再嘗試角色職業循環。不要立刻清空所有地圖圖示或最佳化最終隊伍。"}},{"@type":"Question","name":"一開始哪些設定最重要？","acceptedAnswer":{"@type":"Answer","text":"穩定幀率節奏、鏡頭靈敏度、字幕、音效混合與已確認的戰鬥快捷鍵最重要。確切選單名稱與手機選項可能在上市客戶端改變。"}},{"@type":"Question","name":"配送、警察工作與駭入值得做嗎？","acceptedAnswer":{"@type":"Answer","text":"值得。根據官方角色資料，這些是設計中的職業與成長循環，而非可有可無的支線風味。確切階級、貨幣與每日上限仍未確認。"}},{"@type":"Question","name":"可以相信上市強度榜或首抽重刷建議嗎？","acceptedAnswer":{"@type":"Answer","text":"上市前排名與首抽重刷價值都應視為暫定，因為卡池、平衡、帳號救援規則與上市經濟尚未驗證。請把強度榜與首抽重刷指南作為規劃參考，而非上市事實。"}}]},{"@type":"HowTo","name":"如何完成首次 ANANTA 遊玩","description":"一份保守的首次遊玩清單，涵蓋移動、設定、戰鬥、職業與前期消費。","step":[{"@type":"HowToStep","text":"完成開場故事段落，並確認自由移動已解鎖。"},{"@type":"HowToStep","text":"完成鏡頭、音效、字幕、操作與效能設定。"},{"@type":"HowToStep","text":"標記交通樞紐、商店、職業起始點與混厄事件。"},{"@type":"HowToStep","text":"練習一條垂直路線與一條載具路線。"},{"@type":"HowToStep","text":"運用閃避、格擋、反擊與環境武器贏下一場戰鬥。"},{"@type":"HowToStep","text":"嘗試一次配送、警察、駭入或其他角色專屬活動。"},{"@type":"HowToStep","text":"使用有限素材前，先閱讀初期強化說明。"},{"@type":"HowToStep","text":"若上市伺服器不穩，應在穩定存檔點停止。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://anantacompass.com/zh-hant/"},{"@type":"ListItem","position":2,"name":"攻略","item":"https://anantacompass.com/zh-hant/guides"},{"@type":"ListItem","position":3,"name":"ANANTA 新手指南：首次登入、設定與最初數小時","item":"https://anantacompass.com/zh-hant/guides/beginner-guide"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
@@ -62,18 +62,32 @@
       <span class="brand-txt">ANANTA<small>攻略中心 · 現場終端</small></span>
     </a>
     <button class="menubtn" id="menuBtn" aria-label="切換選單">☰</button>
-    <nav id="nav">
+    <nav id="nav" aria-label="Primary">
       <a href="../guides">攻略</a>
-      <a href="../characters">角色與陣營</a>
-      <a href="../map">互動地圖</a>
-      <a href="../vehicles">載具</a>
-      <a href="../weapons">武器</a>
-      <a href="../tools">工具</a>
+      <div class="nav-menu" id="navDatabase">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../database">資料庫</a>
+        <button class="nav-caret" type="button" aria-label="資料庫" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navDatabase-panel">
+        <div class="nav-simple-grid"><a href="../characters">角色與陣營</a><a href="../vehicles">載具</a><a href="../weapons">武器</a></div>
+      </div>
+    </div>
+      <div class="nav-menu" id="navTools">
+      <div class="nav-menu-head">
+        <a class="nav-menu-title" href="../tools">工具</a>
+        <button class="nav-caret" type="button" aria-label="工具" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
+      </div>
+      <div class="nav-menu-panel" id="navTools-panel">
+        <div class="nav-simple-grid"><a href="../map">互動地圖</a><a href="../team-builder">配隊模擬器</a><a href="../tier-list">角色證據排行</a></div>
+      </div>
+    </div>
       <a href="../codes">兌換碼</a>
       <a href="../news">新聞</a>
     </nav>
     <div class="htools">
       <div id="langSwitcher" class="lang-switch"><details><summary>繁體中文</summary><div class="lang-list"><a href="../../guides/beginner-guide" hreflang="en">English</a><a href="../../ja/guides/beginner-guide" hreflang="ja">日本語</a><a href="../../ko/guides/beginner-guide" hreflang="ko">한국어</a><a href="../../de/guides/beginner-guide" hreflang="de">Deutsch</a><a href="../../fr/guides/beginner-guide" hreflang="fr">Français</a><a href="../../es/guides/beginner-guide" hreflang="es">Español</a><a href="../../pt-br/guides/beginner-guide" hreflang="pt-BR">Português (Brasil)</a><a href="beginner-guide" hreflang="zh-TW" aria-current="page">繁體中文</a></div></details></div>
+      <div class="search"><input id="siteSearch" type="search" placeholder="搜尋 ANANTA…" aria-label="搜尋 ANANTA Guide Hub" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="srchPop"></div>
       <button class="tbtn" id="themeBtn" aria-label="切換為日間模式" title="切換為日間模式">
         <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
         <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -267,8 +281,8 @@
 </footer>
 <script src="../../js/i18n/home.zh-Hant.js"></script>
 <script src="../../js/data.js"></script>
-<script src="../../js/main.js?v=20261219-mobile-density-1"></script>
+<script src="../../js/main.js?v=20261219-hero-context-8"></script>
 <script src="../../js/search-index.js"></script>
-<script src="../../js/search.js?v=20261219-mobile-density-1"></script>
+<script src="../../js/search.js?v=20261219-hero-context-8"></script>
 </body>
 </html>

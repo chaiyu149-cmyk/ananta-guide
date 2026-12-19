@@ -159,5 +159,12 @@ window.ANANTA_TOOLS_I18N = {
   "bonus.diverse.title": "Équipe d'opérations diverse",
   "bonus.diverse.desc": "Trois éléments distincts ou plus. La réduction des dégâts de l'escouade augmente de 8 %.",
   "nav.menu": "Afficher/masquer le menu",
-  "footer.contactLabel": "Contact :"
+  "footer.contactLabel": "Contact :",
+  "nav.database": "Base de données",
+  "db.characters.desc": "Personnages jouables, factions et dossiers officiels.",
+  "db.vehicles.desc": "Voitures, motos, bateaux et transports urbains futuristes.",
+  "db.weapons.desc": "Armes à feu, équipement de mêlée et matériel de combat.",
+  "nav.toolsHub": "Tous les outils",
+  "nav.squadBuilder": "Squad Builder",
+  "nav.evidenceBoard": "Tableau de preuves"
 };

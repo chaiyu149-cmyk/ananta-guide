@@ -159,5 +159,12 @@ window.ANANTA_TOOLS_I18N = {
   "bonus.diverse.title": "Equipe de Operações Diversificada",
   "bonus.diverse.desc": "Três ou mais elementos distintos. A redução de dano do esquadrão aumenta 8%.",
   "nav.menu": "Alternar menu",
-  "footer.contactLabel": "Contato:"
+  "footer.contactLabel": "Contato:",
+  "nav.database": "Banco de dados",
+  "db.characters.desc": "Personagens jogáveis, facções e notas oficiais.",
+  "db.vehicles.desc": "Carros, motos, barcos e transporte urbano futurista.",
+  "db.weapons.desc": "Armas de fogo, equipamentos de combate corpo a corpo e equipamentos.",
+  "nav.toolsHub": "Todas as ferramentas",
+  "nav.squadBuilder": "Squad Builder",
+  "nav.evidenceBoard": "Quadro de evidências"
 };

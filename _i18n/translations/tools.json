@@ -106,7 +106,14 @@
     "bonus.diverse.title": "Diverse Operation Team",
     "bonus.diverse.desc": "Three or more distinct elements. Squad damage reduction increased by 8%.",
     "nav.menu": "Toggle menu",
-    "footer.contactLabel": "Contact:"
+    "footer.contactLabel": "Contact:",
+    "nav.database": "Database",
+    "db.characters.desc": "Playable cast, factions and official dossier notes.",
+    "db.vehicles.desc": "Cars, bikes, boats and future city transit.",
+    "db.weapons.desc": "Firearms, melee gear and combat equipment.",
+    "nav.toolsHub": "All Tools",
+    "nav.squadBuilder": "Squad Builder",
+    "nav.evidenceBoard": "Character Evidence Board"
   },
   "ja": {
     "meta.title": "ANANTAツール — スクワッドビルダーとプレイヤー向けユーティリティ",
@@ -215,7 +222,14 @@
     "bonus.diverse.title": "多様作戦チーム",
     "bonus.diverse.desc": "3種類以上の異なる属性。スクワッドのダメージ軽減が8%増加します。",
     "nav.menu": "メニューを切り替え",
-    "footer.contactLabel": "お問い合わせ："
+    "footer.contactLabel": "お問い合わせ：",
+    "nav.database": "データベース",
+    "db.characters.desc": "操作キャラクター、勢力、公式設定メモ。",
+    "db.vehicles.desc": "車、バイク、ボートと未来の都市移動手段。",
+    "db.weapons.desc": "銃器、近接装備、戦闘用装備。",
+    "nav.toolsHub": "ツール一覧",
+    "nav.squadBuilder": "スクワッドビルダー",
+    "nav.evidenceBoard": "キャラクター証拠ボード"
   },
   "ko": {
     "meta.title": "ANANTA 도구 — 스쿼드 빌더와 플레이어 유틸리티",
@@ -324,7 +338,14 @@
     "bonus.diverse.title": "다양한 작전팀",
     "bonus.diverse.desc": "서로 다른 속성 3가지 이상. 스쿼드 피해 감소가 8% 증가합니다.",
     "nav.menu": "메뉴 전환",
-    "footer.contactLabel": "문의:"
+    "footer.contactLabel": "문의:",
+    "nav.database": "데이터베이스",
+    "db.characters.desc": "플레이 가능한 캐릭터, 세력과 공식 설정 정보.",
+    "db.vehicles.desc": "자동차, 바이크, 보트와 미래형 도시 이동 수단.",
+    "db.weapons.desc": "총기, 근접 장비와 전투 장비.",
+    "nav.toolsHub": "전체 도구",
+    "nav.squadBuilder": "분대 빌더",
+    "nav.evidenceBoard": "캐릭터 증거 보드"
   },
   "de": {
     "meta.title": "ANANTA Tools — Squad Builder und Spieler-Werkzeuge",
@@ -433,7 +454,14 @@
     "bonus.diverse.title": "Vielseitiges Einsatzteam",
     "bonus.diverse.desc": "Drei oder mehr verschiedene Elemente. Der Squad-Schaden wird um 8 % reduziert.",
     "nav.menu": "Menü umschalten",
-    "footer.contactLabel": "Kontakt:"
+    "footer.contactLabel": "Kontakt:",
+    "nav.database": "Datenbank",
+    "db.characters.desc": "Spielbare Charaktere, Fraktionen und offizielle Dossiers.",
+    "db.vehicles.desc": "Autos, Bikes, Boote und zukünftiger Stadtverkehr.",
+    "db.weapons.desc": "Schusswaffen, Nahkampfausrüstung und Kampfausrüstung.",
+    "nav.toolsHub": "Alle Tools",
+    "nav.squadBuilder": "Squad Builder",
+    "nav.evidenceBoard": "Charakter-Evidenzboard"
   },
   "fr": {
     "meta.title": "Outils ANANTA — Créateur d'escouade et utilitaires",
@@ -542,7 +570,14 @@
     "bonus.diverse.title": "Équipe d'opérations diverse",
     "bonus.diverse.desc": "Trois éléments distincts ou plus. La réduction des dégâts de l'escouade augmente de 8 %.",
     "nav.menu": "Afficher/masquer le menu",
-    "footer.contactLabel": "Contact :"
+    "footer.contactLabel": "Contact :",
+    "nav.database": "Base de données",
+    "db.characters.desc": "Personnages jouables, factions et dossiers officiels.",
+    "db.vehicles.desc": "Voitures, motos, bateaux et transports urbains futuristes.",
+    "db.weapons.desc": "Armes à feu, équipement de mêlée et matériel de combat.",
+    "nav.toolsHub": "Tous les outils",
+    "nav.squadBuilder": "Squad Builder",
+    "nav.evidenceBoard": "Tableau de preuves"
   },
   "es": {
     "meta.title": "Herramientas de ANANTA — Creador de escuadras y utilidades",
@@ -651,7 +686,14 @@
     "bonus.diverse.title": "Equipo de operaciones diverso",
     "bonus.diverse.desc": "Tres o más elementos distintos. La reducción de daño de la escuadra aumenta un 8%.",
     "nav.menu": "Alternar menú",
-    "footer.contactLabel": "Contacto:"
+    "footer.contactLabel": "Contacto:",
+    "nav.database": "Base de datos",
+    "db.characters.desc": "Personajes jugables, facciones y notas oficiales.",
+    "db.vehicles.desc": "Coches, motos, barcos y transporte urbano futurista.",
+    "db.weapons.desc": "Armas de fuego, equipo cuerpo a cuerpo y material de combate.",
+    "nav.toolsHub": "Todas las herramientas",
+    "nav.squadBuilder": "Squad Builder",
+    "nav.evidenceBoard": "Tablero de evidencia"
   },
   "pt-BR": {
     "meta.title": "Ferramentas de ANANTA — Montador de esquadrão e utilitários",
@@ -760,7 +802,14 @@
     "bonus.diverse.title": "Equipe de Operações Diversificada",
     "bonus.diverse.desc": "Três ou mais elementos distintos. A redução de dano do esquadrão aumenta 8%.",
     "nav.menu": "Alternar menu",
-    "footer.contactLabel": "Contato:"
+    "footer.contactLabel": "Contato:",
+    "nav.database": "Banco de dados",
+    "db.characters.desc": "Personagens jogáveis, facções e notas oficiais.",
+    "db.vehicles.desc": "Carros, motos, barcos e transporte urbano futurista.",
+    "db.weapons.desc": "Armas de fogo, equipamentos de combate corpo a corpo e equipamentos.",
+    "nav.toolsHub": "Todas as ferramentas",
+    "nav.squadBuilder": "Squad Builder",
+    "nav.evidenceBoard": "Quadro de evidências"
   },
   "zh-Hant": {
     "meta.title": "ANANTA 工具中心 — 配隊建構器與玩家實用工具",
@@ -869,6 +918,13 @@
     "bonus.diverse.title": "多元行動團隊",
     "bonus.diverse.desc": "擁有三種以上不同屬性。小隊傷害減免提高 8%。",
     "nav.menu": "切換選單",
-    "footer.contactLabel": "聯絡："
+    "footer.contactLabel": "聯絡：",
+    "nav.database": "資料庫",
+    "db.characters.desc": "可操作角色、勢力與官方設定資料。",
+    "db.vehicles.desc": "汽車、機車、船艇與未來城市運輸工具。",
+    "db.weapons.desc": "槍械、近戰裝備與戰鬥裝備。",
+    "nav.toolsHub": "所有工具",
+    "nav.squadBuilder": "配隊模擬器",
+    "nav.evidenceBoard": "角色證據排行"
   }
 }

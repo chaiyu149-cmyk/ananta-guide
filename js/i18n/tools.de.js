@@ -159,5 +159,12 @@ window.ANANTA_TOOLS_I18N = {
   "bonus.diverse.title": "Vielseitiges Einsatzteam",
   "bonus.diverse.desc": "Drei oder mehr verschiedene Elemente. Der Squad-Schaden wird um 8 % reduziert.",
   "nav.menu": "Menü umschalten",
-  "footer.contactLabel": "Kontakt:"
+  "footer.contactLabel": "Kontakt:",
+  "nav.database": "Datenbank",
+  "db.characters.desc": "Spielbare Charaktere, Fraktionen und offizielle Dossiers.",
+  "db.vehicles.desc": "Autos, Bikes, Boote und zukünftiger Stadtverkehr.",
+  "db.weapons.desc": "Schusswaffen, Nahkampfausrüstung und Kampfausrüstung.",
+  "nav.toolsHub": "Alle Tools",
+  "nav.squadBuilder": "Squad Builder",
+  "nav.evidenceBoard": "Charakter-Evidenzboard"
 };

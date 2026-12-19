@@ -15,9 +15,16 @@ import {
 } from './seo-shared.mjs';
 import { enhanceSeoContent } from './seo-content.mjs';
 import { enhanceLaunchRefresh } from './launch-refresh-content.mjs';
+import { enhanceGuideDepth } from './guide-depth-content.mjs';
+import { enhanceGameplayDepth } from './gameplay-depth-content.mjs';
+import { enhanceMonetizationDepth } from './monetization-depth-content.mjs';
+import { enhanceRerollDepth } from './reroll-depth-content.mjs';
+import { enhanceBetaDepth } from './beta-depth-content.mjs';
+import { enhancePreRegistrationDepth, enhanceGlossaryDepth } from './remaining-guides-depth.mjs';
 import { enhanceCharacterDossier, enhanceStoreOffer } from './launch-dossier-content.mjs';
 import { enhanceTrustSignals } from './trust-content.mjs';
 import { applyNewsJsonLd, applyNewsMetaOverrides, enhanceNewsArticle } from './news-content.mjs';
+import { replaceSiteNav } from './site-nav.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -191,6 +198,47 @@ function extractBeginnerHowTo(html, sourcePath, meta) {
   };
 }
 
+function markChecklistForSchema(html, headingId) {
+  const pattern = new RegExp(`(<h2\\b[^>]*id="${headingId}"[^>]*>([\\s\\S]*?)<\\/h2>)([\\s\\S]*?<(?:ol|ul))([^>]*)>`, 'i');
+  return html.replace(pattern, (match, heading, headingHtml, beforeList, attrs) => {
+    if (/\bdata-howto\b/i.test(attrs)) return match;
+    const name = plainTextFromHtml(headingHtml).replace(/"/g, '&quot;');
+    return `${heading}${beforeList}${attrs} data-howto="${name}">`;
+  });
+}
+
+function extractMarkedHowTo(html, meta) {
+  const listMatch = html.match(/<(?:ol|ul)\b([^>]*\bdata-howto(?:="[^"]*")?[^>]*)>([\s\S]*?)<\/(?:ol|ul)>/i);
+  if (!listMatch) return null;
+
+  const attributes = listMatch[1] || '';
+  const listHtml = listMatch[2] || '';
+  const nameMatch = attributes.match(/\bdata-howto="([^"]+)"/i);
+  const descriptionMatch = attributes.match(/\bdata-howto-description="([^"]+)"/i);
+  const headingMatch = html.match(/<h3\b[^>]*>([\s\S]*?)<\/h3>(?=\s*<ol\b[^>]*\bdata-howto)/i);
+  const name = nameMatch?.[1]
+    || (headingMatch ? plainTextFromHtml(headingMatch[1]) : '')
+    || meta?.headline
+    || meta?.title
+    || 'How to complete this task';
+  const description = descriptionMatch?.[1]
+    || (headingMatch ? '' : meta?.description)
+    || meta?.description
+    || '';
+  const steps = [...listHtml.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)]
+    .map((match) => plainTextFromHtml(match[1]))
+    .filter(Boolean);
+
+  if (!name || steps.length < 2) return null;
+
+  return {
+    '@type': 'HowTo',
+    name,
+    ...(description ? { description } : {}),
+    step: steps.map((text) => ({ '@type': 'HowToStep', text }))
+  };
+}
+
 function breadcrumbNode(locale, meta, canonical, sourcePath = '') {
   if (!canonical) return null;
   const t = toolsByLocale[locale.code] || {};
@@ -298,6 +346,7 @@ function extractGuideItemList(html, canonical, meta) {
 function extractListingItemList(html, locale, meta, canonical, sourcePath) {
   const configs = {
     'characters.html': { href: /^characters\/[^/]+\.html(?:[?#]|$)/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i },
+    'database.html': { href: /^(?:characters|vehicles|weapons)\.html(?:[?#]|$)/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i },
     'news.html': { href: /^news\/[^/]+\.html(?:[?#]|$)/i, heading: /<h[23][^>]*>([\s\S]*?)<\/h[23]>/i }
   };
   const config = configs[sourcePath];
@@ -319,13 +368,16 @@ function extractListingItemList(html, locale, meta, canonical, sourcePath) {
     } catch {
       continue;
     }
-    if (seen.has(url)) continue;
+    const dedupeKey = sourcePath === 'database.html' ? url.split('#')[0] : url;
+    if (seen.has(dedupeKey)) continue;
 
     const heading = match[2].match(config.heading);
-    const name = heading ? plainTextFromHtml(heading[1]) : '';
+    const name = heading
+      ? plainTextFromHtml(heading[1])
+      : (sourcePath === 'database.html' ? plainTextFromHtml(match[2]) : '');
     if (!name) continue;
 
-    seen.add(url);
+    seen.add(dedupeKey);
     items.push({ '@type': 'ListItem', position: items.length + 1, url, name });
   }
 
@@ -380,7 +432,11 @@ function localizeJsonLd(html, locale, meta, canonical, sourcePath = '') {
       const faqNodes = extractFaqNodes(html);
       nodes.push(...faqNodes);
 
-      const howToNode = extractBeginnerHowTo(html, sourcePath, meta);
+      let howToSource = html;
+      if (sourcePath === 'guides/pc-requirements.html') howToSource = markChecklistForSchema(howToSource, 'check');
+      if (sourcePath === 'guides/crossplay-cross-save.html') howToSource = markChecklistForSchema(howToSource, 'checklist');
+      const howToNode = extractBeginnerHowTo(html, sourcePath, meta)
+        || extractMarkedHowTo(howToSource, meta);
       if (howToNode) nodes.push(howToNode);
 
       const guideList = extractGuideItemList(html, canonical, meta);
@@ -423,23 +479,7 @@ function applyChrome(html, locale) {
   );
   html = setAttribute(html, /<button class="menubtn"[\s\S]*?>/, 'aria-label', t['nav.menu']);
 
-  const navLinks = {
-    'guides.html': 'nav.guides',
-    'characters.html': 'nav.characters',
-    'map.html': 'nav.world',
-    'vehicles.html': 'nav.vehicles',
-    'weapons.html': 'nav.weapons',
-    'tools.html': 'nav.tools',
-    'codes.html': 'nav.codes',
-    'news.html': 'nav.news'
-  };
-  html = replaceInSection(html, /<nav id="nav">[\s\S]*?<\/nav>/, (section) => {
-    let next = section;
-    for (const [href, key] of Object.entries(navLinks)) {
-      next = setAnchorByHrefSuffix(next, href, t[key]);
-    }
-    return next;
-  });
+  html = replaceSiteNav(html, t);
 
   const footerLinks = {
     'guides.html': 'footer.guides',
@@ -476,6 +516,7 @@ function applyChrome(html, locale) {
   const crumbLinks = {
     'index.html': 'crumb.home',
     'guides.html': 'nav.guides',
+    'database.html': 'nav.database',
     'characters.html': 'nav.characters',
     'map.html': 'nav.world',
     'vehicles.html': 'nav.vehicles',
@@ -501,10 +542,6 @@ function applyChrome(html, locale) {
 
   html = setAttribute(html, /<input id="siteSearch"[\s\S]*?>/, 'placeholder', t['search.placeholder']);
   html = setAttribute(html, /<input id="siteSearch"[\s\S]*?>/, 'aria-label', t['search.aria']);
-  html = html.replace(
-    /\s*<div class="search">\s*<input id="siteSearch"[\s\S]*?<\/div>/,
-    ''
-  );
   html = setAttribute(html, /<button class="tbtn" id="themeBtn"[\s\S]*?>/, 'aria-label', t['theme.day']);
   html = setAttribute(html, /<button class="tbtn" id="themeBtn"[\s\S]*?>/, 'title', t['theme.day']);
 
@@ -645,6 +682,13 @@ function buildPage(page, template, locale) {
   });
   html = enhanceNewsArticle(html, { sourcePath, locale });
   html = enhanceLaunchRefresh(html, { sourcePath, locale, meta });
+  html = enhanceGuideDepth(html, { sourcePath, locale, meta });
+  html = enhanceGameplayDepth(html, sourcePath, locale);
+  html = enhanceMonetizationDepth(html, sourcePath, locale);
+  html = enhanceRerollDepth(html, sourcePath, locale);
+  html = enhanceBetaDepth(html, sourcePath, locale);
+  html = enhancePreRegistrationDepth(html, sourcePath, locale);
+  html = enhanceGlossaryDepth(html, sourcePath, locale);
   html = enhanceStoreOffer(html, { sourcePath, locale });
   html = enhanceCharacterDossier(html, { sourcePath, locale, meta });
   html = enhanceTrustSignals(html, { sourcePath, locale, meta });
@@ -677,7 +721,7 @@ function buildPage(page, template, locale) {
     `<script src="${dictionarySrc}"></script>\n<script src="${prefix}/js/data.js"></script>`
   );
 
-  const assetVersion = '20261219-mobile-density-1';
+  const assetVersion = '20261219-hero-context-8';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`

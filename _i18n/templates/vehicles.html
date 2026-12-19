@@ -269,7 +269,10 @@
     });
   }
   var hash = (location.hash||'').replace('#group-','');
-  if(hash && bar.querySelector('[data-group="'+hash+'"]')) show(hash); else show('all');
+  if(hash && bar.querySelector('[data-group="'+hash+'"]')) {
+    show(hash);
+    document.getElementById('list')?.scrollIntoView({block:'start'});
+  } else show('all');
 })();
 </script>
 <section class="tieband">

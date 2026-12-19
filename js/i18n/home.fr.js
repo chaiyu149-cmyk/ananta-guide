@@ -19,7 +19,7 @@ window.ANANTA_HOME_I18N = {
     "version": 5,
     "names": {
       "g:0": "Date de sortie et plateformes",
-      "g:1": "Guide débutant : avant le premier jour",
+      "g:1": "Guide du débutant : avant le premier jour",
       "g:2": "Guide du reroll et de réinitialisation de compte",
       "g:3": "Suivi du cross-play et de la sauvegarde croisée",
       "g:4": "Configuration PC et réglages",
@@ -68,6 +68,7 @@ window.ANANTA_HOME_I18N = {
       "p:8": "Conditions d’utilisation",
       "p:10": "Vidéos",
       "p:13": "Carte interactive",
+      "p:14": "Base de données ANANTA",
       "q:0": "Quand ANANTA sort-il ?",
       "q:1": "ANANTA est-il gratuit ? Y a-t-il un gacha ?",
       "q:2": "Configuration PC ?",
@@ -77,7 +78,7 @@ window.ANANTA_HOME_I18N = {
     },
     "metas": {
       "g:0": "Guide Sortie et plateformes",
-      "g:1": "Guide Premiers pas",
+      "g:1": "Guide Démarrage",
       "g:2": "Guide Planification du compte",
       "g:3": "Guide Plateformes",
       "g:4": "Guide Performance",
@@ -145,9 +146,10 @@ window.ANANTA_HOME_I18N = {
       "e:6": "Video official",
       "e:7": "Video official",
       "p:12": "Page Codes & rewards",
-      "p:14": "Page Tools",
-      "p:15": "Tool Team planner",
-      "p:16": "Tool Pre-launch ranking"
+      "p:14": "Page Base de données",
+      "p:15": "Page Tools",
+      "p:16": "Tool Team planner",
+      "p:17": "Tool Pre-launch ranking"
     }
   }
 };

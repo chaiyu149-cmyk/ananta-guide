@@ -40,7 +40,7 @@ export default {
 <section class="catblock launch-refresh" data-launch-refresh="release-time">
   <div class="wrap"><div class="prose">
     <h2 id="launch-time">上線時間、預載與下載容量狀態</h2>
-    <div class="note warn"><span class="ntitle">商店時間不等於伺服器開服時間</span>本次於 2026 年 12 月 17 日檢查時，PlayStation Store 頁面顯示為 2027 年 1 月 15 日 02:00 UTC。其他商店或地區頁面可能顯示不同的本地時間，且官方尚未公布最終伺服器開放時刻。以下時區表是依目前 PlayStation 頁面時間換算，並非保證解鎖公告。</div>
+    <div class="note warn"><span class="ntitle">商店時間不等於伺服器開服時間</span>本次於 2026 年 12 月 19 日檢查時，PlayStation Store 頁面顯示為 2027 年 1 月 15 日 02:00 UTC。其他商店或地區頁面可能顯示不同的本地時間，且官方尚未公布最終伺服器開放時刻。以下時區表是依目前 PlayStation 頁面時間換算，並非保證解鎖公告。</div>
     <div class="tblwrap"><table class="dt">
       <thead><tr><th>時區</th><th>02:00 UTC 換算</th></tr></thead>
       <tbody>
@@ -59,12 +59,12 @@ export default {
       <tbody>
         <tr><td><strong>Steam／官方 PC 啟動器</strong></td><td>目前檢查的 Steam 頁面未公布預載日期。</td><td>Steam 的 CPU 與顯卡欄位仍為 TBD。第三方／TapTap 參考資料列出最低 40 GB、建議 100 GB 儲存空間，請另外預留首日更新。</td></tr>
         <tr><td><strong>PS5</strong></td><td>PlayStation 頁面尚未公布預載時間。</td><td>遊戲本體免費，付費補給包為選購內容；頁面標示 PS5 Pro 增強並需要連線，未列出最終安裝容量。</td></tr>
-        <tr><td><strong>iPhone／iPad</strong></td><td>各地 App Store 預購開放情況可能不同。</td><td>商店安裝包約 1.3–1.4 GB，後續仍可能下載額外資源或更新，不等同 PC 版完整容量。</td></tr>
+        <tr><td><strong>iPhone／iPad</strong></td><td>各地 App Store 預購開放情況可能不同。</td><td>App Store 顯示的可能只是初始應用程式安裝包，首次啟動後的額外資源與更新可能增加最終容量；iOS 最終容量尚未正式公布。</td></tr>
         <tr><td><strong>Android</strong></td><td>支援地區可預先註冊，預載時間尚未確認。</td><td>最終裝置型號、Android 版本與下載容量尚未公布。</td></tr>
       </tbody>
     </table></div>
     <p>硬體選購與設定請參考 <a href="pc-requirements.html">PC 配備與設定指南</a>；帳號與進度問題請查看 <a href="crossplay-cross-save.html">跨平台存檔追蹤</a>；上市獎勵請見 <a href="../codes.html">兌換碼頁</a>。</p>
-    <p class="launch-sources"><strong>主要來源：</strong> <a href="https://www.playstation.com/zh-hans-cn/games/ananta/" target="_blank" rel="noopener noreferrer">PlayStation Store</a> · <a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer">Steam</a> · <a href="https://www.anantagame.com/" target="_blank" rel="noopener noreferrer">ANANTA 官方網站</a></p>
+    <p class="launch-sources"><strong>主要來源：</strong> <a href="https://store.playstation.com/en-us/product/HP7588-PPSA18051_00-0779737801174498" target="_blank" rel="noopener noreferrer">PlayStation Store</a> · <a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer">Steam</a> · <a href="https://www.anantagame.com/" target="_blank" rel="noopener noreferrer">ANANTA 官方網站</a></p>
   </div></div>
 </section>
 <section id="faq-preview" class="catblock seo-faq" data-launch-refresh="faq">
@@ -84,7 +84,7 @@ export default {
     <h2 id="launch-week-check">上市週相容性檢查表</h2>
     <p>現有規格表仍屬參考，而非最終實測基準。升級硬體或判斷 Steam Deck 支援前，請區分以下狀態。</p>
     <div class="tblwrap"><table class="dt">
-      <thead><tr><th>問題</th><th>2026 年 12 月 17 日狀態</th><th>上市時應再次確認</th></tr></thead>
+      <thead><tr><th>問題</th><th>2026 年 12 月 19 日狀態</th><th>上市時應再次確認</th></tr></thead>
       <tbody>
         <tr><td><strong>Steam 最終 PC 規格</strong></td><td>Steam 列出 64 位元 Windows 10/11，但 CPU 與顯卡欄位仍為 TBD。</td><td>上市日 Steam 規格、驅動程式說明與實際更新容量。</td></tr>
         <tr><td><strong>TapTap／測試規格</strong></td><td>第三方整理的參考配置約為 GTX 1060／16 GB／40 GB 最低，以及 RTX 3080／32 GB／100 GB 建議。</td><td>全球正式版是否相同，以及是否明確要求 SSD。</td></tr>
@@ -123,7 +123,7 @@ export default {
     </table></div>
     <div class="note warn"><span class="ntitle">商店連線標籤不等於存檔轉移</span>Steam 的多人功能分類只能說明可能具備線上功能，不能證明劇情進度、角色、造型或付費貨幣可在裝置之間轉移。</div>
     <p>選擇上市平台前可查看 <a href="release-date-platforms.html">上市時間追蹤頁</a>；可能有地區或平台限制的獎勵則見 <a href="../codes.html">兌換碼頁</a>。</p>
-    <p class="launch-sources"><strong>主要來源：</strong> <a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer">Steam</a> · <a href="https://www.playstation.com/zh-hans-cn/games/ananta/" target="_blank" rel="noopener noreferrer">PlayStation Store</a></p>
+    <p class="launch-sources"><strong>主要來源：</strong> <a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer">Steam</a> · <a href="https://store.playstation.com/en-us/product/HP7588-PPSA18051_00-0779737801174498" target="_blank" rel="noopener noreferrer">PlayStation Store</a></p>
   </div></div>
 </section>
 <section id="faq-preview" class="catblock seo-faq" data-launch-refresh="faq">
@@ -140,7 +140,7 @@ export default {
 <section class="catblock launch-refresh" id="verification-policy" data-launch-refresh="codes-policy">
   <div class="wrap"><div class="prose">
     <h2>上市兌換碼驗證原則</h2>
-    <div class="note warn"><span class="ntitle">上市前無法於遊戲內實測</span>截至 2026 年 12 月 17 日，公開上市版本尚未提供兌換客戶端。第三方頁面列出的代碼或獎勵，不能僅因寫有「可用」就標為已確認；在官方公告或成功於正式遊戲內兌換前，均應視為回報追蹤資料。</div>
+    <div class="note warn"><span class="ntitle">上市前無法於遊戲內實測</span>截至 2026 年 12 月 19 日，公開上市版本尚未提供兌換客戶端。第三方頁面列出的代碼或獎勵，不能僅因寫有「可用」就標為已確認；在官方公告或成功於正式遊戲內兌換前，均應視為回報追蹤資料。</div>
     <p>代碼只有在正式遊戲內兌換成功，或由 ANANTA 官方渠道發布後，才會移至「已驗證」。失效、地區限制、已使用或平台限制都可能造成兌換失敗，因此失敗不一定代表代碼憑空編造。</p>
     <p>上市時間與預載更新請見 <a href="guides/release-date-platforms.html">上市追蹤頁</a>；預註冊安全流程見 <a href="guides/pre-registration.html">預註冊指南</a>。</p>
   </div></div>
