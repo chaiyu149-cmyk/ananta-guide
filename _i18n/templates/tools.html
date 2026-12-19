@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="site-root" content="">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-i18n="meta.title">ANANTA Tools — Squad Builder and Player Utilities</title>
+<title data-i18n="meta.title">ANANTA Tools — Squad Builder, Tier Board &amp; Map</title>
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/android-chrome-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="assets/android-chrome-512.png">
-<meta name="description" data-i18n-content="meta.description" content="ANANTA tools for players, starting with a four-agent squad builder, role coverage, element profile and pre-release squad bonus references.">
+<meta name="description" data-i18n-content="meta.description" content="Independent ANANTA tools: a four-agent squad planner, pre-launch character evidence board and city map guide.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" data-i18n-content="meta.ogTitle" content="ANANTA Tools — Squad Builder and Player Utilities">
-<meta property="og:description" data-i18n-content="meta.ogDescription" content="Interactive ANANTA planning tools, starting with the four-agent Squad Builder.">
+<meta property="og:title" data-i18n-content="meta.ogTitle" content="ANANTA Tools — Squad Builder, Tier Board & Map">
+<meta property="og:description" data-i18n-content="meta.ogDescription" content="Plan squads, review pre-launch character evidence and browse confirmed city locations.">
 <meta property="og:image" content="https://anantacompass.com/kv.webp">
 <link rel="canonical" href="https://anantacompass.com/tools.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,9 +22,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/squad.css">
-<script type="application/ld+json" data-i18n-json="tools">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Independent fan-made guide and database for ANANTA players.","inLanguage":"en","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"ANANTA Tools","description":"Interactive ANANTA planning tools, starting with a four-agent squad builder."},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain."}]</script>
+<script type="application/ld+json" id="toolsJsonLd">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Independent fan-made guide and database for ANANTA players.","inLanguage":"en","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"ANANTA Tools","description":"Fan-made ANANTA planning tools and reference pages."},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are these official ANANTA tools?","acceptedAnswer":{"@type":"Answer","text":"No. They are independent fan-made planners. Official mechanics, values, redemption flows and map markers take priority once published."}},{"@type":"Question","name":"Do I need an account?","acceptedAnswer":{"@type":"Answer","text":"No. Squad plans are stored only in this browser. The site does not request an ANANTA account or game login."}},{"@type":"Question","name":"Will the tier board change at launch?","acceptedAnswer":{"@type":"Answer","text":"Yes. The current board tracks public evidence before live balance data exists. After launch it can be replaced by version-specific rankings and tested team roles."}}]},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain."}]</script>
 </head>
-<body>
+<body data-tools-hub="2026-12">
 <header>
   <div class="wrap bar">
     <a class="brand" href="index.html" data-i18n-aria="brand.aria" aria-label="ANANTA Guide Hub home">
@@ -58,67 +58,55 @@
     <nav class="crumb"><a href="index.html" data-i18n="crumb.home">Home</a><span>›</span><span data-i18n="crumb.tools">Tools</span></nav>
     <div class="kicker" data-i18n="page.kicker">Interactive utilities</div>
     <h1 data-i18n="page.h1">ANANTA Tools</h1>
-    <p class="lede" data-i18n="page.lede">Browser-based planners and trackers for ANANTA. The first utility is a four-agent squad builder; saved lineups stay on this device.</p>
-    <div class="chips"><span class="chip2 hi" data-i18n="chip.builder">Squad Builder</span><span class="chip2" data-i18n="chip.local">Local save</span><span class="chip2 warn" data-i18n="chip.prerelease">Pre-release references</span></div>
+    <p class="lede" data-i18n="page.lede">Browser-based planners and trackers for ANANTA. Each tool has its own page, and saved squad data stays on this device.</p>
   </div>
 </section>
 
-<section id="squad" style="padding-top:34px">
+<section style="padding-top:28px">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div>
-        <h2 data-i18n="builder.h2">ANANTA Squad Builder</h2>
-        <p data-i18n="builder.desc">Draft a four-agent crew and preview concept elemental synergies. Your squad is saved in this browser only.</p>
-      </div>
-      <span class="sb-badge" data-i18n="builder.badge">Fan-made concept</span>
-    </div>
-
-    <div class="sb-panel rv">
-      <div class="sb-top">
-        <div class="sb-deploy">
-          <div class="sb-col-label">
-            <span><span data-i18n="squad.deployment">Deployment</span> · <b id="sbCount">0/4</b></span>
-            <button class="sb-reset" id="sbReset" type="button" data-i18n="squad.reset">Reset</button>
-          </div>
-          <div class="sb-slots" id="sbSlots" data-i18n-aria="squad.deployment" aria-label="Deployment"></div>
-          <p class="sb-tip" data-i18n="squad.tip">Select a slot to assign or swap an agent. Use × to remove.</p>
+    <div class="guidegrid tool-hub-grid">
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-squad" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag" data-i18n="hub.squad.tag">Team planner</span>
+          <h3 data-i18n="hub.squad.title">Squad Builder</h3>
+          <p data-i18n="hub.squad.body">Draft a four-agent lineup, review role coverage and test the site’s clearly labeled concept synergy rules.</p>
+          <a class="gmore" href="team-builder.html" data-i18n="hub.open">Open tool ↗</a>
         </div>
+      </article>
 
-        <div class="sb-meta">
-          <div class="sb-cover">
-            <div class="sb-cap" data-i18n="squad.coverage">Field coverage</div>
-            <div class="sb-chips" id="sbCover"></div>
-          </div>
-          <div class="sb-elements">
-            <div class="sb-cap" data-i18n="squad.elements">Element profile</div>
-            <div class="sb-bar" id="sbBar"></div>
-            <div class="sb-legend" id="sbLegend"></div>
-          </div>
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-tier" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag" data-i18n="hub.tier.tag">Pre-launch reference</span>
+          <h3 data-i18n="hub.tier.title">Character Evidence Board</h3>
+          <p data-i18n="hub.tier.body">A transparent pre-launch grouping based on shown actions, official dossiers and earlier reveals—not a fabricated meta tier list.</p>
+          <a class="gmore" href="tier-list.html" data-i18n="hub.open">Open tool ↗</a>
         </div>
-      </div>
+      </article>
 
-      <div class="sb-syn-wrap">
-        <div class="sb-col-label">
-          <span data-i18n="squad.bonuses">Squad Bonuses</span>
-          <span class="sb-hint" data-i18n="squad.conceptRules">Concept rules</span>
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-map" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag" data-i18n="hub.map.tag">City database</span>
+          <h3 data-i18n="hub.map.title">Map &amp; Districts</h3>
+          <p data-i18n="hub.map.body">Browse confirmed Nova City and Chongxiao/Lingyun districts, landmarks and city pages while the interactive marker map remains in development.</p>
+          <a class="gmore" href="map.html" data-i18n="hub.open">Open tool ↗</a>
         </div>
-        <div class="sb-syn-list" id="sbSyn" aria-live="polite"></div>
-      </div>
-      <noscript><p class="sb-nojs" data-i18n="squad.nojs">Enable JavaScript to use the squad builder.</p></noscript>
-    </div>
-
-    <div class="note warn rv" style="margin:18px 0 0">
-      <span class="ntitle" data-i18n="warning.title">Concept simulator — not official data</span>
-      <span data-i18n="warning.body">Element assignments, reactions and squad bonuses are an illustrative, fan-made ruleset for planning only. ANANTA has not published an elemental reaction or resonance system; role tags below come from official profiles and may change before or after launch.</span>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="tieband">
+<section class="tieband seo-faq">
   <div class="wrap">
-    <div class="note">
-      <span class="ntitle" data-i18n="more.title">More tools after launch</span>
-      <span data-i18n="more.body">Additional practical tools will be added here after ANANTA launches and live systems can be checked against the actual game.</span>
+    <div class="prose">
+      <h2 data-i18n="hub.faqTitle">Tools FAQ</h2>
+      <div class="answers">
+        <div class="ans"><h3 data-i18n="hub.faq1.q">Are these official ANANTA tools?</h3><p data-i18n="hub.faq1.a">No. They are independent fan-made planners. Official mechanics, values, redemption flows and map markers take priority once published.</p></div>
+        <div class="ans"><h3 data-i18n="hub.faq2.q">Do I need an account?</h3><p data-i18n="hub.faq2.a">No. Squad plans are stored only in this browser. The site does not request an ANANTA account or game login.</p></div>
+        <div class="ans"><h3 data-i18n="hub.faq3.q">Will the tier board change at launch?</h3><p data-i18n="hub.faq3.a">Yes. The current board tracks public evidence before live balance data exists. After launch it can be replaced by version-specific rankings and tested team roles.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -143,31 +131,10 @@
     <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span><span data-i18n="footer.contactLabel">Contact:</span> <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a></span></div>
   </div>
 </footer>
-
-<dialog class="sb-dlg" id="sbPicker" aria-labelledby="sbDlgTitle">
-  <div class="sb-dlg-head">
-    <div>
-      <h3 id="sbDlgTitle" data-i18n="dialog.title">Assign agent</h3>
-      <p data-i18n="dialog.intro">Select one of the four confirmed playable agents.</p>
-    </div>
-    <button class="sb-dlg-x" id="sbDlgClose" type="button" data-i18n-aria="dialog.close" aria-label="Close agent picker">×</button>
-  </div>
-  <div class="sb-pick-list" id="sbPickList"></div>
-</dialog>
-
-<dialog class="vm" id="videoModal" aria-label="Video player">
-  <div class="vm-frame" data-vm-frame></div>
-  <div class="vm-info">
-    <div class="vm-meta"><p class="vm-title" data-vm-title></p><p class="vm-channel" data-vm-channel></p></div>
-    <a class="vm-watch" data-vm-watch href="https://www.youtube.com/" target="_blank" rel="noopener">Watch on YouTube ↗</a>
-    <button type="button" class="vm-close" data-vm-close aria-label="Close video">×</button>
-  </div>
-</dialog>
 <script src="js/i18n/tools.__LOCALE__.js"></script>
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
 <script src="js/search-index.js"></script>
 <script src="js/search.js"></script>
-<script src="js/squad-builder.js?v=20261215-img-fix-7"></script>
 </body>
 </html>

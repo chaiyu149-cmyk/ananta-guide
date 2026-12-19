@@ -152,7 +152,10 @@ window.ANANTA_HOME_I18N = {
       "e:5": "Video official",
       "e:6": "Video official",
       "e:7": "Video official",
-      "p:12": "Page Codes & rewards"
+      "p:12": "Page Codes & rewards",
+      "p:14": "Page Tools",
+      "p:15": "Tool Team planner",
+      "p:16": "Tool Pre-launch ranking"
     }
   }
 };

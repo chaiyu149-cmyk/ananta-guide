@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="site-root" content="../">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ANANTA 工具中心 — 配隊建構器與玩家實用工具 — ANANTA Guide Hub</title>
+<title>ANANTA 工具中心 — 配隊模擬器 · 角色強度排行 · 地圖與區域 — ANANTA Guide Hub</title>
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon.png">
 <link rel="icon" type="image/x-icon" href="../favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/android-chrome-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="../assets/android-chrome-512.png">
-<meta name="description" content="ANANTA 玩家工具，首先提供四人配隊建構器、職能覆蓋、屬性分布與上市前小隊加成參考。">
+<meta name="description" content="可直接在瀏覽器使用的規劃與記錄工具。每個工具都有獨立頁面，配隊資料只保存在此裝置。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ANANTA 工具中心 — 配隊建構器與玩家實用工具 — ANANTA Guide Hub">
-<meta property="og:description" content="互動式 ANANTA 規劃工具，首先提供四人配隊建構器。">
+<meta property="og:title" content="ANANTA 工具中心 — 配隊模擬器 · 角色強度排行 · 地圖與區域 — ANANTA Guide Hub">
+<meta property="og:description" content="可直接在瀏覽器使用的規劃與記錄工具。每個工具都有獨立頁面，配隊資料只保存在此裝置。">
 <meta property="og:image" content="https://anantacompass.com/kv.webp">
 <link rel="canonical" href="https://anantacompass.com/zh-hant/tools">
 <link rel="alternate" hreflang="en" href="https://anantacompass.com/tools">
@@ -31,9 +31,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261217-seo-semantic-2">
-<link rel="stylesheet" href="../css/squad.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"由粉絲製作的獨立 ANANTA 玩家攻略與資料網站。","inLanguage":"zh-Hant","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"ANANTA 工具中心","description":"互動式 ANANTA 規劃工具，首先提供四人配隊建構器。"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
+<link rel="stylesheet" href="../css/base.css?v=20261219-mobile-density-8">
+<link rel="stylesheet" href="../css/squad.css?v=20261219-mobile-density-8">
+<script type="application/ld+json" id="toolsJsonLd">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"由粉絲製作的獨立 ANANTA 玩家攻略與資料網站。","inLanguage":"zh-Hant","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"ANANTA 工具","description":"粉絲製作的 ANANTA 規劃工具與參考頁面。","url":"https://anantacompass.com/zh-hant/tools"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"這些是官方工具嗎？","acceptedAnswer":{"@type":"Answer","text":"不是。它們是獨立粉絲製作的規劃工具；官方機制、數值、兌換流程與地圖資料仍以官方公告為準。"}},{"@type":"Question","name":"需要登入帳號嗎？","acceptedAnswer":{"@type":"Answer","text":"不需要。配隊只儲存在目前瀏覽器，網站不會要求 ANANTA 帳號或遊戲登入。"}},{"@type":"Question","name":"排行頁上市後會更新嗎？","acceptedAnswer":{"@type":"Answer","text":"上市後在相近等級、同一版本、相同解鎖條件與可複核 Build 下測試，才能形成實測排名。"}}]},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://anantacompass.com/zh-hant/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://anantacompass.com/zh-hant/tools"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/zh-hant/tools">
   <script>
@@ -54,7 +54,7 @@
 })();
 </script>
 </head>
-<body>
+<body data-tools-hub="2026-12">
 <header>
   <div class="wrap bar">
     <a class="brand" href="./" aria-label="ANANTA Guide Hub 首頁">
@@ -88,102 +88,55 @@
     <nav class="crumb"><a href="./">首頁</a><span>›</span><span>工具</span></nav>
     <div class="kicker">互動工具</div>
     <h1>ANANTA 工具中心</h1>
-    <p class="lede">可在瀏覽器使用的規劃與記錄工具。第一個工具是四人配隊建構器；已儲存的隊伍只會保留在本裝置。</p>
-    <div class="chips"><span class="chip2 hi">配隊建構器</span><span class="chip2">本機儲存</span><span class="chip2 warn">上市前參考資料</span></div>
+    <p class="lede">可直接在瀏覽器使用的規劃與記錄工具。每個工具都有獨立頁面，配隊資料只保存在此裝置。</p>
   </div>
 </section>
 
-<section id="squad" style="padding-top:34px">
+<section style="padding-top:28px">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div>
-        <h2>ANANTA 配隊建構器</h2>
-        <p>編排四名角色，預覽概念屬性協同。你的隊伍只會儲存在此瀏覽器中。</p>
-      </div>
-      <span class="sb-badge">粉絲概念</span>
-    </div>
-
-    <div class="sb-panel rv">
-      <div class="sb-top">
-        <div class="sb-deploy">
-          <div class="sb-col-label">
-            <span><span>部署</span> · <b id="sbCount">0/4</b></span>
-            <button class="sb-reset" id="sbReset" type="button">重置</button>
-          </div>
-          <div class="sb-slots" id="sbSlots" aria-label="部署"></div>
-          <p class="sb-tip">選擇槽位以指派或交換角色，按 × 移除。</p>
+    <div class="guidegrid tool-hub-grid">
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-squad" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag">隊伍規劃</span>
+          <h3>配隊模擬器</h3>
+          <p>編排四人小隊，檢查職責覆蓋，並使用明確標示為概念規則的協同效果。</p>
+          <a class="gmore" href="team-builder">開啟工具</a>
         </div>
+      </article>
 
-        <div class="sb-meta">
-          <div class="sb-cover">
-            <div class="sb-cap">戰地職能覆蓋</div>
-            <div class="sb-chips" id="sbCover"></div>
-          </div>
-          <div class="sb-elements">
-            <div class="sb-cap">屬性分布</div>
-            <div class="sb-bar" id="sbBar"></div>
-            <div class="sb-legend" id="sbLegend"></div>
-          </div>
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-tier" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag">上市前參考</span>
+          <h3>角色強度排行</h3>
+          <p>上市前預測 T0–T3 表，整理定位、武器、勢力與上手難度。</p>
+          <a class="gmore" href="tier-list">開啟工具</a>
         </div>
-      </div>
+      </article>
 
-      <div class="sb-syn-wrap">
-        <div class="sb-col-label">
-          <span>小隊加成</span>
-          <span class="sb-hint">概念規則</span>
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-map" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag">城市資料庫</span>
+          <h3>地圖與區域</h3>
+          <p>查詢新啟與重霄／凌雲已確認的區域和地標；可篩選的互動標記地圖仍在製作中。</p>
+          <a class="gmore" href="map">開啟工具</a>
         </div>
-        <div class="sb-syn-list" id="sbSyn" aria-live="polite"></div>
-      </div>
-      <noscript><p class="sb-nojs">請啟用 JavaScript 以使用配隊建構器。</p></noscript>
-    </div>
-
-    <div class="note warn rv" style="margin:18px 0 0">
-      <span class="ntitle">概念模擬器 — 非官方資料</span>
-      <span>屬性分配、反應與小隊加成均為供規劃參考的粉絲自製規則。ANANTA 尚未公布屬性反應或共鳴系統；下方職能標籤來自官方資料，可能在上市前後調整。</span>
+      </article>
     </div>
   </div>
 </section>
 
-
-<section class="catblock tools-guide" data-tools-longform="true">
+<section class="tieband seo-faq">
   <div class="wrap">
     <div class="prose">
-      <h2>如何使用 ANANTA 配隊建構器</h2>
-      <p>配隊建構器是一個輕量的上線前陣容比較板面，用來快速檢查四名角色的配置，而不是帳號管理工具。選擇部署欄位、指派目前已收錄的角色後，即可查看職責覆蓋、屬性分布與概念加成面板。</p>
-      <ol>
-        <li><strong>填滿四個欄位：</strong>選擇空位並從角色選擇視窗指派成員。隊長欄位會另外標示，但工具不會強制套用劇情規定的隊長。</li>
-        <li><strong>檢查職責覆蓋：</strong>戰地職能列會整理機動、治療、控制、偵察與技術支援等方向。出現空缺只代表規劃上可能缺少某類功能，不代表該隊伍一定無法遊玩。</li>
-        <li><strong>查看屬性分布：</strong>屬性條與圖例會顯示目前隊伍的概念屬性數量。配對反應與三屬性加成皆為粉絲自製規則，並非已確認的 ANANTA 戰鬥機制。</li>
-        <li><strong>調整並比較：</strong>點擊已填入的欄位可替換角色，也可以使用移除控制清空欄位。目前隊伍會透過瀏覽器本機儲存自動保存。</li>
-      </ol>
-
-      <h2>這個工具能判斷什麼、不能判斷什麼</h2>
-      <p>它適合在上線前整理問題：隊伍是否重複同一類職責、是否缺少治療或探索功能，以及還需要深入了解哪些角色。由於完整裝備、敵人抗性、傷害公式、養成成本與取得方式尚未完全公開，工具不能計算真實傷害、生存能力、通關速度或畢業裝備強度。</p>
-      <ul>
-        <li>職責標籤來自官方角色介紹，可能因改版、本地化調整或上市前平衡而改變。</li>
-        <li>畫面中的屬性反應與小隊加成是示意性的粉絲規則；ANANTA 尚未公布這些卡片所呈現的完整反應或共鳴系統。</li>
-        <li>儲存的隊伍只保留在目前裝置的瀏覽器中。清除瀏覽器資料、更換瀏覽器或裝置後無法透過帳號或伺服器復原。</li>
-      </ul>
-
-      <h2>搭配站內指南繼續規劃</h2>
-      <p>想確認角色背景與官方職責描述，可前往<a href="characters">ANANTA 角色資料庫</a>。若正在準備上市前需了解的基礎內容，可閱讀<a href="guides/beginner-guide">新手指南</a>；商店、平台與日期資訊則整理在<a href="guides/release-date-platforms">上市日期與平台指南</a>。測試與試玩機會可查看<a href="guides/beta-tests">Beta 與試玩追蹤指南</a>，最新公告則列於<a href="news">新聞頁</a>。</p>
-
-      <h3>這些小隊加成是官方系統嗎？</h3>
-      <p>不是。加成名稱、觸發條件與數值都是粉絲規劃器使用的概念參考。在官方公布實際的小隊、共鳴或戰鬥規則前，應將其視為討論用途。</p>
-
-      <h3>儲存隊伍需要註冊帳號嗎？</h3>
-      <p>不需要。隊伍資料只存放在你的瀏覽器本機，網站不會要求 ANANTA 帳號、密碼或角色清單，也無法在瀏覽器資料清除後幫你復原陣容。</p>
-
-      <h3>之後會增加更多工具嗎？</h3>
-      <p>等遊戲上市且實際系統、數值與存檔行為可以核對後，才會評估加入更多計算器或追蹤器。依賴未確認機制的工具會持續明確標示為上市前概念內容。</p>
-    </div>
-  </div>
-</section>
-<section class="tieband">
-  <div class="wrap">
-    <div class="note">
-      <span class="ntitle">遊戲上市後新增更多工具</span>
-      <span>等 ANANTA 正式上線、能夠對照實際遊戲系統後，會在此持續加入更多實用工具。</span>
+      <h2>工具常見問題</h2>
+      <div class="answers">
+        <div class="ans"><h3>這些是官方工具嗎？</h3><p>不是。它們是獨立粉絲製作的規劃工具；官方機制、數值、兌換流程與地圖資料仍以官方公告為準。</p></div>
+        <div class="ans"><h3>需要登入帳號嗎？</h3><p>不需要。配隊只儲存在目前瀏覽器，網站不會要求 ANANTA 帳號或遊戲登入。</p></div>
+        <div class="ans"><h3>排行頁上市後會更新嗎？</h3><p>上市後在相近等級、同一版本、相同解鎖條件與可複核 Build 下測試，才能形成實測排名。</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -208,31 +161,10 @@
     <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span><span>聯絡：</span> <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a></span></div>
   </div>
 </footer>
-
-<dialog class="sb-dlg" id="sbPicker" aria-labelledby="sbDlgTitle">
-  <div class="sb-dlg-head">
-    <div>
-      <h3 id="sbDlgTitle">指派角色</h3>
-      <p>從已確認的四名可遊玩角色中選擇一位。</p>
-    </div>
-    <button class="sb-dlg-x" id="sbDlgClose" type="button" aria-label="關閉角色選擇器">×</button>
-  </div>
-  <div class="sb-pick-list" id="sbPickList"></div>
-</dialog>
-
-<dialog class="vm" id="videoModal" aria-label="Video player">
-  <div class="vm-frame" data-vm-frame></div>
-  <div class="vm-info">
-    <div class="vm-meta"><p class="vm-title" data-vm-title></p><p class="vm-channel" data-vm-channel></p></div>
-    <a class="vm-watch" data-vm-watch href="https://www.youtube.com/" target="_blank" rel="noopener">Watch on YouTube ↗</a>
-    <button type="button" class="vm-close" data-vm-close aria-label="Close video">×</button>
-  </div>
-</dialog>
 <script src="../js/i18n/tools.zh-Hant.js"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261217-seo-semantic-2"></script>
+<script src="../js/main.js?v=20261219-mobile-density-8"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261217-seo-semantic-2"></script>
-<script src="../js/squad-builder.js?v=20261215-img-fix-7"></script>
+<script src="../js/search.js?v=20261219-mobile-density-8"></script>
 </body>
 </html>

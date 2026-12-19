@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="site-root" content="../">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ANANTA 도구 — 스쿼드 빌더와 플레이어 유틸리티 — ANANTA Guide Hub</title>
+<title>ANANTA 도구 — 분대 빌더 · 캐릭터 강함 순위 · 지도 및 구역 — ANANTA Guide Hub</title>
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon.png">
 <link rel="icon" type="image/x-icon" href="../favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/android-chrome-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="../assets/android-chrome-512.png">
-<meta name="description" content="ANANTA 플레이어를 위한 도구. 4인 스쿼드 빌더, 역할 커버, 속성 구성, 출시 전 스쿼드 보너스 참고 자료로 시작합니다.">
+<meta name="description" content="브라우저 기반 계획 및 기록 도구입니다. 각 도구는 독립 페이지에 있으며 저장된 분대는 이 기기에만 남습니다.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ANANTA 도구 — 스쿼드 빌더와 플레이어 유틸리티 — ANANTA Guide Hub">
-<meta property="og:description" content="4인 스쿼드 빌더를 비롯한 인터랙티브 ANANTA 계획 도구.">
+<meta property="og:title" content="ANANTA 도구 — 분대 빌더 · 캐릭터 강함 순위 · 지도 및 구역 — ANANTA Guide Hub">
+<meta property="og:description" content="브라우저 기반 계획 및 기록 도구입니다. 각 도구는 독립 페이지에 있으며 저장된 분대는 이 기기에만 남습니다.">
 <meta property="og:image" content="https://anantacompass.com/kv.webp">
 <link rel="canonical" href="https://anantacompass.com/ko/tools">
 <link rel="alternate" hreflang="en" href="https://anantacompass.com/tools">
@@ -31,9 +31,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261217-seo-semantic-2">
-<link rel="stylesheet" href="../css/squad.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTA 플레이어를 위한 독립 팬 제작 가이드 및 데이터베이스.","inLanguage":"ko","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"ANANTA 도구","description":"4인 스쿼드 빌더를 비롯한 인터랙티브 ANANTA 계획 도구."},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
+<link rel="stylesheet" href="../css/base.css?v=20261219-mobile-density-8">
+<link rel="stylesheet" href="../css/squad.css?v=20261219-mobile-density-8">
+<script type="application/ld+json" id="toolsJsonLd">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTA 플레이어를 위한 독립 팬 제작 가이드 및 데이터베이스.","inLanguage":"ko","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"ANANTA 도구","description":"팬 제작 ANANTA 계획 도구와 참고 페이지.","url":"https://anantacompass.com/ko/tools"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"공식 ANANTA 도구인가요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 독립 팬 제작 플래너입니다. 공식 시스템, 수치, 코드 입력 경로 및 지도 정보가 우선입니다."}},{"@type":"Question","name":"계정이 필요한가요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 분대는 이 브라우저에만 저장되며 ANANTA 계정이나 로그인을 요구하지 않습니다."}},{"@type":"Question","name":"출시 후 보드가 바뀌나요?","acceptedAnswer":{"@type":"Answer","text":"출시 후 같은 버전과 조건에서 비교 테스트한 뒤 가능합니다."}}]},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://anantacompass.com/ko/"},{"@type":"ListItem","position":2,"name":"도구","item":"https://anantacompass.com/ko/tools"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/ko/tools">
   <script>
@@ -54,7 +54,7 @@
 })();
 </script>
 </head>
-<body>
+<body data-tools-hub="2026-12">
 <header>
   <div class="wrap bar">
     <a class="brand" href="./" aria-label="ANANTA Guide Hub 홈">
@@ -88,102 +88,55 @@
     <nav class="crumb"><a href="./">홈</a><span>›</span><span>도구</span></nav>
     <div class="kicker">인터랙티브 유틸리티</div>
     <h1>ANANTA 도구</h1>
-    <p class="lede">브라우저 기반 계획 및 기록 도구입니다. 첫 번째 도구는 4인 스쿼드 빌더이며 저장된 편성은 이 기기에만 남습니다.</p>
-    <div class="chips"><span class="chip2 hi">스쿼드 빌더</span><span class="chip2">기기 저장</span><span class="chip2 warn">출시 전 참고 자료</span></div>
+    <p class="lede">브라우저 기반 계획 및 기록 도구입니다. 각 도구는 독립 페이지에 있으며 저장된 분대는 이 기기에만 남습니다.</p>
   </div>
 </section>
 
-<section id="squad" style="padding-top:34px">
+<section style="padding-top:28px">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div>
-        <h2>ANANTA 스쿼드 빌더</h2>
-        <p>4인 요원을 구성하고 콘셉트 속성 시너지를 미리 확인하세요. 스쿼드는 이 브라우저에만 저장됩니다.</p>
-      </div>
-      <span class="sb-badge">팬 제작 콘셉트</span>
-    </div>
-
-    <div class="sb-panel rv">
-      <div class="sb-top">
-        <div class="sb-deploy">
-          <div class="sb-col-label">
-            <span><span>배치</span> · <b id="sbCount">0/4</b></span>
-            <button class="sb-reset" id="sbReset" type="button">초기화</button>
-          </div>
-          <div class="sb-slots" id="sbSlots" aria-label="배치"></div>
-          <p class="sb-tip">슬롯을 선택해 요원을 배치하거나 교체하세요. ×로 제거합니다.</p>
+    <div class="guidegrid tool-hub-grid">
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-squad" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag">팀 플래너</span>
+          <h3>분대 빌더</h3>
+          <p>4인 분대를 구성하고 역할 범위와 팬 제작 콘셉트 시너지 규칙을 확인하세요.</p>
+          <a class="gmore" href="team-builder">도구 열기</a>
         </div>
+      </article>
 
-        <div class="sb-meta">
-          <div class="sb-cover">
-            <div class="sb-cap">필드 역할</div>
-            <div class="sb-chips" id="sbCover"></div>
-          </div>
-          <div class="sb-elements">
-            <div class="sb-cap">속성 구성</div>
-            <div class="sb-bar" id="sbBar"></div>
-            <div class="sb-legend" id="sbLegend"></div>
-          </div>
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-tier" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag">출시 전 참고</span>
+          <h3>캐릭터 강함 순위</h3>
+          <p>출시 전 예측 T0–T3 표. 역할, 무기, 세력, 난이도 추정치를 제공합니다.</p>
+          <a class="gmore" href="tier-list">도구 열기</a>
         </div>
-      </div>
+      </article>
 
-      <div class="sb-syn-wrap">
-        <div class="sb-col-label">
-          <span>스쿼드 보너스</span>
-          <span class="sb-hint">콘셉트 규칙</span>
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-map" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag">도시 데이터베이스</span>
+          <h3>지도 및 구역</h3>
+          <p>확인된 신계/중소·능운 구역과 랜드마크를 둘러보세요. 인터랙티브 마커 지도는 개발 중입니다.</p>
+          <a class="gmore" href="map">도구 열기</a>
         </div>
-        <div class="sb-syn-list" id="sbSyn" aria-live="polite"></div>
-      </div>
-      <noscript><p class="sb-nojs">스쿼드 빌더를 사용하려면 JavaScript를 활성화하세요.</p></noscript>
-    </div>
-
-    <div class="note warn rv" style="margin:18px 0 0">
-      <span class="ntitle">콘셉트 시뮬레이터 — 공식 데이터 아님</span>
-      <span>속성 배정, 반응, 스쿼드 보너스는 계획용 팬 제작 규칙입니다. ANANTA는 속성 반응이나 공명 시스템을 공개하지 않았습니다. 아래 역할 태그는 공식 프로필에서 가져왔으며 출시 전후로 변경될 수 있습니다.</span>
+      </article>
     </div>
   </div>
 </section>
 
-
-<section class="catblock tools-guide" data-tools-longform="true">
+<section class="tieband seo-faq">
   <div class="wrap">
     <div class="prose">
-      <h2>ANANTA 편성 빌더 사용 방법</h2>
-      <p>편성 빌더는 출시 전 4인 라인업을 빠르게 비교하기 위한 가벼운 계획 보드입니다. 계정 관리 도구가 아니라 배치 슬롯을 선택하고 현재 등록된 캐릭터를 배정한 뒤 역할 범위, 속성 분포, 개념 보너스 패널을 확인하는 용도입니다.</p>
-      <ol>
-        <li><strong>네 슬롯을 채우세요:</strong>빈 위치를 선택하고 캐릭터 선택창에서 요원을 고릅니다. 캡틴 슬롯은 별도 표시되지만 스토리상 리더를 강제하지는 않습니다.</li>
-        <li><strong>역할 범위를 확인하세요:</strong>기동, 치료, 제어, 정찰, 기술 지원 같은 넓은 분류를 보여줍니다. 빈 분류는 계획상 공백일 뿐 해당 팀이 플레이 불가능하다는 증거는 아닙니다.</li>
-        <li><strong>속성 분포를 검토하세요:</strong>막대와 범례는 현재 조합의 개념 속성 수를 나타냅니다. 짝 기반 보너스와 3속성 보너스는 팬 제작 규칙이며 확인된 ANANTA 전투 메커니즘이 아닙니다.</li>
-        <li><strong>조정하고 비교하세요:</strong>채워진 슬롯을 클릭해 교체하거나 제거 컨트롤로 비울 수 있습니다. 현재 배치는 이 브라우저의 로컬 스토리지에 자동 저장됩니다.</li>
-      </ol>
-
-      <h2>이 도구가 예측할 수 있는 것과 없는 것</h2>
-      <p>출시 전에 같은 역할이 반복되는지, 치료나 탐험 유틸리티가 비어 있지 않은지, 어떤 캐릭터를 더 알아봐야 하는지 정리하는 데 유용합니다. 다만 실제 피해량, 생존성, 클리어 속도, 장비 빌드, 적 저항, 획득 비용을 계산할 수는 없습니다. 해당 시스템이 아직 완전히 문서화되지 않았기 때문입니다.</p>
-      <ul>
-        <li>역할 태그는 공식 프로필 설명을 기반으로 하며 패치, 현지화, 최종 밸런스에서 수정될 수 있습니다.</li>
-        <li>여기 표시되는 속성 반응과 분대 보너스는 설명용 팬 규칙입니다. ANANTA는 해당 카드가 나타내는 완전한 반응 또는 공명 시스템을 공개하지 않았습니다.</li>
-        <li>저장된 팀은 이 기기에만 남습니다. 브라우저 저장 공간을 지우거나 다른 브라우저·기기를 사용하면 로컬 편성이 사라지며 계정이나 서버 동기화는 제공되지 않습니다.</li>
-      </ul>
-
-      <h2>검증된 허브 페이지로 계속 계획하기</h2>
-      <p>캐릭터 배경과 공식 역할 설명은 <a href="characters">ANANTA 캐릭터 데이터베이스</a>에서 확인하세요. 출시 전 준비 사항은 <a href="guides/beginner-guide">초보자 가이드</a>, 확정된 스토어와 일정 정보는 <a href="guides/release-date-platforms">출시일 및 플랫폼 가이드</a>에서 모았습니다. 테스트 기회는 <a href="guides/beta-tests">베타 및 플레이테스트 가이드</a>, 최근 발표는 <a href="news">뉴스 페이지</a>에서 추적할 수 있습니다.</p>
-
-      <h3>분대 보너스는 공식인가요?</h3>
-      <p>아니요. 보너스 이름, 발동 조건, 수치는 팬 제작 계획 도구의 개념 참고값입니다. 실제 분대, 공명 또는 전투 규칙이 공개될 때까지 토론용으로 사용하세요.</p>
-
-      <h3>편성을 저장하려면 계정이 필요한가요?</h3>
-      <p>아니요. 분대는 브라우저에 로컬 저장됩니다. 사이트는 ANANTA 계정, 비밀번호, 캐릭터 목록을 요구하지 않으며 브라우저 데이터 삭제 후 편성을 복구할 수도 없습니다.</p>
-
-      <h3>도구가 더 추가되나요?</h3>
-      <p>출시 후 실제 시스템, 수치, 저장 데이터를 라이브 게임과 대조할 수 있을 때 추가 계산기와 추적기를 검토하겠습니다. 미확인 메커니즘에 의존하는 도구는 계속 출시 전 개념으로 명확히 표시됩니다.</p>
-    </div>
-  </div>
-</section>
-<section class="tieband">
-  <div class="wrap">
-    <div class="note">
-      <span class="ntitle">출시 후 더 많은 도구 추가</span>
-      <span>ANANTA 출시 후 실제 게임 시스템을 확인할 수 있게 되면 실용적인 도구를 여기에 계속 추가하겠습니다.</span>
+      <h2>도구 FAQ</h2>
+      <div class="answers">
+        <div class="ans"><h3>공식 ANANTA 도구인가요?</h3><p>아니요. 독립 팬 제작 플래너입니다. 공식 시스템, 수치, 코드 입력 경로 및 지도 정보가 우선입니다.</p></div>
+        <div class="ans"><h3>계정이 필요한가요?</h3><p>아니요. 분대는 이 브라우저에만 저장되며 ANANTA 계정이나 로그인을 요구하지 않습니다.</p></div>
+        <div class="ans"><h3>출시 후 보드가 바뀌나요?</h3><p>출시 후 같은 버전과 조건에서 비교 테스트한 뒤 가능합니다.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -208,31 +161,10 @@
     <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span><span>문의:</span> <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a></span></div>
   </div>
 </footer>
-
-<dialog class="sb-dlg" id="sbPicker" aria-labelledby="sbDlgTitle">
-  <div class="sb-dlg-head">
-    <div>
-      <h3 id="sbDlgTitle">요원 배치</h3>
-      <p>확인된 4명의 플레이 가능 요원 중에서 선택하세요.</p>
-    </div>
-    <button class="sb-dlg-x" id="sbDlgClose" type="button" aria-label="요원 선택기 닫기">×</button>
-  </div>
-  <div class="sb-pick-list" id="sbPickList"></div>
-</dialog>
-
-<dialog class="vm" id="videoModal" aria-label="Video player">
-  <div class="vm-frame" data-vm-frame></div>
-  <div class="vm-info">
-    <div class="vm-meta"><p class="vm-title" data-vm-title></p><p class="vm-channel" data-vm-channel></p></div>
-    <a class="vm-watch" data-vm-watch href="https://www.youtube.com/" target="_blank" rel="noopener">Watch on YouTube ↗</a>
-    <button type="button" class="vm-close" data-vm-close aria-label="Close video">×</button>
-  </div>
-</dialog>
 <script src="../js/i18n/tools.ko.js"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261217-seo-semantic-2"></script>
+<script src="../js/main.js?v=20261219-mobile-density-8"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261217-seo-semantic-2"></script>
-<script src="../js/squad-builder.js?v=20261215-img-fix-7"></script>
+<script src="../js/search.js?v=20261219-mobile-density-8"></script>
 </body>
 </html>

@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="site-root" content="../">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ANANTAツール — スクワッドビルダーとプレイヤー向けユーティリティ — ANANTA Guide Hub</title>
+<title>ANANTAツール — スクワッドビルダー · キャラ強さランキング · マップと地区 — ANANTA Guide Hub</title>
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon.png">
 <link rel="icon" type="image/x-icon" href="../favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/android-chrome-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="../assets/android-chrome-512.png">
-<meta name="description" content="ANANTAプレイヤー向けツール。4人編成のスクワッドビルダー、役割カバー、属性構成、リリース前のボーナス参考情報から始めます。">
+<meta name="description" content="ブラウザで使える計画・記録ツールです。各ツールは専用ページにあり、保存した編成はこの端末だけに残ります。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ANANTAツール — スクワッドビルダーとプレイヤー向けユーティリティ — ANANTA Guide Hub">
-<meta property="og:description" content="4人編成のスクワッドビルダーをはじめとする、ANANTAの計画用インタラクティブツール。">
+<meta property="og:title" content="ANANTAツール — スクワッドビルダー · キャラ強さランキング · マップと地区 — ANANTA Guide Hub">
+<meta property="og:description" content="ブラウザで使える計画・記録ツールです。各ツールは専用ページにあり、保存した編成はこの端末だけに残ります。">
 <meta property="og:image" content="https://anantacompass.com/kv.webp">
 <link rel="canonical" href="https://anantacompass.com/ja/tools">
 <link rel="alternate" hreflang="en" href="https://anantacompass.com/tools">
@@ -31,9 +31,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261217-seo-semantic-2">
-<link rel="stylesheet" href="../css/squad.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTAプレイヤー向けの独立したファン制作攻略・データサイト。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"ANANTAツール","description":"4人編成のスクワッドビルダーをはじめとする、ANANTAの計画用インタラクティブツール。"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
+<link rel="stylesheet" href="../css/base.css?v=20261219-mobile-density-8">
+<link rel="stylesheet" href="../css/squad.css?v=20261219-mobile-density-8">
+<script type="application/ld+json" id="toolsJsonLd">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTAプレイヤー向けの独立したファン制作攻略・データサイト。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"ANANTAツール","description":"ファン制作のANANTA計画ツールと参考ページ。","url":"https://anantacompass.com/ja/tools"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"これらは公式ツールですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。独立したファン制作ツールです。公式の仕様、数値、交換手順、マップ情報が優先されます。"}},{"@type":"Question","name":"アカウントは必要ですか？","acceptedAnswer":{"@type":"Answer","text":"必要ありません。編成はこのブラウザだけに保存され、ANANTAアカウントやログインは要求しません。"}},{"@type":"Question","name":"Tierボードはローンチ後に変わりますか？","acceptedAnswer":{"@type":"Answer","text":"ローンチ後、同条件で検証し、バージョンと解放条件を記録してから可能です。"}}]},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://anantacompass.com/ja/"},{"@type":"ListItem","position":2,"name":"ツール","item":"https://anantacompass.com/ja/tools"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/ja/tools">
   <script>
@@ -54,7 +54,7 @@
 })();
 </script>
 </head>
-<body>
+<body data-tools-hub="2026-12">
 <header>
   <div class="wrap bar">
     <a class="brand" href="./" aria-label="ANANTA Guide Hubのホーム">
@@ -88,102 +88,55 @@
     <nav class="crumb"><a href="./">ホーム</a><span>›</span><span>ツール</span></nav>
     <div class="kicker">インタラクティブユーティリティ</div>
     <h1>ANANTAツール</h1>
-    <p class="lede">ブラウザで使える計画・記録ツールです。最初のツールは4人編成のスクワッドビルダーで、保存した編成はこの端末にのみ残ります。</p>
-    <div class="chips"><span class="chip2 hi">スクワッドビルダー</span><span class="chip2">端末に保存</span><span class="chip2 warn">リリース前の参考情報</span></div>
+    <p class="lede">ブラウザで使える計画・記録ツールです。各ツールは専用ページにあり、保存した編成はこの端末だけに残ります。</p>
   </div>
 </section>
 
-<section id="squad" style="padding-top:34px">
+<section style="padding-top:28px">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div>
-        <h2>ANANTAスクワッドビルダー</h2>
-        <p>4人のエージェントを選び、コンセプトの属性シナジーを確認できます。スクワッドはこのブラウザにのみ保存されます。</p>
-      </div>
-      <span class="sb-badge">ファン制作のコンセプト</span>
-    </div>
-
-    <div class="sb-panel rv">
-      <div class="sb-top">
-        <div class="sb-deploy">
-          <div class="sb-col-label">
-            <span><span>配属</span> · <b id="sbCount">0/4</b></span>
-            <button class="sb-reset" id="sbReset" type="button">リセット</button>
-          </div>
-          <div class="sb-slots" id="sbSlots" aria-label="配属"></div>
-          <p class="sb-tip">スロットを選ぶとエージェントを割り当てまたは入れ替えできます。×で削除します。</p>
+    <div class="guidegrid tool-hub-grid">
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-squad" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag">チームプランナー</span>
+          <h3>スクワッドビルダー</h3>
+          <p>4人編成をドラフトし、役割の偏りを確認。ファン制作のコンセプト相性ルールを使えます。</p>
+          <a class="gmore" href="team-builder">ツールを開く</a>
         </div>
+      </article>
 
-        <div class="sb-meta">
-          <div class="sb-cover">
-            <div class="sb-cap">フィールド役割</div>
-            <div class="sb-chips" id="sbCover"></div>
-          </div>
-          <div class="sb-elements">
-            <div class="sb-cap">属性構成</div>
-            <div class="sb-bar" id="sbBar"></div>
-            <div class="sb-legend" id="sbLegend"></div>
-          </div>
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-tier" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag">リリース前参考</span>
+          <h3>キャラ強さランキング</h3>
+          <p>ローンチ前の予測 T0–T3 表。役割・武器・勢力・難易度の目安を掲載。</p>
+          <a class="gmore" href="tier-list">ツールを開く</a>
         </div>
-      </div>
+      </article>
 
-      <div class="sb-syn-wrap">
-        <div class="sb-col-label">
-          <span>スクワッドボーナス</span>
-          <span class="sb-hint">コンセプトルール</span>
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-map" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag">都市データベース</span>
+          <h3>マップと地区</h3>
+          <p>確認済みの新啓・重霄/凌雲の地区や名所を閲覧。インタラクティブマップは開発中です。</p>
+          <a class="gmore" href="map">ツールを開く</a>
         </div>
-        <div class="sb-syn-list" id="sbSyn" aria-live="polite"></div>
-      </div>
-      <noscript><p class="sb-nojs">スクワッドビルダーを使うにはJavaScriptを有効にしてください。</p></noscript>
-    </div>
-
-    <div class="note warn rv" style="margin:18px 0 0">
-      <span class="ntitle">コンセプトシミュレーター — 公式データではありません</span>
-      <span>属性の割り当て、リアクション、スクワッドボーナスは、計画用のファン制作ルールです。ANANTAは属性反応や共鳴システムを公開していません。以下の役割タグは公式プロフィールに基づきますが、リリース前後に変更される可能性があります。</span>
+      </article>
     </div>
   </div>
 </section>
 
-
-<section class="catblock tools-guide" data-tools-longform="true">
+<section class="tieband seo-faq">
   <div class="wrap">
     <div class="prose">
-      <h2>ANANTA編成ビルダーの使い方</h2>
-      <p>編成ビルダーは、リリース前に4人のラインナップを素早く比較するための軽量な計画ボードです。アカウント管理ではなく、配置スロットを選び、現在登録されているキャラクターを割り当てて、役割範囲、属性分布、概念ボーナスを確認する用途に使います。</p>
-      <ol>
-        <li><strong>4つのスロットを埋める：</strong>空き位置を選び、ピッカーからキャラクターを選択します。隊長スロットは別表示されますが、物語上の隊長を強制するものではありません。</li>
-        <li><strong>役割を確認する：</strong>機動、治療、制御、偵察、技術支援などの大まかな分類を表示します。空いている分類は計画上の弱みであり、その編成が必ずクリア不能という意味ではありません。</li>
-        <li><strong>属性分布を見る：</strong>バーと凡例は現在の概念属性数を示します。組み合わせボーナスや3属性ボーナスはファン制作のルールであり、公式の戦闘メカニズムではありません。</li>
-        <li><strong>調整して比較する：</strong>入力済みスロットをクリックして交換するか、削除操作で空にできます。現在の編成はブラウザのローカルストレージに自動保存されます。</li>
-      </ol>
-
-      <h2>予測できることとできないこと</h2>
-      <p>リリース前に「同じ役割が重複していないか」「治療や探索支援が不足していないか」「どのキャラを詳しく調べるべきか」を整理するのに役立ちます。ただし、ダメージ、生存性、クリア速度、装備ビルド、敵耐性、取得コストを計算するものではありません。これらのシステムはまだ完全に公開されていません。</p>
-      <ul>
-        <li>役割タグは公式プロフィールに基づき、パッチやローカライズ、最終バランスで変更される可能性があります。</li>
-        <li>属性反応と小隊ボーナスは説明用のファンルールです。ANANTAが完全な共鳴・反応システムを公開したわけではありません。</li>
-        <li>保存データはこの端末のブラウザだけに残ります。ブラウザデータの削除、別ブラウザ、端末変更後の復元やサーバー同期はありません。</li>
-      </ul>
-
-      <h2>関連ガイドで情報を補う</h2>
-      <p>キャラクターの背景や公式の役割は<a href="characters">キャラクターデータベース</a>を確認してください。リリース前の基礎を知るには<a href="guides/beginner-guide">初心者ガイド</a>、日程とプラットフォームは<a href="guides/release-date-platforms">リリース日ガイド</a>、テスト情報は<a href="guides/beta-tests">β・プレイテスト追跡</a>、最新発表は<a href="news">ニュース一覧</a>を参照してください。</p>
-
-      <h3>小隊ボーナスは公式ですか？</h3>
-      <p>いいえ。ボーナス名、発動条件、数値はファン制作の計画ツール用の概念です。公式の小隊・共鳴・戦闘ルールが公開されるまで、議論用の参考として扱ってください。</p>
-
-      <h3>保存にアカウントは必要ですか？</h3>
-      <p>必要ありません。編成はブラウザ内にローカル保存されます。ANANTAのアカウント、パスワード、所持キャラ一覧の入力は求めません。</p>
-
-      <h3>今後ツールは増えますか？</h3>
-      <p>リリース後に実際のシステム、数値、セーブデータを確認できる段階で、計算機や追跡ツールの追加を検討します。未確認の仕組みに依存するツールは、引き続きリリース前の概念コンテンツとして明記します。</p>
-    </div>
-  </div>
-</section>
-<section class="tieband">
-  <div class="wrap">
-    <div class="note">
-      <span class="ntitle">リリース後にツールを追加予定</span>
-      <span>ANANTAのリリース後、実際のゲームシステムを確認できるようになってから、実用的なツールをここに順次追加します。</span>
+      <h2>ツールFAQ</h2>
+      <div class="answers">
+        <div class="ans"><h3>これらは公式ツールですか？</h3><p>いいえ。独立したファン制作ツールです。公式の仕様、数値、交換手順、マップ情報が優先されます。</p></div>
+        <div class="ans"><h3>アカウントは必要ですか？</h3><p>必要ありません。編成はこのブラウザだけに保存され、ANANTAアカウントやログインは要求しません。</p></div>
+        <div class="ans"><h3>Tierボードはローンチ後に変わりますか？</h3><p>ローンチ後、同条件で検証し、バージョンと解放条件を記録してから可能です。</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -208,31 +161,10 @@
     <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span><span>お問い合わせ：</span> <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a></span></div>
   </div>
 </footer>
-
-<dialog class="sb-dlg" id="sbPicker" aria-labelledby="sbDlgTitle">
-  <div class="sb-dlg-head">
-    <div>
-      <h3 id="sbDlgTitle">エージェントを割り当て</h3>
-      <p>確認済みの4人のプレイアブルエージェントから選択してください。</p>
-    </div>
-    <button class="sb-dlg-x" id="sbDlgClose" type="button" aria-label="エージェント選択を閉じる">×</button>
-  </div>
-  <div class="sb-pick-list" id="sbPickList"></div>
-</dialog>
-
-<dialog class="vm" id="videoModal" aria-label="Video player">
-  <div class="vm-frame" data-vm-frame></div>
-  <div class="vm-info">
-    <div class="vm-meta"><p class="vm-title" data-vm-title></p><p class="vm-channel" data-vm-channel></p></div>
-    <a class="vm-watch" data-vm-watch href="https://www.youtube.com/" target="_blank" rel="noopener">Watch on YouTube ↗</a>
-    <button type="button" class="vm-close" data-vm-close aria-label="Close video">×</button>
-  </div>
-</dialog>
 <script src="../js/i18n/tools.ja.js"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261217-seo-semantic-2"></script>
+<script src="../js/main.js?v=20261219-mobile-density-8"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261217-seo-semantic-2"></script>
-<script src="../js/squad-builder.js?v=20261215-img-fix-7"></script>
+<script src="../js/search.js?v=20261219-mobile-density-8"></script>
 </body>
 </html>

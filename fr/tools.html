@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="site-root" content="../">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Outils ANANTA — Créateur d'escouade et utilitaires — ANANTA Guide Hub</title>
+<title>Outils ANANTA — Squad Builder · Classement de force ANANTA · Carte et quartiers — ANANTA Guide Hub</title>
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon.png">
 <link rel="icon" type="image/x-icon" href="../favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/android-chrome-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="../assets/android-chrome-512.png">
-<meta name="description" content="Des outils pour les joueurs d'ANANTA, à commencer par un créateur d'escouade à quatre agents, la couverture des rôles, le profil élémentaire et des références de bonus d'avant sortie.">
+<meta name="description" content="Des planificateurs locaux dans le navigateur. Chaque outil a sa page ; les équipes enregistrées restent sur cet appareil.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Outils ANANTA — Créateur d — ANANTA Guide Hub'escouade et utilitaires">
-<meta property="og:description" content="Des outils interactifs de planification pour ANANTA, à commencer par le créateur d'escouade à quatre agents.">
+<meta property="og:title" content="Outils ANANTA — Squad Builder · Classement de force ANANTA · Carte et quartiers — ANANTA Guide Hub">
+<meta property="og:description" content="Des planificateurs locaux dans le navigateur. Chaque outil a sa page ; les équipes enregistrées restent sur cet appareil.">
 <meta property="og:image" content="https://anantacompass.com/kv.webp">
 <link rel="canonical" href="https://anantacompass.com/fr/tools">
 <link rel="alternate" hreflang="en" href="https://anantacompass.com/tools">
@@ -31,9 +31,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261217-seo-semantic-2">
-<link rel="stylesheet" href="../css/squad.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Site indépendant de guides et de base de données créé par des fans pour les joueurs d'ANANTA.","inLanguage":"fr","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"Outils ANANTA","description":"Des outils interactifs de planification pour ANANTA, à commencer par un créateur d'escouade à quatre agents."},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
+<link rel="stylesheet" href="../css/base.css?v=20261219-mobile-density-8">
+<link rel="stylesheet" href="../css/squad.css?v=20261219-mobile-density-8">
+<script type="application/ld+json" id="toolsJsonLd">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Site indépendant de guides et de base de données créé par des fans pour les joueurs d'ANANTA.","inLanguage":"fr","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"Outils ANANTA","description":"Outils de planification et pages de référence créés par des fans.","url":"https://anantacompass.com/fr/tools"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"S’agit-il d’outils officiels ?","acceptedAnswer":{"@type":"Answer","text":"Non. Ce sont des outils indépendants de fans. Les mécaniques, valeurs, codes et données cartographiques officiels font foi."}},{"@type":"Question","name":"Faut-il un compte ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les équipes sont enregistrées uniquement dans ce navigateur, sans demander de connexion ANANTA."}},{"@type":"Question","name":"Le tableau changera-t-il au lancement ?","acceptedAnswer":{"@type":"Answer","text":"Après la sortie, avec des conditions, versions et builds comparables."}}]},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://anantacompass.com/fr/"},{"@type":"ListItem","position":2,"name":"Outils","item":"https://anantacompass.com/fr/tools"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
   <meta property="og:url" content="https://anantacompass.com/fr/tools">
   <script>
@@ -54,7 +54,7 @@
 })();
 </script>
 </head>
-<body>
+<body data-tools-hub="2026-12">
 <header>
   <div class="wrap bar">
     <a class="brand" href="./" aria-label="Accueil d'ANANTA Guide Hub">
@@ -88,97 +88,55 @@
     <nav class="crumb"><a href="./">Accueil</a><span>›</span><span>Outils</span></nav>
     <div class="kicker">Utilitaires interactifs</div>
     <h1>Outils ANANTA</h1>
-    <p class="lede">Des planificateurs et suivis dans le navigateur pour ANANTA. Le premier outil est un créateur d'escouade à quatre agents ; les compositions enregistrées restent sur cet appareil.</p>
-    <div class="chips"><span class="chip2 hi">Créateur d'escouade</span><span class="chip2">Sauvegarde locale</span><span class="chip2 warn">Références d'avant sortie</span></div>
+    <p class="lede">Des planificateurs locaux dans le navigateur. Chaque outil a sa page ; les équipes enregistrées restent sur cet appareil.</p>
   </div>
 </section>
 
-<section id="squad" style="padding-top:34px">
+<section style="padding-top:28px">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div>
-        <h2>Créateur d'escouade ANANTA</h2>
-        <p>Composez une équipe de quatre agents et prévisualisez des synergies élémentaires conceptuelles. Votre escouade est enregistrée uniquement dans ce navigateur.</p>
-      </div>
-      <span class="sb-badge">Concept de fan</span>
-    </div>
-
-    <div class="sb-panel rv">
-      <div class="sb-top">
-        <div class="sb-deploy">
-          <div class="sb-col-label">
-            <span><span>Déploiement</span> · <b id="sbCount">0/4</b></span>
-            <button class="sb-reset" id="sbReset" type="button">Réinitialiser</button>
-          </div>
-          <div class="sb-slots" id="sbSlots" aria-label="Déploiement"></div>
-          <p class="sb-tip">Sélectionnez un emplacement pour assigner ou échanger un agent. Utilisez × pour retirer.</p>
+    <div class="guidegrid tool-hub-grid">
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-squad" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag">Planificateur d’équipe</span>
+          <h3>Squad Builder</h3>
+          <p>Composez une équipe de quatre agents et vérifiez la couverture des rôles avec des règles de synergie clairement conceptuelles.</p>
+          <a class="gmore" href="team-builder">Ouvrir l’outil</a>
         </div>
+      </article>
 
-        <div class="sb-meta">
-          <div class="sb-cover">
-            <div class="sb-cap">Couverture de terrain</div>
-            <div class="sb-chips" id="sbCover"></div>
-          </div>
-          <div class="sb-elements">
-            <div class="sb-cap">Profil élémentaire</div>
-            <div class="sb-bar" id="sbBar"></div>
-            <div class="sb-legend" id="sbLegend"></div>
-          </div>
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-tier" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag">Référence avant lancement</span>
+          <h3>Classement de force ANANTA</h3>
+          <p>Tableau T0–T3 de projection avant lancement avec rôles, armes, factions et difficulté.</p>
+          <a class="gmore" href="tier-list">Ouvrir l’outil</a>
         </div>
-      </div>
+      </article>
 
-      <div class="sb-syn-wrap">
-        <div class="sb-col-label">
-          <span>Bonus d'escouade</span>
-          <span class="sb-hint">Règles conceptuelles</span>
+      <article class="gcard tool-card">
+        <div class="tool-icon tool-icon-map" aria-hidden="true"></div>
+        <div class="gbody">
+          <span class="gtag">Base urbaine</span>
+          <h3>Carte et quartiers</h3>
+          <p>Parcourez les quartiers et monuments confirmés de Nova City et Chongxiao/Lingyun ; la carte interactive à marqueurs reste en développement.</p>
+          <a class="gmore" href="map">Ouvrir l’outil</a>
         </div>
-        <div class="sb-syn-list" id="sbSyn" aria-live="polite"></div>
-      </div>
-      <noscript><p class="sb-nojs">Activez JavaScript pour utiliser le créateur d'escouade.</p></noscript>
-    </div>
-
-    <div class="note warn rv" style="margin:18px 0 0">
-      <span class="ntitle">Simulateur conceptuel — données non officielles</span>
-      <span>Les affectations élémentaires, réactions et bonus d'escouade forment un ensemble de règles illustratif créé par des fans pour la planification. ANANTA n'a pas publié de système de réactions ou de résonance élémentaire ; les balises de rôle ci-dessous proviennent de profils officiels et peuvent changer avant ou après le lancement.</span>
+      </article>
     </div>
   </div>
 </section>
 
-
-<section class="catblock tools-guide" data-tools-longform="true">
+<section class="tieband seo-faq">
   <div class="wrap">
     <div class="prose">
-      <h2>Comment utiliser le créateur d’équipe ANANTA</h2>
-      <p>Le créateur d’équipe est un tableau de planification léger pour comparer des compositions à quatre personnages avant la sortie. Choisissez un emplacement, assignez un personnage puis examinez la couverture des rôles, la distribution des attributs et le panneau de bonus conceptuel. Il ne s’agit pas d’un outil de gestion de compte.</p>
-      <ol>
-        <li><strong>Remplissez les quatre emplacements :</strong> sélectionnez une case vide puis un personnage. L’emplacement du capitaine est signalé séparément, mais l’outil n’impose pas le chef imposé par l’histoire.</li>
-        <li><strong>Vérifiez les rôles :</strong> mobilité, soin, contrôle, reconnaissance et assistance technique sont résumés. Une catégorie vide indique un manque possible de planification, pas une équipe injouable.</li>
-        <li><strong>Examinez les attributs :</strong> la barre et la légende affichent les compteurs conceptuels. Les bonus par affinités ou à trois attributs sont des règles de fans, pas des mécaniques officielles.</li>
-        <li><strong>Ajustez et comparez :</strong> cliquez sur un emplacement rempli pour changer de personnage ou le vider. La composition est enregistrée localement dans le navigateur.</li>
-      </ol>
-      <h2>Ce que l’outil ne peut pas prédire</h2>
-      <p>Il aide à repérer les rôles redondants, les absences de soin ou d’utilitaires d’exploration et les personnages à approfondir. Il ne calcule pas les dégâts réels, la survie, la vitesse de clear, les équipements, les résistances ennemies ou les coûts d’acquisition, car ces systèmes ne sont pas entièrement documentés.</p>
-      <ul>
-        <li>Les étiquettes de rôle viennent des descriptions officielles et peuvent changer avec les correctifs ou l’équilibrage final.</li>
-        <li>Les réactions et bonus affichés sont un règlement illustratif créé par des fans ; ANANTA n’a pas publié le système complet de résonance.</li>
-        <li>Les équipes restent sur cet appareil. Effacer les données du navigateur ou changer d’appareil supprime la composition locale ; aucune synchronisation par compte n’est fournie.</li>
-      </ul>
-      <h2>Poursuivre avec les guides du site</h2>
-      <p>Les fiches de la <a href="characters">base de personnages</a> présentent les rôles officiels. Le <a href="guides/beginner-guide">guide du débutant</a> prépare les bases, le <a href="guides/release-date-platforms">guide de sortie</a> suit les dates et plateformes, le <a href="guides/beta-tests">suivi des bêtas</a> recense les tests et la page <a href="news">actualités</a> liste les annonces.</p>
-      <h3>Les bonus d’équipe sont-ils officiels ?</h3>
-      <p>Non. Leurs noms, déclencheurs et valeurs sont des références conceptuelles pour un planificateur de fans. Ils doivent servir de base de discussion tant que les règles officielles ne sont pas disponibles.</p>
-      <h3>Faut-il un compte pour enregistrer ?</h3>
-      <p>Non. L’équipe est stockée localement. Le site ne demande ni compte ANANTA, ni mot de passe, ni liste de personnages et ne peut pas restaurer des données navigateur effacées.</p>
-      <h3>D’autres outils seront-ils ajoutés ?</h3>
-      <p>Des calculateurs et suivis supplémentaires seront étudiés après la sortie, lorsque les valeurs et les données de sauvegarde pourront être vérifiées dans le jeu réel. Les outils fondés sur des mécaniques non confirmées resteront clairement marqués comme concepts d’avant sortie.</p>
-    </div>
-  </div>
-</section>
-<section class="tieband">
-  <div class="wrap">
-    <div class="note">
-      <span class="ntitle">D'autres outils après le lancement</span>
-      <span>D'autres outils pratiques seront ajoutés ici après la sortie d'ANANTA, lorsque les systèmes en direct pourront être vérifiés par rapport au jeu réel.</span>
+      <h2>FAQ des outils</h2>
+      <div class="answers">
+        <div class="ans"><h3>S’agit-il d’outils officiels ?</h3><p>Non. Ce sont des outils indépendants de fans. Les mécaniques, valeurs, codes et données cartographiques officiels font foi.</p></div>
+        <div class="ans"><h3>Faut-il un compte ?</h3><p>Non. Les équipes sont enregistrées uniquement dans ce navigateur, sans demander de connexion ANANTA.</p></div>
+        <div class="ans"><h3>Le tableau changera-t-il au lancement ?</h3><p>Après la sortie, avec des conditions, versions et builds comparables.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -203,31 +161,10 @@
     <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span><span>Contact :</span> <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a></span></div>
   </div>
 </footer>
-
-<dialog class="sb-dlg" id="sbPicker" aria-labelledby="sbDlgTitle">
-  <div class="sb-dlg-head">
-    <div>
-      <h3 id="sbDlgTitle">Assigner un agent</h3>
-      <p>Sélectionnez l'un des quatre agents jouables confirmés.</p>
-    </div>
-    <button class="sb-dlg-x" id="sbDlgClose" type="button" aria-label="Fermer le sélecteur d'agents">×</button>
-  </div>
-  <div class="sb-pick-list" id="sbPickList"></div>
-</dialog>
-
-<dialog class="vm" id="videoModal" aria-label="Video player">
-  <div class="vm-frame" data-vm-frame></div>
-  <div class="vm-info">
-    <div class="vm-meta"><p class="vm-title" data-vm-title></p><p class="vm-channel" data-vm-channel></p></div>
-    <a class="vm-watch" data-vm-watch href="https://www.youtube.com/" target="_blank" rel="noopener">Watch on YouTube ↗</a>
-    <button type="button" class="vm-close" data-vm-close aria-label="Close video">×</button>
-  </div>
-</dialog>
 <script src="../js/i18n/tools.fr.js"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261217-seo-semantic-2"></script>
+<script src="../js/main.js?v=20261219-mobile-density-8"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261217-seo-semantic-2"></script>
-<script src="../js/squad-builder.js?v=20261215-img-fix-7"></script>
+<script src="../js/search.js?v=20261219-mobile-density-8"></script>
 </body>
 </html>

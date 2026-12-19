@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="night">
+<head>
+<meta charset="UTF-8">
+<meta name="site-root" content="../">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squad Builder ANANTA — Planificateur d’équipe à quatre — ANANTA Guide Hub</title>
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon.png">
+<link rel="icon" type="image/x-icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/android-chrome-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="../assets/android-chrome-512.png">
+<meta name="description" content="Créez une équipe ANANTA de quatre agents, vérifiez les rôles et des synergies conceptuelles. Sauvegarde locale uniquement.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Squad Builder ANANTA — Planificateur d’équipe à quatre — ANANTA Guide Hub">
+<meta property="og:description" content="Préparez une composition avec couverture des rôles et bonus conceptuels.">
+<meta property="og:image" content="https://anantacompass.com/kv.webp">
+<link rel="canonical" href="https://anantacompass.com/fr/team-builder">
+<link rel="alternate" hreflang="en" href="https://anantacompass.com/team-builder">
+<link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/team-builder">
+<link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/team-builder">
+<link rel="alternate" hreflang="de" href="https://anantacompass.com/de/team-builder">
+<link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/team-builder">
+<link rel="alternate" hreflang="es" href="https://anantacompass.com/es/team-builder">
+<link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/team-builder">
+<link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/team-builder">
+<link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/team-builder">
+<link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/team-builder">
+<link rel="alternate" hreflang="x-default" href="https://anantacompass.com/team-builder">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/base.css?v=20261219-mobile-density-8">
+<link rel="stylesheet" href="../css/squad.css?v=20261219-mobile-density-8">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Site indépendant de guides et de base de données créé par des fans pour les joueurs d'ANANTA.","inLanguage":"fr","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@context":"https://schema.org","@type":"WebApplication","name":"Squad Builder ANANTA — Planificateur d’équipe à quatre","description":"Créez une équipe ANANTA de quatre agents, vérifiez les rôles et des synergies conceptuelles. Sauvegarde locale uniquement.","url":"https://anantacompass.com/fr/team-builder","applicationCategory":"GameApplication","operatingSystem":"Web"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://anantacompass.com/fr/"},{"@type":"ListItem","position":2,"name":"Outils","item":"https://anantacompass.com/fr/tools"},{"@type":"ListItem","position":3,"name":"Squad Builder","item":"https://anantacompass.com/fr/team-builder"}]}]</script>
+  <meta property="og:site_name" content="ANANTA Guide Hub">
+  <meta property="og:url" content="https://anantacompass.com/fr/team-builder">
+  <script>
+(function () {
+  var productionHosts = ["anantacompass.com","www.anantacompass.com"];
+  if (productionHosts.indexOf(window.location.hostname) === -1) return;
+
+  var measurementId = "G-T3FESSK91Y";
+  var script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(measurementId);
+  document.head.appendChild(script);
+
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', measurementId);
+})();
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="Accueil d'ANANTA Guide Hub">
+      <span class="mark"><img width="128" height="128" src="../assets/logo.png" alt=""></span>
+      <span class="brand-txt">ANANTA<small>Guide Hub · Terminal de terrain</small></span>
+    </a>
+    <button class="menubtn" id="menuBtn" aria-label="Afficher/masquer le menu">☰</button>
+    <nav id="nav">
+      <a href="guides">Guides</a>
+      <a href="characters">Personnages et factions</a>
+      <a href="map">Carte interactive</a>
+      <a href="vehicles">Véhicules</a>
+      <a href="weapons">Armes</a>
+      <a href="tools">Outils</a>
+      <a href="codes">Codes</a>
+      <a href="news">Actualités</a>
+    </nav>
+    <div class="htools">
+      <div id="langSwitcher" class="lang-switch"><details><summary>Français</summary><div class="lang-list"><a href="../team-builder" hreflang="en">English</a><a href="../ja/team-builder" hreflang="ja">日本語</a><a href="../ko/team-builder" hreflang="ko">한국어</a><a href="../de/team-builder" hreflang="de">Deutsch</a><a href="team-builder" hreflang="fr" aria-current="page">Français</a><a href="../es/team-builder" hreflang="es">Español</a><a href="../pt-br/team-builder" hreflang="pt-BR">Português (Brasil)</a><a href="../zh-hant/team-builder" hreflang="zh-TW">繁體中文</a></div></details></div>
+      <button class="tbtn" id="themeBtn" aria-label="Passer en mode jour" title="Passer en mode jour">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="pagehead">
+  <div class="wrap">
+    <nav class="crumb"><a href="./">Accueil</a><span>›</span><a href="tools">Outils</a><span>›</span><span>Squad Builder</span></nav>
+    <div class="kicker">Planificateur local</div>
+    <h1>Squad Builder ANANTA</h1>
+    <p class="lede">Composez une équipe de quatre et prévisualisez une répartition conceptuelle des rôles. Aucun calcul officiel de dégâts ou de niveau.</p>
+    <div class="chips"><span class="chip2 hi">Créateur d'escouade</span><span class="chip2">Sauvegarde locale</span><span class="chip2 warn">Références d'avant sortie</span></div>
+  </div>
+</section>
+
+<section id="squad" style="padding-top:34px">
+  <div class="wrap">
+    <div class="sb-panel rv">
+      <div class="sb-top">
+        <div class="sb-deploy">
+          <div class="sb-col-label">
+            <span><span>Déploiement</span> · <b id="sbCount">0/4</b></span>
+            <button class="sb-reset" id="sbReset" type="button">Réinitialiser</button>
+          </div>
+          <div class="sb-slots" id="sbSlots" aria-label="Déploiement"></div>
+          <p class="sb-tip">Sélectionnez un emplacement pour assigner ou échanger un agent. Utilisez × pour retirer.</p>
+        </div>
+
+        <div class="sb-meta">
+          <div class="sb-cover">
+            <div class="sb-cap">Couverture de terrain</div>
+            <div class="sb-chips" id="sbCover"></div>
+          </div>
+          <div class="sb-elements">
+            <div class="sb-cap">Profil élémentaire</div>
+            <div class="sb-bar" id="sbBar"></div>
+            <div class="sb-legend" id="sbLegend"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sb-syn-wrap">
+        <div class="sb-col-label">
+          <span>Bonus d'escouade</span>
+          <span class="sb-hint">Règles conceptuelles</span>
+        </div>
+        <div class="sb-syn-list" id="sbSyn" aria-live="polite"></div>
+      </div>
+      <noscript><p class="sb-nojs">Activez JavaScript pour utiliser le créateur d'escouade.</p></noscript>
+    </div>
+
+    <div class="note warn rv" style="margin:18px 0 0">
+      <span class="ntitle">Simulateur conceptuel — données non officielles</span>
+      <span>Les affectations élémentaires, réactions et bonus d'escouade forment un ensemble de règles illustratif créé par des fans pour la planification. ANANTA n'a pas publié de système de réactions ou de résonance élémentaire ; les balises de rôle ci-dessous proviennent de profils officiels et peuvent changer avant ou après le lancement.</span>
+    </div>
+  </div>
+</section>
+
+
+<section class="catblock tools-guide" data-tools-longform="true">
+  <div class="wrap">
+    <div class="prose">
+      <h2>Comment utiliser le créateur d’équipe ANANTA</h2>
+      <p>Le créateur d’équipe est un tableau de planification léger pour comparer des compositions à quatre personnages avant la sortie. Choisissez un emplacement, assignez un personnage puis examinez la couverture des rôles, la distribution des attributs et le panneau de bonus conceptuel. Il ne s’agit pas d’un outil de gestion de compte.</p>
+      <ol>
+        <li><strong>Remplissez les quatre emplacements :</strong> sélectionnez une case vide puis un personnage. L’emplacement du capitaine est signalé séparément, mais l’outil n’impose pas le chef imposé par l’histoire.</li>
+        <li><strong>Vérifiez les rôles :</strong> mobilité, soin, contrôle, reconnaissance et assistance technique sont résumés. Une catégorie vide indique un manque possible de planification, pas une équipe injouable.</li>
+        <li><strong>Examinez les attributs :</strong> la barre et la légende affichent les compteurs conceptuels. Les bonus par affinités ou à trois attributs sont des règles de fans, pas des mécaniques officielles.</li>
+        <li><strong>Ajustez et comparez :</strong> cliquez sur un emplacement rempli pour changer de personnage ou le vider. La composition est enregistrée localement dans le navigateur.</li>
+      </ol>
+      <h2>Ce que l’outil ne peut pas prédire</h2>
+      <p>Il aide à repérer les rôles redondants, les absences de soin ou d’utilitaires d’exploration et les personnages à approfondir. Il ne calcule pas les dégâts réels, la survie, la vitesse de clear, les équipements, les résistances ennemies ou les coûts d’acquisition, car ces systèmes ne sont pas entièrement documentés.</p>
+      <ul>
+        <li>Les étiquettes de rôle viennent des descriptions officielles et peuvent changer avec les correctifs ou l’équilibrage final.</li>
+        <li>Les réactions et bonus affichés sont un règlement illustratif créé par des fans ; ANANTA n’a pas publié le système complet de résonance.</li>
+        <li>Les équipes restent sur cet appareil. Effacer les données du navigateur ou changer d’appareil supprime la composition locale ; aucune synchronisation par compte n’est fournie.</li>
+      </ul>
+      <h2>Poursuivre avec les guides du site</h2>
+      <p>Les fiches de la <a href="characters">base de personnages</a> présentent les rôles officiels. Le <a href="guides/beginner-guide">guide du débutant</a> prépare les bases, le <a href="guides/release-date-platforms">guide de sortie</a> suit les dates et plateformes, le <a href="guides/beta-tests">suivi des bêtas</a> recense les tests et la page <a href="news">actualités</a> liste les annonces.</p>
+      <h3>Les bonus d’équipe sont-ils officiels ?</h3>
+      <p>Non. Leurs noms, déclencheurs et valeurs sont des références conceptuelles pour un planificateur de fans. Ils doivent servir de base de discussion tant que les règles officielles ne sont pas disponibles.</p>
+      <h3>Faut-il un compte pour enregistrer ?</h3>
+      <p>Non. L’équipe est stockée localement. Le site ne demande ni compte ANANTA, ni mot de passe, ni liste de personnages et ne peut pas restaurer des données navigateur effacées.</p>
+      <h3>D’autres outils seront-ils ajoutés ?</h3>
+      <p>Des calculateurs et suivis supplémentaires seront étudiés après la sortie, lorsque les valeurs et les données de sauvegarde pourront être vérifiées dans le jeu réel. Les outils fondés sur des mécaniques non confirmées resteront clairement marqués comme concepts d’avant sortie.</p>
+    </div>
+  </div>
+</section>
+<section class="tieband">
+  <div class="wrap">
+    <div class="guidegrid">
+      <article class="gcard">
+        <a class="gthumb" href="tier-list"><img src="../assets/guide-unlocks.webp" alt="" loading="lazy" width="1200" height="600"></a>
+        <div class="gbody">
+          <span class="gtag">Référence avant lancement</span>
+          <h3>Classement de force ANANTA</h3>
+          <p>Tableau T0–T3 de projection avant lancement avec rôles, armes, factions et difficulté.</p>
+          <a class="gmore" href="tier-list">Ouvrir l’outil</a>
+        </div>
+      </article>
+      <article class="gcard">
+        <a class="gthumb" href="map"><img src="../assets/city-nova.webp" alt="" loading="lazy" width="1200" height="600"></a>
+        <div class="gbody">
+          <span class="gtag">Base urbaine</span>
+          <h3>Carte et quartiers</h3>
+          <p>Parcourez les quartiers et monuments confirmés de Nova City et Chongxiao/Lingyun ; la carte interactive à marqueurs reste en développement.</p>
+          <a class="gmore" href="map">Ouvrir l’outil</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h2 class="f-title">À propos du site</h2>
+        <p>ANANTA Guide Hub est un site de guides indépendant créé par des fans. Nous ne sommes pas affiliés à NetEase ou Naked Rain, ni approuvés ou sponsorisés par eux. ANANTA et les éléments associés sont des marques ou droits d'auteur de leurs propriétaires respectifs.</p>
+      </div>
+      <div>
+        <h2 class="f-title">Explorer</h2>
+        <ul class="footer-link-list"><li><a href="guides">Guides</a></li><li><a href="characters">Personnages et factions</a></li><li><a href="map">Carte interactive</a></li><li><a href="videos">Vidéos officielles</a></li><li><a href="vehicles">Véhicules</a></li><li><a href="weapons">Armes</a></li><li><a href="news">Dernières actualités</a></li><li><a href="./#faq">FAQ</a></li></ul>
+      </div>
+      <div>
+        <h2 class="f-title">Site</h2>
+        <ul class="footer-link-list"><li><a href="./">Accueil</a></li><li><a href="https://www.anantagame.com/" target="_blank" rel="noopener">Site officiel</a></li><li><a href="corrections-sources">Corrections et sources</a></li><li><a href="about">À propos du site</a></li><li><a href="privacy-policy">Politique de confidentialité</a></li><li><a href="terms-of-service">Conditions d'utilisation</a></li><li><a href="contact">Nous contacter</a></li></ul>
+      </div>
+    </div>
+    <div class="fbot"><span>© 2026 ANANTA Guide Hub</span><span><span>Contact :</span> <a href="mailto:contact@anantacompass.com">contact@anantacompass.com</a></span></div>
+  </div>
+</footer>
+
+<dialog class="sb-dlg" id="sbPicker" aria-labelledby="sbDlgTitle">
+  <div class="sb-dlg-head">
+    <div>
+      <h3 id="sbDlgTitle">Assigner un agent</h3>
+      <p>Sélectionnez l'un des quatre agents jouables confirmés.</p>
+    </div>
+    <button class="sb-dlg-x" id="sbDlgClose" type="button" aria-label="Fermer le sélecteur d'agents">×</button>
+  </div>
+  <div class="sb-pick-list" id="sbPickList"></div>
+</dialog>
+
+<dialog class="vm" id="videoModal" aria-label="Video player">
+  <div class="vm-frame" data-vm-frame></div>
+  <div class="vm-info">
+    <div class="vm-meta"><p class="vm-title" data-vm-title></p><p class="vm-channel" data-vm-channel></p></div>
+    <a class="vm-watch" data-vm-watch href="https://www.youtube.com/" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+    <button type="button" class="vm-close" data-vm-close aria-label="Close video">×</button>
+  </div>
+</dialog>
+<script src="../js/i18n/tools.fr.js"></script>
+<script src="../js/data.js"></script>
+<script src="../js/main.js?v=20261219-mobile-density-8"></script>
+<script src="../js/search-index.js"></script>
+<script src="../js/search.js?v=20261219-mobile-density-8"></script>
+<script src="../js/squad-builder.js?v=20261215-img-fix-7"></script>
+</body>
+</html>

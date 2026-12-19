@@ -16,6 +16,7 @@ import {
 import { enhanceSeoContent } from './seo-content.mjs';
 import { enhanceLaunchRefresh } from './launch-refresh-content.mjs';
 import { enhanceCharacterDossier, enhanceStoreOffer } from './launch-dossier-content.mjs';
+import { enhanceTrustSignals } from './trust-content.mjs';
 import { applyNewsJsonLd, applyNewsMetaOverrides, enhanceNewsArticle } from './news-content.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -26,7 +27,7 @@ const toolsByLocale = JSON.parse(fs.readFileSync(path.join(__dirname, 'translati
 const BASE_URL = config.baseUrl.replace(/\/$/, '');
 const pagesDir = path.join(__dirname, 'translations', 'pages');
 const templateDir = path.join(__dirname, 'templates');
-const localizedSitePaths = new Set(['index.html', 'tools.html']);
+const localizedSitePaths = new Set(['index.html', 'tools.html', 'team-builder.html', 'tier-list.html']);
 const imageDimensionWarnings = new Set();
 
 const locales = [
@@ -608,6 +609,7 @@ function buildPage(page, template, locale) {
   html = enhanceLaunchRefresh(html, { sourcePath, locale, meta });
   html = enhanceStoreOffer(html, { sourcePath, locale });
   html = enhanceCharacterDossier(html, { sourcePath, locale, meta });
+  html = enhanceTrustSignals(html, { sourcePath, locale, meta });
 
   const canonical = pageUrl(sourcePath, locale);
   html = localizeJsonLd(html, locale, meta, canonical, sourcePath);
@@ -637,7 +639,7 @@ function buildPage(page, template, locale) {
     `<script src="${dictionarySrc}"></script>\n<script src="${prefix}/js/data.js"></script>`
   );
 
-  const assetVersion = '20261217-seo-semantic-2';
+  const assetVersion = '20261219-mobile-density-1';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`

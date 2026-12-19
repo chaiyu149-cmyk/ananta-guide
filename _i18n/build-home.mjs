@@ -50,7 +50,7 @@ for (const row of rows) {
 const BASE_URL = config.baseUrl.replace(/\/$/, '');
 const EN_HOME_URL = `${BASE_URL}/`;
 const pagesDir = path.join(__dirname, 'translations', 'pages');
-const localizedSitePaths = new Set(['index.html', 'tools.html']);
+const localizedSitePaths = new Set(['index.html', 'tools.html', 'team-builder.html', 'tier-list.html']);
 const searchPages = new Map();
 for (const file of fs.readdirSync(pagesDir).filter((name) => name.endsWith('.json') && !name.startsWith('_'))) {
   const page = JSON.parse(fs.readFileSync(path.join(pagesDir, file), 'utf8'));
@@ -408,7 +408,7 @@ function buildPage(locale) {
     `<link rel="canonical" href="${pageUrl(locale)}">\n${buildHreflang()}`
   );
 
-  const assetVersion = '20261217-seo-semantic-2';
+  const assetVersion = '20261219-mobile-density-1';
   const dictionarySrc = `js/i18n/home.${locale.code}.js?v=${assetVersion}`;
   if (!html.includes(`js/i18n/home.${locale.code}.js`)) {
     html = html.replace(

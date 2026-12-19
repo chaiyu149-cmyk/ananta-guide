@@ -399,7 +399,7 @@ html.js-ready .rv.in{opacity:1;transform:none}
   .fgrid{grid-template-columns:1fr;gap:26px}
 }
 @media (max-width:480px){
-  .wrap{width:calc(100% - 24px)}
+  .wrap{width:calc(100% - 16px)}
 }
 @media (prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;transition-duration:.001ms!important}}
 
