@@ -119,7 +119,7 @@ function setAnchorByHrefSuffix(section, hrefSuffix, text) {
 }
 
 function plainTextFromHtml(value) {
-  return String(value || '')
+  let text = String(value || '')
     .replace(/<br\s*\/?>/gi, ' ')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/g, ' ')
@@ -128,6 +128,13 @@ function plainTextFromHtml(value) {
     .replace(/&#39;/g, "'")
     .replace(/\s+/g, ' ')
     .trim();
+
+  text = text
+    .replace(/\s+([。、，；：？！）」』】])/g, '$1')
+    .replace(/([（「『【])\s+/g, '$1')
+    .replace(/([\u3400-\u9FFF\u3040-\u30FF])\s+(?=[\u3400-\u9FFF\u3040-\u30FF])/g, '$1');
+
+  return text;
 }
 
 function extractFaqNodes(html) {
@@ -154,6 +161,34 @@ function extractFaqNodes(html) {
   }
 
   return items.length ? [{ '@type': 'FAQPage', mainEntity: items }] : [];
+}
+
+function extractBeginnerHowTo(html, sourcePath, meta) {
+  if (sourcePath !== 'guides/beginner-guide.html') return null;
+
+  const sectionMatch = html.match(
+    /<h3\b[^>]*id=["']checklist["'][^>]*>([\s\S]*?)<\/h3>\s*(?:<p[^>]*>([\s\S]*?)<\/p>)?\s*<ol\b([^>]*)>([\s\S]*?)<\/ol>/i
+  );
+  if (!sectionMatch) return null;
+
+  const heading = plainTextFromHtml(sectionMatch[1]);
+  const description = plainTextFromHtml(sectionMatch[2] || '') || meta?.description || '';
+  const attributes = sectionMatch[3] || '';
+  const listHtml = sectionMatch[4] || '';
+  const nameMatch = attributes.match(/aria-label=["']([^"']+)["']/i);
+  const name = nameMatch ? plainTextFromHtml(nameMatch[1]) : heading;
+  const steps = [...listHtml.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)]
+    .map((match) => plainTextFromHtml(match[1]))
+    .filter(Boolean);
+
+  if (!name || !steps.length) return null;
+
+  return {
+    '@type': 'HowTo',
+    name,
+    ...(description ? { description } : {}),
+    step: steps.map((text) => ({ '@type': 'HowToStep', text }))
+  };
 }
 
 function breadcrumbNode(locale, meta, canonical, sourcePath = '') {
@@ -344,6 +379,9 @@ function localizeJsonLd(html, locale, meta, canonical, sourcePath = '') {
       }
       const faqNodes = extractFaqNodes(html);
       nodes.push(...faqNodes);
+
+      const howToNode = extractBeginnerHowTo(html, sourcePath, meta);
+      if (howToNode) nodes.push(howToNode);
 
       const guideList = extractGuideItemList(html, canonical, meta);
       if (guideList) nodes.push(guideList);

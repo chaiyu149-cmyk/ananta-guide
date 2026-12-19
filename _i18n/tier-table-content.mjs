@@ -121,7 +121,7 @@ export const TIER_NAME_COPY = {
   'zh-Hant': {
     captain: '隊長',
     taffy: '塔菲',
-    richie: '裡希',
+    richie: '里希',
     seymour: '賽默',
     dila: '狄菈',
     bansy: '班茜',
