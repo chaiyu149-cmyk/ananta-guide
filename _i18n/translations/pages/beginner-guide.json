@@ -60,6 +60,16 @@
   },
   "rows": [
     {
+      "en": "ANANTA Beginner Guide: First Login, Settings and First Hours",
+      "ja": "ANANTA初心者ガイド：初回ログイン、設定、最初の数時間",
+      "ko": "ANANTA 초보자 가이드: 첫 로그인, 설정과 첫 시간",
+      "de": "ANANTA-Einsteigeranleitung: Erster Login, Einstellungen und die ersten Stunden",
+      "fr": "Guide débutant ANANTA : première connexion, réglages et premières heures",
+      "es": "Guía para principiantes de ANANTA: primer inicio, ajustes y primeras horas",
+      "pt-BR": "Guia de iniciante de ANANTA: primeiro login, configurações e primeiras horas",
+      "zh-Hant": "ANANTA 新手指南：首次登入、設定與最初數小時"
+    },
+    {
       "en": "Beginner guide",
       "ja": "初心者ガイド",
       "ko": "초보자 가이드",
