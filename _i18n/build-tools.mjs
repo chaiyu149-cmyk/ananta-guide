@@ -439,7 +439,7 @@ function buildPage(page, locale) {
     `<div id="langSwitcher" class="lang-switch">${buildLanguageSwitcher(locale, page.file)}</div>`
   );
 
-  const assetVersion = '20261219-hero-context-8';
+  const assetVersion = '20261220-seo-audit-15';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/(?:base|squad)\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`
@@ -500,3 +500,7 @@ for (const locale of locales) {
   );
 }
 console.log(`built ${locales.length} browser dictionaries in js/i18n/`);
+
+
+
+

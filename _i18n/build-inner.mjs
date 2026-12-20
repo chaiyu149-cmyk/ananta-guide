@@ -25,6 +25,9 @@ import { enhanceCharacterDossier, enhanceStoreOffer } from './launch-dossier-con
 import { enhanceTrustSignals } from './trust-content.mjs';
 import { applyNewsJsonLd, applyNewsMetaOverrides, enhanceNewsArticle } from './news-content.mjs';
 import { replaceSiteNav } from './site-nav.mjs';
+import { enhanceNovaFactions } from './nova-factions-content.mjs';
+import { enhanceRoamingGuide } from './roaming-guide-content.mjs';
+import { enhanceChaosArchive } from './chaos-archive-content.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -346,7 +349,10 @@ function extractGuideItemList(html, canonical, meta) {
 function extractListingItemList(html, locale, meta, canonical, sourcePath) {
   const configs = {
     'characters.html': { href: /^characters\/[^/]+\.html(?:[?#]|$)/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i },
-    'database.html': { href: /^(?:characters|vehicles|weapons)\.html(?:[?#]|$)/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i },
+    'database.html': { href: /^(?:characters|vehicles|weapons|nova-factions|roaming-guide|chaos-archive)\.html(?:[?#]|$)/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i },
+    'nova-factions.html': { href: /^(?:nova-factions\.html)?#[^"']+$/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i, preserveHash: true },
+    'roaming-guide.html': { href: /^(?:roaming-guide\.html)?#[^"']+$/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i, preserveHash: true },
+    'chaos-archive.html': { href: /^(?:chaos-archive\.html)?#[^"']+$/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i, preserveHash: true },
     'news.html': { href: /^news\/[^/]+\.html(?:[?#]|$)/i, heading: /<h[23][^>]*>([\s\S]*?)<\/h[23]>/i }
   };
   const config = configs[sourcePath];
@@ -359,7 +365,9 @@ function extractListingItemList(html, locale, meta, canonical, sourcePath) {
   let match;
 
   while ((match = anchorPattern.exec(html))) {
-    const rawHref = match[1].split('#')[0].split('?')[0];
+    const rawHref = config.preserveHash
+      ? match[1].split('?')[0]
+      : match[1].split('#')[0].split('?')[0];
     if (!config.href.test(rawHref)) continue;
 
     let url;
@@ -368,13 +376,16 @@ function extractListingItemList(html, locale, meta, canonical, sourcePath) {
     } catch {
       continue;
     }
-    const dedupeKey = sourcePath === 'database.html' ? url.split('#')[0] : url;
+    const dedupeKey = sourcePath === 'database.html'
+      ? url.split('#')[0]
+      : (config.preserveHash ? url : url.split('#')[0]);
     if (seen.has(dedupeKey)) continue;
 
     const heading = match[2].match(config.heading);
-    const name = heading
-      ? plainTextFromHtml(heading[1])
-      : (sourcePath === 'database.html' ? plainTextFromHtml(match[2]) : '');
+    const nameSource = heading?.[1]
+      || (['database.html', 'nova-factions.html', 'roaming-guide.html', 'chaos-archive.html'].includes(sourcePath) ? match[2] : '');
+    const markedName = nameSource.match(/class="[^"]*\bnf-name\b[^"]*"[^>]*>([\s\S]*?)<\/span>/i);
+    const name = plainTextFromHtml(markedName?.[1] || nameSource);
     if (!name) continue;
 
     seen.add(dedupeKey);
@@ -416,6 +427,8 @@ function localizeJsonLd(html, locale, meta, canonical, sourcePath = '') {
     /(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/,
     (match, open, json, close) => {
       const nodes = strengthenStructuredData(JSON.parse(json));
+      const ogImage = html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i)?.[1]
+        || html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i)?.[1];
       for (const node of nodes) {
         if (node['@type'] === 'WebSite') {
           node.description = websiteDescription;
@@ -426,6 +439,9 @@ function localizeJsonLd(html, locale, meta, canonical, sourcePath = '') {
           node.headline = meta.headline;
           node.description = meta.description;
           node.inLanguage = locale.code === 'zh-Hant' ? 'zh-Hant' : locale.code;
+          node.url = canonical;
+          node.datePublished = node.datePublished || node.dateModified || '2026-12-20';
+          if (ogImage && !node.image) node.image = ogImage;
         }
         applyNewsJsonLd(node, sourcePath);
       }
@@ -692,6 +708,9 @@ function buildPage(page, template, locale) {
   html = enhanceStoreOffer(html, { sourcePath, locale });
   html = enhanceCharacterDossier(html, { sourcePath, locale, meta });
   html = enhanceTrustSignals(html, { sourcePath, locale, meta });
+  html = enhanceNovaFactions(html, { sourcePath, locale });
+  html = enhanceRoamingGuide(html, { sourcePath, locale });
+  html = enhanceChaosArchive(html, { sourcePath, locale });
 
   const canonical = pageUrl(sourcePath, locale);
   html = localizeJsonLd(html, locale, meta, canonical, sourcePath);
@@ -721,7 +740,7 @@ function buildPage(page, template, locale) {
     `<script src="${dictionarySrc}"></script>\n<script src="${prefix}/js/data.js"></script>`
   );
 
-  const assetVersion = '20261219-hero-context-8';
+  const assetVersion = '20261220-seo-audit-15';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`
@@ -781,7 +800,10 @@ for (const file of pageFiles) {
   if (!fs.existsSync(templatePath)) throw new Error(`Missing template: ${templatePath}`);
   const template = fs.readFileSync(templatePath, 'utf8');
 
-  if (!Array.isArray(sourceRows) || !sourceRows.length) throw new Error(`${file}: rows must be a non-empty array`);
+  if (!Array.isArray(sourceRows)) throw new Error(`${file}: rows must be an array`);
+  if (!sourceRows.length && !['nova-factions.html', 'roaming-guide.html', 'chaos-archive.html'].includes(sourcePath)) {
+    throw new Error(`${file}: rows must be a non-empty array`);
+  }
   for (const row of sourceRows) {
     if (!template.includes(row.en)) {
       throw new Error(`${file}: English source not found: ${row.en.slice(0, 180)}`);
@@ -806,3 +828,7 @@ if (imageDimensionWarnings.size) {
   console.warn(`Image dimensions skipped for ${imageDimensionWarnings.size} local image references:`);
   for (const warning of [...imageDimensionWarnings].slice(0, 20)) console.warn(`  ${warning}`);
 }
+
+
+
+

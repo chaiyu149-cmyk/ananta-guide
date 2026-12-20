@@ -240,6 +240,16 @@
       "zh-Hant": "多數主要角色都是 <strong>Espers</strong>（又稱 Infinite Triggers），能力與混厄相連；隊長的 混厄液態 能力是最明確的例子。混厄出現之處往往會誕生 Espers，因此才會有 ACD 這類機構負責調查與控制。"
     },
     {
+      "en": "For an illustrated official-term archive, see the <a class=\"inline\" href=\"chaos-archive.html\">Chaos Archive</a>: Chaos types, Chaos Spaces, Lingjing, Chaosification, the ACD and Akasha.",
+      "ja": "公式用語を図版付きでまとめた<a class=\"inline\" href=\"chaos-archive.html\">混厄アーカイブ</a>では、混厄の種類、混厄空間、霊境、混厄化、ACD、アカシャを確認できます。",
+      "ko": "공식 용어를 이미지와 함께 정리한 <a class=\"inline\" href=\"chaos-archive.html\">혼돈 아카이브</a>에서 혼돈 유형, 혼돈 공간, 영경, 혼돈화, ACD와 아카샤를 확인할 수 있습니다.",
+      "de": "Ein bebildertes offizielles Terminologie-Archiv bietet das <a class=\"inline\" href=\"chaos-archive.html\">Chaos-Archiv</a> mit Chaos-Typen, Chaos-Räumen, Lingjing, Chaosification, ACD und Akasha.",
+      "fr": "Les <a class=\"inline\" href=\"chaos-archive.html\">archives du Chaos</a> proposent une version illustrée des termes officiels : types de Chaos, espaces chaotiques, Lingjing, Chaosification, ACD et Akasha.",
+      "es": "El <a class=\"inline\" href=\"chaos-archive.html\">Archivo del Caos</a> reúne términos oficiales ilustrados: tipos de Caos, espacios del Caos, Lingjing, Caosificación, ACD y Akasha.",
+      "pt-BR": "O <a class=\"inline\" href=\"chaos-archive.html\">Arquivo do Caos</a> reúne termos oficiais ilustrados: tipos de Caos, espaços do Caos, Lingjing, Caosificação, ACD e Akasha.",
+      "zh-Hant": "若要查看附圖的官方術語整理，可前往<a class=\"inline\" href=\"chaos-archive.html\">《混厄檔案》</a>，內容包含混厄類型、混厄空間、靈境、混厄化、ACD 與阿卡夏。"
+    },
+    {
       "en": "Why this matters",
       "ja": "重要な理由",
       "ko": "왜 중요한가",
@@ -258,6 +268,16 @@
       "es": "Las facciones en ANANTA no son solo historia de fondo: están vinculadas a cómo los personajes suben de nivel y progresan. Taffy sube con entregas para Cat Express; Richie progresa con trabajo policial para el NCCA. Entender las organizaciones explica la jugabilidad.",
       "pt-BR": "As facções em ANANTA não são apenas lore de fundo — elas estão ligadas à forma como os personagens sobem de nível e progridem. Taffy evolui com entregas para a Cat Express; Richie ganha progresso com trabalho policial na NCCA. Entender as organizações explica a jogabilidade.",
       "zh-Hant": "ANANTA 的陣營不只是背景設定，也與角色升級和進度相連。塔菲透過為藍貓物流配送升級，里希則透過 NCCA 警務工作獲得進展。理解組織有助於理解玩法。"
+    },
+    {
+      "en": "For the official illustrated organization-by-organization source, open the <a class=\"inline\" href=\"nova-factions.html\">Nova Faction Handbook</a>, including public agencies, businesses, networks and street groups.",
+      "ja": "公式の組織別イラスト資料として、公共機関、企業、ネットワーク、ストリートグループをまとめた<a class=\"inline\" href=\"nova-factions.html\">新啓勢力ハンドブック</a>を参照できます。",
+      "ko": "공식 이미지와 조직별 설명은 <a class=\"inline\" href=\"nova-factions.html\">신계 세력 핸드북</a>에서 확인할 수 있습니다. 공공 기관, 기업, 네트워크, 거리 조직을 다룹니다.",
+      "de": "Die offizielle bebilderte Organisationsquelle ist das <a class=\"inline\" href=\"nova-factions.html\">Nova-Fraktionshandbuch</a> mit Behörden, Unternehmen, Netzwerken und Straßengruppen.",
+      "fr": "Pour la source officielle illustrée organisation par organisation, ouvrez le <a class=\"inline\" href=\"nova-factions.html\">manuel des factions de Nova</a> : organismes publics, entreprises, réseaux et groupes de rue.",
+      "es": "Como fuente oficial ilustrada por organización, consulta el <a class=\"inline\" href=\"nova-factions.html\">manual de facciones de Nova</a>, con agencias públicas, empresas, redes y grupos callejeros.",
+      "pt-BR": "Para a fonte oficial ilustrada por organização, abra o <a class=\"inline\" href=\"nova-factions.html\">manual de facções de Nova</a>, incluindo agências públicas, empresas, redes e grupos de rua.",
+      "zh-Hant": "若要查看官方逐組織圖文資料，可開啟<a class=\"inline\" href=\"nova-factions.html\">《新啟勢力手冊》</a>，內容包含公共機構、企業、網絡組織與街頭團體。"
     },
     {
       "en": "Eight named organisations appear in official material and community references. Status labels reflect what has been shown, not confirmed in-game mechanics.",

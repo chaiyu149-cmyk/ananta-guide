@@ -1,0 +1,62 @@
+{
+  "source": "nova-factions.html",
+  "meta": {
+    "en": {
+      "title": "Nova Faction Handbook — 13 Organizations | ANANTA Database",
+      "description": "All 13 organizations from the official ANANTA Nova Faction Handbook: the Patrol Bureau, ACD, CAT Express, Saturn, Woolly Workshop and more.",
+      "ogTitle": "Nova Faction Handbook — ANANTA Database",
+      "ogDescription": "Public agencies, businesses, city services, networks and street groups from the official handbook.",
+      "headline": "Nova Faction Handbook"
+    },
+    "ja": {
+      "title": "新啓勢力ハンドブック — 13組織 | ANANTAデータベース",
+      "description": "公式「新啓勢力ハンドブック」の13組織を整理。巡衛署、ACD、CAT EXPRESS、サターン、WOOLLY WORKSHOPなど。",
+      "ogTitle": "新啓勢力ハンドブック — ANANTAデータベース",
+      "ogDescription": "公共機関、企業、都市サービス、ネットワークとストリート組織。",
+      "headline": "新啓勢力ハンドブック"
+    },
+    "ko": {
+      "title": "신계 세력 핸드북 — 13개 조직 | ANANTA 데이터베이스",
+      "description": "공식 신계 세력 핸드북의 13개 조직을 정리했습니다. 순찰서, ACD, CAT EXPRESS, 새턴, WOOLLY WORKSHOP 등.",
+      "ogTitle": "신계 세력 핸드북 — ANANTA 데이터베이스",
+      "ogDescription": "공공 기관, 기업, 도시 서비스, 네트워크 및 거리 조직.",
+      "headline": "신계 세력 핸드북"
+    },
+    "de": {
+      "title": "Nova-Fraktionshandbuch — 13 Organisationen | ANANTA-Datenbank",
+      "description": "Alle 13 Organisationen aus dem offiziellen Nova-Fraktionshandbuch: Patrol Bureau, ACD, CAT Express, Saturn, Woolly Workshop und mehr.",
+      "ogTitle": "Nova-Fraktionshandbuch — ANANTA-Datenbank",
+      "ogDescription": "Behörden, Unternehmen, Stadtdienste, Netzwerke und Straßenorganisationen.",
+      "headline": "Nova-Fraktionshandbuch"
+    },
+    "fr": {
+      "title": "Manuel des factions ANANTA — 13 organisations",
+      "description": "Les 13 organisations du manuel officiel : Patrol Bureau, ACD, CAT Express, Saturn, Woolly Workshop et d’autres.",
+      "ogTitle": "Manuel des factions de Nova — Base ANANTA",
+      "ogDescription": "Organismes publics, entreprises, services urbains, réseaux et groupes de rue.",
+      "headline": "Manuel des factions de Nova"
+    },
+    "es": {
+      "title": "Manual de facciones ANANTA — 13 organizaciones",
+      "description": "Las 13 organizaciones del manual oficial: Patrol Bureau, ACD, CAT Express, Saturn, Woolly Workshop y más.",
+      "ogTitle": "Manual de facciones de Nova — Base ANANTA",
+      "ogDescription": "Agencias públicas, empresas, servicios urbanos, redes y grupos callejeros.",
+      "headline": "Manual de facciones de Nova"
+    },
+    "pt-BR": {
+      "title": "Manual de facções ANANTA — 13 organizações",
+      "description": "As 13 organizações do manual oficial: Patrol Bureau, ACD, CAT Express, Saturn, Woolly Workshop e outras.",
+      "ogTitle": "Manual de facções de Nova — Banco ANANTA",
+      "ogDescription": "Órgãos públicos, empresas, serviços urbanos, redes e grupos de rua.",
+      "headline": "Manual de facções de Nova"
+    },
+    "zh-Hant": {
+      "title": "新啟勢力手冊 — 13 個組織整理 | ANANTA 資料庫",
+      "description": "根據官方《新啟勢力手冊》整理 13 個組織與陣營，包含巡衛署、混厄對策局（ACD）、藍貓物流、土星娛樂、小羊工坊、千年蟲與犬魔社，附圖文分類與來源說明。",
+      "ogTitle": "新啟勢力手冊 — ANANTA 資料庫",
+      "ogDescription": "巡衛署、ACD、藍貓物流、土星娛樂、千年蟲等 13 個組織的官方圖文整理。",
+      "headline": "新啟勢力手冊"
+    }
+  },
+  "rows": []
+}

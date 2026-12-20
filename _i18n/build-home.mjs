@@ -400,7 +400,7 @@ function buildPage(locale) {
     `<link rel="canonical" href="${pageUrl(locale)}">\n${buildHreflang()}`
   );
 
-  const assetVersion = '20261219-hero-context-8';
+  const assetVersion = '20261220-seo-audit-15';
   const dictionarySrc = `js/i18n/home.${locale.code}.js?v=${assetVersion}`;
   if (!html.includes(`js/i18n/home.${locale.code}.js`)) {
     html = html.replace(
@@ -454,3 +454,7 @@ for (const locale of locales) {
   console.log(`built ${path.relative(root, output)}`);
 }
 console.log(`built ${locales.length} homepage browser dictionaries`);
+
+
+
+

@@ -1,0 +1,62 @@
+{
+  "source": "roaming-guide.html",
+  "meta": {
+    "en": {
+      "title": "Nova Roaming Guide — 6 City Spots | ANANTA Database",
+      "description": "Explore six locations from the official ANANTA Nova Roaming Guide: Zero Gravity bowling, vehicle shops, Overclock Coast, Drowning Dog Club and Qianjitiao Street.",
+      "ogTitle": "Nova Roaming Guide — ANANTA Database",
+      "ogDescription": "Bowling, vehicle services, nightlife, fights and shopping streets from the official city guide.",
+      "headline": "Nova Roaming Guide"
+    },
+    "ja": {
+      "title": "新啓漫游ガイド — 6つの街のスポット | ANANTAデータベース",
+      "description": "公式「新啓漫游ガイド」の6地点を紹介。ボウリング、車両ショップ、ナイトライフ、格闘クラブ、商店街など。",
+      "ogTitle": "新啓漫游ガイド — ANANTAデータベース",
+      "ogDescription": "公式シティガイドのレジャー、車両サービス、ナイトライフ、商店街。",
+      "headline": "新啓漫游ガイド"
+    },
+    "ko": {
+      "title": "신계 로밍 가이드 — 도시 명소 6곳 | ANANTA 데이터베이스",
+      "description": "공식 신계 로밍 가이드의 6개 장소: 볼링장, 차량 상점, 나이트라이프, 격투 클럽, 상업 거리 등.",
+      "ogTitle": "신계 로밍 가이드 — ANANTA 데이터베이스",
+      "ogDescription": "공식 도시 가이드의 여가, 차량 서비스, 나이트라이프, 쇼핑 거리.",
+      "headline": "신계 로밍 가이드"
+    },
+    "de": {
+      "title": "Nova-Roaming-Guide — 6 Orte | ANANTA-Datenbank",
+      "description": "Sechs Orte aus dem offiziellen Nova-Roaming-Guide: Bowling, Werkstätten, Nachtleben, Kampfclub und Einkaufsstraße.",
+      "ogTitle": "Nova-Roaming-Guide — ANANTA-Datenbank",
+      "ogDescription": "Freizeit, Fahrzeugservice, Nachtleben und Einkaufsstraßen aus dem offiziellen Stadtführer.",
+      "headline": "Nova-Roaming-Guide"
+    },
+    "fr": {
+      "title": "Guide balade à Nova — 6 lieux | Base ANANTA",
+      "description": "Six lieux du guide officiel : bowling, garages, vie nocturne, club de combat et rue commerçante.",
+      "ogTitle": "Guide balade à Nova — Base ANANTA",
+      "ogDescription": "Loisirs, services auto, nuit et commerces du guide urbain officiel.",
+      "headline": "Guide balade à Nova"
+    },
+    "es": {
+      "title": "Guía para recorrer Nova — 6 lugares | Base ANANTA",
+      "description": "Seis lugares de la guía oficial: bolos, talleres, vida nocturna, club de lucha y calle comercial.",
+      "ogTitle": "Guía para recorrer Nova — Base ANANTA",
+      "ogDescription": "Ocio, automoción, vida nocturna y compras de la guía urbana oficial.",
+      "headline": "Guía para recorrer Nova"
+    },
+    "pt-BR": {
+      "title": "Guia de passeios por Nova — 6 locais | Banco ANANTA",
+      "description": "Seis locais do guia oficial: boliche, oficinas, vida noturna, clube de lutas e rua comercial.",
+      "ogTitle": "Guia de passeios por Nova — Banco ANANTA",
+      "ogDescription": "Lazer, serviços automotivos, vida noturna e comércio do guia urbano oficial.",
+      "headline": "Guia de passeios por Nova"
+    },
+    "zh-Hant": {
+      "title": "新啟漫遊指南 — 6 個城市場景整理 | ANANTA 資料庫",
+      "description": "整理官方《新啟漫遊指南》6 個地點，包含零重力保齡球、疾速煙塵、焱風車行、超頻海岸、落水狗俱樂部與千集條商業街。",
+      "ogTitle": "新啟漫遊指南 — ANANTA 資料庫",
+      "ogDescription": "官方城市指南中的休閒、車行、夜生活、拳賽與商業街場景。",
+      "headline": "新啟漫遊指南"
+    }
+  },
+  "rows": []
+}

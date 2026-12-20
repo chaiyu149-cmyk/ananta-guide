@@ -120,7 +120,7 @@ nav a:hover::after{width:100%}
 .db-index-item::after{display:none}
 .db-index-item:hover{border-color:var(--accent);transform:translateY(-1px);background:var(--surface-raised)}
 .db-index-item span:last-child{color:var(--accent);font-size:18px}
-.db-category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.db-category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .db-category-card{
   display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line2);
   border-radius:16px;background:var(--surface);box-shadow:0 14px 34px rgba(0,0,0,.16);
@@ -698,6 +698,42 @@ body.codes-page{--codes-gold:#e8c775;--codes-reward-green:#65d8a5}
 .fcard h3{font-family:"Oxanium",sans-serif;font-size:23px;font-weight:800;margin:8px 0 10px}
 .fcard p{font-size:13.5px;color:var(--ink2);line-height:1.75}
 .fcard .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:16px}
+
+/* official Nova faction handbook */
+.nf-intro-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:24px;align-items:stretch}
+.nf-intro-grid>*,.nf-card>*{min-width:0}
+.nf-intro-copy{display:flex;flex-direction:column;justify-content:center;padding:28px;border:1px solid var(--line2);border-radius:16px;background:var(--surface)}
+.nf-intro-copy p,.nf-body p,.nf-source-note{overflow-wrap:anywhere;word-break:break-word}
+.nf-intro-copy p{font-size:14px;line-height:1.8;color:var(--ink2);margin:14px 0 0}
+.nf-cover-card{overflow:hidden;border:1px solid var(--line2);border-radius:16px;background:var(--surface)}
+.nf-cover-card img{display:block;width:100%;height:100%;min-height:280px;object-fit:cover;object-position:center 34%}
+.nf-source-note{margin-top:16px;padding:14px 16px;border-left:2px solid var(--accent);border-radius:0 10px 10px 0;background:var(--chip);font-size:12.5px;line-height:1.7;color:var(--ink2)}
+.nf-group{margin-top:34px;scroll-margin-top:92px}
+.nf-group-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:15px;padding-bottom:10px;border-bottom:1px solid var(--line2)}
+.nf-group-head h2{margin:0;font-family:"Oxanium",sans-serif;font-size:24px;font-weight:800}
+.nf-group-head span{color:var(--muted);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.nf-list{display:grid;gap:14px}
+.nf-card{display:grid;grid-template-columns:minmax(280px,380px) minmax(0,1fr);overflow:hidden;border:1px solid var(--line2);border-radius:14px;background:var(--surface);transition:border-color .2s,transform .2s,box-shadow .2s;scroll-margin-top:92px}
+.nf-card:hover{border-color:color-mix(in srgb,var(--accent) 58%,var(--line2));transform:translateY(-2px);box-shadow:var(--shadow)}
+.nf-media{display:block;overflow:hidden;background:var(--inset)}
+.nf-media img{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s ease}
+.nf-card:hover .nf-media img{transform:scale(1.03)}
+.nf-body{padding:20px 22px 22px;min-width:0}
+.nf-type{font-family:"Oxanium",sans-serif;font-size:10.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}
+.nf-body h3{margin:8px 0 10px;font-family:"Oxanium",sans-serif;font-size:22px;line-height:1.2;color:var(--ink)}
+.nf-body h3 a{color:inherit}
+.nf-body h3 a::after{display:none}
+.nf-body h3 small{display:block;margin-top:4px;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--muted)}
+.nf-body p{margin:0;font-size:13.5px;line-height:1.78;color:var(--ink2)}
+.nf-body p a{color:var(--accent)}
+.nf-faq{margin-top:34px}
+
+@media (max-width:900px){
+  .nf-intro-grid{grid-template-columns:minmax(0,1fr)}
+  .nf-cover-card img{min-height:0;aspect-ratio:16/9}
+  .nf-card{grid-template-columns:minmax(0,1fr)}
+  .nf-media img{aspect-ratio:16/9}
+}
 
 @media (max-width:1000px){
   .article{grid-template-columns:minmax(0,1fr);gap:28px}

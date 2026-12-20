@@ -147,9 +147,12 @@ window.ANANTA_HOME_I18N = {
       "e:7": "Video official",
       "p:12": "Page Codes & rewards",
       "p:14": "Page Base de données",
-      "p:15": "Page Tools",
-      "p:16": "Tool Team planner",
-      "p:17": "Tool Pre-launch ranking"
+      "p:15": "Page Factions",
+      "p:16": "Page City Guide",
+      "p:17": "Page World Lore",
+      "p:18": "Page Tools",
+      "p:19": "Tool Team planner",
+      "p:20": "Tool Pre-launch ranking"
     }
   }
 };

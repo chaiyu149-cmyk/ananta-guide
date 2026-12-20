@@ -1,72 +1,653 @@
 {
   "source": "cities/nova-city.html",
   "meta": {
-    "en": {"title": "Nova City — ANANTA Guide Hub", "description": "Districts, landmarks, transportation and factions in Nova City (Nova Inception Urbs), ANANTA's first playable city.", "ogTitle": "Nova City", "ogDescription": "Official areas, community district notes, transit and factions in ANANTA's launch city.", "headline": "Nova City"},
-    "ja": {"title": "新啓 — ANANTA Guide Hub", "description": "ANANTA最初のプレイ可能都市・新啓の地区、ランドマーク、交通、組織。", "ogTitle": "新啓", "ogDescription": "リリース都市の公式エリア、地区メモ、交通、組織。", "headline": "新啓"},
-    "ko": {"title": "신계 — ANANTA Guide Hub", "description": "ANANTA 첫 플레이 도시 신계의 구역, 랜드마크, 교통과 세력 정보.", "ogTitle": "신계", "ogDescription": "출시 도시의 공식 지역, 커뮤니티 구역 정리, 교통과 세력.", "headline": "신계"},
-    "de": {"title": "Nova City — ANANTA Guide Hub", "description": "Viertel, Wahrzeichen, Transport und Fraktionen in Nova City (Nova Inception Urbs), der ersten spielbaren Stadt von ANANTA.", "ogTitle": "Nova City", "ogDescription": "Offizielle Gebiete, Community-Bezirke, Verkehr und Fraktionen der Launch-Stadt.", "headline": "Nova City"},
-    "fr": {"title": "Nova City — ANANTA Guide Hub", "description": "Quartiers, monuments, transports et factions de Nova City (Nova Inception Urbs), première ville jouable d’ANANTA.", "ogTitle": "Nova City", "ogDescription": "Zones officielles, quartiers communautaires, transports et factions de la ville de lancement.", "headline": "Nova City"},
-    "es": {"title": "Nova City — ANANTA Guide Hub", "description": "Distritos, monumentos, transporte y facciones de Nova City (Nova Inception Urbs), la primera ciudad jugable de ANANTA.", "ogTitle": "Nova City", "ogDescription": "Zonas oficiales, distritos comunitarios, transporte y facciones de la ciudad de lanzamiento.", "headline": "Nova City"},
-    "pt-BR": {"title": "Nova City — ANANTA Guide Hub", "description": "Bairros, pontos, transporte e facções de Nova City (Nova Inception Urbs), a primeira cidade jogável de ANANTA.", "ogTitle": "Nova City", "ogDescription": "Áreas oficiais, distritos comunitários, transporte e facções da cidade de lançamento.", "headline": "Nova City"},
-    "zh-Hant": {"title": "新啟 — ANANTA Guide Hub", "description": "ANANTA 首座可遊玩城市新啟的區域、地標、交通與陣營資訊。", "ogTitle": "新啟", "ogDescription": "上市城市的官方區域、社群分區整理、交通與陣營。", "headline": "新啟"}
+    "en": {
+      "title": "Nova City — ANANTA Guide Hub",
+      "description": "Districts, landmarks, transportation and factions in Nova City (Nova Inception Urbs), ANANTA's first playable city.",
+      "ogTitle": "Nova City",
+      "ogDescription": "Official areas, community district notes, transit and factions in ANANTA's launch city.",
+      "headline": "Nova City"
+    },
+    "ja": {
+      "title": "新啓 — ANANTA Guide Hub",
+      "description": "ANANTA最初のプレイ可能都市・新啓の地区、ランドマーク、交通、組織。",
+      "ogTitle": "新啓",
+      "ogDescription": "リリース都市の公式エリア、地区メモ、交通、組織。",
+      "headline": "新啓"
+    },
+    "ko": {
+      "title": "신계 — ANANTA Guide Hub",
+      "description": "ANANTA 첫 플레이 도시 신계의 구역, 랜드마크, 교통과 세력 정보.",
+      "ogTitle": "신계",
+      "ogDescription": "출시 도시의 공식 지역, 커뮤니티 구역 정리, 교통과 세력.",
+      "headline": "신계"
+    },
+    "de": {
+      "title": "Nova City — ANANTA Guide Hub",
+      "description": "Viertel, Wahrzeichen, Transport und Fraktionen in Nova City (Nova Inception Urbs), der ersten spielbaren Stadt von ANANTA.",
+      "ogTitle": "Nova City",
+      "ogDescription": "Offizielle Gebiete, Community-Bezirke, Verkehr und Fraktionen der Launch-Stadt.",
+      "headline": "Nova City"
+    },
+    "fr": {
+      "title": "Nova City — ANANTA Guide Hub",
+      "description": "Quartiers, monuments, transports et factions de Nova City (Nova Inception Urbs), première ville jouable d’ANANTA.",
+      "ogTitle": "Nova City",
+      "ogDescription": "Zones officielles, quartiers communautaires, transports et factions de la ville de lancement.",
+      "headline": "Nova City"
+    },
+    "es": {
+      "title": "Nova City — ANANTA Guide Hub",
+      "description": "Distritos, monumentos, transporte y facciones de Nova City (Nova Inception Urbs), la primera ciudad jugable de ANANTA.",
+      "ogTitle": "Nova City",
+      "ogDescription": "Zonas oficiales, distritos comunitarios, transporte y facciones de la ciudad de lanzamiento.",
+      "headline": "Nova City"
+    },
+    "pt-BR": {
+      "title": "Nova City — ANANTA Guide Hub",
+      "description": "Bairros, pontos, transporte e facções de Nova City (Nova Inception Urbs), a primeira cidade jogável de ANANTA.",
+      "ogTitle": "Nova City",
+      "ogDescription": "Áreas oficiais, distritos comunitários, transporte e facções da cidade de lançamento.",
+      "headline": "Nova City"
+    },
+    "zh-Hant": {
+      "title": "新啟 — ANANTA Guide Hub",
+      "description": "ANANTA 首座可遊玩城市新啟的區域、地標、交通與陣營資訊。",
+      "ogTitle": "新啟",
+      "ogDescription": "上市城市的官方區域、社群分區整理、交通與陣營。",
+      "headline": "新啟"
+    }
   },
   "rows": [
-    {"en":"Location A · Launch city","ja":"ロケーションA · リリース都市","ko":"지역 A · 출시 도시","de":"Ort A · Launch-Stadt","fr":"Lieu A · Ville de lancement","es":"Ubicación A · Ciudad de lanzamiento","pt-BR":"Local A · Cidade de lançamento","zh-Hant":"地點 A · 上市城市"},
-    {"en":"ANANTA Nova City","ja":"ANANTA 新啓","ko":"ANANTA 신계","de":"ANANTA Nova City","fr":"Nova City d’ANANTA","es":"Nova City de ANANTA","pt-BR":"Nova City de ANANTA","zh-Hant":"ANANTA 新啟"},
-    {"en":"A sun-soaked coastal megacity where the ordinary and the supernatural share the same street — the first and, at launch, only playable city in ANANTA.","ja":"日差しあふれる沿岸の巨大都市。日常と超常が同じ通りに共存し、ANANTAのリリース時点で最初かつ唯一のプレイ可能都市です。","ko":"햇살 가득한 해안 거대 도시로 평범함과 초자연이 같은 거리에 공존합니다. ANANTA 출시 시점 최초이자 유일한 플레이 도시입니다.","de":"Eine sonnige Küstenmetropole, in der Alltag und Übernatürliches dieselben Straßen teilen – zum Launch die erste und einzige spielbare Stadt in ANANTA.","fr":"Une mégapole côtière ensoleillée où quotidien et surnaturel partagent les mêmes rues : la première et seule ville jouable au lancement d’ANANTA.","es":"Una megaciudad costera bañada por el sol donde lo cotidiano y lo sobrenatural comparten calle: la primera y única ciudad jugable en el lanzamiento.","pt-BR":"Uma megacidade costeira ensolarada onde o cotidiano e o sobrenatural compartilham a mesma rua — a primeira e única cidade jogável no lançamento.","zh-Hant":"陽光普照的濱海巨型城市，日常與超常現象共享同一條街道；是 ANANTA 上市時首座且唯一可遊玩的城市。"},
-    {"en":"Manhattan-scale","ja":"マンハッタン級の規模","ko":"맨해튼 규모","de":"Manhattan-groß","fr":"Échelle Manhattan","es":"Escala Manhattan","pt-BR":"Escala de Manhattan","zh-Hant":"曼哈頓等級規模"},
-    {"en":"Official name","ja":"正式名称","ko":"공식 명칭","de":"Offizieller Name","fr":"Nom officiel","es":"Nombre oficial","pt-BR":"Nome oficial","zh-Hant":"正式名稱"},
-    {"en":"Scale","ja":"規模","ko":"규모","de":"Größe","fr":"Échelle","es":"Escala","pt-BR":"Escala","zh-Hant":"規模"},
-    {"en":"Roughly Manhattan","ja":"おおよそマンハッタン級","ko":"대략 맨해튼 크기","de":"Etwa Manhattan-Größe","fr":"Environ la taille de Manhattan","es":"Aproximadamente del tamaño de Manhattan","pt-BR":"Quase do tamanho de Manhattan","zh-Hant":"約曼哈頓大小"},
-    {"en":"Japanese / East Asian","ja":"日本／東アジア風","ko":"일본/동아시아풍","de":"Japanisch / ostasiatisch","fr":"Japonais / est-asiatique","es":"Japonés / asiático oriental","pt-BR":"Japonês / leste-asiático","zh-Hant":"日式／東亞風格"},
-    {"en":"Day–night","ja":"昼夜","ko":"주야","de":"Tag/Nacht","fr":"Jour-nuit","es":"Día-noche","pt-BR":"Dia-noite","zh-Hant":"日夜"},
-    {"en":"Full cycle","ja":"フルサイクル","ko":"전체 순환","de":"Vollständiger Zyklus","fr":"Cycle complet","es":"Ciclo completo","pt-BR":"Ciclo completo","zh-Hant":"完整循環"},
-    {"en":"Metro, road, parkour","ja":"地下鉄、車、パルクール","ko":"지하철, 도로, 파쿠르","de":"U-Bahn, Straßen, Parkour","fr":"Métro, route, parkour","es":"Metro, carretera, parkour","pt-BR":"Metrô, estradas, parkour","zh-Hant":"地鐵、道路、跑酷"},
-    {"en":"Design &amp; inspiration","ja":"デザインとインスピレーション","ko":"디자인과 영감","de":"Design &amp; Inspiration","fr":"Design et inspiration","es":"Diseño e inspiración","pt-BR":"Design e inspiração","zh-Hant":"設計與靈感"},
-    {"en":"Community district breakdown","ja":"コミュニティによる地区分類","ko":"커뮤니티 구역 분류","de":"Community-Bezirksübersicht","fr":"Découpage communautaire des quartiers","es":"Desglose comunitario de distritos","pt-BR":"Divisão comunitária de distritos","zh-Hant":"社群分區整理"},
-    {"en":"Notable locations","ja":"主な場所","ko":"주요 장소","de":"Bekannte Orte","fr":"Lieux notables","es":"Lugares destacados","pt-BR":"Locais notáveis","zh-Hant":"重要地點"},
-    {"en":"Factions in the city","ja":"市内の組織","ko":"도시의 세력","de":"Fraktionen in der Stadt","fr":"Factions dans la ville","es":"Facciones de la ciudad","pt-BR":"Facções na cidade","zh-Hant":"城市中的陣營"},
-    {"en":"In-universe tourism description","ja":"作中の観光案内","ko":"세계관 내 관광 설명","de":"Tourismusbeschreibung im Spiel","fr":"Description touristique dans l’univers","es":"Descripción turística dentro del juego","pt-BR":"Descrição de turismo no universo","zh-Hant":"遊戲內觀光描述"},
-    {"en":"<strong>Nova City</strong>, officially <strong>Nova Inception Urbs</strong>, is the first city in ANANTA. It is a large modern coastal metropolis inspired by Japanese and broader East Asian urban design, with dense high-rises, neon-lit streets, beaches, parks, amusement facilities and industrial zones. The city runs on a full day–night cycle and is populated by civilians, Espers, rival factions and Chaos-affected threats.","ja":"<strong>新啓</strong>（正式名称 <strong>Nova Inception Urbs</strong>）はANANTA最初の都市です。日本を含む東アジアの都市デザインに着想を得た巨大な近代沿岸都市で、高層ビル、ネオン街、ビーチ、公園、アミューズメント施設、工業地帯が密集します。昼夜フルサイクルで進行し、市民、エスパー、敵対組織、カオスの影響を受けた脅威が共存します。","ko":"<strong>신계</strong>(공식 명칭 <strong>Nova Inception Urbs</strong>)는 ANANTA의 첫 도시입니다. 일본을 비롯한 동아시아 도시 디자인에서 영감을 받은 거대한 현대 해안 대도시로, 빽빽한 고층 빌딩, 네온 거리, 해변, 공원, 놀이 시설, 산업 지대가 있습니다. 전체 주야 순환이 적용되며 시민, 에스퍼, 경쟁 세력, 카오스 위협이 함께합니다.","de":"<strong>Nova City</strong>, offiziell <strong>Nova Inception Urbs</strong>, ist die erste Stadt in ANANTA. Die große moderne Küstenmetropole ist von japanischer und ostasiatischer Stadtgestaltung inspiriert und bietet dichte Hochhäuser, Neonstraßen, Strände, Parks, Vergnügungsanlagen und Industriezonen. Ein vollständiger Tag-Nacht-Zyklus belebt sie mit Zivilisten, Espers, rivalisierenden Fraktionen und Chaos-Bedrohungen.","fr":"<strong>Nova City</strong>, officiellement <strong>Nova Inception Urbs</strong>, est la première ville d’ANANTA. Grande métropole côtière moderne inspirée de l’urbanisme japonais et est-asiatique, elle mêle tours denses, rues néon, plages, parcs, équipements de loisirs et zones industrielles. Son cycle jour-nuit complet est peuplé de civils, d’Espers, de factions rivales et de menaces liées au Chaos.","es":"<strong>Nova City</strong>, oficialmente <strong>Nova Inception Urbs</strong>, es la primera ciudad de ANANTA. Es una gran metrópolis costera moderna inspirada en el urbanismo japonés y asiático oriental, con rascacielos densos, calles de neón, playas, parques, instalaciones de ocio y zonas industriales. Tiene ciclo completo de día y noche y está habitada por civiles, Espers, facciones rivales y amenazas del Chaos.","pt-BR":"<strong>Nova City</strong>, oficialmente <strong>Nova Inception Urbs</strong>, é a primeira cidade de ANANTA. É uma grande metrópole costeira moderna inspirada no urbanismo japonês e leste-asiático, com arranha-céus densos, ruas de neon, praias, parques, lazer e zonas industriais. Tem ciclo completo de dia e noite e é habitada por civis, Espers, facções rivais e ameaças do Chaos.","zh-Hant":"<strong>新啟</strong>，正式名稱為 <strong>Nova Inception Urbs</strong>，是 ANANTA 的第一座城市。這是受日本與東亞城市設計啟發的大型現代濱海大都會，擁有密集高樓、霓虹街道、海灘、公園、遊樂設施與工業區。城市具備完整日夜循環，並有平民、異能者、敵對陣營與受混厄影響的威脅共存。"},
-    {"en":"Official material describes a vibrant, sun-soaked coastal hub where the mundane and the supernatural coexist. Several major organisations — the <a class=\"inline\" href=\"../factions.html\">ACD</a>, the NCCA, Cat Express and Eonbug — control different aspects of city life and hold a complex balance of power.","ja":"公式資料では、日常と超常が共存する活気あふれる海辺の拠点として描かれます。<a class=\"inline\" href=\"../factions.html\">ACD</a>、NCCA、Cat Express、Eonbugといった主要組織が都市生活の各側面を握り、複雑な勢力均衡を形成しています。","ko":"공식 자료는 평범함과 초자연이 공존하는 활기차고 햇살 가득한 해안 거점을 묘사합니다. <a class=\"inline\" href=\"../factions.html\">ACD</a>, NCCA, Cat Express, Eonbug 등 주요 조직이 도시 생활의 각 영역을 통제하며 복잡한 권력 균형을 이룹니다.","de":"Offizielles Material beschreibt ein lebendiges, sonniges Küstenzentrum, in dem Alltag und Übernatürliches koexistieren. Mehrere große Organisationen – die <a class=\"inline\" href=\"../factions.html\">ACD</a>, NCCA, Cat Express und Eonbug – kontrollieren verschiedene Bereiche des Stadtlebens und halten ein komplexes Machtgleichgewicht.","fr":"Les documents officiels décrivent un pôle côtier vibrant et ensoleillé où quotidien et surnaturel coexistent. Plusieurs organisations majeures — l’<a class=\"inline\" href=\"../factions.html\">ACD</a>, la NCCA, Cat Express et Eonbug — contrôlent différents aspects de la ville et entretiennent un équilibre de pouvoir complexe.","es":"El material oficial describe un vibrante centro costero bañado por el sol donde lo cotidiano y lo sobrenatural coexisten. Varias organizaciones importantes —la <a class=\"inline\" href=\"../factions.html\">ACD</a>, la NCCA, Cat Express y Eonbug— controlan distintos aspectos de la vida urbana y mantienen un complejo equilibrio de poder.","pt-BR":"O material oficial descreve um centro costeiro vibrante e ensolarado onde o cotidiano e o sobrenatural coexistem. Várias organizações importantes — a <a class=\"inline\" href=\"../factions.html\">ACD</a>, a NCCA, a Cat Express e a Eonbug — controlam aspectos diferentes da cidade e mantêm um equilíbrio de poder complexo.","zh-Hant":"官方資料將其描繪成活力充沛、陽光普照的濱海樞紐，日常與超常現象共存。<a class=\"inline\" href=\"../factions.html\">ACD</a>、NCCA、藍貓物流 與 Eonbug 等主要組織掌控城市生活的不同層面，形成複雜的權力平衡。"},
-    {"en":"The city’s Chaos phenomenon has created a persistent security crisis. It led to the formation and later restructuring of the ACD and empowered criminal gangs such as the Black Metal Crew and Malice, who exploit Chaos for their own ends.","ja":"市内のカオス現象は恒常的な治安危機を生み、ACDの結成とその後の再編につながりました。また、Black Metal CrewやMaliceといった犯罪組織がカオスを私利のために利用し、力を持っています。","ko":"도시의 카오스 현상은 지속적인 안보 위기를 만들었고, ACD 결성과 이후 재편으로 이어졌습니다. Black Metal Crew, Malice 같은 범죄 조직은 카오스를 자신들의 목적에 이용하며 세력을 키웠습니다.","de":"Das Chaos-Phänomen der Stadt hat eine anhaltende Sicherheitskrise ausgelöst. Es führte zur Gründung und späteren Umstrukturierung der ACD und stärkte kriminelle Banden wie Black Metal Crew und Malice, die Chaos für eigene Zwecke nutzen.","fr":"Le phénomène Chaos de la ville a créé une crise sécuritaire persistante. Il a conduit à la formation puis à la restructuration de l’ACD et renforcé des gangs criminels comme Black Metal Crew et Malice, qui exploitent le Chaos à leurs propres fins.","es":"El fenómeno Chaos de la ciudad ha creado una crisis de seguridad persistente. Llevó a la formación y posterior reestructuración de la ACD y fortaleció a bandas criminales como Black Metal Crew y Malice, que explotan Chaos para sus propios fines.","pt-BR":"O fenômeno Chaos da cidade criou uma crise de segurança persistente. Ele levou à formação e depois à reestruturação da ACD e fortaleceu gangues como Black Metal Crew e Malice, que exploram o Chaos para fins próprios.","zh-Hant":"城市中的混厄現象造成長期治安危機，促成 ACD 成立與後續改組，也讓 Black Metal Crew、Malice 等犯罪幫派藉由混厄擴張勢力。"},
-    {"en":"Why Chaos matters here","ja":"ここでカオスが重要な理由","ko":"이곳에서 카오스가 중요한 이유","de":"Warum Chaos hier wichtig ist","fr":"Pourquoi le Chaos compte ici","es":"Por qué importa Chaos aquí","pt-BR":"Por que o Chaos importa aqui","zh-Hant":"混厄為何在這裡重要"},
-    {"en":"Chaos is the supernatural force at the centre of ANANTA’s world. Nova City is where it is concentrated, which is why the story happens here and why the ACD exists. Read the <a class=\"inline\" href=\"../factions.html\">factions overview</a> for the organisations built around it.","ja":"カオスはANANTAの世界の中心にある超常的な力です。新啓に集中しているため物語がここで展開し、ACDが存在します。カオスを軸にした組織については<a class=\"inline\" href=\"../factions.html\">組織一覧</a>をご覧ください。","ko":"카오스는 ANANTA 세계의 중심에 있는 초자연적 힘입니다. 신계에 집중되어 있기에 이곳에서 이야기가 벌어지고 ACD가 존재합니다. 카오스를 중심으로 형성된 조직은 <a class=\"inline\" href=\"../factions.html\">세력 개요</a>에서 확인하세요.","de":"Chaos ist die übernatürliche Kraft im Zentrum der ANANTA-Welt. In Nova City ist sie konzentriert – deshalb spielt die Geschichte hier und existiert die ACD. Die <a class=\"inline\" href=\"../factions.html\">Fraktionsübersicht</a> zeigt die darum entstandenen Organisationen.","fr":"Le Chaos est la force surnaturelle au centre de l’univers d’ANANTA. Il est concentré à Nova City, ce qui explique que l’histoire s’y déroule et que l’ACD existe. Lisez la <a class=\"inline\" href=\"../factions.html\">présentation des factions</a> pour découvrir les organisations construites autour.","es":"Chaos es la fuerza sobrenatural central del mundo de ANANTA. Se concentra en Nova City, por eso la historia ocurre aquí y existe la ACD. Lee el <a class=\"inline\" href=\"../factions.html\">resumen de facciones</a> para conocer las organizaciones formadas a su alrededor.","pt-BR":"O Chaos é a força sobrenatural no centro do mundo de ANANTA. Ele se concentra em Nova City, razão pela qual a história acontece aqui e a ACD existe. Leia a <a class=\"inline\" href=\"../factions.html\">visão geral das facções</a> para as organizações formadas ao redor.","zh-Hant":"混厄是 ANANTA 世界核心的超常力量。它集中在新啟，因此故事在此發生，ACD 也因此存在。可閱讀<a class=\"inline\" href=\"../factions.html\">陣營總覽</a>了解圍繞它形成的組織。"},
-    {"en":"Nova City draws heavily on Japanese and East Asian urban aesthetics. Its scale is described as massive, with vertical layers that include rooftops, mid-level walkways and ground-level streets. Architecture mixes modern skyscrapers with lower residential buildings, street markets and waterfront zones.","ja":"新啓は日本と東アジアの都市美学を強く取り入れています。屋上、中層の歩行者通路、地上の街路を含む垂直レイヤーを持つ巨大な規模とされ、近代的な高層ビル、低層住宅、市場、水辺の地区が混在します。","ko":"신계는 일본과 동아시아 도시 미학을 크게 반영합니다. 옥상, 중층 보행로, 지상 거리를 포함하는 수직적 층위의 거대한 규모로 묘사되며, 현대 고층 빌딩, 저층 주거 건물, 시장, 수변 구역이 섞여 있습니다.","de":"Nova City greift stark auf japanische und ostasiatische Stadtästhetik zurück. Sie ist massiv und besitzt vertikale Ebenen aus Dächern, mittleren Gehwegen und Straßen. Moderne Wolkenkratzer mischen sich mit niedrigeren Wohnhäusern, Straßenmärkten und Uferzonen.","fr":"Nova City s’inspire fortement de l’esthétique urbaine japonaise et est-asiatique. Son échelle est massive, avec des strates verticales : toits, passerelles intermédiaires et rues au sol. L’architecture mêle gratte-ciel modernes, logements bas, marchés de rue et zones portuaires.","es":"Nova City recurre mucho a la estética urbana japonesa y asiática oriental. Su escala es masiva, con capas verticales de tejados, pasarelas intermedias y calles a nivel de suelo. La arquitectura mezcla rascacielos modernos con viviendas bajas, mercados callejeros y zonas costeras.","pt-BR":"Nova City usa fortemente a estética urbana japonesa e leste-asiática. Sua escala é massiva, com camadas verticais de telhados, passarelas intermediárias e ruas no térreo. A arquitetura mistura arranha-céus modernos a prédios residenciais baixos, mercados de rua e zonas à beira-mar.","zh-Hant":"新啟大量取材自日本與東亞城市美學，規模龐大，具備屋頂、中層步道與地面街道等垂直層次。建築混合現代摩天大樓、低層住宅、街頭市場與濱水區。"},
-    {"en":"A city with a full day–night cycle changes how you read it: the same street feels different under neon at night, and this is one of the strongest visual hooks in the official trailers. Future updates are reported to add cities inspired by European and American designs, but Nova City is the sole playable location at launch.","ja":"昼夜フルサイクルによって街の見え方は変化し、同じ通りも夜のネオンの下では異なる印象になります。これは公式トレイラーで最も強い視覚的魅力の1つです。将来のアップデートでは欧米のデザインに着想を得た都市も追加されると報じられていますが、リリース時のプレイ可能場所は新啓のみです。","ko":"전체 주야 순환은 도시를 읽는 방식을 바꿉니다. 같은 거리도 밤 네온 아래에서는 다르게 느껴지며, 이는 공식 트레일러의 가장 강력한 시각적 매력 중 하나입니다. 향후 업데이트에서 유럽과 미국 디자인에서 영감을 받은 도시가 추가될 것으로 보도되었지만, 출시 시 플레이 가능한 장소는 신계뿐입니다.","de":"Ein vollständiger Tag-Nacht-Zyklus verändert die Wahrnehmung: Dieselbe Straße wirkt nachts im Neon anders – einer der stärksten visuellen Reize der offiziellen Trailer. Zukünftige Updates sollen von Europa und Amerika inspirierte Städte ergänzen, doch zum Launch ist Nova City der einzige spielbare Ort.","fr":"Le cycle jour-nuit complet change la lecture de la ville : une même rue semble différente sous les néons nocturnes, l’un des attraits visuels les plus forts des bandes-annonces. Des mises à jour futures ajouteraient des villes inspirées de l’Europe et des Amériques, mais Nova City est le seul lieu jouable au lancement.","es":"Un ciclo completo de día y noche cambia cómo se lee la ciudad: la misma calle se siente distinta bajo el neón nocturno, uno de los ganchos visuales más fuertes de los tráilers oficiales. Se informa que futuras actualizaciones añadirán ciudades inspiradas en Europa y América, pero Nova City es el único lugar jugable en el lanzamiento.","pt-BR":"Um ciclo completo de dia e noite muda a leitura da cidade: a mesma rua parece diferente sob o neon noturno, um dos maiores atrativos visuais dos trailers oficiais. Atualizações futuras devem adicionar cidades inspiradas na Europa e nas Américas, mas Nova City é o único local jogável no lançamento.","zh-Hant":"完整日夜循環會改變城市的觀感：同一條街在夜間霓虹下截然不同，這也是官方預告最強的視覺吸引力之一。據報未來更新會加入受歐美設計啟發的城市，但上市時唯一可遊玩地點是新啟。"},
-    {"en":"Two named areas make up the heart of the launch city, each with its own pace and landmarks.","ja":"リリース都市の中心をなす2つの命名エリアで、それぞれ異なるテンポとランドマークを持ちます。","ko":"출시 도시의 중심을 이루는 두 개의 명명된 지역으로, 각기 다른 속도와 랜드마크가 있습니다.","de":"Zwei benannte Gebiete bilden das Herz der Launch-Stadt, jedes mit eigenem Rhythmus und Wahrzeichen.","fr":"Deux zones nommées forment le cœur de la ville de lancement, chacune avec son rythme et ses monuments.","es":"Dos zonas con nombre forman el corazón de la ciudad de lanzamiento, cada una con su ritmo y monumentos.","pt-BR":"Duas áreas nomeadas formam o coração da cidade de lançamento, cada uma com ritmo e pontos próprios.","zh-Hant":"兩個已命名區域構成上市城市的核心，各有不同步調與地標。"},
-    {"en":"Official area 01","ja":"公式エリア01","ko":"공식 지역 01","de":"Offizielles Gebiet 01","fr":"Zone officielle 01","es":"Zona oficial 01","pt-BR":"Área oficial 01","zh-Hant":"官方區域 01"},
-    {"en":"Official area 02","ja":"公式エリア02","ko":"공식 지역 02","de":"Offizielles Gebiet 02","fr":"Zone officielle 02","es":"Zona oficial 02","pt-BR":"Área oficial 02","zh-Hant":"官方區域 02"},
-    {"en":"The local favourite: a bright, walkable core packed with places to meet, eat and people-watch, where even a first-time visitor is treated like a regular.","ja":"地元民に人気の、明るく歩きやすい中心部。待ち合わせ、食事、人間観察の場が詰まり、初めての訪問者でも常連のように迎えられます。","ko":"현지인이 좋아하는 밝고 걷기 좋은 중심가로, 만남·식사·사람 구경할 곳이 가득하며 첫 방문자도 단골처럼 대접받습니다.","de":"Der lokale Favorit: eine helle, begehbare Mitte voller Treffpunkte, Restaurants und Gelegenheiten zum Leutebeobachten, in der selbst Neulinge wie Stammgäste behandelt werden.","fr":"Le favori des habitants : un cœur lumineux et piétonnier rempli de lieux de rencontre, de restaurants et d’observation, où même un visiteur est traité comme un habitué.","es":"El favorito local: un centro luminoso y peatonal lleno de lugares para quedar, comer y observar a la gente, donde incluso un visitante primerizo es tratado como habitual.","pt-BR":"O favorito local: um centro claro e caminhável cheio de pontos para encontrar pessoas, comer e observar, onde até o visitante de primeira viagem é tratado como regular.","zh-Hant":"當地人最愛的明亮步行核心，匯集聚會、用餐與觀察人潮的地點；即使第一次來訪，也會被當成熟客對待。"},
-    {"en":"The wilder side of Nova City. Street racing and fight clubs take the place of tidy shopping streets — built for visitors who would rather take a risk.","ja":"新啓のより刺激的な側面。整ったショッピング街の代わりにストリートレースと格闘クラブが並び、危険を楽しみたい訪問者向けです。","ko":"신계의 더 거친 면. 정돈된 쇼핑가 대신 길거리 레이싱과 파이트 클럽이 자리하며 위험을 즐기는 방문자를 위해 만들어졌습니다.","de":"Die wildere Seite von Nova City. Straßenrennen und Fight Clubs ersetzen geordnete Einkaufsstraßen – für Besucher, die das Risiko suchen.","fr":"La face plus sauvage de Nova City. Courses de rue et clubs de combat remplacent les rues commerçantes ordonnées : pour les visiteurs qui préfèrent le risque.","es":"El lado más salvaje de Nova City. Carreras callejeras y clubes de lucha sustituyen a las ordenadas calles comerciales: para visitantes que prefieren arriesgar.","pt-BR":"O lado mais selvagem de Nova City. Corridas de rua e clubes de luta substituem as ruas de compras organizadas — para quem prefere arriscar.","zh-Hant":"新啟較狂野的一面。街頭賽車與格鬥俱樂部取代整齊的購物街道，適合願意冒險的訪客。"},
-    {"en":"Naming caveat","ja":"名称に関する注意","ko":"명칭 주의","de":"Namenshinweis","fr":"Avertissement sur les noms","es":"Aviso de nombres","pt-BR":"Ressalva sobre nomes","zh-Hant":"名稱提醒"},
-    {"en":"The district names below are <b>descriptive, not officially confirmed</b>. They come from community breakdowns of trailers and preview material. Landmark names in the table are used in community references.","ja":"以下の地区名は<b>説明用であり、公式確認されたものではありません</b>。トレイラーやプレビュー資料をコミュニティが分析した呼称です。表のランドマーク名もコミュニティ資料で使われている名称です。","ko":"아래 구역 이름은 <b>설명용이며 공식 확인되지 않았습니다</b>. 트레일러와 프리뷰 자료에 대한 커뮤니티 분석에서 유래했습니다. 표의 랜드마크 이름도 커뮤니티 참고 자료에서 사용됩니다.","de":"Die folgenden Bezirksnamen sind <b>beschreibend und nicht offiziell bestätigt</b>. Sie stammen aus Community-Analysen von Trailern und Vorschauen. Auch die Wahrzeichennamen der Tabelle werden in Community-Referenzen verwendet.","fr":"Les noms de quartiers ci-dessous sont <b>descriptifs et non confirmés officiellement</b>. Ils proviennent d’analyses communautaires des bandes-annonces et aperçus. Les noms de monuments du tableau sont ceux utilisés par la communauté.","es":"Los nombres de distrito siguientes son <b>descriptivos y no están confirmados oficialmente</b>. Proceden de análisis comunitarios de tráilers y material de avance. Los monumentos de la tabla se usan en referencias comunitarias.","pt-BR":"Os nomes de distritos abaixo são <b>descritivos e não confirmados oficialmente</b>. Vêm de análises da comunidade sobre trailers e prévias. Os nomes de pontos na tabela são usados em referências comunitárias.","zh-Hant":"以下分區名稱屬<b>描述性整理，未獲官方確認</b>，來自社群對預告與試玩資料的分析；表格中的地標名稱同樣是社群資料用名。"},
-    {"en":"Residential District (West Side)","ja":"住宅地区（西側）","ko":"주거 구역(서쪽)","de":"Wohnviertel (Westseite)","fr":"Quartier résidentiel (ouest)","es":"Distrito residencial (lado oeste)","pt-BR":"Distrito residencial (lado oeste)","zh-Hant":"住宅區（西側）"},
-    {"en":"The western side features lower-rise buildings and a relaxed, community-oriented atmosphere. Key landmarks include <strong>Paradox Plaza</strong>, a trendy streetwear-inspired social hub; a bridge connecting the island to the mainland; the first of two Marine Mechworks cargo ports; and a distinctive red <strong>Ferris wheel</strong> marking the boundary between the Residential and Commercial districts.","ja":"西側は低層建築が中心で、ゆったりとした地域密着の雰囲気があります。主要な場所には、ストリートウェア文化を反映した交流拠点<strong>Paradox Plaza</strong>、島と本土を結ぶ橋、2つあるMarine Mechworks貨物港の1つ目、住宅地区と商業地区の境界を示す特徴的な赤い<strong>観覧車</strong>があります。","ko":"서쪽은 저층 건물과 느긋한 지역 사회 분위기가 특징입니다. 주요 랜드마크로는 스트리트웨어에서 영감을 받은 소셜 허브 <strong>Paradox Plaza</strong>, 섬과 본토를 잇는 다리, 두 Marine Mechworks 화물항 중 첫 번째, 주거 구역과 상업 구역 경계를 표시하는 독특한 빨간 <strong>관람차</strong>가 있습니다.","de":"Im Westen gibt es niedrigere Gebäude und eine entspannte, gemeinschaftsorientierte Atmosphäre. Zu den Wahrzeichen gehören die <strong>Paradox Plaza</strong>, ein trendiger Streetwear-Treffpunkt; eine Brücke zum Festland; der erste von zwei Marine-Mechworks-Häfen; und ein markantes rotes <strong>Riesenrad</strong> an der Grenze zum Handelsviertel.","fr":"L’ouest présente des bâtiments plus bas et une ambiance détendue tournée vers la communauté. Parmi les repères : <strong>Paradox Plaza</strong>, lieu social inspiré du streetwear ; un pont reliant l’île au continent ; le premier des deux ports cargo Marine Mechworks ; et une <strong>grande roue</strong> rouge marquant la frontière avec le quartier commercial.","es":"El lado oeste tiene edificios más bajos y un ambiente relajado y comunitario. Destacan <strong>Paradox Plaza</strong>, un centro social inspirado en la moda urbana; un puente entre la isla y el continente; el primero de dos puertos de carga Marine Mechworks; y una <strong>noria</strong> roja que marca el límite con el distrito comercial.","pt-BR":"O lado oeste tem prédios mais baixos e atmosfera relaxada e comunitária. Os destaques são <strong>Paradox Plaza</strong>, um centro social inspirado no streetwear; uma ponte entre a ilha e o continente; o primeiro de dois portos de carga Marine Mechworks; e uma <strong>roda-gigante</strong> vermelha que marca a fronteira com o distrito comercial.","zh-Hant":"西側以低層建築為主，氛圍悠閒且重視鄰里。重要地標包括街頭服飾風格的社交中心 <strong>Paradox Plaza</strong>、連接島嶼與本土的橋樑、兩座 Marine Mechworks 貨運港中的第一座，以及標示住宅區與商業區邊界的紅色<strong>摩天輪</strong>。"},
-    {"en":"Commercial District (Central)","ja":"商業地区（中央）","ko":"상업 구역(중앙)","de":"Handelsviertel (Zentrum)","fr":"Quartier commercial (centre)","es":"Distrito comercial (centro)","pt-BR":"Distrito comercial (central)","zh-Hant":"商業區（中央）"},
-    {"en":"The central commercial zone is the most densely populated and the most prominent in official trailers. Landmarks include <strong>Union Square</strong> (one of the oldest completed areas, with heavy pedestrian traffic); <strong>Glimmergold</strong>, a market and entertainment complex with arcade machines; <strong>Flora Moon Park</strong>, a large green space with the beach to the south; and <strong>City Link</strong>, the largest metro station and the boundary with the Financial District.","ja":"中央の商業ゾーンは最も人口密度が高く、公式トレイラーでも目立つエリアです。ランドマークには、歩行者が多い古い完成エリアの1つ<strong>Union Square</strong>、アーケードのある市場・娯楽複合施設<strong>Glimmergold</strong>、南にビーチを望む大きな緑地<strong>Flora Moon Park</strong>、最大の地下鉄駅で金融地区との境界にある<strong>City Link</strong>があります。","ko":"중앙 상업 지대는 인구 밀도가 가장 높고 공식 트레일러에서 가장 두드러집니다. 랜드마크로는 보행자가 많은 오래된 완성 지역 <strong>Union Square</strong>, 아케이드가 있는 시장·엔터테인먼트 복합 시설 <strong>Glimmergold</strong>, 남쪽 해변과 연결된 대형 녹지 <strong>Flora Moon Park</strong>, 최대 지하철역이자 금융 구역 경계인 <strong>City Link</strong>가 있습니다.","de":"Die zentrale Handelszone ist am dichtesten besiedelt und in offiziellen Trailern am prominentesten. Zu den Wahrzeichen gehören der <strong>Union Square</strong>; <strong>Glimmergold</strong>, ein Markt- und Unterhaltungskomplex mit Spielautomaten; der <strong>Flora Moon Park</strong> mit Strand im Süden; und <strong>City Link</strong>, der größte U-Bahnhof an der Grenze zum Finanzviertel.","fr":"La zone commerciale centrale est la plus dense et la plus visible dans les bandes-annonces. Repères : <strong>Union Square</strong>, <strong>Glimmergold</strong>, complexe de marché et de loisirs avec bornes d’arcade ; <strong>Flora Moon Park</strong>, grand espace vert près de la plage au sud ; et <strong>City Link</strong>, plus grande station de métro à la frontière du quartier financier.","es":"La zona comercial central es la más densamente poblada y prominente en los tráilers. Incluye <strong>Union Square</strong>; <strong>Glimmergold</strong>, complejo de mercado y ocio con recreativas; <strong>Flora Moon Park</strong>, gran espacio verde con playa al sur; y <strong>City Link</strong>, la estación de metro más grande en el límite con el distrito financiero.","pt-BR":"A zona comercial central é a mais densamente povoada e a mais presente nos trailers. Os pontos incluem <strong>Union Square</strong>; <strong>Glimmergold</strong>, complexo de mercado e entretenimento com fliperamas; <strong>Flora Moon Park</strong>, grande área verde com praia ao sul; e <strong>City Link</strong>, a maior estação de metrô na fronteira com o distrito financeiro.","zh-Hant":"中央商業區人口最密集，也是官方預告中最顯眼的區域。地標包括歷史較久、人潮眾多的 <strong>Union Square</strong>；設有街機的市場娛樂複合設施 <strong>Glimmergold</strong>；南側鄰近海灘的大型綠地 <strong>Flora Moon Park</strong>；以及做為最大地鐵站和金融區邊界的 <strong>City Link</strong>。"},
-    {"en":"Financial District (East Side)","ja":"金融地区（東側）","ko":"금융 구역(동쪽)","de":"Finanzviertel (Ostseite)","fr":"Quartier financier (est)","es":"Distrito financiero (lado este)","pt-BR":"Distrito financeiro (lado leste)","zh-Hant":"金融區（東側）"},
-    {"en":"The eastern district holds Nova City’s tallest skyscrapers and corporate headquarters, including <strong>Saturn Tower</strong> and <strong>Aerie Bank</strong>, the city’s main financial institution.","ja":"東側の地区には<strong>Saturn Tower</strong>や、市の主要金融機関<strong>Aerie Bank</strong>を含む最高層ビルと企業本社が集まります。","ko":"동쪽 구역에는 <strong>Saturn Tower</strong>와 주요 금융 기관 <strong>Aerie Bank</strong>를 비롯한 도시 최고층 빌딩과 기업 본사가 있습니다.","de":"Im Osten stehen die höchsten Wolkenkratzer und Unternehmenssitze, darunter der <strong>Saturn Tower</strong> und die <strong>Aerie Bank</strong>, das wichtigste Finanzinstitut der Stadt.","fr":"Le quartier est rassemble les plus hauts gratte-ciel et sièges sociaux, dont la <strong>Saturn Tower</strong> et l’<strong>Aerie Bank</strong>, principale institution financière.","es":"El distrito oriental alberga los rascacielos más altos y sedes corporativas, como <strong>Saturn Tower</strong> y <strong>Aerie Bank</strong>, la principal institución financiera.","pt-BR":"O distrito leste tem os arranha-céus mais altos e sedes corporativas, incluindo a <strong>Saturn Tower</strong> e o <strong>Aerie Bank</strong>, principal instituição financeira.","zh-Hant":"東側區域擁有城市最高摩天大樓與企業總部，包括 <strong>Saturn Tower</strong> 和主要金融機構 <strong>Aerie Bank</strong>。"},
-    {"en":"Location","ja":"場所","ko":"장소","de":"Ort","fr":"Lieu","es":"Lugar","pt-BR":"Local","zh-Hant":"地點"},
-    {"en":"District","ja":"地区","ko":"구역","de":"Bezirk","fr":"Quartier","es":"Distrito","pt-BR":"Distrito","zh-Hant":"區域"},
-    {"en":"Description","ja":"説明","ko":"설명","de":"Beschreibung","fr":"Description","es":"Descripción","pt-BR":"Descrição","zh-Hant":"說明"},
-    {"en":"Residential","ja":"住宅地区","ko":"주거","de":"Wohnen","fr":"Résidentiel","es":"Residencial","pt-BR":"Residencial","zh-Hant":"住宅區"},
-    {"en":"Commercial","ja":"商業地区","ko":"상업","de":"Handel","fr":"Commercial","es":"Comercial","pt-BR":"Comercial","zh-Hant":"商業區"},
-    {"en":"Financial","ja":"金融地区","ko":"금융","de":"Finanzen","fr":"Financier","es":"Financiero","pt-BR":"Financeiro","zh-Hant":"金融區"},
-    {"en":"Commercial / Financial border","ja":"商業／金融地区の境界","ko":"상업/금융 경계","de":"Grenze Handel/Finanzen","fr":"Frontière commercial/financier","es":"Frontera comercial/financiera","pt-BR":"Fronteira comercial/financeira","zh-Hant":"商業／金融區交界"},
-    {"en":"Residential coast","ja":"住宅地区の沿岸","ko":"주거 해안","de":"Wohnküste","fr":"Côte résidentielle","es":"Costa residencial","pt-BR":"Costa residencial","zh-Hant":"住宅區海岸"},
-    {"en":"Trendy streetwear plaza and recreational hub.","ja":"トレンドのストリートウェア広場と娯楽拠点。","ko":"트렌디한 스트리트웨어 광장이자 여가 허브.","de":"Trendiger Streetwear-Platz und Freizeittreffpunkt.","fr":"Place streetwear tendance et pôle de loisirs.","es":"Plaza de moda urbana y centro recreativo.","pt-BR":"Praça de streetwear moderna e centro de lazer.","zh-Hant":"潮流街服廣場與娛樂中心。"},
-    {"en":"Oldest completed area; heavy foot traffic.","ja":"最も古い完成エリアの1つ。歩行者が多い。","ko":"가장 오래된 완성 지역 중 하나이며 유동 인구가 많음.","de":"Ältestes fertiggestelltes Gebiet; sehr hoher Fußgängerverkehr.","fr":"Zone achevée parmi les plus anciennes ; forte affluence piétonne.","es":"Una de las zonas terminadas más antiguas; mucho tránsito peatonal.","pt-BR":"Área concluída mais antiga; grande fluxo de pedestres.","zh-Hant":"最早完成的區域之一，行人眾多。"},
-    {"en":"Entertainment market with arcade machines.","ja":"アーケード機のある娯楽市場。","ko":"아케이드 기기가 있는 엔터테인먼트 시장.","de":"Unterhaltungsmarkt mit Spielautomaten.","fr":"Marché de loisirs avec bornes d’arcade.","es":"Mercado de entretenimiento con recreativas.","pt-BR":"Mercado de entretenimento com fliperamas.","zh-Hant":"設有街機的娛樂市場。"},
-    {"en":"Large green park; beach nearby.","ja":"大きな緑地公園。近くにビーチ。","ko":"대형 녹지 공원, 인근 해변.","de":"Großer grüner Park; Strand in der Nähe.","fr":"Grand parc vert ; plage à proximité.","es":"Gran parque verde; playa cercana.","pt-BR":"Grande parque verde; praia próxima.","zh-Hant":"大型綠色公園，鄰近海灘。"},
-    {"en":"Largest metro station and transit hub.","ja":"最大の地下鉄駅であり交通ハブ。","ko":"최대 지하철역이자 환승 허브.","de":"Größter U-Bahnhof und Verkehrsknoten.","fr":"Plus grande station de métro et pôle de transport.","es":"La estación de metro más grande y centro de transporte.","pt-BR":"Maior estação de metrô e centro de transporte.","zh-Hant":"最大地鐵站與交通樞紐。"},
-    {"en":"Major corporate landmark.","ja":"主要な企業ランドマーク。","ko":"주요 기업 랜드마크.","de":"Wichtiges Unternehmenswahrzeichen.","fr":"Grand repère corporatif.","es":"Importante monumento corporativo.","pt-BR":"Principal ponto corporativo.","zh-Hant":"重要企業地標。"},
-    {"en":"Primary banking institution.","ja":"主要銀行。","ko":"주요 은행 기관.","de":"Wichtigstes Bankinstitut.","fr":"Principale institution bancaire.","es":"Principal institución bancaria.","pt-BR":"Principal instituição bancária.","zh-Hant":"主要銀行機構。"},
-    {"en":"Cargo port; two locations on the island.","ja":"貨物港。島内に2か所ある。","ko":"화물항이며 섬에 두 곳이 있음.","de":"Frachthafen; zwei Standorte auf der Insel.","fr":"Port cargo ; deux sites sur l’île.","es":"Puerto de carga; dos ubicaciones en la isla.","pt-BR":"Porto de carga; dois locais na ilha.","zh-Hant":"貨運港，島上有兩處。"},
-    {"en":"Nova City has a metro system with multiple lines, all converging at <strong>City Link</strong>, the central transit hub. One line (the E line) is noted to run underground. The layout also supports vehicle travel, parkour traversal and character-specific movement — the Captain’s Chaos-based swinging and Taffy’s motorbike are the clearest examples.","ja":"新啓には複数路線の地下鉄があり、すべてが中央交通ハブの<strong>City Link</strong>に集まります。E線は地下を通るとされています。街の構造は車両移動、パルクール、キャラクター固有の移動手段にも対応し、キャプテンのカオスを使ったスイングやタフィーのバイクが代表例です。","ko":"신계에는 여러 노선의 지하철이 있으며 모두 중앙 환승 허브 <strong>City Link</strong>로 모입니다. E 노선은 지하로 운행한다고 알려졌습니다. 또한 차량 이동, 파쿠르, 캐릭터별 이동 방식을 지원하며 캡틴의 카오스 스윙과 타피의 오토바이가 대표적입니다.","de":"Nova City hat ein U-Bahn-System mit mehreren Linien, die alle am <strong>City Link</strong> zusammenlaufen. Eine Linie (E-Linie) verläuft unterirdisch. Das Layout unterstützt Fahrzeugfahrten, Parkour und charakterspezifische Bewegung – etwa Captains Chaos-Schwingen oder Taffys Motorrad.","fr":"Nova City possède un métro à plusieurs lignes convergeant toutes à <strong>City Link</strong>, le pôle central. La ligne E passerait en sous-sol. La ville prend aussi en charge les véhicules, le parkour et les déplacements propres aux personnages, comme le balancement Chaos du Captain ou la moto de Taffy.","es":"Nova City tiene metro de varias líneas que convergen en <strong>City Link</strong>, el centro principal. Una línea (la E) circula bajo tierra. El diseño también permite vehículos, parkour y movimientos específicos: el balanceo con Chaos del Captain y la moto de Taffy son los ejemplos más claros.","pt-BR":"Nova City tem metrô com várias linhas que convergem para o <strong>City Link</strong>, o centro central. Uma linha (a linha E) passa no subsolo. O layout também suporta veículos, parkour e movimentos específicos — o balanço de Chaos do Captain e a moto de Taffy são os exemplos mais claros.","zh-Hant":"新啟擁有多條地鐵線，全部匯集於中央交通樞紐 <strong>City Link</strong>；其中 E 線據稱行駛於地下。城市配置也支援載具移動、跑酷與角色專屬移動方式，最明顯的例子是隊長利用混厄擺盪，以及塔菲的摩托車。"},
-    {"en":"Factions operating in Nova City","ja":"新啓で活動する組織","ko":"신계에서 활동하는 세력","de":"In Nova City aktive Fraktionen","fr":"Factions actives à Nova City","es":"Facciones que operan en Nova City","pt-BR":"Facções em Nova City","zh-Hant":"在新啟運作的陣營"},
-    {"en":"<strong>Agencies:</strong> the ACD (struggling) and the NCCA (the official police, which absorbed Chaos-response duties). <strong>Major gangs:</strong> the Black Metal Crew and Malice. <strong>Other gangs:</strong> DK9 and the Swift Wind Biker Gang. <strong>Others:</strong> Cat Express (underground logistics) and Eonbug (shadowy tech operations). See the <a class=\"inline\" href=\"../factions.html\">Factions page</a> for profiles of each.","ja":"<strong>機関:</strong> ACD（苦境にある）とNCCA（カオス対応を引き継いだ公式警察）。<strong>主要ギャング:</strong> Black Metal CrewとMalice。<strong>その他のギャング:</strong> DK9とSwift Wind Biker Gang。<strong>その他:</strong> Cat Express（地下物流）とEonbug（謎の技術活動）。各プロフィールは<a class=\"inline\" href=\"../factions.html\">組織ページ</a>を参照。","ko":"<strong>기관:</strong> ACD(어려운 상황)와 NCCA(카오스 대응을 흡수한 공식 경찰). <strong>주요 갱단:</strong> Black Metal Crew, Malice. <strong>기타 갱단:</strong> DK9, Swift Wind Biker Gang. <strong>기타:</strong> Cat Express(지하 물류), Eonbug(그림자 기술 조직). 각 프로필은 <a class=\"inline\" href=\"../factions.html\">세력 페이지</a>에서 확인하세요.","de":"<strong>Behörden:</strong> die ACD (in Schwierigkeiten) und die NCCA (offizielle Polizei, die Chaos-Einsätze übernahm). <strong>Große Banden:</strong> Black Metal Crew und Malice. <strong>Weitere Banden:</strong> DK9 und Swift Wind Biker Gang. <strong>Sonstige:</strong> Cat Express (Untergrundlogistik) und Eonbug (geheime Tech-Operationen). Profile auf der <a class=\"inline\" href=\"../factions.html\">Fraktionsseite</a>.","fr":"<strong>Agences :</strong> l’ACD (en difficulté) et la NCCA (police officielle ayant repris la réponse au Chaos). <strong>Gangs majeurs :</strong> Black Metal Crew et Malice. <strong>Autres gangs :</strong> DK9 et Swift Wind Biker Gang. <strong>Autres :</strong> Cat Express (logistique clandestine) et Eonbug (technologie obscure). Voir la <a class=\"inline\" href=\"../factions.html\">page des factions</a>.","es":"<strong>Agencias:</strong> la ACD (en dificultades) y la NCCA (policía oficial que absorbió la respuesta a Chaos). <strong>Bandas principales:</strong> Black Metal Crew y Malice. <strong>Otras bandas:</strong> DK9 y Swift Wind Biker Gang. <strong>Otros:</strong> Cat Express (logística subterránea) y Eonbug (operaciones tecnológicas oscuras). Consulta la <a class=\"inline\" href=\"../factions.html\">página de facciones</a>.","pt-BR":"<strong>Agências:</strong> a ACD (em dificuldade) e a NCCA (polícia oficial que absorveu o combate ao Chaos). <strong>Gangues principais:</strong> Black Metal Crew e Malice. <strong>Outras gangues:</strong> DK9 e Swift Wind Biker Gang. <strong>Outros:</strong> Cat Express (logística subterrânea) e Eonbug (tecnologia secreta). Veja a <a class=\"inline\" href=\"../factions.html\">página de facções</a>.","zh-Hant":"<strong>機構：</strong>ACD（營運困難）與 NCCA（承接混厄應對職責的官方警察）。<strong>主要幫派：</strong>Black Metal Crew 與 Malice。<strong>其他幫派：</strong>DK9 與 Swift Wind Biker Gang。<strong>其他：</strong>藍貓物流（地下物流）與 Eonbug（神秘科技行動）。各組織簡介見<a class=\"inline\" href=\"../factions.html\">陣營頁</a>。"},
-    {"en":"“Welcome to Nova, the sun-soaked coastal hub that’s perfect for ditching winter! This city is electric — whether you’re street surfing in Paradox Plaza or pulling marathon gaming sessions at Glimmergold, there’s never a dull moment. And with humans and Chaos living side by side, you never know what crazy twists your adventure might take!”","ja":"「冬を忘れるのにぴったりな、日差しあふれる海辺の拠点、ノヴァへようこそ！この街は刺激にあふれ、Paradox Plazaでストリートサーフィンをしても、Glimmergoldでゲーム三昧のマラソンプレイをしても、退屈する瞬間はありません。人間とカオスが隣り合わせに暮らすこの街では、冒険がどんな奇想天外な展開を見せるか誰にもわかりません！」","ko":"“겨울을 벗어던지기 완벽한 햇살 가득 해안 거점, 노바에 오신 것을 환영합니다! 이 도시는 짜릿함으로 가득합니다. Paradox Plaza에서 스트리트 서핑을 하든, Glimmergold에서 마라톤 게임 세션을 즐기든 지루할 틈이 없죠. 인간과 카오스가 나란히 사는 곳이라 모험이 어떤 미친 전개로 이어질지 아무도 모릅니다!”","de":"„Willkommen in Nova, dem sonnigen Küstenzentrum, das perfekt ist, um den Winter hinter dir zu lassen! Diese Stadt ist elektrisierend – ob beim Street-Surfen auf der Paradox Plaza oder bei Marathon-Gaming-Sessions in Glimmergold, es wird nie langweilig. Und weil Menschen und Chaos Seite an Seite leben, weiß man nie, welche verrückten Wendungen das Abenteuer nimmt!“","fr":"« Bienvenue à Nova, le pôle côtier ensoleillé parfait pour fuir l’hiver ! Cette ville est électrique : que vous fassiez du street surf à Paradox Plaza ou des sessions de jeu marathon à Glimmergold, aucun moment n’est ennuyeux. Et avec les humains et le Chaos vivant côte à côte, impossible de savoir quels rebondissements votre aventure prendra ! »","es":"“¡Bienvenido a Nova, el centro costero bañado por el sol perfecto para escapar del invierno! Esta ciudad es eléctrica: ya sea haciendo street surfing en Paradox Plaza o maratones de juego en Glimmergold, nunca hay un momento aburrido. Y con humanos y Chaos conviviendo, ¡nunca sabes qué giros locos tomará tu aventura!”","pt-BR":"“Bem-vindo a Nova, o centro costeiro ensolarado perfeito para deixar o inverno para trás! Esta cidade é elétrica — seja surfando nas ruas na Paradox Plaza ou fazendo maratonas de jogos na Glimmergold, nunca há um momento sem graça. E com humanos e Chaos vivendo lado a lado, você nunca sabe que reviravoltas malucas sua aventura pode ter!”","zh-Hant":"「歡迎來到諾瓦，這座陽光普照、最適合擺脫寒冬的濱海樞紐！城市充滿電力——無論是在 Paradox Plaza 街頭衝浪，還是在 Glimmergold 挑戰馬拉松遊戲時光，都不會無聊。人類與混厄比鄰而居，你永遠不知道冒險會出現什麼瘋狂轉折！」"},
-    {"en":"— Nova City Tourism Board, ANANTA Official Preview","ja":"— 新啓観光局、ANANTA公式プレビュー","ko":"— 신계 관광청, ANANTA 공식 프리뷰","de":"— Fremdenverkehrsamt von Nova City, offizieller ANANTA-Vorschau","fr":"— Office du tourisme de Nova City, aperçu officiel d’ANANTA","es":"— Oficina de Turismo de Nova City, avance oficial de ANANTA","pt-BR":"— Conselho de Turismo de Nova City, prévia oficial de ANANTA","zh-Hant":"— 新啟觀光局，ANANTA 官方預覽"}
+    {
+      "en": "Location A · Launch city",
+      "ja": "ロケーションA · リリース都市",
+      "ko": "지역 A · 출시 도시",
+      "de": "Ort A · Launch-Stadt",
+      "fr": "Lieu A · Ville de lancement",
+      "es": "Ubicación A · Ciudad de lanzamiento",
+      "pt-BR": "Local A · Cidade de lançamento",
+      "zh-Hant": "地點 A · 上市城市"
+    },
+    {
+      "en": "ANANTA Nova City",
+      "ja": "ANANTA 新啓",
+      "ko": "ANANTA 신계",
+      "de": "ANANTA Nova City",
+      "fr": "Nova City d’ANANTA",
+      "es": "Nova City de ANANTA",
+      "pt-BR": "Nova City de ANANTA",
+      "zh-Hant": "ANANTA 新啟"
+    },
+    {
+      "en": "A sun-soaked coastal megacity where the ordinary and the supernatural share the same street — the first and, at launch, only playable city in ANANTA.",
+      "ja": "日差しあふれる沿岸の巨大都市。日常と超常が同じ通りに共存し、ANANTAのリリース時点で最初かつ唯一のプレイ可能都市です。",
+      "ko": "햇살 가득한 해안 거대 도시로 평범함과 초자연이 같은 거리에 공존합니다. ANANTA 출시 시점 최초이자 유일한 플레이 도시입니다.",
+      "de": "Eine sonnige Küstenmetropole, in der Alltag und Übernatürliches dieselben Straßen teilen – zum Launch die erste und einzige spielbare Stadt in ANANTA.",
+      "fr": "Une mégapole côtière ensoleillée où quotidien et surnaturel partagent les mêmes rues : la première et seule ville jouable au lancement d’ANANTA.",
+      "es": "Una megaciudad costera bañada por el sol donde lo cotidiano y lo sobrenatural comparten calle: la primera y única ciudad jugable en el lanzamiento.",
+      "pt-BR": "Uma megacidade costeira ensolarada onde o cotidiano e o sobrenatural compartilham a mesma rua — a primeira e única cidade jogável no lançamento.",
+      "zh-Hant": "陽光普照的濱海巨型城市，日常與超常現象共享同一條街道；是 ANANTA 上市時首座且唯一可遊玩的城市。"
+    },
+    {
+      "en": "Manhattan-scale",
+      "ja": "マンハッタン級の規模",
+      "ko": "맨해튼 규모",
+      "de": "Manhattan-groß",
+      "fr": "Échelle Manhattan",
+      "es": "Escala Manhattan",
+      "pt-BR": "Escala de Manhattan",
+      "zh-Hant": "曼哈頓等級規模"
+    },
+    {
+      "en": "Official name",
+      "ja": "正式名称",
+      "ko": "공식 명칭",
+      "de": "Offizieller Name",
+      "fr": "Nom officiel",
+      "es": "Nombre oficial",
+      "pt-BR": "Nome oficial",
+      "zh-Hant": "正式名稱"
+    },
+    {
+      "en": "Scale",
+      "ja": "規模",
+      "ko": "규모",
+      "de": "Größe",
+      "fr": "Échelle",
+      "es": "Escala",
+      "pt-BR": "Escala",
+      "zh-Hant": "規模"
+    },
+    {
+      "en": "Roughly Manhattan",
+      "ja": "おおよそマンハッタン級",
+      "ko": "대략 맨해튼 크기",
+      "de": "Etwa Manhattan-Größe",
+      "fr": "Environ la taille de Manhattan",
+      "es": "Aproximadamente del tamaño de Manhattan",
+      "pt-BR": "Quase do tamanho de Manhattan",
+      "zh-Hant": "約曼哈頓大小"
+    },
+    {
+      "en": "Japanese / East Asian",
+      "ja": "日本／東アジア風",
+      "ko": "일본/동아시아풍",
+      "de": "Japanisch / ostasiatisch",
+      "fr": "Japonais / est-asiatique",
+      "es": "Japonés / asiático oriental",
+      "pt-BR": "Japonês / leste-asiático",
+      "zh-Hant": "日式／東亞風格"
+    },
+    {
+      "en": "Day–night",
+      "ja": "昼夜",
+      "ko": "주야",
+      "de": "Tag/Nacht",
+      "fr": "Jour-nuit",
+      "es": "Día-noche",
+      "pt-BR": "Dia-noite",
+      "zh-Hant": "日夜"
+    },
+    {
+      "en": "Full cycle",
+      "ja": "フルサイクル",
+      "ko": "전체 순환",
+      "de": "Vollständiger Zyklus",
+      "fr": "Cycle complet",
+      "es": "Ciclo completo",
+      "pt-BR": "Ciclo completo",
+      "zh-Hant": "完整循環"
+    },
+    {
+      "en": "Metro, road, parkour",
+      "ja": "地下鉄、車、パルクール",
+      "ko": "지하철, 도로, 파쿠르",
+      "de": "U-Bahn, Straßen, Parkour",
+      "fr": "Métro, route, parkour",
+      "es": "Metro, carretera, parkour",
+      "pt-BR": "Metrô, estradas, parkour",
+      "zh-Hant": "地鐵、道路、跑酷"
+    },
+    {
+      "en": "Design &amp; inspiration",
+      "ja": "デザインとインスピレーション",
+      "ko": "디자인과 영감",
+      "de": "Design &amp; Inspiration",
+      "fr": "Design et inspiration",
+      "es": "Diseño e inspiración",
+      "pt-BR": "Design e inspiração",
+      "zh-Hant": "設計與靈感"
+    },
+    {
+      "en": "Community district breakdown",
+      "ja": "コミュニティによる地区分類",
+      "ko": "커뮤니티 구역 분류",
+      "de": "Community-Bezirksübersicht",
+      "fr": "Découpage communautaire des quartiers",
+      "es": "Desglose comunitario de distritos",
+      "pt-BR": "Divisão comunitária de distritos",
+      "zh-Hant": "社群分區整理"
+    },
+    {
+      "en": "Notable locations",
+      "ja": "主な場所",
+      "ko": "주요 장소",
+      "de": "Bekannte Orte",
+      "fr": "Lieux notables",
+      "es": "Lugares destacados",
+      "pt-BR": "Locais notáveis",
+      "zh-Hant": "重要地點"
+    },
+    {
+      "en": "Factions in the city",
+      "ja": "市内の組織",
+      "ko": "도시의 세력",
+      "de": "Fraktionen in der Stadt",
+      "fr": "Factions dans la ville",
+      "es": "Facciones de la ciudad",
+      "pt-BR": "Facções na cidade",
+      "zh-Hant": "城市中的陣營"
+    },
+    {
+      "en": "In-universe tourism description",
+      "ja": "作中の観光案内",
+      "ko": "세계관 내 관광 설명",
+      "de": "Tourismusbeschreibung im Spiel",
+      "fr": "Description touristique dans l’univers",
+      "es": "Descripción turística dentro del juego",
+      "pt-BR": "Descrição de turismo no universo",
+      "zh-Hant": "遊戲內觀光描述"
+    },
+    {
+      "en": "<strong>Nova City</strong>, officially <strong>Nova Inception Urbs</strong>, is the first city in ANANTA. It is a large modern coastal metropolis inspired by Japanese and broader East Asian urban design, with dense high-rises, neon-lit streets, beaches, parks, amusement facilities and industrial zones. The city runs on a full day–night cycle and is populated by civilians, Espers, rival factions and Chaos-affected threats.",
+      "ja": "<strong>新啓</strong>（正式名称 <strong>Nova Inception Urbs</strong>）はANANTA最初の都市です。日本を含む東アジアの都市デザインに着想を得た巨大な近代沿岸都市で、高層ビル、ネオン街、ビーチ、公園、アミューズメント施設、工業地帯が密集します。昼夜フルサイクルで進行し、市民、エスパー、敵対組織、カオスの影響を受けた脅威が共存します。",
+      "ko": "<strong>신계</strong>(공식 명칭 <strong>Nova Inception Urbs</strong>)는 ANANTA의 첫 도시입니다. 일본을 비롯한 동아시아 도시 디자인에서 영감을 받은 거대한 현대 해안 대도시로, 빽빽한 고층 빌딩, 네온 거리, 해변, 공원, 놀이 시설, 산업 지대가 있습니다. 전체 주야 순환이 적용되며 시민, 에스퍼, 경쟁 세력, 카오스 위협이 함께합니다.",
+      "de": "<strong>Nova City</strong>, offiziell <strong>Nova Inception Urbs</strong>, ist die erste Stadt in ANANTA. Die große moderne Küstenmetropole ist von japanischer und ostasiatischer Stadtgestaltung inspiriert und bietet dichte Hochhäuser, Neonstraßen, Strände, Parks, Vergnügungsanlagen und Industriezonen. Ein vollständiger Tag-Nacht-Zyklus belebt sie mit Zivilisten, Espers, rivalisierenden Fraktionen und Chaos-Bedrohungen.",
+      "fr": "<strong>Nova City</strong>, officiellement <strong>Nova Inception Urbs</strong>, est la première ville d’ANANTA. Grande métropole côtière moderne inspirée de l’urbanisme japonais et est-asiatique, elle mêle tours denses, rues néon, plages, parcs, équipements de loisirs et zones industrielles. Son cycle jour-nuit complet est peuplé de civils, d’Espers, de factions rivales et de menaces liées au Chaos.",
+      "es": "<strong>Nova City</strong>, oficialmente <strong>Nova Inception Urbs</strong>, es la primera ciudad de ANANTA. Es una gran metrópolis costera moderna inspirada en el urbanismo japonés y asiático oriental, con rascacielos densos, calles de neón, playas, parques, instalaciones de ocio y zonas industriales. Tiene ciclo completo de día y noche y está habitada por civiles, Espers, facciones rivales y amenazas del Chaos.",
+      "pt-BR": "<strong>Nova City</strong>, oficialmente <strong>Nova Inception Urbs</strong>, é a primeira cidade de ANANTA. É uma grande metrópole costeira moderna inspirada no urbanismo japonês e leste-asiático, com arranha-céus densos, ruas de neon, praias, parques, lazer e zonas industriais. Tem ciclo completo de dia e noite e é habitada por civis, Espers, facções rivais e ameaças do Chaos.",
+      "zh-Hant": "<strong>新啟</strong>，正式名稱為 <strong>Nova Inception Urbs</strong>，是 ANANTA 的第一座城市。這是受日本與東亞城市設計啟發的大型現代濱海大都會，擁有密集高樓、霓虹街道、海灘、公園、遊樂設施與工業區。城市具備完整日夜循環，並有平民、異能者、敵對陣營與受混厄影響的威脅共存。"
+    },
+    {
+      "en": "Official material describes a vibrant, sun-soaked coastal hub where the mundane and the supernatural coexist. Several major organisations — the <a class=\"inline\" href=\"../factions.html\">ACD</a>, the NCCA, Cat Express and Eonbug — control different aspects of city life and hold a complex balance of power.",
+      "ja": "公式資料では、日常と超常が共存する活気あふれる海辺の拠点として描かれます。<a class=\"inline\" href=\"../factions.html\">ACD</a>、NCCA、Cat Express、Eonbugといった主要組織が都市生活の各側面を握り、複雑な勢力均衡を形成しています。",
+      "ko": "공식 자료는 평범함과 초자연이 공존하는 활기차고 햇살 가득한 해안 거점을 묘사합니다. <a class=\"inline\" href=\"../factions.html\">ACD</a>, NCCA, Cat Express, Eonbug 등 주요 조직이 도시 생활의 각 영역을 통제하며 복잡한 권력 균형을 이룹니다.",
+      "de": "Offizielles Material beschreibt ein lebendiges, sonniges Küstenzentrum, in dem Alltag und Übernatürliches koexistieren. Mehrere große Organisationen – die <a class=\"inline\" href=\"../factions.html\">ACD</a>, NCCA, Cat Express und Eonbug – kontrollieren verschiedene Bereiche des Stadtlebens und halten ein komplexes Machtgleichgewicht.",
+      "fr": "Les documents officiels décrivent un pôle côtier vibrant et ensoleillé où quotidien et surnaturel coexistent. Plusieurs organisations majeures — l’<a class=\"inline\" href=\"../factions.html\">ACD</a>, la NCCA, Cat Express et Eonbug — contrôlent différents aspects de la ville et entretiennent un équilibre de pouvoir complexe.",
+      "es": "El material oficial describe un vibrante centro costero bañado por el sol donde lo cotidiano y lo sobrenatural coexisten. Varias organizaciones importantes —la <a class=\"inline\" href=\"../factions.html\">ACD</a>, la NCCA, Cat Express y Eonbug— controlan distintos aspectos de la vida urbana y mantienen un complejo equilibrio de poder.",
+      "pt-BR": "O material oficial descreve um centro costeiro vibrante e ensolarado onde o cotidiano e o sobrenatural coexistem. Várias organizações importantes — a <a class=\"inline\" href=\"../factions.html\">ACD</a>, a NCCA, a Cat Express e a Eonbug — controlam aspectos diferentes da cidade e mantêm um equilíbrio de poder complexo.",
+      "zh-Hant": "官方資料將其描繪成活力充沛、陽光普照的濱海樞紐，日常與超常現象共存。<a class=\"inline\" href=\"../factions.html\">ACD</a>、NCCA、藍貓物流 與 Eonbug 等主要組織掌控城市生活的不同層面，形成複雜的權力平衡。"
+    },
+    {
+      "en": "The city’s Chaos phenomenon has created a persistent security crisis. It led to the formation and later restructuring of the ACD and empowered criminal gangs such as the Black Metal Crew and Malice, who exploit Chaos for their own ends.",
+      "ja": "市内のカオス現象は恒常的な治安危機を生み、ACDの結成とその後の再編につながりました。また、Black Metal CrewやMaliceといった犯罪組織がカオスを私利のために利用し、力を持っています。",
+      "ko": "도시의 카오스 현상은 지속적인 안보 위기를 만들었고, ACD 결성과 이후 재편으로 이어졌습니다. Black Metal Crew, Malice 같은 범죄 조직은 카오스를 자신들의 목적에 이용하며 세력을 키웠습니다.",
+      "de": "Das Chaos-Phänomen der Stadt hat eine anhaltende Sicherheitskrise ausgelöst. Es führte zur Gründung und späteren Umstrukturierung der ACD und stärkte kriminelle Banden wie Black Metal Crew und Malice, die Chaos für eigene Zwecke nutzen.",
+      "fr": "Le phénomène Chaos de la ville a créé une crise sécuritaire persistante. Il a conduit à la formation puis à la restructuration de l’ACD et renforcé des gangs criminels comme Black Metal Crew et Malice, qui exploitent le Chaos à leurs propres fins.",
+      "es": "El fenómeno Chaos de la ciudad ha creado una crisis de seguridad persistente. Llevó a la formación y posterior reestructuración de la ACD y fortaleció a bandas criminales como Black Metal Crew y Malice, que explotan Chaos para sus propios fines.",
+      "pt-BR": "O fenômeno Chaos da cidade criou uma crise de segurança persistente. Ele levou à formação e depois à reestruturação da ACD e fortaleceu gangues como Black Metal Crew e Malice, que exploram o Chaos para fins próprios.",
+      "zh-Hant": "城市中的混厄現象造成長期治安危機，促成 ACD 成立與後續改組，也讓 Black Metal Crew、Malice 等犯罪幫派藉由混厄擴張勢力。"
+    },
+    {
+      "en": "Why Chaos matters here",
+      "ja": "ここでカオスが重要な理由",
+      "ko": "이곳에서 카오스가 중요한 이유",
+      "de": "Warum Chaos hier wichtig ist",
+      "fr": "Pourquoi le Chaos compte ici",
+      "es": "Por qué importa Chaos aquí",
+      "pt-BR": "Por que o Chaos importa aqui",
+      "zh-Hant": "混厄為何在這裡重要"
+    },
+    {
+      "en": "Chaos is the supernatural force at the centre of ANANTA’s world. Nova City is where it is concentrated, which is why the story happens here and why the ACD exists. Read the <a class=\"inline\" href=\"../factions.html\">factions overview</a> for the organisations built around it.",
+      "ja": "カオスはANANTAの世界の中心にある超常的な力です。新啓に集中しているため物語がここで展開し、ACDが存在します。カオスを軸にした組織については<a class=\"inline\" href=\"../factions.html\">組織一覧</a>をご覧ください。",
+      "ko": "카오스는 ANANTA 세계의 중심에 있는 초자연적 힘입니다. 신계에 집중되어 있기에 이곳에서 이야기가 벌어지고 ACD가 존재합니다. 카오스를 중심으로 형성된 조직은 <a class=\"inline\" href=\"../factions.html\">세력 개요</a>에서 확인하세요.",
+      "de": "Chaos ist die übernatürliche Kraft im Zentrum der ANANTA-Welt. In Nova City ist sie konzentriert – deshalb spielt die Geschichte hier und existiert die ACD. Die <a class=\"inline\" href=\"../factions.html\">Fraktionsübersicht</a> zeigt die darum entstandenen Organisationen.",
+      "fr": "Le Chaos est la force surnaturelle au centre de l’univers d’ANANTA. Il est concentré à Nova City, ce qui explique que l’histoire s’y déroule et que l’ACD existe. Lisez la <a class=\"inline\" href=\"../factions.html\">présentation des factions</a> pour découvrir les organisations construites autour.",
+      "es": "Chaos es la fuerza sobrenatural central del mundo de ANANTA. Se concentra en Nova City, por eso la historia ocurre aquí y existe la ACD. Lee el <a class=\"inline\" href=\"../factions.html\">resumen de facciones</a> para conocer las organizaciones formadas a su alrededor.",
+      "pt-BR": "O Chaos é a força sobrenatural no centro do mundo de ANANTA. Ele se concentra em Nova City, razão pela qual a história acontece aqui e a ACD existe. Leia a <a class=\"inline\" href=\"../factions.html\">visão geral das facções</a> para as organizações formadas ao redor.",
+      "zh-Hant": "混厄是 ANANTA 世界核心的超常力量。它集中在新啟，因此故事在此發生，ACD 也因此存在。可閱讀<a class=\"inline\" href=\"../factions.html\">陣營總覽</a>了解圍繞它形成的組織。"
+    },
+    {
+      "en": "Nova City draws heavily on Japanese and East Asian urban aesthetics. Its scale is described as massive, with vertical layers that include rooftops, mid-level walkways and ground-level streets. Architecture mixes modern skyscrapers with lower residential buildings, street markets and waterfront zones.",
+      "ja": "新啓は日本と東アジアの都市美学を強く取り入れています。屋上、中層の歩行者通路、地上の街路を含む垂直レイヤーを持つ巨大な規模とされ、近代的な高層ビル、低層住宅、市場、水辺の地区が混在します。",
+      "ko": "신계는 일본과 동아시아 도시 미학을 크게 반영합니다. 옥상, 중층 보행로, 지상 거리를 포함하는 수직적 층위의 거대한 규모로 묘사되며, 현대 고층 빌딩, 저층 주거 건물, 시장, 수변 구역이 섞여 있습니다.",
+      "de": "Nova City greift stark auf japanische und ostasiatische Stadtästhetik zurück. Sie ist massiv und besitzt vertikale Ebenen aus Dächern, mittleren Gehwegen und Straßen. Moderne Wolkenkratzer mischen sich mit niedrigeren Wohnhäusern, Straßenmärkten und Uferzonen.",
+      "fr": "Nova City s’inspire fortement de l’esthétique urbaine japonaise et est-asiatique. Son échelle est massive, avec des strates verticales : toits, passerelles intermédiaires et rues au sol. L’architecture mêle gratte-ciel modernes, logements bas, marchés de rue et zones portuaires.",
+      "es": "Nova City recurre mucho a la estética urbana japonesa y asiática oriental. Su escala es masiva, con capas verticales de tejados, pasarelas intermedias y calles a nivel de suelo. La arquitectura mezcla rascacielos modernos con viviendas bajas, mercados callejeros y zonas costeras.",
+      "pt-BR": "Nova City usa fortemente a estética urbana japonesa e leste-asiática. Sua escala é massiva, com camadas verticais de telhados, passarelas intermediárias e ruas no térreo. A arquitetura mistura arranha-céus modernos a prédios residenciais baixos, mercados de rua e zonas à beira-mar.",
+      "zh-Hant": "新啟大量取材自日本與東亞城市美學，規模龐大，具備屋頂、中層步道與地面街道等垂直層次。建築混合現代摩天大樓、低層住宅、街頭市場與濱水區。"
+    },
+    {
+      "en": "A city with a full day–night cycle changes how you read it: the same street feels different under neon at night, and this is one of the strongest visual hooks in the official trailers. Future updates are reported to add cities inspired by European and American designs, but Nova City is the sole playable location at launch.",
+      "ja": "昼夜フルサイクルによって街の見え方は変化し、同じ通りも夜のネオンの下では異なる印象になります。これは公式トレイラーで最も強い視覚的魅力の1つです。将来のアップデートでは欧米のデザインに着想を得た都市も追加されると報じられていますが、リリース時のプレイ可能場所は新啓のみです。",
+      "ko": "전체 주야 순환은 도시를 읽는 방식을 바꿉니다. 같은 거리도 밤 네온 아래에서는 다르게 느껴지며, 이는 공식 트레일러의 가장 강력한 시각적 매력 중 하나입니다. 향후 업데이트에서 유럽과 미국 디자인에서 영감을 받은 도시가 추가될 것으로 보도되었지만, 출시 시 플레이 가능한 장소는 신계뿐입니다.",
+      "de": "Ein vollständiger Tag-Nacht-Zyklus verändert die Wahrnehmung: Dieselbe Straße wirkt nachts im Neon anders – einer der stärksten visuellen Reize der offiziellen Trailer. Zukünftige Updates sollen von Europa und Amerika inspirierte Städte ergänzen, doch zum Launch ist Nova City der einzige spielbare Ort.",
+      "fr": "Le cycle jour-nuit complet change la lecture de la ville : une même rue semble différente sous les néons nocturnes, l’un des attraits visuels les plus forts des bandes-annonces. Des mises à jour futures ajouteraient des villes inspirées de l’Europe et des Amériques, mais Nova City est le seul lieu jouable au lancement.",
+      "es": "Un ciclo completo de día y noche cambia cómo se lee la ciudad: la misma calle se siente distinta bajo el neón nocturno, uno de los ganchos visuales más fuertes de los tráilers oficiales. Se informa que futuras actualizaciones añadirán ciudades inspiradas en Europa y América, pero Nova City es el único lugar jugable en el lanzamiento.",
+      "pt-BR": "Um ciclo completo de dia e noite muda a leitura da cidade: a mesma rua parece diferente sob o neon noturno, um dos maiores atrativos visuais dos trailers oficiais. Atualizações futuras devem adicionar cidades inspiradas na Europa e nas Américas, mas Nova City é o único local jogável no lançamento.",
+      "zh-Hant": "完整日夜循環會改變城市的觀感：同一條街在夜間霓虹下截然不同，這也是官方預告最強的視覺吸引力之一。據報未來更新會加入受歐美設計啟發的城市，但上市時唯一可遊玩地點是新啟。"
+    },
+    {
+      "en": "Two named areas make up the heart of the launch city, each with its own pace and landmarks.",
+      "ja": "リリース都市の中心をなす2つの命名エリアで、それぞれ異なるテンポとランドマークを持ちます。",
+      "ko": "출시 도시의 중심을 이루는 두 개의 명명된 지역으로, 각기 다른 속도와 랜드마크가 있습니다.",
+      "de": "Zwei benannte Gebiete bilden das Herz der Launch-Stadt, jedes mit eigenem Rhythmus und Wahrzeichen.",
+      "fr": "Deux zones nommées forment le cœur de la ville de lancement, chacune avec son rythme et ses monuments.",
+      "es": "Dos zonas con nombre forman el corazón de la ciudad de lanzamiento, cada una con su ritmo y monumentos.",
+      "pt-BR": "Duas áreas nomeadas formam o coração da cidade de lançamento, cada uma com ritmo e pontos próprios.",
+      "zh-Hant": "兩個已命名區域構成上市城市的核心，各有不同步調與地標。"
+    },
+    {
+      "en": "Official area 01",
+      "ja": "公式エリア01",
+      "ko": "공식 지역 01",
+      "de": "Offizielles Gebiet 01",
+      "fr": "Zone officielle 01",
+      "es": "Zona oficial 01",
+      "pt-BR": "Área oficial 01",
+      "zh-Hant": "官方區域 01"
+    },
+    {
+      "en": "Official area 02",
+      "ja": "公式エリア02",
+      "ko": "공식 지역 02",
+      "de": "Offizielles Gebiet 02",
+      "fr": "Zone officielle 02",
+      "es": "Zona oficial 02",
+      "pt-BR": "Área oficial 02",
+      "zh-Hant": "官方區域 02"
+    },
+    {
+      "en": "The local favourite: a bright, walkable core packed with places to meet, eat and people-watch, where even a first-time visitor is treated like a regular.",
+      "ja": "地元民に人気の、明るく歩きやすい中心部。待ち合わせ、食事、人間観察の場が詰まり、初めての訪問者でも常連のように迎えられます。",
+      "ko": "현지인이 좋아하는 밝고 걷기 좋은 중심가로, 만남·식사·사람 구경할 곳이 가득하며 첫 방문자도 단골처럼 대접받습니다.",
+      "de": "Der lokale Favorit: eine helle, begehbare Mitte voller Treffpunkte, Restaurants und Gelegenheiten zum Leutebeobachten, in der selbst Neulinge wie Stammgäste behandelt werden.",
+      "fr": "Le favori des habitants : un cœur lumineux et piétonnier rempli de lieux de rencontre, de restaurants et d’observation, où même un visiteur est traité comme un habitué.",
+      "es": "El favorito local: un centro luminoso y peatonal lleno de lugares para quedar, comer y observar a la gente, donde incluso un visitante primerizo es tratado como habitual.",
+      "pt-BR": "O favorito local: um centro claro e caminhável cheio de pontos para encontrar pessoas, comer e observar, onde até o visitante de primeira viagem é tratado como regular.",
+      "zh-Hant": "當地人最愛的明亮步行核心，匯集聚會、用餐與觀察人潮的地點；即使第一次來訪，也會被當成熟客對待。"
+    },
+    {
+      "en": "The wilder side of Nova City. Street racing and fight clubs take the place of tidy shopping streets — built for visitors who would rather take a risk.",
+      "ja": "新啓のより刺激的な側面。整ったショッピング街の代わりにストリートレースと格闘クラブが並び、危険を楽しみたい訪問者向けです。",
+      "ko": "신계의 더 거친 면. 정돈된 쇼핑가 대신 길거리 레이싱과 파이트 클럽이 자리하며 위험을 즐기는 방문자를 위해 만들어졌습니다.",
+      "de": "Die wildere Seite von Nova City. Straßenrennen und Fight Clubs ersetzen geordnete Einkaufsstraßen – für Besucher, die das Risiko suchen.",
+      "fr": "La face plus sauvage de Nova City. Courses de rue et clubs de combat remplacent les rues commerçantes ordonnées : pour les visiteurs qui préfèrent le risque.",
+      "es": "El lado más salvaje de Nova City. Carreras callejeras y clubes de lucha sustituyen a las ordenadas calles comerciales: para visitantes que prefieren arriesgar.",
+      "pt-BR": "O lado mais selvagem de Nova City. Corridas de rua e clubes de luta substituem as ruas de compras organizadas — para quem prefere arriscar.",
+      "zh-Hant": "新啟較狂野的一面。街頭賽車與格鬥俱樂部取代整齊的購物街道，適合願意冒險的訪客。"
+    },
+    {
+      "en": "Naming caveat",
+      "ja": "名称に関する注意",
+      "ko": "명칭 주의",
+      "de": "Namenshinweis",
+      "fr": "Avertissement sur les noms",
+      "es": "Aviso de nombres",
+      "pt-BR": "Ressalva sobre nomes",
+      "zh-Hant": "名稱提醒"
+    },
+    {
+      "en": "The district names below are <b>descriptive, not officially confirmed</b>. They come from community breakdowns of trailers and preview material. Landmark names in the table are used in community references.",
+      "ja": "以下の地区名は<b>説明用であり、公式確認されたものではありません</b>。トレイラーやプレビュー資料をコミュニティが分析した呼称です。表のランドマーク名もコミュニティ資料で使われている名称です。",
+      "ko": "아래 구역 이름은 <b>설명용이며 공식 확인되지 않았습니다</b>. 트레일러와 프리뷰 자료에 대한 커뮤니티 분석에서 유래했습니다. 표의 랜드마크 이름도 커뮤니티 참고 자료에서 사용됩니다.",
+      "de": "Die folgenden Bezirksnamen sind <b>beschreibend und nicht offiziell bestätigt</b>. Sie stammen aus Community-Analysen von Trailern und Vorschauen. Auch die Wahrzeichennamen der Tabelle werden in Community-Referenzen verwendet.",
+      "fr": "Les noms de quartiers ci-dessous sont <b>descriptifs et non confirmés officiellement</b>. Ils proviennent d’analyses communautaires des bandes-annonces et aperçus. Les noms de monuments du tableau sont ceux utilisés par la communauté.",
+      "es": "Los nombres de distrito siguientes son <b>descriptivos y no están confirmados oficialmente</b>. Proceden de análisis comunitarios de tráilers y material de avance. Los monumentos de la tabla se usan en referencias comunitarias.",
+      "pt-BR": "Os nomes de distritos abaixo são <b>descritivos e não confirmados oficialmente</b>. Vêm de análises da comunidade sobre trailers e prévias. Os nomes de pontos na tabela são usados em referências comunitárias.",
+      "zh-Hant": "以下分區名稱屬<b>描述性整理，未獲官方確認</b>，來自社群對預告與試玩資料的分析；表格中的地標名稱同樣是社群資料用名。"
+    },
+    {
+      "en": "Residential District (West Side)",
+      "ja": "住宅地区（西側）",
+      "ko": "주거 구역(서쪽)",
+      "de": "Wohnviertel (Westseite)",
+      "fr": "Quartier résidentiel (ouest)",
+      "es": "Distrito residencial (lado oeste)",
+      "pt-BR": "Distrito residencial (lado oeste)",
+      "zh-Hant": "住宅區（西側）"
+    },
+    {
+      "en": "The western side features lower-rise buildings and a relaxed, community-oriented atmosphere. Key landmarks include <strong>Paradox Plaza</strong>, a trendy streetwear-inspired social hub; a bridge connecting the island to the mainland; the first of two Marine Mechworks cargo ports; and a distinctive red <strong>Ferris wheel</strong> marking the boundary between the Residential and Commercial districts.",
+      "ja": "西側は低層建築が中心で、ゆったりとした地域密着の雰囲気があります。主要な場所には、ストリートウェア文化を反映した交流拠点<strong>Paradox Plaza</strong>、島と本土を結ぶ橋、2つあるMarine Mechworks貨物港の1つ目、住宅地区と商業地区の境界を示す特徴的な赤い<strong>観覧車</strong>があります。",
+      "ko": "서쪽은 저층 건물과 느긋한 지역 사회 분위기가 특징입니다. 주요 랜드마크로는 스트리트웨어에서 영감을 받은 소셜 허브 <strong>Paradox Plaza</strong>, 섬과 본토를 잇는 다리, 두 Marine Mechworks 화물항 중 첫 번째, 주거 구역과 상업 구역 경계를 표시하는 독특한 빨간 <strong>관람차</strong>가 있습니다.",
+      "de": "Im Westen gibt es niedrigere Gebäude und eine entspannte, gemeinschaftsorientierte Atmosphäre. Zu den Wahrzeichen gehören die <strong>Paradox Plaza</strong>, ein trendiger Streetwear-Treffpunkt; eine Brücke zum Festland; der erste von zwei Marine-Mechworks-Häfen; und ein markantes rotes <strong>Riesenrad</strong> an der Grenze zum Handelsviertel.",
+      "fr": "L’ouest présente des bâtiments plus bas et une ambiance détendue tournée vers la communauté. Parmi les repères : <strong>Paradox Plaza</strong>, lieu social inspiré du streetwear ; un pont reliant l’île au continent ; le premier des deux ports cargo Marine Mechworks ; et une <strong>grande roue</strong> rouge marquant la frontière avec le quartier commercial.",
+      "es": "El lado oeste tiene edificios más bajos y un ambiente relajado y comunitario. Destacan <strong>Paradox Plaza</strong>, un centro social inspirado en la moda urbana; un puente entre la isla y el continente; el primero de dos puertos de carga Marine Mechworks; y una <strong>noria</strong> roja que marca el límite con el distrito comercial.",
+      "pt-BR": "O lado oeste tem prédios mais baixos e atmosfera relaxada e comunitária. Os destaques são <strong>Paradox Plaza</strong>, um centro social inspirado no streetwear; uma ponte entre a ilha e o continente; o primeiro de dois portos de carga Marine Mechworks; e uma <strong>roda-gigante</strong> vermelha que marca a fronteira com o distrito comercial.",
+      "zh-Hant": "西側以低層建築為主，氛圍悠閒且重視鄰里。重要地標包括街頭服飾風格的社交中心 <strong>Paradox Plaza</strong>、連接島嶼與本土的橋樑、兩座 Marine Mechworks 貨運港中的第一座，以及標示住宅區與商業區邊界的紅色<strong>摩天輪</strong>。"
+    },
+    {
+      "en": "Commercial District (Central)",
+      "ja": "商業地区（中央）",
+      "ko": "상업 구역(중앙)",
+      "de": "Handelsviertel (Zentrum)",
+      "fr": "Quartier commercial (centre)",
+      "es": "Distrito comercial (centro)",
+      "pt-BR": "Distrito comercial (central)",
+      "zh-Hant": "商業區（中央）"
+    },
+    {
+      "en": "The central commercial zone is the most densely populated and the most prominent in official trailers. Landmarks include <strong>Union Square</strong> (one of the oldest completed areas, with heavy pedestrian traffic); <strong>Glimmergold</strong>, a market and entertainment complex with arcade machines; <strong>Flora Moon Park</strong>, a large green space with the beach to the south; and <strong>City Link</strong>, the largest metro station and the boundary with the Financial District.",
+      "ja": "中央の商業ゾーンは最も人口密度が高く、公式トレイラーでも目立つエリアです。ランドマークには、歩行者が多い古い完成エリアの1つ<strong>Union Square</strong>、アーケードのある市場・娯楽複合施設<strong>Glimmergold</strong>、南にビーチを望む大きな緑地<strong>Flora Moon Park</strong>、最大の地下鉄駅で金融地区との境界にある<strong>City Link</strong>があります。",
+      "ko": "중앙 상업 지대는 인구 밀도가 가장 높고 공식 트레일러에서 가장 두드러집니다. 랜드마크로는 보행자가 많은 오래된 완성 지역 <strong>Union Square</strong>, 아케이드가 있는 시장·엔터테인먼트 복합 시설 <strong>Glimmergold</strong>, 남쪽 해변과 연결된 대형 녹지 <strong>Flora Moon Park</strong>, 최대 지하철역이자 금융 구역 경계인 <strong>City Link</strong>가 있습니다.",
+      "de": "Die zentrale Handelszone ist am dichtesten besiedelt und in offiziellen Trailern am prominentesten. Zu den Wahrzeichen gehören der <strong>Union Square</strong>; <strong>Glimmergold</strong>, ein Markt- und Unterhaltungskomplex mit Spielautomaten; der <strong>Flora Moon Park</strong> mit Strand im Süden; und <strong>City Link</strong>, der größte U-Bahnhof an der Grenze zum Finanzviertel.",
+      "fr": "La zone commerciale centrale est la plus dense et la plus visible dans les bandes-annonces. Repères : <strong>Union Square</strong>, <strong>Glimmergold</strong>, complexe de marché et de loisirs avec bornes d’arcade ; <strong>Flora Moon Park</strong>, grand espace vert près de la plage au sud ; et <strong>City Link</strong>, plus grande station de métro à la frontière du quartier financier.",
+      "es": "La zona comercial central es la más densamente poblada y prominente en los tráilers. Incluye <strong>Union Square</strong>; <strong>Glimmergold</strong>, complejo de mercado y ocio con recreativas; <strong>Flora Moon Park</strong>, gran espacio verde con playa al sur; y <strong>City Link</strong>, la estación de metro más grande en el límite con el distrito financiero.",
+      "pt-BR": "A zona comercial central é a mais densamente povoada e a mais presente nos trailers. Os pontos incluem <strong>Union Square</strong>; <strong>Glimmergold</strong>, complexo de mercado e entretenimento com fliperamas; <strong>Flora Moon Park</strong>, grande área verde com praia ao sul; e <strong>City Link</strong>, a maior estação de metrô na fronteira com o distrito financeiro.",
+      "zh-Hant": "中央商業區人口最密集，也是官方預告中最顯眼的區域。地標包括歷史較久、人潮眾多的 <strong>Union Square</strong>；設有街機的市場娛樂複合設施 <strong>Glimmergold</strong>；南側鄰近海灘的大型綠地 <strong>Flora Moon Park</strong>；以及做為最大地鐵站和金融區邊界的 <strong>City Link</strong>。"
+    },
+    {
+      "en": "Financial District (East Side)",
+      "ja": "金融地区（東側）",
+      "ko": "금융 구역(동쪽)",
+      "de": "Finanzviertel (Ostseite)",
+      "fr": "Quartier financier (est)",
+      "es": "Distrito financiero (lado este)",
+      "pt-BR": "Distrito financeiro (lado leste)",
+      "zh-Hant": "金融區（東側）"
+    },
+    {
+      "en": "The eastern district holds Nova City’s tallest skyscrapers and corporate headquarters, including <strong>Saturn Tower</strong> and <strong>Aerie Bank</strong>, the city’s main financial institution.",
+      "ja": "東側の地区には<strong>Saturn Tower</strong>や、市の主要金融機関<strong>Aerie Bank</strong>を含む最高層ビルと企業本社が集まります。",
+      "ko": "동쪽 구역에는 <strong>Saturn Tower</strong>와 주요 금융 기관 <strong>Aerie Bank</strong>를 비롯한 도시 최고층 빌딩과 기업 본사가 있습니다.",
+      "de": "Im Osten stehen die höchsten Wolkenkratzer und Unternehmenssitze, darunter der <strong>Saturn Tower</strong> und die <strong>Aerie Bank</strong>, das wichtigste Finanzinstitut der Stadt.",
+      "fr": "Le quartier est rassemble les plus hauts gratte-ciel et sièges sociaux, dont la <strong>Saturn Tower</strong> et l’<strong>Aerie Bank</strong>, principale institution financière.",
+      "es": "El distrito oriental alberga los rascacielos más altos y sedes corporativas, como <strong>Saturn Tower</strong> y <strong>Aerie Bank</strong>, la principal institución financiera.",
+      "pt-BR": "O distrito leste tem os arranha-céus mais altos e sedes corporativas, incluindo a <strong>Saturn Tower</strong> e o <strong>Aerie Bank</strong>, principal instituição financeira.",
+      "zh-Hant": "東側區域擁有城市最高摩天大樓與企業總部，包括 <strong>Saturn Tower</strong> 和主要金融機構 <strong>Aerie Bank</strong>。"
+    },
+    {
+      "en": "Location",
+      "ja": "場所",
+      "ko": "장소",
+      "de": "Ort",
+      "fr": "Lieu",
+      "es": "Lugar",
+      "pt-BR": "Local",
+      "zh-Hant": "地點"
+    },
+    {
+      "en": "District",
+      "ja": "地区",
+      "ko": "구역",
+      "de": "Bezirk",
+      "fr": "Quartier",
+      "es": "Distrito",
+      "pt-BR": "Distrito",
+      "zh-Hant": "區域"
+    },
+    {
+      "en": "Description",
+      "ja": "説明",
+      "ko": "설명",
+      "de": "Beschreibung",
+      "fr": "Description",
+      "es": "Descripción",
+      "pt-BR": "Descrição",
+      "zh-Hant": "說明"
+    },
+    {
+      "en": "Residential",
+      "ja": "住宅地区",
+      "ko": "주거",
+      "de": "Wohnen",
+      "fr": "Résidentiel",
+      "es": "Residencial",
+      "pt-BR": "Residencial",
+      "zh-Hant": "住宅區"
+    },
+    {
+      "en": "Commercial",
+      "ja": "商業地区",
+      "ko": "상업",
+      "de": "Handel",
+      "fr": "Commercial",
+      "es": "Comercial",
+      "pt-BR": "Comercial",
+      "zh-Hant": "商業區"
+    },
+    {
+      "en": "Financial",
+      "ja": "金融地区",
+      "ko": "금융",
+      "de": "Finanzen",
+      "fr": "Financier",
+      "es": "Financiero",
+      "pt-BR": "Financeiro",
+      "zh-Hant": "金融區"
+    },
+    {
+      "en": "Commercial / Financial border",
+      "ja": "商業／金融地区の境界",
+      "ko": "상업/금융 경계",
+      "de": "Grenze Handel/Finanzen",
+      "fr": "Frontière commercial/financier",
+      "es": "Frontera comercial/financiera",
+      "pt-BR": "Fronteira comercial/financeira",
+      "zh-Hant": "商業／金融區交界"
+    },
+    {
+      "en": "Residential coast",
+      "ja": "住宅地区の沿岸",
+      "ko": "주거 해안",
+      "de": "Wohnküste",
+      "fr": "Côte résidentielle",
+      "es": "Costa residencial",
+      "pt-BR": "Costa residencial",
+      "zh-Hant": "住宅區海岸"
+    },
+    {
+      "en": "Trendy streetwear plaza and recreational hub.",
+      "ja": "トレンドのストリートウェア広場と娯楽拠点。",
+      "ko": "트렌디한 스트리트웨어 광장이자 여가 허브.",
+      "de": "Trendiger Streetwear-Platz und Freizeittreffpunkt.",
+      "fr": "Place streetwear tendance et pôle de loisirs.",
+      "es": "Plaza de moda urbana y centro recreativo.",
+      "pt-BR": "Praça de streetwear moderna e centro de lazer.",
+      "zh-Hant": "潮流街服廣場與娛樂中心。"
+    },
+    {
+      "en": "Oldest completed area; heavy foot traffic.",
+      "ja": "最も古い完成エリアの1つ。歩行者が多い。",
+      "ko": "가장 오래된 완성 지역 중 하나이며 유동 인구가 많음.",
+      "de": "Ältestes fertiggestelltes Gebiet; sehr hoher Fußgängerverkehr.",
+      "fr": "Zone achevée parmi les plus anciennes ; forte affluence piétonne.",
+      "es": "Una de las zonas terminadas más antiguas; mucho tránsito peatonal.",
+      "pt-BR": "Área concluída mais antiga; grande fluxo de pedestres.",
+      "zh-Hant": "最早完成的區域之一，行人眾多。"
+    },
+    {
+      "en": "Entertainment market with arcade machines.",
+      "ja": "アーケード機のある娯楽市場。",
+      "ko": "아케이드 기기가 있는 엔터테인먼트 시장.",
+      "de": "Unterhaltungsmarkt mit Spielautomaten.",
+      "fr": "Marché de loisirs avec bornes d’arcade.",
+      "es": "Mercado de entretenimiento con recreativas.",
+      "pt-BR": "Mercado de entretenimento com fliperamas.",
+      "zh-Hant": "設有街機的娛樂市場。"
+    },
+    {
+      "en": "Large green park; beach nearby.",
+      "ja": "大きな緑地公園。近くにビーチ。",
+      "ko": "대형 녹지 공원, 인근 해변.",
+      "de": "Großer grüner Park; Strand in der Nähe.",
+      "fr": "Grand parc vert ; plage à proximité.",
+      "es": "Gran parque verde; playa cercana.",
+      "pt-BR": "Grande parque verde; praia próxima.",
+      "zh-Hant": "大型綠色公園，鄰近海灘。"
+    },
+    {
+      "en": "Largest metro station and transit hub.",
+      "ja": "最大の地下鉄駅であり交通ハブ。",
+      "ko": "최대 지하철역이자 환승 허브.",
+      "de": "Größter U-Bahnhof und Verkehrsknoten.",
+      "fr": "Plus grande station de métro et pôle de transport.",
+      "es": "La estación de metro más grande y centro de transporte.",
+      "pt-BR": "Maior estação de metrô e centro de transporte.",
+      "zh-Hant": "最大地鐵站與交通樞紐。"
+    },
+    {
+      "en": "Major corporate landmark.",
+      "ja": "主要な企業ランドマーク。",
+      "ko": "주요 기업 랜드마크.",
+      "de": "Wichtiges Unternehmenswahrzeichen.",
+      "fr": "Grand repère corporatif.",
+      "es": "Importante monumento corporativo.",
+      "pt-BR": "Principal ponto corporativo.",
+      "zh-Hant": "重要企業地標。"
+    },
+    {
+      "en": "Primary banking institution.",
+      "ja": "主要銀行。",
+      "ko": "주요 은행 기관.",
+      "de": "Wichtigstes Bankinstitut.",
+      "fr": "Principale institution bancaire.",
+      "es": "Principal institución bancaria.",
+      "pt-BR": "Principal instituição bancária.",
+      "zh-Hant": "主要銀行機構。"
+    },
+    {
+      "en": "Cargo port; two locations on the island.",
+      "ja": "貨物港。島内に2か所ある。",
+      "ko": "화물항이며 섬에 두 곳이 있음.",
+      "de": "Frachthafen; zwei Standorte auf der Insel.",
+      "fr": "Port cargo ; deux sites sur l’île.",
+      "es": "Puerto de carga; dos ubicaciones en la isla.",
+      "pt-BR": "Porto de carga; dois locais na ilha.",
+      "zh-Hant": "貨運港，島上有兩處。"
+    },
+    {
+      "en": "Nova City has a metro system with multiple lines, all converging at <strong>City Link</strong>, the central transit hub. One line (the E line) is noted to run underground. The layout also supports vehicle travel, parkour traversal and character-specific movement — the Captain’s Chaos-based swinging and Taffy’s motorbike are the clearest examples.",
+      "ja": "新啓には複数路線の地下鉄があり、すべてが中央交通ハブの<strong>City Link</strong>に集まります。E線は地下を通るとされています。街の構造は車両移動、パルクール、キャラクター固有の移動手段にも対応し、キャプテンのカオスを使ったスイングやタフィーのバイクが代表例です。",
+      "ko": "신계에는 여러 노선의 지하철이 있으며 모두 중앙 환승 허브 <strong>City Link</strong>로 모입니다. E 노선은 지하로 운행한다고 알려졌습니다. 또한 차량 이동, 파쿠르, 캐릭터별 이동 방식을 지원하며 캡틴의 카오스 스윙과 타피의 오토바이가 대표적입니다.",
+      "de": "Nova City hat ein U-Bahn-System mit mehreren Linien, die alle am <strong>City Link</strong> zusammenlaufen. Eine Linie (E-Linie) verläuft unterirdisch. Das Layout unterstützt Fahrzeugfahrten, Parkour und charakterspezifische Bewegung – etwa Captains Chaos-Schwingen oder Taffys Motorrad.",
+      "fr": "Nova City possède un métro à plusieurs lignes convergeant toutes à <strong>City Link</strong>, le pôle central. La ligne E passerait en sous-sol. La ville prend aussi en charge les véhicules, le parkour et les déplacements propres aux personnages, comme le balancement Chaos du Captain ou la moto de Taffy.",
+      "es": "Nova City tiene metro de varias líneas que convergen en <strong>City Link</strong>, el centro principal. Una línea (la E) circula bajo tierra. El diseño también permite vehículos, parkour y movimientos específicos: el balanceo con Chaos del Captain y la moto de Taffy son los ejemplos más claros.",
+      "pt-BR": "Nova City tem metrô com várias linhas que convergem para o <strong>City Link</strong>, o centro central. Uma linha (a linha E) passa no subsolo. O layout também suporta veículos, parkour e movimentos específicos — o balanço de Chaos do Captain e a moto de Taffy são os exemplos mais claros.",
+      "zh-Hant": "新啟擁有多條地鐵線，全部匯集於中央交通樞紐 <strong>City Link</strong>；其中 E 線據稱行駛於地下。城市配置也支援載具移動、跑酷與角色專屬移動方式，最明顯的例子是隊長利用混厄擺盪，以及塔菲的摩托車。"
+    },
+    {
+      "en": "Factions operating in Nova City",
+      "ja": "新啓で活動する組織",
+      "ko": "신계에서 활동하는 세력",
+      "de": "In Nova City aktive Fraktionen",
+      "fr": "Factions actives à Nova City",
+      "es": "Facciones que operan en Nova City",
+      "pt-BR": "Facções em Nova City",
+      "zh-Hant": "在新啟運作的陣營"
+    },
+    {
+      "en": "<strong>Agencies:</strong> the ACD (struggling) and the NCCA (the official police, which absorbed Chaos-response duties). <strong>Major gangs:</strong> the Black Metal Crew and Malice. <strong>Other gangs:</strong> DK9 and the Swift Wind Biker Gang. <strong>Others:</strong> Cat Express (underground logistics) and Eonbug (shadowy tech operations). See the <a class=\"inline\" href=\"../factions.html\">Factions page</a> for profiles of each.",
+      "ja": "<strong>機関:</strong> ACD（苦境にある）とNCCA（カオス対応を引き継いだ公式警察）。<strong>主要ギャング:</strong> Black Metal CrewとMalice。<strong>その他のギャング:</strong> DK9とSwift Wind Biker Gang。<strong>その他:</strong> Cat Express（地下物流）とEonbug（謎の技術活動）。各プロフィールは<a class=\"inline\" href=\"../factions.html\">組織ページ</a>を参照。",
+      "ko": "<strong>기관:</strong> ACD(어려운 상황)와 NCCA(카오스 대응을 흡수한 공식 경찰). <strong>주요 갱단:</strong> Black Metal Crew, Malice. <strong>기타 갱단:</strong> DK9, Swift Wind Biker Gang. <strong>기타:</strong> Cat Express(지하 물류), Eonbug(그림자 기술 조직). 각 프로필은 <a class=\"inline\" href=\"../factions.html\">세력 페이지</a>에서 확인하세요.",
+      "de": "<strong>Behörden:</strong> die ACD (in Schwierigkeiten) und die NCCA (offizielle Polizei, die Chaos-Einsätze übernahm). <strong>Große Banden:</strong> Black Metal Crew und Malice. <strong>Weitere Banden:</strong> DK9 und Swift Wind Biker Gang. <strong>Sonstige:</strong> Cat Express (Untergrundlogistik) und Eonbug (geheime Tech-Operationen). Profile auf der <a class=\"inline\" href=\"../factions.html\">Fraktionsseite</a>.",
+      "fr": "<strong>Agences :</strong> l’ACD (en difficulté) et la NCCA (police officielle ayant repris la réponse au Chaos). <strong>Gangs majeurs :</strong> Black Metal Crew et Malice. <strong>Autres gangs :</strong> DK9 et Swift Wind Biker Gang. <strong>Autres :</strong> Cat Express (logistique clandestine) et Eonbug (technologie obscure). Voir la <a class=\"inline\" href=\"../factions.html\">page des factions</a>.",
+      "es": "<strong>Agencias:</strong> la ACD (en dificultades) y la NCCA (policía oficial que absorbió la respuesta a Chaos). <strong>Bandas principales:</strong> Black Metal Crew y Malice. <strong>Otras bandas:</strong> DK9 y Swift Wind Biker Gang. <strong>Otros:</strong> Cat Express (logística subterránea) y Eonbug (operaciones tecnológicas oscuras). Consulta la <a class=\"inline\" href=\"../factions.html\">página de facciones</a>.",
+      "pt-BR": "<strong>Agências:</strong> a ACD (em dificuldade) e a NCCA (polícia oficial que absorveu o combate ao Chaos). <strong>Gangues principais:</strong> Black Metal Crew e Malice. <strong>Outras gangues:</strong> DK9 e Swift Wind Biker Gang. <strong>Outros:</strong> Cat Express (logística subterrânea) e Eonbug (tecnologia secreta). Veja a <a class=\"inline\" href=\"../factions.html\">página de facções</a>.",
+      "zh-Hant": "<strong>機構：</strong>ACD（營運困難）與 NCCA（承接混厄應對職責的官方警察）。<strong>主要幫派：</strong>Black Metal Crew 與 Malice。<strong>其他幫派：</strong>DK9 與 Swift Wind Biker Gang。<strong>其他：</strong>藍貓物流（地下物流）與 Eonbug（神秘科技行動）。各組織簡介見<a class=\"inline\" href=\"../factions.html\">陣營頁</a>。"
+    },
+    {
+      "en": "“Welcome to Nova, the sun-soaked coastal hub that’s perfect for ditching winter! This city is electric — whether you’re street surfing in Paradox Plaza or pulling marathon gaming sessions at Glimmergold, there’s never a dull moment. And with humans and Chaos living side by side, you never know what crazy twists your adventure might take!”",
+      "ja": "「冬を忘れるのにぴったりな、日差しあふれる海辺の拠点、ノヴァへようこそ！この街は刺激にあふれ、Paradox Plazaでストリートサーフィンをしても、Glimmergoldでゲーム三昧のマラソンプレイをしても、退屈する瞬間はありません。人間とカオスが隣り合わせに暮らすこの街では、冒険がどんな奇想天外な展開を見せるか誰にもわかりません！」",
+      "ko": "“겨울을 벗어던지기 완벽한 햇살 가득 해안 거점, 노바에 오신 것을 환영합니다! 이 도시는 짜릿함으로 가득합니다. Paradox Plaza에서 스트리트 서핑을 하든, Glimmergold에서 마라톤 게임 세션을 즐기든 지루할 틈이 없죠. 인간과 카오스가 나란히 사는 곳이라 모험이 어떤 미친 전개로 이어질지 아무도 모릅니다!”",
+      "de": "„Willkommen in Nova, dem sonnigen Küstenzentrum, das perfekt ist, um den Winter hinter dir zu lassen! Diese Stadt ist elektrisierend – ob beim Street-Surfen auf der Paradox Plaza oder bei Marathon-Gaming-Sessions in Glimmergold, es wird nie langweilig. Und weil Menschen und Chaos Seite an Seite leben, weiß man nie, welche verrückten Wendungen das Abenteuer nimmt!“",
+      "fr": "« Bienvenue à Nova, le pôle côtier ensoleillé parfait pour fuir l’hiver ! Cette ville est électrique : que vous fassiez du street surf à Paradox Plaza ou des sessions de jeu marathon à Glimmergold, aucun moment n’est ennuyeux. Et avec les humains et le Chaos vivant côte à côte, impossible de savoir quels rebondissements votre aventure prendra ! »",
+      "es": "“¡Bienvenido a Nova, el centro costero bañado por el sol perfecto para escapar del invierno! Esta ciudad es eléctrica: ya sea haciendo street surfing en Paradox Plaza o maratones de juego en Glimmergold, nunca hay un momento aburrido. Y con humanos y Chaos conviviendo, ¡nunca sabes qué giros locos tomará tu aventura!”",
+      "pt-BR": "“Bem-vindo a Nova, o centro costeiro ensolarado perfeito para deixar o inverno para trás! Esta cidade é elétrica — seja surfando nas ruas na Paradox Plaza ou fazendo maratonas de jogos na Glimmergold, nunca há um momento sem graça. E com humanos e Chaos vivendo lado a lado, você nunca sabe que reviravoltas malucas sua aventura pode ter!”",
+      "zh-Hant": "「歡迎來到諾瓦，這座陽光普照、最適合擺脫寒冬的濱海樞紐！城市充滿電力——無論是在 Paradox Plaza 街頭衝浪，還是在 Glimmergold 挑戰馬拉松遊戲時光，都不會無聊。人類與混厄比鄰而居，你永遠不知道冒險會出現什麼瘋狂轉折！」"
+    },
+    {
+      "en": "— Nova City Tourism Board, ANANTA Official Preview",
+      "ja": "— 新啓観光局、ANANTA公式プレビュー",
+      "ko": "— 신계 관광청, ANANTA 공식 프리뷰",
+      "de": "— Fremdenverkehrsamt von Nova City, offizieller ANANTA-Vorschau",
+      "fr": "— Office du tourisme de Nova City, aperçu officiel d’ANANTA",
+      "es": "— Oficina de Turismo de Nova City, avance oficial de ANANTA",
+      "pt-BR": "— Conselho de Turismo de Nova City, prévia oficial de ANANTA",
+      "zh-Hant": "— 新啟觀光局，ANANTA 官方預覽"
+    },
+    {
+      "en": "For a compact overview of confirmed districts and landmarks, see the <a class=\"inline\" href=\"../map.html\">ANANTA map and city index</a>.",
+      "ja": "確認済みの地区とランドマークをコンパクトにまとめた<a class=\"inline\" href=\"../map.html\">ANANTAマップ＆都市インデックス</a>も参照してください。",
+      "ko": "확인된 구역과 랜드마크를 간단히 보려면 <a class=\"inline\" href=\"../map.html\">ANANTA 지도 및 도시 색인</a>을 확인하세요.",
+      "de": "Eine kompakte Übersicht der bestätigten Viertel und Wahrzeichen bietet die <a class=\"inline\" href=\"../map.html\">ANANTA-Karte mit Stadtindex</a>.",
+      "fr": "Pour un aperçu compact des quartiers et monuments confirmés, consultez la <a class=\"inline\" href=\"../map.html\">carte ANANTA et l’index des villes</a>.",
+      "es": "Para un resumen compacto de distritos y lugares confirmados, consulta el <a class=\"inline\" href=\"../map.html\">mapa de ANANTA y el índice de ciudades</a>.",
+      "pt-BR": "Para uma visão compacta dos distritos e pontos confirmados, veja o <a class=\"inline\" href=\"../map.html\">mapa da ANANTA e índice de cidades</a>.",
+      "zh-Hant": "若要快速瀏覽已確認的區域與地標，可查看<a class=\"inline\" href=\"../map.html\">ANANTA 地圖與城市索引</a>。"
+    },
+    {
+      "en": "The official <a class=\"inline\" href=\"../roaming-guide.html\">Nova Roaming Guide</a> highlights six leisure, vehicle-service, nightlife and shopping stops, from Zero Gravity to Qianjitiao Shopping Street.",
+      "ja": "公式<a class=\"inline\" href=\"../roaming-guide.html\">新啓漫游ガイド</a>では、Zero GravityからQianjitiao Shopping Streetまで、レジャー、車両サービス、ナイトライフ、買い物の6スポットを紹介しています。",
+      "ko": "공식 <a class=\"inline\" href=\"../roaming-guide.html\">신계 로밍 가이드</a>는 Zero Gravity부터 Qianjitiao Shopping Street까지 여가, 차량 서비스, 나이트라이프, 쇼핑 명소 6곳을 소개합니다.",
+      "de": "Der offizielle <a class=\"inline\" href=\"../roaming-guide.html\">Nova-Roaming-Guide</a> stellt sechs Freizeit-, Fahrzeug-, Nachtleben- und Shopping-Stopps vor, von Zero Gravity bis zur Qianjitiao Shopping Street.",
+      "fr": "Le <a class=\"inline\" href=\"../roaming-guide.html\">guide balade officiel de Nova</a> met en avant six lieux de loisirs, service automobile, nuit et shopping, de Zero Gravity à Qianjitiao Shopping Street.",
+      "es": "La <a class=\"inline\" href=\"../roaming-guide.html\">guía oficial para recorrer Nova</a> destaca seis paradas de ocio, servicio automotriz, vida nocturna y compras, de Zero Gravity a Qianjitiao Shopping Street.",
+      "pt-BR": "O <a class=\"inline\" href=\"../roaming-guide.html\">guia oficial de passeios por Nova</a> destaca seis paradas de lazer, serviço automotivo, vida noturna e compras, de Zero Gravity à Qianjitiao Shopping Street.",
+      "zh-Hant": "官方<a class=\"inline\" href=\"../roaming-guide.html\">《新啟漫遊指南》</a>精選六個休閒、車輛服務、夜生活與購物地點，從零重力到千集條商業街。"
+    }
   ]
 }

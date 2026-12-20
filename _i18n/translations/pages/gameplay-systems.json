@@ -320,6 +320,16 @@
       "zh-Hant": "NPC 有各自的作息，市民可以被拍照、動物可以被撫摸，電影院與咖啡廳等社交空間也是地圖的一部分。與市民成為朋友，甚至可能增加加入隊伍的成員。"
     },
     {
+      "en": "Named leisure, vehicle, nightlife and shopping locations are collected in the <a class=\"inline\" href=\"../roaming-guide.html\">Nova Roaming Guide</a>, though their unlock conditions and release-version activities remain unconfirmed.",
+      "ja": "レジャー、車両、ナイトライフ、買い物の個別スポットは<a class=\"inline\" href=\"../roaming-guide.html\">新啓漫游ガイド</a>にまとめられています。ただし解放条件や製品版での内容は未確認です。",
+      "ko": "주요 여가, 차량, 나이트라이프, 쇼핑 장소는 <a class=\"inline\" href=\"../roaming-guide.html\">신계 로밍 가이드</a>에 모여 있습니다. 다만 해금 조건과 정식 버전 활동은 아직 확인되지 않았습니다.",
+      "de": "Benannte Freizeit-, Fahrzeug-, Nachtleben- und Shopping-Orte sammelt der <a class=\"inline\" href=\"../roaming-guide.html\">Nova-Roaming-Guide</a>; Freischaltbedingungen und Release-Inhalte bleiben unbestätigt.",
+      "fr": "Les lieux nommés de loisirs, véhicules, nuit et shopping sont réunis dans le <a class=\"inline\" href=\"../roaming-guide.html\">guide balade de Nova</a>, mais leurs conditions de déblocage et activités finales ne sont pas confirmées.",
+      "es": "Las ubicaciones nombradas de ocio, vehículos, vida nocturna y compras se reúnen en la <a class=\"inline\" href=\"../roaming-guide.html\">guía para recorrer Nova</a>; sus requisitos de desbloqueo y actividades finales siguen sin confirmarse.",
+      "pt-BR": "Locais nomeados de lazer, veículos, vida noturna e compras estão reunidos no <a class=\"inline\" href=\"../roaming-guide.html\">guia de passeios por Nova</a>, embora condições de desbloqueio e atividades na versão final não estejam confirmadas.",
+      "zh-Hant": "具名的休閒、車輛、夜生活與購物地點整理在<a class=\"inline\" href=\"../roaming-guide.html\">《新啟漫遊指南》</a>中；其解鎖條件與正式版活動內容仍未確認。"
+    },
+    {
       "en": "Chaos incidents interrupt this ordinary rhythm with everything from animated graffiti and runaway objects to large supernatural threats.",
       "ja": "カオス事件は、動く落書きや暴走する物体から大型の超常的脅威まで、この日常のリズムを妨げます。",
       "ko": "카오스 사건은 살아 움직이는 낙서와 폭주하는 물체부터 대형 초자연적 위협까지 이 평범한 리듬을 방해합니다.",
@@ -328,6 +338,16 @@
       "es": "Los incidentes de Chaos interrumpen este ritmo cotidiano con grafitis animados, objetos descontrolados y grandes amenazas sobrenaturales.",
       "pt-BR": "Incidentes de Chaos interrompem esse ritmo com grafites animados, objetos descontrolados e grandes ameaças sobrenaturais.",
       "zh-Hant": "混厄事件會打斷日常節奏，範圍從會動的塗鴉、失控物品，到大型超常威脅都有可能。"
+    },
+    {
+      "en": "For the worldbuilding terms behind these encounters, open the <a class=\"inline\" href=\"../chaos-archive.html\">Chaos Archive</a>. Specific spawn rules, scaling and rewards are not yet confirmed.",
+      "ja": "こうした遭遇の背景にある世界設定用語は<a class=\"inline\" href=\"../chaos-archive.html\">混厄アーカイブ</a>で確認できます。発生ルール、難易度変化、報酬はまだ未確認です。",
+      "ko": "이러한 조우의 세계관 용어는 <a class=\"inline\" href=\"../chaos-archive.html\">혼돈 아카이브</a>에서 확인할 수 있습니다. 구체적인 생성 규칙, 난이도 스케일링, 보상은 아직 확인되지 않았습니다.",
+      "de": "Die Hintergrundbegriffe zu diesen Begegnungen finden sich im <a class=\"inline\" href=\"../chaos-archive.html\">Chaos-Archiv</a>. Konkrete Spawn-Regeln, Skalierung und Belohnungen sind noch nicht bestätigt.",
+      "fr": "Le vocabulaire narratif de ces rencontres se trouve dans les <a class=\"inline\" href=\"../chaos-archive.html\">archives du Chaos</a>. Les règles d’apparition, l’évolution de difficulté et les récompenses ne sont pas encore confirmées.",
+      "es": "El vocabulario de mundo detrás de estos encuentros está en el <a class=\"inline\" href=\"../chaos-archive.html\">Archivo del Caos</a>. Las reglas de aparición, la escalada y las recompensas aún no están confirmadas.",
+      "pt-BR": "Os termos de mundo por trás desses encontros estão no <a class=\"inline\" href=\"../chaos-archive.html\">Arquivo do Caos</a>. Regras de surgimento, escalonamento e recompensas ainda não foram confirmados.",
+      "zh-Hant": "這些遭遇背後的世界觀術語可見<a class=\"inline\" href=\"../chaos-archive.html\">《混厄檔案》</a>；具體刷新規則、難度成長與獎勵尚未確認。"
     },
     {
       "en": "Complete the opening mission and learn one vertical route.",

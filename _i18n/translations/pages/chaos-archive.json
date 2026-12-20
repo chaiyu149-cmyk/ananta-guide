@@ -1,0 +1,62 @@
+{
+  "source": "chaos-archive.html",
+  "meta": {
+    "en": {
+      "title": "ANANTA Chaos Archive — Chaos Types, Spaces & ACD",
+      "description": "Read organized lore from the official ANANTA Chaos Archive: Humanoid, Mimetic, Foreign and Hundun Chaos, Chaos Spaces, Lingjing, Chaosification and the ACD.",
+      "ogTitle": "ANANTA Chaos Archive",
+      "ogDescription": "Ten official lore entries on Chaos types, anomalous spaces, Chaosification and the Anti-Chaos Directorate.",
+      "headline": "Chaos Archive"
+    },
+    "ja": {
+      "title": "ANANTA 混厄アーカイブ — 種類・空間・ACD",
+      "description": "公式「混厄アーカイブ」を整理。人形・擬態・外来の混厄、混沌、混厄空間、霊境、混厄化、ACD、アカシャを解説。",
+      "ogTitle": "ANANTA 混厄アーカイブ",
+      "ogDescription": "混厄の種類、異常空間、混厄化、対策局に関する10項目。",
+      "headline": "混厄アーカイブ"
+    },
+    "ko": {
+      "title": "ANANTA 혼돈 아카이브 — 유형, 공간, ACD",
+      "description": "공식 혼돈 아카이브의 인간형·의태·외래 혼돈, 혼돈 공간, 영경, 혼돈화, ACD와 아카샤 정보를 정리했습니다.",
+      "ogTitle": "ANANTA 혼돈 아카이브",
+      "ogDescription": "혼돈 유형, 이상 공간, 혼돈화, 대책국에 대한 10개 항목.",
+      "headline": "혼돈 아카이브"
+    },
+    "de": {
+      "title": "ANANTA Chaos-Archiv — Typen, Räume & ACD",
+      "description": "Organisierte Überlieferung aus dem offiziellen Chaos-Archiv: humanoide, mimetische und fremde Chaos, Hundun, Chaos-Räume, Lingjing, Chaosification und ACD.",
+      "ogTitle": "ANANTA Chaos-Archiv",
+      "ogDescription": "Zehn offizielle Einträge zu Chaos-Typen, Anomalien, Chaosification und dem Anti-Chaos Directorate.",
+      "headline": "Chaos Archive"
+    },
+    "fr": {
+      "title": "Archives du Chaos ANANTA — Types, espaces et ACD",
+      "description": "Les archives officielles sur les Chaos : humanoïdes, mimétiques, étrangers, Hundun, espaces chaotiques, Lingjing, Chaosification et ACD.",
+      "ogTitle": "Archives du Chaos ANANTA",
+      "ogDescription": "Dix entrées officielles sur les types de Chaos, les espaces anormaux, la Chaosification et l’ACD.",
+      "headline": "Chaos Archive"
+    },
+    "es": {
+      "title": "Archivo del Caos de ANANTA — Tipos, espacios y ACD",
+      "description": "Información organizada del Archivo del Caos oficial: Caos humanoides, miméticos, foráneos, Hundun, espacios del Caos, Lingjing, Caosificación y ACD.",
+      "ogTitle": "Archivo del Caos de ANANTA",
+      "ogDescription": "Diez entradas oficiales sobre tipos de Caos, espacios anómalos, Caosificación y la Directorate.",
+      "headline": "Chaos Archive"
+    },
+    "pt-BR": {
+      "title": "Arquivo do Caos ANANTA — Tipos, espaços e ACD",
+      "description": "Conteúdo organizado do Arquivo do Caos oficial: Caos humanoides, miméticos, estrangeiros, Hundun, espaços do Caos, Lingjing, Caosificação e ACD.",
+      "ogTitle": "Arquivo do Caos ANANTA",
+      "ogDescription": "Dez entradas oficiais sobre tipos de Caos, espaços anômalos, Caosificação e a Directorate.",
+      "headline": "Chaos Archive"
+    },
+    "zh-Hant": {
+      "title": "混厄檔案 — 混厄類型、空間、混厄化與對策局 | ANANTA 資料庫",
+      "description": "整理官方《混厄檔案》10 個詞條：人形混厄、擬態混厄、外來混厄、混沌、混厄空間、靈境、混厄化、混厄對策局與阿卡夏助手。",
+      "ogTitle": "混厄檔案 — ANANTA 資料庫",
+      "ogDescription": "官方世界觀中的混厄分類、異常空間、混厄化現象與混厄對策局。",
+      "headline": "混厄檔案"
+    }
+  },
+  "rows": []
+}
