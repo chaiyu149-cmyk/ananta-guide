@@ -1,15 +1,5 @@
 [
   {
-    "en": "● Guides, tools, maps, and community routes for ANANTA players",
-    "ja": "● ANANTAプレイヤー向けのガイド、ツール、マップ、コミュニティ攻略ルート",
-    "ko": "● ANANTA 플레이어를 위한 가이드, 도구, 지도, 커뮤니티 동선",
-    "de": "● Guides, Tools, Karten und Community-Routen für ANANTA-Spieler",
-    "fr": "● Guides, outils, cartes et parcours communautaires pour les joueurs d’ANANTA",
-    "es": "● Guías, herramientas, mapas y rutas de la comunidad para jugadores de ANANTA",
-    "pt-BR": "● Guias, ferramentas, mapas e rotas da comunidade para jogadores de ANANTA",
-    "zh-Hant": "● 為 ANANTA 玩家整理的指南、工具、地圖與社群路線"
-  },
-  {
     "en": "Guides, Wiki &amp; Database",
     "ja": "攻略・Wiki・データベース",
     "ko": "가이드, 위키 &amp; 데이터베이스",
@@ -18,16 +8,6 @@
     "es": "Guías, wiki y base de datos",
     "pt-BR": "Guias, wiki e banco de dados",
     "zh-Hant": "攻略、Wiki 與資料庫"
-  },
-  {
-    "en": "Urban open world · 15.01.2027",
-    "ja": "都市型オープンワールド · 2027.01.15",
-    "ko": "도시 오픈월드 · 2027.01.15",
-    "de": "Urbane Open World · 15.01.2027",
-    "fr": "Open world urbain · 15.01.2027",
-    "es": "Mundo abierto urbano · 15.01.2027",
-    "pt-BR": "Mundo aberto urbano · 15.01.2027",
-    "zh-Hant": "都市開放世界 · 2027.01.15"
   },
   {
     "en": "An independent companion to NetEase's urban open-world RPG. Find the release date, the full cast, both cities, factions, maps, and practical guides — written for players, kept simple to navigate.",
@@ -58,16 +38,6 @@
     "es": "Ver al elenco",
     "pt-BR": "Conhecer o elenco",
     "zh-Hant": "查看角色"
-  },
-  {
-    "en": "Global launch countdown<b>15 Jan 2027</b>",
-    "ja": "グローバルリリースまで<b>2027年1月15日</b>",
-    "ko": "전 세계 출시 카운트다운<b>2027년 1월 15일</b>",
-    "de": "Countdown zum globalen Launch<b>15. Jan. 2027</b>",
-    "fr": "Compte à rebours mondial<b>15 janv. 2027</b>",
-    "es": "Cuenta atrás global<b>15 ene. 2027</b>",
-    "pt-BR": "Contagem regressiva global<b>15 jan. 2027</b>",
-    "zh-Hant": "全球上市倒數<b>2027 年 1 月 15 日</b>"
   },
   {
     "en": ">Days</span>",
@@ -120,54 +90,524 @@
     "zh-Hant": "關於 ANANTA"
   },
   {
-    "en": "The questions players ask most, answered up front from official and community sources. Speculation is labelled, never presented as fact.",
-    "ja": "プレイヤーが最もよく聞く質問に、公式情報とコミュニティ情報をもとに先回りして回答。推測には明確にラベルを付け、事実のようには扱いません。",
-    "ko": "플레이어가 가장 많이 묻는 질문을 공식 및 커뮤니티 출처로 먼저 답합니다. 추측은 사실로 제시하지 않고 명확히 표시합니다.",
-    "de": "Die häufigsten Spielerfragen direkt beantwortet, basierend auf offiziellen und Community-Quellen. Spekulation wird als solche gekennzeichnet und nicht als Fakt dargestellt.",
-    "fr": "Les questions les plus fréquentes, avec des réponses fondées sur des sources officielles et communautaires. Les spéculations sont signalées et jamais présentées comme des faits.",
-    "es": "Respondemos primero las dudas más frecuentes con fuentes oficiales y de la comunidad. La especulación se etiqueta y nunca se presenta como hecho.",
-    "pt-BR": "Respondemos primeiro as dúvidas mais comuns com fontes oficiais e da comunidade. Especulação é identificada e nunca apresentada como fato.",
-    "zh-Hant": "優先回答玩家最常問的問題，並以官方與社群來源為依據；推測內容會明確標示，絕不包裝成事實。"
+    "en": "Pre-launch briefing",
+    "ja": "リリース前ブリーフィング",
+    "ko": "출시 전 브리핑",
+    "de": "Pre-Launch-Briefing",
+    "fr": "Briefing pré-lancement",
+    "es": "Informe previo al lanzamiento",
+    "pt-BR": "Briefing de pré-lançamento",
+    "zh-Hant": "上市前簡報"
   },
   {
-    "en": "Q / RELEASE",
-    "ja": "Q / リリース",
-    "ko": "Q / 출시",
-    "de": "Q / RELEASE",
-    "fr": "Q / SORTIE",
-    "es": "P / LANZAMIENTO",
-    "pt-BR": "P / LANÇAMENTO",
-    "zh-Hant": "Q / 上市"
+    "en": "Nova City · Chongxiao",
+    "ja": "新啓 · 重霄",
+    "ko": "신계 · 중소",
+    "de": "Nova City · Chongxiao",
+    "fr": "Nova City · Chongxiao",
+    "es": "Nova City · Chongxiao",
+    "pt-BR": "Nova City · Chongxiao",
+    "zh-Hant": "新啟 · 重霄"
   },
   {
-    "en": "When does ANANTA release?",
-    "ja": "ANANTAのリリース日はいつですか？",
-    "ko": "ANANTA는 언제 출시되나요?",
-    "de": "Wann erscheint ANANTA?",
-    "fr": "Quand ANANTA sort-il ?",
-    "es": "¿Cuándo se lanza ANANTA?",
-    "pt-BR": "Quando ANANTA será lançado?",
-    "zh-Hant": "ANANTA 什麼時候上市？"
+    "en": "<span>Setting</span>",
+    "ja": "<span>設定</span>",
+    "ko": "<span>배경</span>",
+    "de": "<span>Szenario</span>",
+    "fr": "<span>Univers</span>",
+    "es": "<span>Ambientación</span>",
+    "pt-BR": "<span>Cenário</span>",
+    "zh-Hant": "<span>世界設定</span>"
   },
   {
-    "en": "Global launch is <strong>15 January 2027</strong> on PC, PS5, iOS and Android. The exact hour has not been officially confirmed, so treat any specific time as unofficial.",
-    "ja": "グローバルリリースは<strong>2027年1月15日</strong>、PC・PS5・iOS・Androidです。正確な時刻は公式未発表のため、具体的な時刻は非公式情報として扱ってください。",
-    "ko": "전 세계 출시는 <strong>2027년 1월 15일</strong> PC, PS5, iOS, Android입니다. 정확한 시간은 공식 확인되지 않았으므로 구체적인 시간은 비공식으로 보아야 합니다.",
-    "de": "Der globale Launch ist am <strong>15. Januar 2027</strong> für PC, PS5, iOS und Android. Die genaue Uhrzeit ist nicht offiziell bestätigt; konkrete Zeiten sind inoffiziell.",
-    "fr": "Le lancement mondial est fixé au <strong>15 janvier 2027</strong> sur PC, PS5, iOS et Android. L’heure exacte n’a pas été confirmée ; tout horaire précis reste non officiel.",
-    "es": "El lanzamiento global es el <strong>15 de enero de 2027</strong> en PC, PS5, iOS y Android. La hora exacta no se ha confirmado; cualquier horario concreto es no oficial.",
-    "pt-BR": "O lançamento global é em <strong>15 de janeiro de 2027</strong> para PC, PS5, iOS e Android. O horário exato não foi confirmado; qualquer horário específico é não oficial.",
-    "zh-Hant": "全球上市日為 <strong>2027 年 1 月 15 日</strong>，平台包含 PC、PS5、iOS 與 Android。確切時間尚未由官方公布，任何具體時段都應視為非官方資訊。"
+    "en": "<b>Urban open world</b>",
+    "ja": "<b>都市型オープンワールド</b>",
+    "ko": "<b>도시 오픈월드</b>",
+    "de": "<b>Urbane Open World</b>",
+    "fr": "<b>Open world urbain</b>",
+    "es": "<b>Mundo abierto urbano</b>",
+    "pt-BR": "<b>Mundo aberto urbano</b>",
+    "zh-Hant": "<b>都市開放世界</b>"
   },
   {
-    "en": "Q / PRICING",
-    "ja": "Q / 料金",
-    "ko": "Q / 과금",
-    "de": "Q / PREIS",
-    "fr": "Q / PRIX",
-    "es": "P / PRECIO",
-    "pt-BR": "P / PREÇO",
-    "zh-Hant": "Q / 收費"
+    "en": "<span>Model</span>",
+    "ja": "<span>課金形態</span>",
+    "ko": "<span>모델</span>",
+    "de": "<span>Modell</span>",
+    "fr": "<span>Modèle</span>",
+    "es": "<span>Modelo</span>",
+    "pt-BR": "<span>Modelo</span>",
+    "zh-Hant": "<span>營運模式</span>"
+  },
+  {
+    "en": "<b>PC · PS5 · iOS · Android</b>",
+    "ja": "<b>PC・PS5・iOS・Android</b>",
+    "ko": "<b>PC · PS5 · iOS · Android</b>",
+    "de": "<b>PC · PS5 · iOS · Android</b>",
+    "fr": "<b>PC · PS5 · iOS · Android</b>",
+    "es": "<b>PC · PS5 · iOS · Android</b>",
+    "pt-BR": "<b>PC · PS5 · iOS · Android</b>",
+    "zh-Hant": "<b>PC、PS5、iOS、Android</b>"
+  },
+  {
+    "en": "T-minus · Global launch",
+    "ja": "Tマイナス · グローバルリリース",
+    "ko": "T-마이너스 · 전 세계 출시",
+    "de": "T-Minus · Globaler Launch",
+    "fr": "T-moins · Lancement mondial",
+    "es": "T-menos · Lanzamiento global",
+    "pt-BR": "T-menos · Lançamento global",
+    "zh-Hant": "T-Minus · 全球上市"
+  },
+  {
+    "en": ">15 JAN 2027</strong>",
+    "ja": ">2027年1月15日</strong>",
+    "ko": ">2027년 1월 15일</strong>",
+    "de": ">15. JAN. 2027</strong>",
+    "fr": ">15 JANV. 2027</strong>",
+    "es": ">15 ENE. 2027</strong>",
+    "pt-BR": ">15 JAN. 2027</strong>",
+    "zh-Hant": ">2027 年 1 月 15 日</strong>"
+  },
+  {
+    "en": "Exact unlock hour has not been officially announced.",
+    "ja": "正確な解禁時刻は公式に発表されていません。",
+    "ko": "정확한 오픈 시간은 아직 공식적으로 발표되지 않았습니다.",
+    "de": "Die genaue Freischalt-Uhrzeit wurde offiziell nicht bekannt gegeben.",
+    "fr": "L’heure exacte de déverrouillage n’a pas été annoncée officiellement.",
+    "es": "La hora exacta de desbloqueo no se ha anunciado oficialmente.",
+    "pt-BR": "O horário exato de liberação não foi anunciado oficialmente.",
+    "zh-Hant": "確切解鎖時間尚未由官方公布。"
+  },
+  {
+    "en": "Date confirmed",
+    "ja": "日付確定",
+    "ko": "날짜 확정",
+    "de": "Datum bestätigt",
+    "fr": "Date confirmée",
+    "es": "Fecha confirmada",
+    "pt-BR": "Data confirmada",
+    "zh-Hant": "日期已確認"
+  },
+  {
+    "en": "Unlock hour · TBA",
+    "ja": "解禁時刻 · 未定",
+    "ko": "오픈 시간 · 미정",
+    "de": "Freischaltung · TBA",
+    "fr": "Heure de sortie · TBA",
+    "es": "Hora de apertura · TBA",
+    "pt-BR": "Horário de liberação · TBA",
+    "zh-Hant": "解鎖時間 · 待公布"
+  },
+  {
+    "en": "Release guide <span>↗</span>",
+    "ja": "リリースガイド <span>↗</span>",
+    "ko": "출시 가이드 <span>↗</span>",
+    "de": "Release-Guide <span>↗</span>",
+    "fr": "Guide de sortie <span>↗</span>",
+    "es": "Guía de lanzamiento <span>↗</span>",
+    "pt-BR": "Guia de lançamento <span>↗</span>",
+    "zh-Hant": "上市指南 <span>↗</span>"
+  },
+  {
+    "en": "01 / World &amp; gameplay",
+    "ja": "01 / 世界とゲームプレイ",
+    "ko": "01 / 세계관과 게임플레이",
+    "de": "01 / Welt &amp; Gameplay",
+    "fr": "01 / Univers et gameplay",
+    "es": "01 / Mundo y jugabilidad",
+    "pt-BR": "01 / Mundo e jogabilidade",
+    "zh-Hant": "01 / 世界觀與玩法"
+  },
+  {
+    "en": "From the official Chaos Archive to the gameplay trailer: what the city believes, who holds the line, and how the game actually plays.",
+    "ja": "公式「混厄アーカイブ」からゲームプレイトレーラーまで。都市が何を信じ、誰が街を守り、実際にどう遊べるのかをまとめました。",
+    "ko": "공식 혼돈 아카이브부터 게임플레이 트레일러까지. 도시가 무엇을 믿고, 누가 경계를 지키며, 실제로 어떻게 플레이하는지 정리했습니다.",
+    "de": "Vom offiziellen Chaos-Archiv bis zum Gameplay-Trailer: Woran die Stadt glaubt, wer die Stellung hält und wie sich das Spiel wirklich spielt.",
+    "fr": "Des Archives du Chaos officielles au trailer de gameplay : ce que croit la ville, qui tient la ligne et comment le jeu se joue vraiment.",
+    "es": "Del Archivo del Caos oficial al tráiler de jugabilidad: en qué cree la ciudad, quién protege la línea y cómo se juega de verdad.",
+    "pt-BR": "Do Arquivo do Caos oficial ao trailer de jogabilidade: no que a cidade acredita, quem segura a linha e como o jogo realmente funciona.",
+    "zh-Hant": "從官方混厄檔案到玩法預告片：城市相信什麼、誰在守護防線，以及遊戲實際上怎麼玩。"
+  },
+  {
+    "en": "Nova City · Playable at launch",
+    "ja": "新啓 · リリース時からプレイ可能",
+    "ko": "신계 · 출시 시점 플레이 가능",
+    "de": "Nova City · Zum Launch spielbar",
+    "fr": "Nova City · Jouable au lancement",
+    "es": "Nova City · Jugable en el lanzamiento",
+    "pt-BR": "Nova City · Jogável no lançamento",
+    "zh-Hant": "新啟 · 上市時可遊玩"
+  },
+  {
+    "en": "Location 01 · Coastal megacity",
+    "ja": "ロケーション 01 · 沿岸の巨大都市",
+    "ko": "로케이션 01 · 해안 메가시티",
+    "de": "Ort 01 · Küstenmetropole",
+    "fr": "Site 01 · Mégapole côtière",
+    "es": "Ubicación 01 · Megaciudad costera",
+    "pt-BR": "Local 01 · Megacidade costeira",
+    "zh-Hant": "地點 01 · 沿海大都會"
+  },
+  {
+    "en": "Sunlit streets, hidden Chaos.",
+    "ja": "陽射しの街路、隠された混厄。",
+    "ko": "햇살 드는 거리, 숨겨진 혼돈.",
+    "de": "Sonnige Straßen, verborgenes Chaos.",
+    "fr": "Des rues ensoleillées, un Chaos caché.",
+    "es": "Calles soleadas, Caos oculto.",
+    "pt-BR": "Ruas ensolaradas, Caos oculto.",
+    "zh-Hant": "陽光灑落的街道，潛藏其中的混厄。"
+  },
+  {
+    "en": "Chongxiao · Location 02",
+    "ja": "重霄 · ロケーション 02",
+    "ko": "중소 · 로케이션 02",
+    "de": "Chongxiao · Ort 02",
+    "fr": "Chongxiao · Site 02",
+    "es": "Chongxiao · Ubicación 02",
+    "pt-BR": "Chongxiao · Local 02",
+    "zh-Hant": "重霄 · 地點 02"
+  },
+  {
+    "en": "The world of ANANTA",
+    "ja": "ANANTAの世界",
+    "ko": "ANANTA의 세계",
+    "de": "Die Welt von ANANTA",
+    "fr": "L’univers d’ANANTA",
+    "es": "El mundo de ANANTA",
+    "pt-BR": "O mundo de ANANTA",
+    "zh-Hant": "ANANTA 的世界"
+  },
+  {
+    "en": "When enough people believe, <em>Chaos</em> is born.",
+    "ja": "多くの人が信じれば、<em>混厄</em>が生まれる。",
+    "ko": "충분히 많은 사람이 믿으면, <em>혼돈</em>이 태어난다.",
+    "de": "Wenn genug Menschen glauben, wird <em>Chaos</em> geboren.",
+    "fr": "Quand assez de gens y croient, un <em>Chaos</em> naît.",
+    "es": "Cuando suficientes personas creen, nace el <em>Caos</em>.",
+    "pt-BR": "Quando pessoas suficientes acreditam, o <em>Caos</em> nasce.",
+    "zh-Hant": "當足夠多的人相信，<em>混厄</em>便會誕生。"
+  },
+  {
+    "en": "ANANTA is an urban open-world RPG set in <strong>Nova City</strong>, a coastal megacity where the ordinary and the supernatural share one street. Rumors, imagination and expectations can take physical form — and where consciousness saturates a place, familiar streets twist into <strong>Chaos Spaces</strong>. You play as the Captain, rebuilding an ACD task force while the city keeps bending.",
+    "ja": "ANANTAは、<strong>新啓</strong>を舞台にした都市型オープンワールドRPGです。日常と超常が同じ通りに同居する沿岸の巨大都市で、噂や想像、期待が形を持ち、意識が満ちた場所では見慣れた街並みが<strong>混厄空間</strong>へとねじれます。プレイヤーはキャプテンとなり、街が歪み続けるなかで混厄対策局（ACD）の部隊を再建します。",
+    "ko": "ANANTA는 <strong>신계</strong>를 무대로 한 도시 오픈월드 RPG입니다. 평범한 일상과 초자연적인 존재가 같은 거리를 공유하는 해안 메가시티에서 소문, 상상, 기대가 실체를 얻고, 의식이 가득한 곳에서는 익숙한 거리가 <strong>혼돈 공간</strong>으로 뒤틀립니다. 플레이어는 캡틴이 되어 도시가 계속 뒤틀리는 가운데 혼돈대책국(ACD) 부대를 재건합니다.",
+    "de": "ANANTA ist ein urbanes Open-World-RPG in <strong>Nova City</strong>, einer Küstenmetropole, in der sich Alltag und Übernatürliches eine Straße teilen. Gerüchte, Vorstellungskraft und Erwartungen können Gestalt annehmen — und wo Bewusstsein einen Ort durchdringt, verzerren sich vertraute Straßen zu <strong>Chaosräumen</strong>. Du spielst den Captain und baust eine ACD-Einheit wieder auf, während die Stadt sich weiter verbiegt.",
+    "fr": "ANANTA est un RPG en monde ouvert urbain situé à <strong>Nova City</strong>, une mégapole côtière où l’ordinaire et le surnaturel partagent la même rue. Rumeurs, imagination et attentes peuvent prendre corps — et là où la conscience sature un lieu, les rues familières se tordent en <strong>espaces chaotiques</strong>. Vous incarnez le Captain, chargé de reconstruire une force de l’ACD pendant que la ville continue de se déformer.",
+    "es": "ANANTA es un RPG de mundo abierto urbano ambientado en <strong>Nova City</strong>, una megaciudad costera donde lo cotidiano y lo sobrenatural comparten la misma calle. Los rumores, la imaginación y las expectativas pueden tomar forma física, y donde la conciencia satura un lugar, las calles familiares se retuercen en <strong>espacios del Caos</strong>. Juegas como el Captain y reconstruyes una fuerza de la ACD mientras la ciudad sigue deformándose.",
+    "pt-BR": "ANANTA é um RPG de mundo aberto urbano ambientado em <strong>Nova City</strong>, uma megacidade costeira onde o comum e o sobrenatural dividem a mesma rua. Boatos, imaginação e expectativas podem ganhar forma física — e onde a consciência satura um lugar, ruas familiares se distorcem em <strong>Espaços do Caos</strong>. Você joga como o Captain e reconstrói uma força da ACD enquanto a cidade continua se dobrando.",
+    "zh-Hant": "ANANTA 是一款以<strong>新啟</strong>為舞台的都市開放世界 RPG。在這座日常與超常共處同一條街的沿海大都會裡，傳聞、想像與期待都能凝成形體；當意識浸潤某處，熟悉的街道便會扭曲成<strong>混厄空間</strong>。玩家將扮演隊長，在城市不斷扭曲之際重建混厄對策局（ACD）的隊伍。"
+  },
+  {
+    "en": "Four faces of Chaos",
+    "ja": "混厄の4つの姿",
+    "ko": "혼돈의 네 얼굴",
+    "de": "Vier Gesichter des Chaos",
+    "fr": "Les quatre visages du Chaos",
+    "es": "Cuatro rostros del Caos",
+    "pt-BR": "Quatro faces do Caos",
+    "zh-Hant": "混厄的四種面貌"
+  },
+  {
+    "en": "Official Archive",
+    "ja": "公式アーカイブ",
+    "ko": "공식 아카이브",
+    "de": "Offizielles Archiv",
+    "fr": "Archives officielles",
+    "es": "Archivo oficial",
+    "pt-BR": "Arquivo oficial",
+    "zh-Hant": "官方檔案"
+  },
+  {
+    "en": "<b>Humanoid</b>",
+    "ja": "<b>人形型の混厄</b>",
+    "ko": "<b>인간형 혼돈</b>",
+    "de": "<b>Humanoides Chaos</b>",
+    "fr": "<b>Chaos humanoïde</b>",
+    "es": "<b>Caos humanoide</b>",
+    "pt-BR": "<b>Caos humanoide</b>",
+    "zh-Hant": "<b>人形混厄</b>"
+  },
+  {
+    "en": "<span>Neighbours, coworkers, the shop owner downstairs.</span>",
+    "ja": "<span>隣人、同僚、階下の店の店主。</span>",
+    "ko": "<span>이웃, 동료, 아래층 가게 주인.</span>",
+    "de": "<span>Nachbarn, Kollegen, der Ladenbesitzer von unten.</span>",
+    "fr": "<span>Voisins, collègues, le commerçant du dessous.</span>",
+    "es": "<span>Vecinos, compañeros de trabajo, el dueño de la tienda de abajo.</span>",
+    "pt-BR": "<span>Vizinhos, colegas, o dono da loja de baixo.</span>",
+    "zh-Hant": "<span>鄰居、同事，還有樓下商店的老闆。</span>"
+  },
+  {
+    "en": "<b>Mimetic</b>",
+    "ja": "<b>擬態型の混厄</b>",
+    "ko": "<b>의태 혼돈</b>",
+    "de": "<b>Mimetisches Chaos</b>",
+    "fr": "<b>Chaos mimétique</b>",
+    "es": "<b>Caos mimético</b>",
+    "pt-BR": "<b>Caos mimético</b>",
+    "zh-Hant": "<b>擬態混厄</b>"
+  },
+  {
+    "en": "<span>Runaway objects and moving graffiti.</span>",
+    "ja": "<span>逃げ出す物体や動き出す落書き。</span>",
+    "ko": "<span>도망치는 물건과 움직이는 낙서.</span>",
+    "de": "<span>Davonlaufende Gegenstände und bewegte Graffiti.</span>",
+    "fr": "<span>Objets en fuite et graffitis mouvants.</span>",
+    "es": "<span>Objetos que huyen y grafitis que se mueven.</span>",
+    "pt-BR": "<span>Objetos que fogem e pichações que se movem.</span>",
+    "zh-Hant": "<span>會落跑的物件，還有會動的塗鴉。</span>"
+  },
+  {
+    "en": "<b>Foreign</b>",
+    "ja": "<b>外来の混厄</b>",
+    "ko": "<b>외래 혼돈</b>",
+    "de": "<b>Fremdes Chaos</b>",
+    "fr": "<b>Chaos étranger</b>",
+    "es": "<b>Caos foráneo</b>",
+    "pt-BR": "<b>Caos estrangeiro</b>",
+    "zh-Hant": "<b>外來混厄</b>"
+  },
+  {
+    "en": "<span>Chaos that arrived from another city.</span>",
+    "ja": "<span>よその街からやって来た混厄。</span>",
+    "ko": "<span>다른 도시에서 건너온 혼돈.</span>",
+    "de": "<span>Chaos, das aus einer anderen Stadt kam.</span>",
+    "fr": "<span>Des Chaos venus d’une autre ville.</span>",
+    "es": "<span>Caos llegados de otra ciudad.</span>",
+    "pt-BR": "<span>Caos que vieram de outra cidade.</span>",
+    "zh-Hant": "<span>從別的城市來的混厄。</span>"
+  },
+  {
+    "en": "<b>Hundun</b>",
+    "ja": "<b>混沌（フンドゥン）</b>",
+    "ko": "<b>혼돈(훈둔)</b>",
+    "de": "<b>Hundun</b>",
+    "fr": "<b>Hundun</b>",
+    "es": "<b>Hundun</b>",
+    "pt-BR": "<b>Hundun</b>",
+    "zh-Hant": "<b>混沌</b>"
+  },
+  {
+    "en": "<span>Chongxiao's name for its long-lived Chaos.</span>",
+    "ja": "<span>重霄で、長く生きる混厄を呼ぶ名。</span>",
+    "ko": "<span>중소에서 오래 살아온 혼돈을 부르는 이름.</span>",
+    "de": "<span>Chongxiaos Name für langlebiges Chaos.</span>",
+    "fr": "<span>Le nom donné à Chongxiao aux Chaos de longue date.</span>",
+    "es": "<span>El nombre que Chongxiao da a sus Caos longevos.</span>",
+    "pt-BR": "<span>O nome que Chongxiao dá aos Caos longevos.</span>",
+    "zh-Hant": "<span>重霄對年歲久遠之混厄的稱呼。</span>"
+  },
+  {
+    "en": "Source: official Chaos Archive (development version).",
+    "ja": "出典：公式「混厄アーカイブ」（開発中バージョン）。",
+    "ko": "출처: 공식 혼돈 아카이브(개발 중 버전).",
+    "de": "Quelle: offizielles Chaos-Archiv (Entwicklungsversion).",
+    "fr": "Source : Archives du Chaos officielles (version en développement).",
+    "es": "Fuente: Archivo del Caos oficial (versión en desarrollo).",
+    "pt-BR": "Fonte: Arquivo do Caos oficial (versão em desenvolvimento).",
+    "zh-Hant": "來源：官方混厄檔案（開發中版本）。"
+  },
+  {
+    "en": "Chaos Archive <span>↗</span>",
+    "ja": "混厄アーカイブ <span>↗</span>",
+    "ko": "혼돈 아카이브 <span>↗</span>",
+    "de": "Chaos-Archiv <span>↗</span>",
+    "fr": "Archives du Chaos <span>↗</span>",
+    "es": "Archivo del Caos <span>↗</span>",
+    "pt-BR": "Arquivo do Caos <span>↗</span>",
+    "zh-Hant": "混厄檔案 <span>↗</span>"
+  },
+  {
+    "en": "Faction handbook <span>↗</span>",
+    "ja": "勢力ハンドブック <span>↗</span>",
+    "ko": "세력 핸드북 <span>↗</span>",
+    "de": "Fraktionshandbuch <span>↗</span>",
+    "fr": "Manuel des factions <span>↗</span>",
+    "es": "Manual de facciones <span>↗</span>",
+    "pt-BR": "Manual de facções <span>↗</span>",
+    "zh-Hant": "勢力手冊 <span>↗</span>"
+  },
+  {
+    "en": "How you play",
+    "ja": "遊び方",
+    "ko": "플레이 방식",
+    "de": "So wird gespielt",
+    "fr": "Comment jouer",
+    "es": "Cómo se juega",
+    "pt-BR": "Como se joga",
+    "zh-Hant": "玩法介紹"
+  },
+  {
+    "en": "Street first. <em>Everything follows.</em>",
+    "ja": "まず街から。<em>すべてはそこへ続く。</em>",
+    "ko": "거리가 먼저다. <em>모든 것이 뒤따른다.</em>",
+    "de": "Die Straße zuerst. <em>Alles andere folgt.</em>",
+    "fr": "La rue d’abord. <em>Tout le reste suit.</em>",
+    "es": "Primero la calle. <em>Todo lo demás llega después.</em>",
+    "pt-BR": "A rua primeiro. <em>Todo o resto vem depois.</em>",
+    "zh-Hant": "先走上街頭。<em>一切隨之展開。</em>"
+  },
+  {
+    "en": "Movement, combat, jobs and city life are one connected system. You are rarely asked to pick a mode — the street decides what comes next, and your crew decides how you answer.",
+    "ja": "移動、戦闘、仕事、都市生活はひとつにつながったシステムです。モードを選ばされることはほとんどなく、次に何が起きるかは街が決め、どう応えるかは仲間が決めます。",
+    "ko": "이동, 전투, 직업, 도시 생활은 하나로 연결된 시스템입니다. 모드를 고르라는 요구는 드물며, 다음에 무엇이 벌어질지는 거리가, 어떻게 대응할지는 팀이 결정합니다.",
+    "de": "Bewegung, Kampf, Berufe und Stadtleben bilden ein zusammenhängendes System. Man muss selten einen Modus wählen — die Straße entscheidet, was als Nächstes kommt, und deine Crew entscheidet, wie du antwortest.",
+    "fr": "Déplacement, combat, métiers et vie urbaine forment un seul système. On vous demande rarement de choisir un mode — la rue décide de la suite, et votre équipe décide de votre réponse.",
+    "es": "Desplazamiento, combate, trabajos y vida urbana son un único sistema conectado. Rara vez eliges un modo: la calle decide lo que viene después y tu escuadra decide cómo respondes.",
+    "pt-BR": "Locomoção, combate, empregos e vida na cidade formam um só sistema conectado. Raramente pedem que você escolha um modo — a rua decide o que vem a seguir, e sua equipe decide como responder.",
+    "zh-Hant": "移動、戰鬥、職業與城市生活是一套相連的系統。你很少需要先選模式——街頭決定接下來發生什麼，隊伍則決定你如何應對。"
+  },
+  {
+    "en": "Gameplay trailer",
+    "ja": "ゲームプレイトレーラー",
+    "ko": "게임플레이 트레일러",
+    "de": "Gameplay-Trailer",
+    "fr": "Trailer de gameplay",
+    "es": "Tráiler de jugabilidad",
+    "pt-BR": "Trailer de jogabilidade",
+    "zh-Hant": "玩法預告片"
+  },
+  {
+    "en": "See the core loop in motion",
+    "ja": "コアループの動きを見る",
+    "ko": "핵심 루프가 움직이는 모습 보기",
+    "de": "Die Kernschleife in Bewegung sehen",
+    "fr": "Voir la boucle de base en action",
+    "es": "Mira el bucle principal en acción",
+    "pt-BR": "Veja o loop central em ação",
+    "zh-Hant": "觀看核心循環的實際運作"
+  },
+  {
+    "en": "Core systems guide <span>↗</span>",
+    "ja": "コアシステムガイド <span>↗</span>",
+    "ko": "핵심 시스템 가이드 <span>↗</span>",
+    "de": "Core-Systems-Guide <span>↗</span>",
+    "fr": "Guide des systèmes principaux <span>↗</span>",
+    "es": "Guía de sistemas principales <span>↗</span>",
+    "pt-BR": "Guia dos sistemas principais <span>↗</span>",
+    "zh-Hant": "核心系統指南 <span>↗</span>"
+  },
+  {
+    "en": "Move through a vertical city",
+    "ja": "立体的な都市を駆け抜ける",
+    "ko": "입체적인 도시를 누빈다",
+    "de": "Bewege dich durch eine vertikale Stadt",
+    "fr": "Se déplacer dans une ville verticale",
+    "es": "Muévete por una ciudad vertical",
+    "pt-BR": "Movimente-se por uma cidade vertical",
+    "zh-Hant": "穿梭於立體城市之中"
+  },
+  {
+    "en": ">Traversal</span>",
+    "ja": ">移動アクション</span>",
+    "ko": ">이동</span>",
+    "de": ">Fortbewegung</span>",
+    "fr": ">Déplacement</span>",
+    "es": ">Desplazamiento</span>",
+    "pt-BR": ">Locomoção</span>",
+    "zh-Hant": ">移動探索</span>"
+  },
+  {
+    "en": "Wall-run, climb and swing between rooftops, then drop to the street for cars, bikes, buses or helicopters. Every character also brings a personal way to get around.",
+    "ja": "屋上を壁走りし、登り、スイングで渡り歩き、通りへ降りれば車、バイク、バス、ヘリコプターに乗れます。キャラクターごとに固有の移動手段も備わっています。",
+    "ko": "옥상 사이를 벽 달리기, 등반, 스윙으로 건너고 거리로 내려오면 자동차, 오토바이, 버스, 헬리콥터를 이용할 수 있습니다. 캐릭터마다 고유한 이동 수단도 있습니다.",
+    "de": "Wallrun, Kletterei und Schwung zwischen Dächern, dann runter auf die Straße zu Autos, Bikes, Bussen oder Helikoptern. Jede Figur bringt zudem eine eigene Art der Fortbewegung mit.",
+    "fr": "Course murale, escalade et balançoires entre les toits, puis descente dans la rue pour voitures, motos, bus ou hélicoptères. Chaque personnage apporte aussi sa façon personnelle de se déplacer.",
+    "es": "Corre por paredes, trepa y balancéate entre azoteas; luego baja a la calle para usar coches, motos, autobuses o helicópteros. Cada personaje aporta además su propia forma de moverse.",
+    "pt-BR": "Corra pelas paredes, escale e balance-se entre telhados, depois desça para a rua e use carros, motos, ônibus ou helicópteros. Cada personagem também traz um jeito próprio de se locomover.",
+    "zh-Hant": "在屋頂之間跑牆、攀爬、擺盪，再落回街頭開車、騎車、搭公車或直升機。每位角色還各自帶有獨特的移動方式。"
+  },
+  {
+    "en": "Change character, change the toolkit",
+    "ja": "キャラを替えれば、戦い方も変わる",
+    "ko": "캐릭터를 바꾸면 도구도 바뀐다",
+    "de": "Figur wechseln, Werkzeuge wechseln",
+    "fr": "Changer de personnage, changer d’outils",
+    "es": "Cambia de personaje, cambia de herramientas",
+    "pt-BR": "Troque de personagem, troque de ferramentas",
+    "zh-Hant": "換角色，也換一套應戰手段"
+  },
+  {
+    "en": ">Switching</span>",
+    "ja": ">キャラ切り替え</span>",
+    "ko": ">전환</span>",
+    "de": ">Wechsel</span>",
+    "fr": ">Changement</span>",
+    "es": ">Cambio</span>",
+    "pt-BR": ">Troca</span>",
+    "zh-Hant": ">切換</span>"
+  },
+  {
+    "en": "Chaos tendrils, yo-yo techniques, paint weapons, police tools: each crew member fights and moves differently. Who you bring shapes how a Chaos incident gets handled.",
+    "ja": "混厄の触手、ヨーヨー技、絵の具の武器、警察の道具——仲間ごとに戦い方も動き方も異なります。誰を連れて行くかで、混厄の事件の収め方も変わります。",
+    "ko": "혼돈 촉수, 요요 기술, 물감 무기, 경찰 도구까지 — 동료마다 싸우는 방식과 움직임이 다릅니다. 누구를 데려가는지가 혼돈 사건을 처리하는 방식까지 바꿉니다.",
+    "de": "Chaos-Ranken, Yo-Yo-Techniken, Farbwaffen, Polizeiwerkzeuge: Jedes Crew-Mitglied kämpft und bewegt sich anders. Wen du mitnimmst, bestimmt, wie ein Chaos-Vorfall gelöst wird.",
+    "fr": "Tentacules de Chaos, techniques de yo-yo, armes à peinture, outils de police : chaque membre de l’équipe se bat et se déplace différemment. Qui vous emmenez change la façon de gérer un incident chaotique.",
+    "es": "Tentáculos de Caos, técnicas de yoyó, armas de pintura, herramientas policiales: cada miembro de la escuadra lucha y se mueve de forma distinta. A quién llevas cambia cómo se resuelve un incidente de Caos.",
+    "pt-BR": "Tentáculos de Caos, técnicas de ioiô, armas de tinta, ferramentas policiais: cada membro da equipe luta e se move de forma diferente. Quem você leva muda como um incidente de Caos é resolvido.",
+    "zh-Hant": "混厄觸手、溜溜球技巧、顏料武器、警用裝備——每位隊員的戰鬥與移動方式都不同。你帶誰上場，也會改變混厄事件的處理方式。"
+  },
+  {
+    "en": "Every job is how you grow",
+    "ja": "仕事こそが成長の道",
+    "ko": "모든 직업이 성장의 길이다",
+    "de": "Jeder Job lässt dich wachsen",
+    "fr": "Chaque métier vous fait grandir",
+    "es": "Cada trabajo es tu forma de crecer",
+    "pt-BR": "Cada emprego é o seu jeito de crescer",
+    "zh-Hant": "每份工作都是成長的途徑"
+  },
+  {
+    "en": ">Progression</span>",
+    "ja": ">成長</span>",
+    "ko": ">성장</span>",
+    "de": ">Fortschritt</span>",
+    "fr": ">Progression</span>",
+    "es": ">Progresión</span>",
+    "pt-BR": ">Progressão</span>",
+    "zh-Hant": ">成長</span>"
+  },
+  {
+    "en": "Deliveries move Taffy forward. Police work moves Richie forward. Fighting Chaos, exploring and ordinary city life feed progression too — so time spent living in the city still counts.",
+    "ja": "配達はタフィーを、警察の仕事はリキを成長させます。混厄との戦い、探索、そして何気ない都市生活も成長につながります——街で過ごす時間もちゃんと力になるのです。",
+    "ko": "배달은 타피를, 경찰 업무는 리키를 성장시킵니다. 혼돈과의 전투, 탐험, 평범한 도시 생활 역시 성장에 보탬이 됩니다 — 도시에서 보내는 시간도 그대로 쌓이는 것입니다.",
+    "de": "Lieferungen bringen Taffy voran. Polizeiarbeit bringt Richie voran. Kampf gegen Chaos, Erkundung und gewöhnliches Stadtleben fördern den Fortschritt ebenfalls — Zeit, die du in der Stadt lebst, zählt also mit.",
+    "fr": "Les livraisons font progresser Taffy. Le travail de police fait progresser Richie. Combattre les Chaos, explorer et vivre simplement en ville nourrissent aussi la progression — le temps passé à vivre dans la ville compte donc vraiment.",
+    "es": "Las entregas hacen avanzar a Taffy. El trabajo policial hace avanzar a Richie. Luchar contra el Caos, explorar y la vida urbana cotidiana también alimentan la progresión, así que vivir en la ciudad cuenta de verdad.",
+    "pt-BR": "As entregas fazem Taffy avançar. O trabalho policial faz Richie avançar. Lutar contra o Caos, explorar e a vida urbana comum também alimentam a progressão — então o tempo vivido na cidade conta de verdade.",
+    "zh-Hant": "配送讓塔菲成長，警務工作讓里希成長。對抗混厄、探索與平凡的都市生活也同樣推動成長——在城市裡生活的時間，一樣算數。"
+  },
+  {
+    "en": "The city keeps living",
+    "ja": "街は生き続ける",
+    "ko": "도시는 계속 살아 있다",
+    "de": "Die Stadt lebt weiter",
+    "fr": "La ville continue de vivre",
+    "es": "La ciudad sigue viva",
+    "pt-BR": "A cidade continua viva",
+    "zh-Hant": "城市持續生活著"
+  },
+  {
+    "en": ">City life</span>",
+    "ja": ">都市生活</span>",
+    "ko": ">도시 생활</span>",
+    "de": ">Stadtleben</span>",
+    "fr": ">Vie urbaine</span>",
+    "es": ">Vida urbana</span>",
+    "pt-BR": ">Vida na cidade</span>",
+    "zh-Hant": ">城市生活</span>"
+  },
+  {
+    "en": "Citizens keep routines; cafés, cinemas and side activities from darts to mahjong all appear in the city. Between Chaos alerts there are photos to take, animals to pet and afternoons to lose.",
+    "ja": "市民には日々の習慣があり、カフェや映画館、ダーツから麻雀までの寄り道が街に広がっています。混厄の警戒の合間には、写真を撮ったり、動物をなでたり、午後をまるごと溶かしたりできます。",
+    "ko": "시민들은 각자의 일과를 지키고, 카페와 영화관, 다트부터 마작까지의 부가 활동이 도시 곳곳에 있습니다. 혼돈 경보 사이사이에는 사진을 찍고, 동물을 쓰다듬고, 오후를 흘려보낼 수 있습니다.",
+    "de": "Die Bewohner haben ihre Routinen; Cafés, Kinos und Nebenaktivitäten von Dart bis Mahjong gehören zur Stadt. Zwischen Chaos-Alarmen bleibt Zeit für Fotos, zum Streicheln von Tieren und zum Müßiggang am Nachmittag.",
+    "fr": "Les habitants ont leurs habitudes ; cafés, cinémas et activités annexes, des fléchettes au mahjong, font partie de la ville. Entre deux alertes au Chaos, il y a des photos à prendre, des animaux à caresser et des après-midi à perdre.",
+    "es": "Los ciudadanos mantienen sus rutinas; cafés, cines y actividades secundarias desde los dardos hasta el mahjong forman parte de la ciudad. Entre alertas de Caos hay fotos que tomar, animales que acariciar y tardes que perder.",
+    "pt-BR": "Os cidadãos mantêm suas rotinas; cafés, cinemas e atividades paralelas, de dardos a mahjong, fazem parte da cidade. Entre alertas de Caos há fotos para tirar, animais para acariciar e tardes inteiras para perder.",
+    "zh-Hant": "市民維持著各自的作息，咖啡廳、電影院，到飛鏢與麻將等休閒活動都散布在城市裡。混厄警報之間，有照片可拍、有動物可摸，還有整個下午可以浪費。"
   },
   {
     "en": "Is ANANTA free? Is there gacha?",
@@ -177,27 +617,8 @@
     "fr": "ANANTA est-il gratuit ? Y a-t-il un gacha ?",
     "es": "¿ANANTA es gratis? ¿Hay gacha?",
     "pt-BR": "ANANTA é gratuito? Há gacha?",
-    "zh-Hant": "ANANTA 免費嗎？有轉蛋嗎？"
-  },
-  {
-    "en": "Yes — free to play, and the developers say <strong>no character gacha</strong>. Google Play does list purchases containing \"random items\", which is a separate question from pulling characters.",
-    "ja": "はい、基本プレイ無料で、開発者は<strong>キャラガチャはない</strong>と説明しています。Google Playには「ランダムなアイテム」を含む購入が記載されていますが、キャラクター獲得ガチャとは別の問題です。",
-    "ko": "네, 무료 플레이이며 개발사는 <strong>캐릭터 가챠가 없다</strong>고 밝혔습니다. Google Play에는 \"무작위 아이템\" 구매가 표시되지만, 캐릭터 뽑기와는 별개입니다.",
-    "de": "Ja — free-to-play, und die Entwickler sagen, es gebe <strong>keinen Charakter-Gacha</strong>. Google Play listet Käufe mit „zufälligen Gegenständen“; das ist eine andere Frage als Charakter-Pulls.",
-    "fr": "Oui, en free-to-play, et les développeurs affirment qu’il n’y a <strong>pas de gacha de personnages</strong>. Google Play mentionne des achats contenant des « objets aléatoires », un point distinct de l’obtention des personnages.",
-    "es": "Sí: es free-to-play y los desarrolladores indican que <strong>no hay gacha de personajes</strong>. Google Play lista compras con «objetos aleatorios», algo distinto de obtener personajes.",
-    "pt-BR": "Sim — gratuito para jogar, e os desenvolvedores afirmam que <strong>não há gacha de personagens</strong>. A Google Play lista compras com “itens aleatórios”, algo separado de puxar personagens.",
-    "zh-Hant": "是，遊戲免費遊玩，開發團隊表示<strong>沒有角色轉蛋</strong>。Google Play 確實列出含「隨機物品」的購買項目，但這與抽取角色是不同問題。"
-  },
-  {
-    "en": "Q / SPECS",
-    "ja": "Q / 動作環境",
-    "ko": "Q / 사양",
-    "de": "Q / SYSTEM",
-    "fr": "Q / CONFIG",
-    "es": "P / REQUISITOS",
-    "pt-BR": "P / REQUISITOS",
-    "zh-Hant": "Q / 配備"
+    "zh-Hant": "ANANTA 免費嗎？有轉蛋嗎？",
+    "searchOnly": true
   },
   {
     "en": "PC requirements?",
@@ -207,27 +628,8 @@
     "fr": "Configuration PC ?",
     "es": "¿Requisitos de PC?",
     "pt-BR": "Requisitos de PC?",
-    "zh-Hant": "PC 配備需求？"
-  },
-  {
-    "en": "Not officially published globally: Steam still lists CPU and GPU as <strong>TBD</strong>. Windows 10/11 64-bit and DLSS 4.5 support are confirmed. Numbers circulating from regional listings are provisional.",
-    "ja": "グローバル公式スペックは未発表で、SteamではCPU・GPUが<strong>TBD</strong>のままです。Windows 10/11 64-bitとDLSS 4.5対応は確認済み。地域ストアの数値は暫定情報です。",
-    "ko": "전 세계 공식 사양은 아직 공개되지 않았고 Steam은 CPU와 GPU를 <strong>TBD</strong>로 표시합니다. Windows 10/11 64비트와 DLSS 4.5 지원은 확인되었습니다. 지역 목록의 수치는 임시 정보입니다.",
-    "de": "Global noch nicht offiziell veröffentlicht: Steam listet CPU und GPU weiterhin als <strong>TBD</strong>. Windows 10/11 64-Bit und DLSS 4.5 sind bestätigt. Zahlen regionaler Listings sind vorläufig.",
-    "fr": "Pas encore publiées mondialement : Steam indique toujours CPU et GPU en <strong>TBD</strong>. Windows 10/11 64 bits et DLSS 4.5 sont confirmés. Les chiffres régionaux sont provisoires.",
-    "es": "No publicados globalmente: Steam sigue marcando CPU y GPU como <strong>TBD</strong>. Windows 10/11 de 64 bits y DLSS 4.5 están confirmados. Las cifras regionales son provisionales.",
-    "pt-BR": "Ainda não publicados globalmente: a Steam mantém CPU e GPU como <strong>TBD</strong>. Windows 10/11 64 bits e DLSS 4.5 estão confirmados. Números regionais são provisórios.",
-    "zh-Hant": "全球官方規格尚未公布，Steam 的 CPU 與 GPU 仍標示為 <strong>TBD</strong>。已確認支援 Windows 10/11 64 位元與 DLSS 4.5；各地區列表流傳的數值皆為暫定。"
-  },
-  {
-    "en": "Q / PLATFORMS",
-    "ja": "Q / 対応機種",
-    "ko": "Q / 플랫폼",
-    "de": "Q / PLATTFORMEN",
-    "fr": "Q / PLATEFORMES",
-    "es": "P / PLATAFORMAS",
-    "pt-BR": "P / PLATAFORMAS",
-    "zh-Hant": "Q / 平台"
+    "zh-Hant": "PC 配備需求？",
+    "searchOnly": true
   },
   {
     "en": "Which platforms?",
@@ -237,27 +639,8 @@
     "fr": "Quelles plateformes ?",
     "es": "¿Qué plataformas?",
     "pt-BR": "Quais plataformas?",
-    "zh-Hant": "支援哪些平台？"
-  },
-  {
-    "en": "Confirmed for <strong>PC, PlayStation 5, iOS and Android</strong>. No Xbox version has been announced. Cross-platform play details are still pending official confirmation.",
-    "ja": "<strong>PC、PlayStation 5、iOS、Android</strong>が確認済み。Xbox版は発表されていません。クロスプラットフォームプレイの詳細は公式確認待ちです。",
-    "ko": "<strong>PC, PlayStation 5, iOS, Android</strong>가 확인되었습니다. Xbox 버전은 발표되지 않았습니다. 크로스플레이 세부 정보는 아직 공식 확인이 필요합니다.",
-    "de": "Bestätigt für <strong>PC, PlayStation 5, iOS und Android</strong>. Eine Xbox-Version wurde nicht angekündigt. Crossplay-Details warten noch auf offizielle Bestätigung.",
-    "fr": "Confirmé sur <strong>PC, PlayStation 5, iOS et Android</strong>. Aucune version Xbox n’a été annoncée. Les détails du jeu multiplateforme restent à confirmer.",
-    "es": "Confirmado para <strong>PC, PlayStation 5, iOS y Android</strong>. No se ha anunciado versión para Xbox. Los detalles del juego cruzado están pendientes.",
-    "pt-BR": "Confirmado para <strong>PC, PlayStation 5, iOS e Android</strong>. Nenhuma versão Xbox foi anunciada. Detalhes de jogo cruzado ainda aguardam confirmação.",
-    "zh-Hant": "已確認登陸 <strong>PC、PlayStation 5、iOS 與 Android</strong>，尚未公布 Xbox 版本；跨平台連線細節仍待官方確認。"
-  },
-  {
-    "en": "Q / CHARACTERS",
-    "ja": "Q / キャラ",
-    "ko": "Q / 캐릭터",
-    "de": "Q / CHARAKTERE",
-    "fr": "Q / PERSONNAGES",
-    "es": "P / PERSONAJES",
-    "pt-BR": "P / PERSONAGENS",
-    "zh-Hant": "Q / 角色"
+    "zh-Hant": "支援哪些平台？",
+    "searchOnly": true
   },
   {
     "en": "How many characters?",
@@ -267,27 +650,8 @@
     "fr": "Combien de personnages ?",
     "es": "¿Cuántos personajes hay?",
     "pt-BR": "Quantos personagens?",
-    "zh-Hant": "有多少角色？"
-  },
-  {
-    "en": "Six characters are profiled on the official site. <strong>Captain, Taffy, Richie and Seymour</strong> are confirmed playable; Shi Ye and Wei Yinglong have no announced playable status yet.",
-    "ja": "公式サイトでは6人が紹介されています。<strong>キャプテン、タフィー、リキ、セモア</strong>はプレイアブル確定。時夜と魏瓔瓏のプレイアブル可否は未発表です。",
-    "ko": "공식 사이트에 6명이 소개되어 있습니다. <strong>캡틴, 타피, 리키, 세이머</strong>는 플레이 가능이 확인되었고, Shi Ye와 Wei Yinglong은 아직 플레이 상태가 발표되지 않았습니다.",
-    "de": "Sechs Charaktere werden auf der offiziellen Seite vorgestellt. <strong>Captain, Taffy, Richie und Seymour</strong> sind spielbar; Shi Ye und Wei Yinglong haben keinen angekündigten Spielstatus.",
-    "fr": "Six personnages sont présentés sur le site officiel. <strong>Captain, Taffy, Richie et Seymour</strong> sont jouables ; Shi Ye et Wei Yinglong n’ont pas de statut jouable annoncé.",
-    "es": "Se presentan seis personajes en el sitio oficial. <strong>Captain, Taffy, Richie y Seymour</strong> son jugables; Shi Ye y Wei Yinglong aún no tienen estado jugable anunciado.",
-    "pt-BR": "Seis personagens aparecem no site oficial. <strong>Captain, Taffy, Richie e Seymour</strong> são jogáveis; Shi Ye e Wei Yinglong ainda não têm status jogável anunciado.",
-    "zh-Hant": "官方網站介紹了六名角色。<strong>隊長、塔菲、里希、賽默</strong>已確認可操作；時夜與魏瓔瓏的可操作狀態尚未公布。"
-  },
-  {
-    "en": "Q / WORLD",
-    "ja": "Q / 世界",
-    "ko": "Q / 세계",
-    "de": "Q / WELT",
-    "fr": "Q / MONDE",
-    "es": "P / MUNDO",
-    "pt-BR": "P / MUNDO",
-    "zh-Hant": "Q / 世界"
+    "zh-Hant": "有多少角色？",
+    "searchOnly": true
   },
   {
     "en": "What is the map?",
@@ -297,26 +661,7 @@
     "fr": "Comment est la carte ?",
     "es": "¿Cómo es el mapa?",
     "pt-BR": "Como é o mapa?",
-    "zh-Hant": "地圖是什麼樣子？"
-  },
-  {
-    "en": "Two cities: <strong>Nova City</strong> (Downtown, Veluxity Zone) and <strong>Chongxiao</strong> (Lingyun, Mingpu District, Weilan Lake, Longqi Village).",
-    "ja": "2つの都市です。<strong>新啓</strong>（ダウンタウン、Veluxity Zone）と<strong>重霄</strong>（凌雲、Mingpu District、Weilan Lake、Longqi Village）。",
-    "ko": "두 도시: <strong>신계</strong>(다운타운, Veluxity Zone)와 <strong>중소</strong>(능운, Mingpu District, Weilan Lake, Longqi Village).",
-    "de": "Zwei Städte: <strong>Nova City</strong> (Downtown, Veluxity Zone) und <strong>Chongxiao</strong> (Lingyun, Mingpu District, Weilan Lake, Longqi Village).",
-    "fr": "Deux villes : <strong>Nova City</strong> (Downtown, Veluxity Zone) et <strong>Chongxiao</strong> (Lingyun, Mingpu District, Weilan Lake, Longqi Village).",
-    "es": "Dos ciudades: <strong>Nova City</strong> (Downtown, Veluxity Zone) y <strong>Chongxiao</strong> (Lingyun, Mingpu District, Weilan Lake, Longqi Village).",
-    "pt-BR": "Duas cidades: <strong>Nova City</strong> (Downtown, Veluxity Zone) e <strong>Chongxiao</strong> (Lingyun, Mingpu District, Weilan Lake, Longqi Village).",
-    "zh-Hant": "兩座城市：<strong>新啟</strong>（市中心、Veluxity Zone）與<strong>重霄</strong>（凌雲、明浦區、蔚藍湖、龍崎村）。"
-  },
-  {
-    "en": "Quick fact",
-    "ja": "クイック事実",
-    "ko": "핵심 정보",
-    "de": "Kurzfakt",
-    "fr": "Info rapide",
-    "es": "Dato rápido",
-    "pt-BR": "Fato rápido",
-    "zh-Hant": "快速重點"
+    "zh-Hant": "地圖是什麼樣子？",
+    "searchOnly": true
   }
 ]

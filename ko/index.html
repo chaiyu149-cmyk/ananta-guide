@@ -31,16 +31,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261220-seo-audit-15">
+<link rel="stylesheet" href="../css/base.css?v=20261221-home-v3">
 <link rel="stylesheet" href="../css/i18n.css">
+<link rel="stylesheet" href="../css/home.css?v=20261221-home-v3">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTA 플레이어를 위한 독립 팬 제작 가이드 및 데이터베이스.","inLanguage":"ko","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ANANTA는 언제 출시되나요?","acceptedAnswer":{"@type":"Answer","text":"ANANTA는 2027년 1월 15일 PC, PS5, iOS, Android로 전 세계 출시됩니다."}}]},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
 <style>
 .chr-link{display:block;border-radius:9px}
 .chr-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .note-sub{font-size:10px;color:var(--muted);letter-spacing:.12em;margin-top:2px}
-.hero h1{font-size:clamp(38px,4.4vw,58px);line-height:1.02}
-.hero h1 em{display:block;font-size:.66em;line-height:1.06;margin-top:6px}
-@media(max-width:680px){.hero h1{font-size:clamp(30px,8.4vw,42px)}}
 .tool-entry{min-height:340px}
 .tool-entry img{object-position:62% 12%}
 @media(max-width:680px){.tool-entry{min-height:250px}.tool-entry img{object-position:62% center}}
@@ -65,7 +63,7 @@
 })();
 </script>
 </head>
-<body>
+<body class="home-v2">
 <header>
   <div class="wrap bar">
     <a class="brand" href="./" aria-label="ANANTA Guide Hub 홈">
@@ -107,79 +105,158 @@
   </div>
 </header>
 <main id="top">
-<section class="hero">
-  <img width="1600" height="877" class="hero-img" src="../assets/kv.webp" alt="ANANTA key visual: the cast together in a sunlit city by the water" fetchpriority="high" draggable="false">
-  <div class="wrap hero-inner">
-    <div class="panel rv">
-      <span class="corner c1"></span><span class="corner c2"></span>
-      <div class="kicker">● ANANTA 플레이어를 위한 가이드, 도구, 지도, 커뮤니티 동선</div>
-      <h1>ANANTA <em>가이드, 위키 &amp; 데이터베이스</em></h1>
-      <div class="hero-tag">도시 오픈월드 · 2027.01.15</div>
-      <p class="hero-desc">NetEase의 도시 오픈월드 RPG를 위한 독립 팬 가이드입니다. 출시일, 전체 캐스트, 두 도시, 세력, 지도와 실용 공략을 플레이어 중심으로 쉽게 정리했습니다.</p>
-      <div class="hero-cta">
+<!-- ================= HERO ================= -->
+<section class="hv2" aria-label="ANANTA overview">
+  <img class="hv2-bg" width="1600" height="877" src="../assets/kv.webp" alt="ANANTA key visual: the cast together in a sunlit city by the water" fetchpriority="high" draggable="false">
+  <div class="hv2-shade" aria-hidden="true"></div>
+  <div class="wrap hv2-inner">
+    <div class="hv2-copy">
+      <div class="hv2-status">
+        <span class="live"><i class="pulse" aria-hidden="true"></i>출시 전 브리핑</span>
+        <span class="sep" aria-hidden="true"></span>
+        <span>신계 · 중소</span>
+      </div>
+      <h1 class="hv2-title">ANANTA<span class="hv2-sub">가이드, 위키 &amp; 데이터베이스</span></h1>
+      <p class="hv2-lead">NetEase의 도시 오픈월드 RPG를 위한 독립 팬 가이드입니다. 출시일, 전체 캐스트, 두 도시, 세력, 지도와 실용 공략을 플레이어 중심으로 쉽게 정리했습니다.</p>
+      <div class="hv2-facts" aria-label="Key facts">
+        <div><span>배경</span><b>도시 오픈월드</b></div>
+        <div><span>플랫폼</span><b>PC · PS5 · iOS · Android</b></div>
+        <div><span>모델</span><b>무료 플레이</b></div>
+      </div>
+      <div class="hv2-cta">
         <a class="btn btn-primary" href="guides">가이드 열기 <span>↗</span></a>
         <a class="btn btn-ghost" href="#characters">캐릭터 보기</a>
       </div>
     </div>
   </div>
-  <div class="hud">
-    <div class="wrap hud-in">
-      <div class="hud-label">전 세계 출시 카운트다운<b>2027년 1월 15일</b></div>
-      <div class="cd" aria-label="Countdown to release">
-        <div><b id="cdD">—</b><span>일</span></div>
-        <div><b id="cdH">—</b><span>시</span></div>
-        <div><b id="cdM">—</b><span>분</span></div>
-        <div><b id="cdS">—</b><span>초</span></div>
+</section>
+
+<!-- ================= LAUNCH CLOCK BOARD ================= -->
+<div class="wrap clk-wrap">
+  <div class="clk" role="group" aria-label="Countdown to global launch on 15 January 2027">
+    <div class="clk-id">
+      <span class="clk-kicker"><i aria-hidden="true"></i>T-마이너스 · 전 세계 출시</span>
+      <strong class="clk-date">2027년 1월 15일</strong>
+      <span class="clk-note">정확한 오픈 시간은 아직 공식적으로 발표되지 않았습니다.</span>
+    </div>
+    <div class="clk-digits">
+      <div class="dcell is-days"><span class="dlabel">일</span><b id="cdD">—</b><span class="ticks"></span></div>
+      <div class="dcell"><span class="dlabel">시</span><b id="cdH">—</b><span class="ticks"></span></div>
+      <div class="dcell"><span class="dlabel">분</span><b id="cdM">—</b><span class="ticks"></span></div>
+      <div class="dcell"><span class="dlabel">초</span><b id="cdS">—</b><span class="ticks"></span></div>
+    </div>
+    <div class="clk-side">
+      <span class="clk-row ok"><i aria-hidden="true"></i>날짜 확정</span>
+      <span class="clk-row warn"><i aria-hidden="true"></i>오픈 시간 · 미정</span>
+      <a class="clk-link" href="guides/release-date-platforms">출시 가이드 <span>↗</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= 01 · ABOUT ANANTA (world + gameplay) ================= -->
+<section class="wsec" id="answers" aria-labelledby="briefTitle">
+  <div class="wrap">
+    <div class="sec-head whead">
+      <div>
+        <span class="w-eyebrow">01 / 세계관과 게임플레이</span>
+        <h2 id="briefTitle"><span class="num">01</span>ANANTA란?</h2>
+      </div>
+      <div class="whead-side">
+        <p>공식 혼돈 아카이브부터 게임플레이 트레일러까지. 도시가 무엇을 믿고, 누가 경계를 지키며, 실제로 어떻게 플레이하는지 정리했습니다.</p>
+      </div>
+    </div>
+
+    <!-- the world -->
+    <div class="wpanel">
+      <div class="wp-media">
+        <img class="wp-main" width="1400" height="788" src="../assets/city-night.webp" alt="Aerial view of Nova City: a red Ferris wheel, dense high-rises and streets stretching to the coast" loading="lazy">
+        <div class="wp-shade" aria-hidden="true"></div>
+        <span class="wp-tag"><i aria-hidden="true"></i>신계 · 출시 시점 플레이 가능</span>
+        <div class="wp-cap">
+          <span>로케이션 01 · 해안 메가시티</span>
+          <b>햇살 드는 거리, 숨겨진 혼돈.</b>
+        </div>
+        <figure class="wp-inset">
+          <img width="1400" height="687" src="../assets/city-chongxiao-wide.webp" alt="Chongxiao waterfront with traditional architecture and green hills" loading="lazy">
+          <figcaption>중소 · 로케이션 02</figcaption>
+        </figure>
+      </div>
+
+      <div class="wp-body">
+        <div class="wp-eyebrow">ANANTA의 세계</div>
+        <h3 class="wp-title">충분히 많은 사람이 믿으면, <em>혼돈</em>이 태어난다.</h3>
+        <p class="wp-copy">ANANTA는 <strong>신계</strong>를 무대로 한 도시 오픈월드 RPG입니다. 평범한 일상과 초자연적인 존재가 같은 거리를 공유하는 해안 메가시티에서 소문, 상상, 기대가 실체를 얻고, 의식이 가득한 곳에서는 익숙한 거리가 <strong>혼돈 공간</strong>으로 뒤틀립니다. 플레이어는 캡틴이 되어 도시가 계속 뒤틀리는 가운데 혼돈대책국(ACD) 부대를 재건합니다.</p>
+
+        <div class="wp-classes">
+          <div class="wc-label"><span>혼돈의 네 얼굴</span><b>공식 아카이브</b></div>
+          <div class="wc-grid">
+            <div class="wc"><span class="wc-n">01</span><div><b>인간형 혼돈</b><span>이웃, 동료, 아래층 가게 주인.</span></div></div>
+            <div class="wc"><span class="wc-n">02</span><div><b>의태 혼돈</b><span>도망치는 물건과 움직이는 낙서.</span></div></div>
+            <div class="wc"><span class="wc-n">03</span><div><b>외래 혼돈</b><span>다른 도시에서 건너온 혼돈.</span></div></div>
+            <div class="wc"><span class="wc-n">04</span><div><b>혼돈(훈둔)</b><span>중소에서 오래 살아온 혼돈을 부르는 이름.</span></div></div>
+          </div>
+        </div>
+
+        <div class="wp-foot">
+          <span class="wp-src">출처: 공식 혼돈 아카이브(개발 중 버전).</span>
+          <a href="chaos-archive">혼돈 아카이브 <span>↗</span></a>
+          <a href="nova-factions">세력 핸드북 <span>↗</span></a>
+        </div>
       </div>
     </div>
   </div>
-</section>
 
-<section id="answers">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <h2><span class="num">01</span>ANANTA란?</h2>
-      <p>플레이어가 가장 많이 묻는 질문을 공식 및 커뮤니티 출처로 먼저 답합니다. 추측은 사실로 제시하지 않고 명확히 표시합니다.</p>
+  <!-- how you play -->
+  <div class="playband">
+    <div class="wrap playgrid">
+      <div class="plead">
+        <span class="plead-kicker">플레이 방식</span>
+        <h3 class="plead-title">거리가 먼저다. <em>모든 것이 뒤따른다.</em></h3>
+        <p class="plead-copy">이동, 전투, 직업, 도시 생활은 하나로 연결된 시스템입니다. 모드를 고르라는 요구는 드물며, 다음에 무엇이 벌어질지는 거리가, 어떻게 대응할지는 팀이 결정합니다.</p>
+
+        <a class="pmedia" href="videos" aria-label="Watch the official ANANTA gameplay trailer">
+          <img width="1080" height="608" src="../assets/gameplay-systems-combat.jpg" alt="A playable character facing a large Chaos threat on a neon-lit city street" loading="lazy">
+          <span class="pmedia-badge"><i aria-hidden="true">▶</i>게임플레이 트레일러</span>
+          <span class="pmedia-cap"><b>핵심 루프가 움직이는 모습 보기</b><span>7:21 <i aria-hidden="true">↗</i></span></span>
+        </a>
+        <a class="plead-link" href="guides/gameplay-systems">핵심 시스템 가이드 <span>↗</span></a>
+      </div>
+
+      <div class="prows">
+        <a class="prow" href="guides/gameplay-systems">
+          <span class="pnum">01</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>입체적인 도시를 누빈다</h3><span class="ptag">이동</span></div>
+            <p>옥상 사이를 벽 달리기, 등반, 스윙으로 건너고 거리로 내려오면 자동차, 오토바이, 버스, 헬리콥터를 이용할 수 있습니다. 캐릭터마다 고유한 이동 수단도 있습니다.</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+        <a class="prow" href="characters">
+          <span class="pnum">02</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>캐릭터를 바꾸면 도구도 바뀐다</h3><span class="ptag">전환</span></div>
+            <p>혼돈 촉수, 요요 기술, 물감 무기, 경찰 도구까지 — 동료마다 싸우는 방식과 움직임이 다릅니다. 누구를 데려가는지가 혼돈 사건을 처리하는 방식까지 바꿉니다.</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+        <a class="prow" href="guides/character-unlocks">
+          <span class="pnum">03</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>모든 직업이 성장의 길이다</h3><span class="ptag">성장</span></div>
+            <p>배달은 타피를, 경찰 업무는 리키를 성장시킵니다. 혼돈과의 전투, 탐험, 평범한 도시 생활 역시 성장에 보탬이 됩니다 — 도시에서 보내는 시간도 그대로 쌓이는 것입니다.</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+        <a class="prow" href="roaming-guide">
+          <span class="pnum">04</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>도시는 계속 살아 있다</h3><span class="ptag">도시 생활</span></div>
+            <p>시민들은 각자의 일과를 지키고, 카페와 영화관, 다트부터 마작까지의 부가 활동이 도시 곳곳에 있습니다. 혼돈 경보 사이사이에는 사진을 찍고, 동물을 쓰다듬고, 오후를 흘려보낼 수 있습니다.</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+      </div>
     </div>
-    <div class="answers" id="answerGrid">
-      <article class="ans rv" data-search="release date launch time when releases january 15">
-        <div class="idx">Q / 출시</div>
-        <h3>ANANTA는 언제 출시되나요?</h3>
-        <p>전 세계 출시는 <strong>2027년 1월 15일</strong> PC, PS5, iOS, Android입니다. 정확한 시간은 공식 확인되지 않았으므로 구체적인 시간은 비공식으로 보아야 합니다.</p>
-        <div class="foot"><span>핵심 정보</span></div>
-      </article>
-      <article class="ans rv" data-search="free to play gacha microtransactions is it free pay">
-        <div class="idx">Q / 과금</div>
-        <h3>ANANTA는 무료인가요? 가챠가 있나요?</h3>
-        <p>네, 무료 플레이이며 개발사는 <strong>캐릭터 가챠가 없다</strong>고 밝혔습니다. Google Play에는 "무작위 아이템" 구매가 표시되지만, 캐릭터 뽑기와는 별개입니다.</p>
-        <div class="foot"><span>핵심 정보</span></div>
-      </article>
-      <article class="ans rv" data-search="system requirements pc specs dlss minimum recommended">
-        <div class="idx">Q / 사양</div>
-        <h3>PC 사양은?</h3>
-        <p>전 세계 공식 사양은 아직 공개되지 않았고 Steam은 CPU와 GPU를 <strong>TBD</strong>로 표시합니다. Windows 10/11 64비트와 DLSS 4.5 지원은 확인되었습니다. 지역 목록의 수치는 임시 정보입니다.</p>
-        <div class="foot"><span>핵심 정보</span></div>
-      </article>
-      <article class="ans rv" data-search="platforms ps5 xbox mobile pc android ios">
-        <div class="idx">Q / 플랫폼</div>
-        <h3>어떤 플랫폼인가요?</h3>
-        <p><strong>PC, PlayStation 5, iOS, Android</strong>가 확인되었습니다. Xbox 버전은 발표되지 않았습니다. 크로스플레이 세부 정보는 아직 공식 확인이 필요합니다.</p>
-        <div class="foot"><span>핵심 정보</span></div>
-      </article>
-      <article class="ans rv" data-search="characters list playable roster captain taffy richie seymour shi ye wei yinglong">
-        <div class="idx">Q / 캐릭터</div>
-        <h3>캐릭터는 몇 명인가요?</h3>
-        <p>공식 사이트에 6명이 소개되어 있습니다. <strong>캡틴, 타피, 리키, 세이머</strong>는 플레이 가능이 확인되었고, Shi Ye와 Wei Yinglong은 아직 플레이 상태가 발표되지 않았습니다.</p>
-        <div class="foot"><span>핵심 정보</span></div>
-      </article>
-      <article class="ans rv" data-search="map cities areas nova city chongxiao weilan lake mingpu downtown">
-        <div class="idx">Q / 세계</div>
-        <h3>지도는 어떻게 되나요?</h3>
-        <p>두 도시: <strong>신계</strong>(다운타운, Veluxity Zone)와 <strong>중소</strong>(능운, Mingpu District, Weilan Lake, Longqi Village).</p>
-        <div class="foot"><span>핵심 정보</span></div>
-      </article>
-    </div>
-    
   </div>
 </section>
 
@@ -440,10 +517,10 @@
     <button type="button" class="vm-close" data-vm-close aria-label="Close video">×</button>
   </div>
 </dialog>
-<script src="../js/i18n/home.ko.js?v=20261220-seo-audit-15"></script>
+<script src="../js/i18n/home.ko.js?v=20261221-home-v3"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261220-seo-audit-15"></script>
+<script src="../js/main.js?v=20261221-home-v3"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261220-seo-audit-15"></script>
+<script src="../js/search.js?v=20261221-home-v3"></script>
 </body>
 </html>

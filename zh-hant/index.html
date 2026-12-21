@@ -31,16 +31,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261220-seo-audit-15">
+<link rel="stylesheet" href="../css/base.css?v=20261221-home-v3">
 <link rel="stylesheet" href="../css/i18n.css">
+<link rel="stylesheet" href="../css/home.css?v=20261221-home-v3">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"獻給 ANANTA 玩家的獨立粉絲攻略與資料庫。","inLanguage":"zh-Hant","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ANANTA 什麼時候上市？","acceptedAnswer":{"@type":"Answer","text":"ANANTA 將於 2027 年 1 月 15 日在 PC、PS5、iOS 與 Android 全球上市。"}}]},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
 <style>
 .chr-link{display:block;border-radius:9px}
 .chr-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .note-sub{font-size:10px;color:var(--muted);letter-spacing:.12em;margin-top:2px}
-.hero h1{font-size:clamp(38px,4.4vw,58px);line-height:1.02}
-.hero h1 em{display:block;font-size:.66em;line-height:1.06;margin-top:6px}
-@media(max-width:680px){.hero h1{font-size:clamp(30px,8.4vw,42px)}}
 .tool-entry{min-height:340px}
 .tool-entry img{object-position:62% 12%}
 @media(max-width:680px){.tool-entry{min-height:250px}.tool-entry img{object-position:62% center}}
@@ -65,7 +63,7 @@
 })();
 </script>
 </head>
-<body>
+<body class="home-v2">
 <header>
   <div class="wrap bar">
     <a class="brand" href="./" aria-label="ANANTA Guide Hub 首頁">
@@ -107,79 +105,158 @@
   </div>
 </header>
 <main id="top">
-<section class="hero">
-  <img width="1600" height="877" class="hero-img" src="../assets/kv.webp" alt="ANANTA key visual: the cast together in a sunlit city by the water" fetchpriority="high" draggable="false">
-  <div class="wrap hero-inner">
-    <div class="panel rv">
-      <span class="corner c1"></span><span class="corner c2"></span>
-      <div class="kicker">● 為 ANANTA 玩家整理的指南、工具、地圖與社群路線</div>
-      <h1>ANANTA <em>攻略、Wiki 與資料庫</em></h1>
-      <div class="hero-tag">都市開放世界 · 2027.01.15</div>
-      <p class="hero-desc">以獨立立場整理 NetEase 都市開放世界 RPG 的上市日期、完整角色、兩座城市、陣營、地圖與實用指南，以玩家需求為優先、保持簡單好查。</p>
-      <div class="hero-cta">
+<!-- ================= HERO ================= -->
+<section class="hv2" aria-label="ANANTA overview">
+  <img class="hv2-bg" width="1600" height="877" src="../assets/kv.webp" alt="ANANTA key visual: the cast together in a sunlit city by the water" fetchpriority="high" draggable="false">
+  <div class="hv2-shade" aria-hidden="true"></div>
+  <div class="wrap hv2-inner">
+    <div class="hv2-copy">
+      <div class="hv2-status">
+        <span class="live"><i class="pulse" aria-hidden="true"></i>上市前簡報</span>
+        <span class="sep" aria-hidden="true"></span>
+        <span>新啟 · 重霄</span>
+      </div>
+      <h1 class="hv2-title">ANANTA<span class="hv2-sub">攻略、Wiki 與資料庫</span></h1>
+      <p class="hv2-lead">以獨立立場整理 NetEase 都市開放世界 RPG 的上市日期、完整角色、兩座城市、陣營、地圖與實用指南，以玩家需求為優先、保持簡單好查。</p>
+      <div class="hv2-facts" aria-label="Key facts">
+        <div><span>世界設定</span><b>都市開放世界</b></div>
+        <div><span>平台</span><b>PC、PS5、iOS、Android</b></div>
+        <div><span>營運模式</span><b>免費遊玩</b></div>
+      </div>
+      <div class="hv2-cta">
         <a class="btn btn-primary" href="guides">開啟指南 <span>↗</span></a>
         <a class="btn btn-ghost" href="#characters">查看角色</a>
       </div>
     </div>
   </div>
-  <div class="hud">
-    <div class="wrap hud-in">
-      <div class="hud-label">全球上市倒數<b>2027 年 1 月 15 日</b></div>
-      <div class="cd" aria-label="Countdown to release">
-        <div><b id="cdD">—</b><span>天</span></div>
-        <div><b id="cdH">—</b><span>時</span></div>
-        <div><b id="cdM">—</b><span>分</span></div>
-        <div><b id="cdS">—</b><span>秒</span></div>
+</section>
+
+<!-- ================= LAUNCH CLOCK BOARD ================= -->
+<div class="wrap clk-wrap">
+  <div class="clk" role="group" aria-label="Countdown to global launch on 15 January 2027">
+    <div class="clk-id">
+      <span class="clk-kicker"><i aria-hidden="true"></i>T-Minus · 全球上市</span>
+      <strong class="clk-date">2027 年 1 月 15 日</strong>
+      <span class="clk-note">確切解鎖時間尚未由官方公布。</span>
+    </div>
+    <div class="clk-digits">
+      <div class="dcell is-days"><span class="dlabel">天</span><b id="cdD">—</b><span class="ticks"></span></div>
+      <div class="dcell"><span class="dlabel">時</span><b id="cdH">—</b><span class="ticks"></span></div>
+      <div class="dcell"><span class="dlabel">分</span><b id="cdM">—</b><span class="ticks"></span></div>
+      <div class="dcell"><span class="dlabel">秒</span><b id="cdS">—</b><span class="ticks"></span></div>
+    </div>
+    <div class="clk-side">
+      <span class="clk-row ok"><i aria-hidden="true"></i>日期已確認</span>
+      <span class="clk-row warn"><i aria-hidden="true"></i>解鎖時間 · 待公布</span>
+      <a class="clk-link" href="guides/release-date-platforms">上市指南 <span>↗</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= 01 · ABOUT ANANTA (world + gameplay) ================= -->
+<section class="wsec" id="answers" aria-labelledby="briefTitle">
+  <div class="wrap">
+    <div class="sec-head whead">
+      <div>
+        <span class="w-eyebrow">01 / 世界觀與玩法</span>
+        <h2 id="briefTitle"><span class="num">01</span>關於 ANANTA</h2>
+      </div>
+      <div class="whead-side">
+        <p>從官方混厄檔案到玩法預告片：城市相信什麼、誰在守護防線，以及遊戲實際上怎麼玩。</p>
+      </div>
+    </div>
+
+    <!-- the world -->
+    <div class="wpanel">
+      <div class="wp-media">
+        <img class="wp-main" width="1400" height="788" src="../assets/city-night.webp" alt="Aerial view of Nova City: a red Ferris wheel, dense high-rises and streets stretching to the coast" loading="lazy">
+        <div class="wp-shade" aria-hidden="true"></div>
+        <span class="wp-tag"><i aria-hidden="true"></i>新啟 · 上市時可遊玩</span>
+        <div class="wp-cap">
+          <span>地點 01 · 沿海大都會</span>
+          <b>陽光灑落的街道，潛藏其中的混厄。</b>
+        </div>
+        <figure class="wp-inset">
+          <img width="1400" height="687" src="../assets/city-chongxiao-wide.webp" alt="Chongxiao waterfront with traditional architecture and green hills" loading="lazy">
+          <figcaption>重霄 · 地點 02</figcaption>
+        </figure>
+      </div>
+
+      <div class="wp-body">
+        <div class="wp-eyebrow">ANANTA 的世界</div>
+        <h3 class="wp-title">當足夠多的人相信，<em>混厄</em>便會誕生。</h3>
+        <p class="wp-copy">ANANTA 是一款以<strong>新啟</strong>為舞台的都市開放世界 RPG。在這座日常與超常共處同一條街的沿海大都會裡，傳聞、想像與期待都能凝成形體；當意識浸潤某處，熟悉的街道便會扭曲成<strong>混厄空間</strong>。玩家將扮演隊長，在城市不斷扭曲之際重建混厄對策局（ACD）的隊伍。</p>
+
+        <div class="wp-classes">
+          <div class="wc-label"><span>混厄的四種面貌</span><b>官方檔案</b></div>
+          <div class="wc-grid">
+            <div class="wc"><span class="wc-n">01</span><div><b>人形混厄</b><span>鄰居、同事，還有樓下商店的老闆。</span></div></div>
+            <div class="wc"><span class="wc-n">02</span><div><b>擬態混厄</b><span>會落跑的物件，還有會動的塗鴉。</span></div></div>
+            <div class="wc"><span class="wc-n">03</span><div><b>外來混厄</b><span>從別的城市來的混厄。</span></div></div>
+            <div class="wc"><span class="wc-n">04</span><div><b>混沌</b><span>重霄對年歲久遠之混厄的稱呼。</span></div></div>
+          </div>
+        </div>
+
+        <div class="wp-foot">
+          <span class="wp-src">來源：官方混厄檔案（開發中版本）。</span>
+          <a href="chaos-archive">混厄檔案 <span>↗</span></a>
+          <a href="nova-factions">勢力手冊 <span>↗</span></a>
+        </div>
       </div>
     </div>
   </div>
-</section>
 
-<section id="answers">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <h2><span class="num">01</span>關於 ANANTA</h2>
-      <p>優先回答玩家最常問的問題，並以官方與社群來源為依據；推測內容會明確標示，絕不包裝成事實。</p>
+  <!-- how you play -->
+  <div class="playband">
+    <div class="wrap playgrid">
+      <div class="plead">
+        <span class="plead-kicker">玩法介紹</span>
+        <h3 class="plead-title">先走上街頭。<em>一切隨之展開。</em></h3>
+        <p class="plead-copy">移動、戰鬥、職業與城市生活是一套相連的系統。你很少需要先選模式——街頭決定接下來發生什麼，隊伍則決定你如何應對。</p>
+
+        <a class="pmedia" href="videos" aria-label="Watch the official ANANTA gameplay trailer">
+          <img width="1080" height="608" src="../assets/gameplay-systems-combat.jpg" alt="A playable character facing a large Chaos threat on a neon-lit city street" loading="lazy">
+          <span class="pmedia-badge"><i aria-hidden="true">▶</i>玩法預告片</span>
+          <span class="pmedia-cap"><b>觀看核心循環的實際運作</b><span>7:21 <i aria-hidden="true">↗</i></span></span>
+        </a>
+        <a class="plead-link" href="guides/gameplay-systems">核心系統指南 <span>↗</span></a>
+      </div>
+
+      <div class="prows">
+        <a class="prow" href="guides/gameplay-systems">
+          <span class="pnum">01</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>穿梭於立體城市之中</h3><span class="ptag">移動探索</span></div>
+            <p>在屋頂之間跑牆、攀爬、擺盪，再落回街頭開車、騎車、搭公車或直升機。每位角色還各自帶有獨特的移動方式。</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+        <a class="prow" href="characters">
+          <span class="pnum">02</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>換角色，也換一套應戰手段</h3><span class="ptag">切換</span></div>
+            <p>混厄觸手、溜溜球技巧、顏料武器、警用裝備——每位隊員的戰鬥與移動方式都不同。你帶誰上場，也會改變混厄事件的處理方式。</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+        <a class="prow" href="guides/character-unlocks">
+          <span class="pnum">03</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>每份工作都是成長的途徑</h3><span class="ptag">成長</span></div>
+            <p>配送讓塔菲成長，警務工作讓里希成長。對抗混厄、探索與平凡的都市生活也同樣推動成長——在城市裡生活的時間，一樣算數。</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+        <a class="prow" href="roaming-guide">
+          <span class="pnum">04</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>城市持續生活著</h3><span class="ptag">城市生活</span></div>
+            <p>市民維持著各自的作息，咖啡廳、電影院，到飛鏢與麻將等休閒活動都散布在城市裡。混厄警報之間，有照片可拍、有動物可摸，還有整個下午可以浪費。</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+      </div>
     </div>
-    <div class="answers" id="answerGrid">
-      <article class="ans rv" data-search="release date launch time when releases january 15">
-        <div class="idx">Q / 上市</div>
-        <h3>ANANTA 什麼時候上市？</h3>
-        <p>全球上市日為 <strong>2027 年 1 月 15 日</strong>，平台包含 PC、PS5、iOS 與 Android。確切時間尚未由官方公布，任何具體時段都應視為非官方資訊。</p>
-        <div class="foot"><span>快速重點</span></div>
-      </article>
-      <article class="ans rv" data-search="free to play gacha microtransactions is it free pay">
-        <div class="idx">Q / 收費</div>
-        <h3>ANANTA 免費嗎？有轉蛋嗎？</h3>
-        <p>是，遊戲免費遊玩，開發團隊表示<strong>沒有角色轉蛋</strong>。Google Play 確實列出含「隨機物品」的購買項目，但這與抽取角色是不同問題。</p>
-        <div class="foot"><span>快速重點</span></div>
-      </article>
-      <article class="ans rv" data-search="system requirements pc specs dlss minimum recommended">
-        <div class="idx">Q / 配備</div>
-        <h3>PC 配備需求？</h3>
-        <p>全球官方規格尚未公布，Steam 的 CPU 與 GPU 仍標示為 <strong>TBD</strong>。已確認支援 Windows 10/11 64 位元與 DLSS 4.5；各地區列表流傳的數值皆為暫定。</p>
-        <div class="foot"><span>快速重點</span></div>
-      </article>
-      <article class="ans rv" data-search="platforms ps5 xbox mobile pc android ios">
-        <div class="idx">Q / 平台</div>
-        <h3>支援哪些平台？</h3>
-        <p>已確認登陸 <strong>PC、PlayStation 5、iOS 與 Android</strong>，尚未公布 Xbox 版本；跨平台連線細節仍待官方確認。</p>
-        <div class="foot"><span>快速重點</span></div>
-      </article>
-      <article class="ans rv" data-search="characters list playable roster captain taffy richie seymour shi ye wei yinglong">
-        <div class="idx">Q / 角色</div>
-        <h3>有多少角色？</h3>
-        <p>官方網站介紹了六名角色。<strong>隊長、塔菲、里希、賽默</strong>已確認可操作；時夜與魏瓔瓏的可操作狀態尚未公布。</p>
-        <div class="foot"><span>快速重點</span></div>
-      </article>
-      <article class="ans rv" data-search="map cities areas nova city chongxiao weilan lake mingpu downtown">
-        <div class="idx">Q / 世界</div>
-        <h3>地圖是什麼樣子？</h3>
-        <p>兩座城市：<strong>新啟</strong>（市中心、Veluxity Zone）與<strong>重霄</strong>（凌雲、明浦區、蔚藍湖、龍崎村）。</p>
-        <div class="foot"><span>快速重點</span></div>
-      </article>
-    </div>
-    
   </div>
 </section>
 
@@ -440,10 +517,10 @@
     <button type="button" class="vm-close" data-vm-close aria-label="Close video">×</button>
   </div>
 </dialog>
-<script src="../js/i18n/home.zh-Hant.js?v=20261220-seo-audit-15"></script>
+<script src="../js/i18n/home.zh-Hant.js?v=20261221-home-v3"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261220-seo-audit-15"></script>
+<script src="../js/main.js?v=20261221-home-v3"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261220-seo-audit-15"></script>
+<script src="../js/search.js?v=20261221-home-v3"></script>
 </body>
 </html>

@@ -31,16 +31,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261220-seo-audit-15">
+<link rel="stylesheet" href="../css/base.css?v=20261221-home-v3">
 <link rel="stylesheet" href="../css/i18n.css">
+<link rel="stylesheet" href="../css/home.css?v=20261221-home-v3">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTAプレイヤー向けの独立したファン制作攻略・データサイト。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ANANTAのリリース日はいつですか？","acceptedAnswer":{"@type":"Answer","text":"ANANTAは2027年1月15日にPC、PS5、iOS、Androidでグローバルリリースされます。"}}]},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
 <style>
 .chr-link{display:block;border-radius:9px}
 .chr-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .note-sub{font-size:10px;color:var(--muted);letter-spacing:.12em;margin-top:2px}
-.hero h1{font-size:clamp(38px,4.4vw,58px);line-height:1.02}
-.hero h1 em{display:block;font-size:.66em;line-height:1.06;margin-top:6px}
-@media(max-width:680px){.hero h1{font-size:clamp(30px,8.4vw,42px)}}
 .tool-entry{min-height:340px}
 .tool-entry img{object-position:62% 12%}
 @media(max-width:680px){.tool-entry{min-height:250px}.tool-entry img{object-position:62% center}}
@@ -65,7 +63,7 @@
 })();
 </script>
 </head>
-<body>
+<body class="home-v2">
 <header>
   <div class="wrap bar">
     <a class="brand" href="./" aria-label="ANANTA Guide Hubのホーム">
@@ -107,79 +105,158 @@
   </div>
 </header>
 <main id="top">
-<section class="hero">
-  <img width="1600" height="877" class="hero-img" src="../assets/kv.webp" alt="ANANTA key visual: the cast together in a sunlit city by the water" fetchpriority="high" draggable="false">
-  <div class="wrap hero-inner">
-    <div class="panel rv">
-      <span class="corner c1"></span><span class="corner c2"></span>
-      <div class="kicker">● ANANTAプレイヤー向けのガイド、ツール、マップ、コミュニティ攻略ルート</div>
-      <h1>ANANTA <em>攻略・Wiki・データベース</em></h1>
-      <div class="hero-tag">都市型オープンワールド · 2027.01.15</div>
-      <p class="hero-desc">NetEaseの都市型オープンワールドRPGを独立した立場で解説。リリース日、全キャラクター、2つの都市、勢力、マップ、実用ガイドを、プレイヤー目線で分かりやすくまとめます。</p>
-      <div class="hero-cta">
+<!-- ================= HERO ================= -->
+<section class="hv2" aria-label="ANANTA overview">
+  <img class="hv2-bg" width="1600" height="877" src="../assets/kv.webp" alt="ANANTA key visual: the cast together in a sunlit city by the water" fetchpriority="high" draggable="false">
+  <div class="hv2-shade" aria-hidden="true"></div>
+  <div class="wrap hv2-inner">
+    <div class="hv2-copy">
+      <div class="hv2-status">
+        <span class="live"><i class="pulse" aria-hidden="true"></i>リリース前ブリーフィング</span>
+        <span class="sep" aria-hidden="true"></span>
+        <span>新啓 · 重霄</span>
+      </div>
+      <h1 class="hv2-title">ANANTA<span class="hv2-sub">攻略・Wiki・データベース</span></h1>
+      <p class="hv2-lead">NetEaseの都市型オープンワールドRPGを独立した立場で解説。リリース日、全キャラクター、2つの都市、勢力、マップ、実用ガイドを、プレイヤー目線で分かりやすくまとめます。</p>
+      <div class="hv2-facts" aria-label="Key facts">
+        <div><span>設定</span><b>都市型オープンワールド</b></div>
+        <div><span>プラットフォーム</span><b>PC・PS5・iOS・Android</b></div>
+        <div><span>課金形態</span><b>基本無料</b></div>
+      </div>
+      <div class="hv2-cta">
         <a class="btn btn-primary" href="guides">ガイドを開く <span>↗</span></a>
         <a class="btn btn-ghost" href="#characters">キャラクターを見る</a>
       </div>
     </div>
   </div>
-  <div class="hud">
-    <div class="wrap hud-in">
-      <div class="hud-label">グローバルリリースまで<b>2027年1月15日</b></div>
-      <div class="cd" aria-label="Countdown to release">
-        <div><b id="cdD">—</b><span>日</span></div>
-        <div><b id="cdH">—</b><span>時</span></div>
-        <div><b id="cdM">—</b><span>分</span></div>
-        <div><b id="cdS">—</b><span>秒</span></div>
+</section>
+
+<!-- ================= LAUNCH CLOCK BOARD ================= -->
+<div class="wrap clk-wrap">
+  <div class="clk" role="group" aria-label="Countdown to global launch on 15 January 2027">
+    <div class="clk-id">
+      <span class="clk-kicker"><i aria-hidden="true"></i>Tマイナス · グローバルリリース</span>
+      <strong class="clk-date">2027年1月15日</strong>
+      <span class="clk-note">正確な解禁時刻は公式に発表されていません。</span>
+    </div>
+    <div class="clk-digits">
+      <div class="dcell is-days"><span class="dlabel">日</span><b id="cdD">—</b><span class="ticks"></span></div>
+      <div class="dcell"><span class="dlabel">時</span><b id="cdH">—</b><span class="ticks"></span></div>
+      <div class="dcell"><span class="dlabel">分</span><b id="cdM">—</b><span class="ticks"></span></div>
+      <div class="dcell"><span class="dlabel">秒</span><b id="cdS">—</b><span class="ticks"></span></div>
+    </div>
+    <div class="clk-side">
+      <span class="clk-row ok"><i aria-hidden="true"></i>日付確定</span>
+      <span class="clk-row warn"><i aria-hidden="true"></i>解禁時刻 · 未定</span>
+      <a class="clk-link" href="guides/release-date-platforms">リリースガイド <span>↗</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= 01 · ABOUT ANANTA (world + gameplay) ================= -->
+<section class="wsec" id="answers" aria-labelledby="briefTitle">
+  <div class="wrap">
+    <div class="sec-head whead">
+      <div>
+        <span class="w-eyebrow">01 / 世界とゲームプレイ</span>
+        <h2 id="briefTitle"><span class="num">01</span>ANANTAについて</h2>
+      </div>
+      <div class="whead-side">
+        <p>公式「混厄アーカイブ」からゲームプレイトレーラーまで。都市が何を信じ、誰が街を守り、実際にどう遊べるのかをまとめました。</p>
+      </div>
+    </div>
+
+    <!-- the world -->
+    <div class="wpanel">
+      <div class="wp-media">
+        <img class="wp-main" width="1400" height="788" src="../assets/city-night.webp" alt="Aerial view of Nova City: a red Ferris wheel, dense high-rises and streets stretching to the coast" loading="lazy">
+        <div class="wp-shade" aria-hidden="true"></div>
+        <span class="wp-tag"><i aria-hidden="true"></i>新啓 · リリース時からプレイ可能</span>
+        <div class="wp-cap">
+          <span>ロケーション 01 · 沿岸の巨大都市</span>
+          <b>陽射しの街路、隠された混厄。</b>
+        </div>
+        <figure class="wp-inset">
+          <img width="1400" height="687" src="../assets/city-chongxiao-wide.webp" alt="Chongxiao waterfront with traditional architecture and green hills" loading="lazy">
+          <figcaption>重霄 · ロケーション 02</figcaption>
+        </figure>
+      </div>
+
+      <div class="wp-body">
+        <div class="wp-eyebrow">ANANTAの世界</div>
+        <h3 class="wp-title">多くの人が信じれば、<em>混厄</em>が生まれる。</h3>
+        <p class="wp-copy">ANANTAは、<strong>新啓</strong>を舞台にした都市型オープンワールドRPGです。日常と超常が同じ通りに同居する沿岸の巨大都市で、噂や想像、期待が形を持ち、意識が満ちた場所では見慣れた街並みが<strong>混厄空間</strong>へとねじれます。プレイヤーはキャプテンとなり、街が歪み続けるなかで混厄対策局（ACD）の部隊を再建します。</p>
+
+        <div class="wp-classes">
+          <div class="wc-label"><span>混厄の4つの姿</span><b>公式アーカイブ</b></div>
+          <div class="wc-grid">
+            <div class="wc"><span class="wc-n">01</span><div><b>人形型の混厄</b><span>隣人、同僚、階下の店の店主。</span></div></div>
+            <div class="wc"><span class="wc-n">02</span><div><b>擬態型の混厄</b><span>逃げ出す物体や動き出す落書き。</span></div></div>
+            <div class="wc"><span class="wc-n">03</span><div><b>外来の混厄</b><span>よその街からやって来た混厄。</span></div></div>
+            <div class="wc"><span class="wc-n">04</span><div><b>混沌（フンドゥン）</b><span>重霄で、長く生きる混厄を呼ぶ名。</span></div></div>
+          </div>
+        </div>
+
+        <div class="wp-foot">
+          <span class="wp-src">出典：公式「混厄アーカイブ」（開発中バージョン）。</span>
+          <a href="chaos-archive">混厄アーカイブ <span>↗</span></a>
+          <a href="nova-factions">勢力ハンドブック <span>↗</span></a>
+        </div>
       </div>
     </div>
   </div>
-</section>
 
-<section id="answers">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <h2><span class="num">01</span>ANANTAについて</h2>
-      <p>プレイヤーが最もよく聞く質問に、公式情報とコミュニティ情報をもとに先回りして回答。推測には明確にラベルを付け、事実のようには扱いません。</p>
+  <!-- how you play -->
+  <div class="playband">
+    <div class="wrap playgrid">
+      <div class="plead">
+        <span class="plead-kicker">遊び方</span>
+        <h3 class="plead-title">まず街から。<em>すべてはそこへ続く。</em></h3>
+        <p class="plead-copy">移動、戦闘、仕事、都市生活はひとつにつながったシステムです。モードを選ばされることはほとんどなく、次に何が起きるかは街が決め、どう応えるかは仲間が決めます。</p>
+
+        <a class="pmedia" href="videos" aria-label="Watch the official ANANTA gameplay trailer">
+          <img width="1080" height="608" src="../assets/gameplay-systems-combat.jpg" alt="A playable character facing a large Chaos threat on a neon-lit city street" loading="lazy">
+          <span class="pmedia-badge"><i aria-hidden="true">▶</i>ゲームプレイトレーラー</span>
+          <span class="pmedia-cap"><b>コアループの動きを見る</b><span>7:21 <i aria-hidden="true">↗</i></span></span>
+        </a>
+        <a class="plead-link" href="guides/gameplay-systems">コアシステムガイド <span>↗</span></a>
+      </div>
+
+      <div class="prows">
+        <a class="prow" href="guides/gameplay-systems">
+          <span class="pnum">01</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>立体的な都市を駆け抜ける</h3><span class="ptag">移動アクション</span></div>
+            <p>屋上を壁走りし、登り、スイングで渡り歩き、通りへ降りれば車、バイク、バス、ヘリコプターに乗れます。キャラクターごとに固有の移動手段も備わっています。</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+        <a class="prow" href="characters">
+          <span class="pnum">02</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>キャラを替えれば、戦い方も変わる</h3><span class="ptag">キャラ切り替え</span></div>
+            <p>混厄の触手、ヨーヨー技、絵の具の武器、警察の道具——仲間ごとに戦い方も動き方も異なります。誰を連れて行くかで、混厄の事件の収め方も変わります。</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+        <a class="prow" href="guides/character-unlocks">
+          <span class="pnum">03</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>仕事こそが成長の道</h3><span class="ptag">成長</span></div>
+            <p>配達はタフィーを、警察の仕事はリキを成長させます。混厄との戦い、探索、そして何気ない都市生活も成長につながります——街で過ごす時間もちゃんと力になるのです。</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+        <a class="prow" href="roaming-guide">
+          <span class="pnum">04</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>街は生き続ける</h3><span class="ptag">都市生活</span></div>
+            <p>市民には日々の習慣があり、カフェや映画館、ダーツから麻雀までの寄り道が街に広がっています。混厄の警戒の合間には、写真を撮ったり、動物をなでたり、午後をまるごと溶かしたりできます。</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+      </div>
     </div>
-    <div class="answers" id="answerGrid">
-      <article class="ans rv" data-search="release date launch time when releases january 15">
-        <div class="idx">Q / リリース</div>
-        <h3>ANANTAのリリース日はいつですか？</h3>
-        <p>グローバルリリースは<strong>2027年1月15日</strong>、PC・PS5・iOS・Androidです。正確な時刻は公式未発表のため、具体的な時刻は非公式情報として扱ってください。</p>
-        <div class="foot"><span>クイック事実</span></div>
-      </article>
-      <article class="ans rv" data-search="free to play gacha microtransactions is it free pay">
-        <div class="idx">Q / 料金</div>
-        <h3>ANANTAは無料？ガチャはある？</h3>
-        <p>はい、基本プレイ無料で、開発者は<strong>キャラガチャはない</strong>と説明しています。Google Playには「ランダムなアイテム」を含む購入が記載されていますが、キャラクター獲得ガチャとは別の問題です。</p>
-        <div class="foot"><span>クイック事実</span></div>
-      </article>
-      <article class="ans rv" data-search="system requirements pc specs dlss minimum recommended">
-        <div class="idx">Q / 動作環境</div>
-        <h3>PCの必要スペックは？</h3>
-        <p>グローバル公式スペックは未発表で、SteamではCPU・GPUが<strong>TBD</strong>のままです。Windows 10/11 64-bitとDLSS 4.5対応は確認済み。地域ストアの数値は暫定情報です。</p>
-        <div class="foot"><span>クイック事実</span></div>
-      </article>
-      <article class="ans rv" data-search="platforms ps5 xbox mobile pc android ios">
-        <div class="idx">Q / 対応機種</div>
-        <h3>対応プラットフォームは？</h3>
-        <p><strong>PC、PlayStation 5、iOS、Android</strong>が確認済み。Xbox版は発表されていません。クロスプラットフォームプレイの詳細は公式確認待ちです。</p>
-        <div class="foot"><span>クイック事実</span></div>
-      </article>
-      <article class="ans rv" data-search="characters list playable roster captain taffy richie seymour shi ye wei yinglong">
-        <div class="idx">Q / キャラ</div>
-        <h3>キャラクターは何人？</h3>
-        <p>公式サイトでは6人が紹介されています。<strong>キャプテン、タフィー、リキ、セモア</strong>はプレイアブル確定。時夜と魏瓔瓏のプレイアブル可否は未発表です。</p>
-        <div class="foot"><span>クイック事実</span></div>
-      </article>
-      <article class="ans rv" data-search="map cities areas nova city chongxiao weilan lake mingpu downtown">
-        <div class="idx">Q / 世界</div>
-        <h3>マップはどんな世界？</h3>
-        <p>2つの都市です。<strong>新啓</strong>（ダウンタウン、Veluxity Zone）と<strong>重霄</strong>（凌雲、Mingpu District、Weilan Lake、Longqi Village）。</p>
-        <div class="foot"><span>クイック事実</span></div>
-      </article>
-    </div>
-    
   </div>
 </section>
 
@@ -440,10 +517,10 @@
     <button type="button" class="vm-close" data-vm-close aria-label="Close video">×</button>
   </div>
 </dialog>
-<script src="../js/i18n/home.ja.js?v=20261220-seo-audit-15"></script>
+<script src="../js/i18n/home.ja.js?v=20261221-home-v3"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261220-seo-audit-15"></script>
+<script src="../js/main.js?v=20261221-home-v3"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261220-seo-audit-15"></script>
+<script src="../js/search.js?v=20261221-home-v3"></script>
 </body>
 </html>

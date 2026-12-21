@@ -31,16 +31,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261220-seo-audit-15">
+<link rel="stylesheet" href="../css/base.css?v=20261221-home-v3">
 <link rel="stylesheet" href="../css/i18n.css">
+<link rel="stylesheet" href="../css/home.css?v=20261221-home-v3">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Site indépendant de guides et de base de données créé par des fans pour les joueurs d’ANANTA.","inLanguage":"fr","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quand ANANTA sort-il ?","acceptedAnswer":{"@type":"Answer","text":"ANANTA sortira mondialement le 15 janvier 2027 sur PC, PS5, iOS et Android."}}]},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"}]</script>
 <style>
 .chr-link{display:block;border-radius:9px}
 .chr-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .note-sub{font-size:10px;color:var(--muted);letter-spacing:.12em;margin-top:2px}
-.hero h1{font-size:clamp(38px,4.4vw,58px);line-height:1.02}
-.hero h1 em{display:block;font-size:.66em;line-height:1.06;margin-top:6px}
-@media(max-width:680px){.hero h1{font-size:clamp(30px,8.4vw,42px)}}
 .tool-entry{min-height:340px}
 .tool-entry img{object-position:62% 12%}
 @media(max-width:680px){.tool-entry{min-height:250px}.tool-entry img{object-position:62% center}}
@@ -65,7 +63,7 @@
 })();
 </script>
 </head>
-<body>
+<body class="home-v2">
 <header>
   <div class="wrap bar">
     <a class="brand" href="./" aria-label="Accueil d'ANANTA Guide Hub">
@@ -107,79 +105,158 @@
   </div>
 </header>
 <main id="top">
-<section class="hero">
-  <img width="1600" height="877" class="hero-img" src="../assets/kv.webp" alt="ANANTA key visual: the cast together in a sunlit city by the water" fetchpriority="high" draggable="false">
-  <div class="wrap hero-inner">
-    <div class="panel rv">
-      <span class="corner c1"></span><span class="corner c2"></span>
-      <div class="kicker">● Guides, outils, cartes et parcours communautaires pour les joueurs d’ANANTA</div>
-      <h1>ANANTA <em>Guides, wiki et base de données</em></h1>
-      <div class="hero-tag">Open world urbain · 15.01.2027</div>
-      <p class="hero-desc">Un compagnon indépendant pour le RPG urbain en monde ouvert de NetEase : date de sortie, casting complet, deux villes, factions, cartes et guides pratiques, rédigés pour les joueurs.</p>
-      <div class="hero-cta">
+<!-- ================= HERO ================= -->
+<section class="hv2" aria-label="ANANTA overview">
+  <img class="hv2-bg" width="1600" height="877" src="../assets/kv.webp" alt="ANANTA key visual: the cast together in a sunlit city by the water" fetchpriority="high" draggable="false">
+  <div class="hv2-shade" aria-hidden="true"></div>
+  <div class="wrap hv2-inner">
+    <div class="hv2-copy">
+      <div class="hv2-status">
+        <span class="live"><i class="pulse" aria-hidden="true"></i>Briefing pré-lancement</span>
+        <span class="sep" aria-hidden="true"></span>
+        <span>Nova City · Chongxiao</span>
+      </div>
+      <h1 class="hv2-title">ANANTA<span class="hv2-sub">Guides, wiki et base de données</span></h1>
+      <p class="hv2-lead">Un compagnon indépendant pour le RPG urbain en monde ouvert de NetEase : date de sortie, casting complet, deux villes, factions, cartes et guides pratiques, rédigés pour les joueurs.</p>
+      <div class="hv2-facts" aria-label="Key facts">
+        <div><span>Univers</span><b>Open world urbain</b></div>
+        <div><span>Plateformes</span><b>PC · PS5 · iOS · Android</b></div>
+        <div><span>Modèle</span><b>Free-to-play</b></div>
+      </div>
+      <div class="hv2-cta">
         <a class="btn btn-primary" href="guides">Ouvrir le guide <span>↗</span></a>
         <a class="btn btn-ghost" href="#characters">Voir les personnages</a>
       </div>
     </div>
   </div>
-  <div class="hud">
-    <div class="wrap hud-in">
-      <div class="hud-label">Compte à rebours mondial<b>15 janv. 2027</b></div>
-      <div class="cd" aria-label="Countdown to release">
-        <div><b id="cdD">—</b><span>Jours</span></div>
-        <div><b id="cdH">—</b><span>Heures</span></div>
-        <div><b id="cdM">—</b><span>Min</span></div>
-        <div><b id="cdS">—</b><span>Sec</span></div>
+</section>
+
+<!-- ================= LAUNCH CLOCK BOARD ================= -->
+<div class="wrap clk-wrap">
+  <div class="clk" role="group" aria-label="Countdown to global launch on 15 January 2027">
+    <div class="clk-id">
+      <span class="clk-kicker"><i aria-hidden="true"></i>T-moins · Lancement mondial</span>
+      <strong class="clk-date">15 JANV. 2027</strong>
+      <span class="clk-note">L’heure exacte de déverrouillage n’a pas été annoncée officiellement.</span>
+    </div>
+    <div class="clk-digits">
+      <div class="dcell is-days"><span class="dlabel">Jours</span><b id="cdD">—</b><span class="ticks"></span></div>
+      <div class="dcell"><span class="dlabel">Heures</span><b id="cdH">—</b><span class="ticks"></span></div>
+      <div class="dcell"><span class="dlabel">Min</span><b id="cdM">—</b><span class="ticks"></span></div>
+      <div class="dcell"><span class="dlabel">Sec</span><b id="cdS">—</b><span class="ticks"></span></div>
+    </div>
+    <div class="clk-side">
+      <span class="clk-row ok"><i aria-hidden="true"></i>Date confirmée</span>
+      <span class="clk-row warn"><i aria-hidden="true"></i>Heure de sortie · TBA</span>
+      <a class="clk-link" href="guides/release-date-platforms">Guide de sortie <span>↗</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= 01 · ABOUT ANANTA (world + gameplay) ================= -->
+<section class="wsec" id="answers" aria-labelledby="briefTitle">
+  <div class="wrap">
+    <div class="sec-head whead">
+      <div>
+        <span class="w-eyebrow">01 / Univers et gameplay</span>
+        <h2 id="briefTitle"><span class="num">01</span>À propos d’ANANTA</h2>
+      </div>
+      <div class="whead-side">
+        <p>Des Archives du Chaos officielles au trailer de gameplay : ce que croit la ville, qui tient la ligne et comment le jeu se joue vraiment.</p>
+      </div>
+    </div>
+
+    <!-- the world -->
+    <div class="wpanel">
+      <div class="wp-media">
+        <img class="wp-main" width="1400" height="788" src="../assets/city-night.webp" alt="Aerial view of Nova City: a red Ferris wheel, dense high-rises and streets stretching to the coast" loading="lazy">
+        <div class="wp-shade" aria-hidden="true"></div>
+        <span class="wp-tag"><i aria-hidden="true"></i>Nova City · Jouable au lancement</span>
+        <div class="wp-cap">
+          <span>Site 01 · Mégapole côtière</span>
+          <b>Des rues ensoleillées, un Chaos caché.</b>
+        </div>
+        <figure class="wp-inset">
+          <img width="1400" height="687" src="../assets/city-chongxiao-wide.webp" alt="Chongxiao waterfront with traditional architecture and green hills" loading="lazy">
+          <figcaption>Chongxiao · Site 02</figcaption>
+        </figure>
+      </div>
+
+      <div class="wp-body">
+        <div class="wp-eyebrow">L’univers d’ANANTA</div>
+        <h3 class="wp-title">Quand assez de gens y croient, un <em>Chaos</em> naît.</h3>
+        <p class="wp-copy">ANANTA est un RPG en monde ouvert urbain situé à <strong>Nova City</strong>, une mégapole côtière où l’ordinaire et le surnaturel partagent la même rue. Rumeurs, imagination et attentes peuvent prendre corps — et là où la conscience sature un lieu, les rues familières se tordent en <strong>espaces chaotiques</strong>. Vous incarnez le Captain, chargé de reconstruire une force de l’ACD pendant que la ville continue de se déformer.</p>
+
+        <div class="wp-classes">
+          <div class="wc-label"><span>Les quatre visages du Chaos</span><b>Archives officielles</b></div>
+          <div class="wc-grid">
+            <div class="wc"><span class="wc-n">01</span><div><b>Chaos humanoïde</b><span>Voisins, collègues, le commerçant du dessous.</span></div></div>
+            <div class="wc"><span class="wc-n">02</span><div><b>Chaos mimétique</b><span>Objets en fuite et graffitis mouvants.</span></div></div>
+            <div class="wc"><span class="wc-n">03</span><div><b>Chaos étranger</b><span>Des Chaos venus d’une autre ville.</span></div></div>
+            <div class="wc"><span class="wc-n">04</span><div><b>Hundun</b><span>Le nom donné à Chongxiao aux Chaos de longue date.</span></div></div>
+          </div>
+        </div>
+
+        <div class="wp-foot">
+          <span class="wp-src">Source : Archives du Chaos officielles (version en développement).</span>
+          <a href="chaos-archive">Archives du Chaos <span>↗</span></a>
+          <a href="nova-factions">Manuel des factions <span>↗</span></a>
+        </div>
       </div>
     </div>
   </div>
-</section>
 
-<section id="answers">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <h2><span class="num">01</span>À propos d’ANANTA</h2>
-      <p>Les questions les plus fréquentes, avec des réponses fondées sur des sources officielles et communautaires. Les spéculations sont signalées et jamais présentées comme des faits.</p>
+  <!-- how you play -->
+  <div class="playband">
+    <div class="wrap playgrid">
+      <div class="plead">
+        <span class="plead-kicker">Comment jouer</span>
+        <h3 class="plead-title">La rue d’abord. <em>Tout le reste suit.</em></h3>
+        <p class="plead-copy">Déplacement, combat, métiers et vie urbaine forment un seul système. On vous demande rarement de choisir un mode — la rue décide de la suite, et votre équipe décide de votre réponse.</p>
+
+        <a class="pmedia" href="videos" aria-label="Watch the official ANANTA gameplay trailer">
+          <img width="1080" height="608" src="../assets/gameplay-systems-combat.jpg" alt="A playable character facing a large Chaos threat on a neon-lit city street" loading="lazy">
+          <span class="pmedia-badge"><i aria-hidden="true">▶</i>Trailer de gameplay</span>
+          <span class="pmedia-cap"><b>Voir la boucle de base en action</b><span>7:21 <i aria-hidden="true">↗</i></span></span>
+        </a>
+        <a class="plead-link" href="guides/gameplay-systems">Guide des systèmes principaux <span>↗</span></a>
+      </div>
+
+      <div class="prows">
+        <a class="prow" href="guides/gameplay-systems">
+          <span class="pnum">01</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>Se déplacer dans une ville verticale</h3><span class="ptag">Déplacement</span></div>
+            <p>Course murale, escalade et balançoires entre les toits, puis descente dans la rue pour voitures, motos, bus ou hélicoptères. Chaque personnage apporte aussi sa façon personnelle de se déplacer.</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+        <a class="prow" href="characters">
+          <span class="pnum">02</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>Changer de personnage, changer d’outils</h3><span class="ptag">Changement</span></div>
+            <p>Tentacules de Chaos, techniques de yo-yo, armes à peinture, outils de police : chaque membre de l’équipe se bat et se déplace différemment. Qui vous emmenez change la façon de gérer un incident chaotique.</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+        <a class="prow" href="guides/character-unlocks">
+          <span class="pnum">03</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>Chaque métier vous fait grandir</h3><span class="ptag">Progression</span></div>
+            <p>Les livraisons font progresser Taffy. Le travail de police fait progresser Richie. Combattre les Chaos, explorer et vivre simplement en ville nourrissent aussi la progression — le temps passé à vivre dans la ville compte donc vraiment.</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+        <a class="prow" href="roaming-guide">
+          <span class="pnum">04</span>
+          <div class="pbody">
+            <div class="ptitle"><h3>La ville continue de vivre</h3><span class="ptag">Vie urbaine</span></div>
+            <p>Les habitants ont leurs habitudes ; cafés, cinémas et activités annexes, des fléchettes au mahjong, font partie de la ville. Entre deux alertes au Chaos, il y a des photos à prendre, des animaux à caresser et des après-midi à perdre.</p>
+          </div>
+          <span class="parr" aria-hidden="true">↗</span>
+        </a>
+      </div>
     </div>
-    <div class="answers" id="answerGrid">
-      <article class="ans rv" data-search="release date launch time when releases january 15">
-        <div class="idx">Q / SORTIE</div>
-        <h3>Quand ANANTA sort-il ?</h3>
-        <p>Le lancement mondial est fixé au <strong>15 janvier 2027</strong> sur PC, PS5, iOS et Android. L’heure exacte n’a pas été confirmée ; tout horaire précis reste non officiel.</p>
-        <div class="foot"><span>Info rapide</span></div>
-      </article>
-      <article class="ans rv" data-search="free to play gacha microtransactions is it free pay">
-        <div class="idx">Q / PRIX</div>
-        <h3>ANANTA est-il gratuit ? Y a-t-il un gacha ?</h3>
-        <p>Oui, en free-to-play, et les développeurs affirment qu’il n’y a <strong>pas de gacha de personnages</strong>. Google Play mentionne des achats contenant des « objets aléatoires », un point distinct de l’obtention des personnages.</p>
-        <div class="foot"><span>Info rapide</span></div>
-      </article>
-      <article class="ans rv" data-search="system requirements pc specs dlss minimum recommended">
-        <div class="idx">Q / CONFIG</div>
-        <h3>Configuration PC ?</h3>
-        <p>Pas encore publiées mondialement : Steam indique toujours CPU et GPU en <strong>TBD</strong>. Windows 10/11 64 bits et DLSS 4.5 sont confirmés. Les chiffres régionaux sont provisoires.</p>
-        <div class="foot"><span>Info rapide</span></div>
-      </article>
-      <article class="ans rv" data-search="platforms ps5 xbox mobile pc android ios">
-        <div class="idx">Q / PLATEFORMES</div>
-        <h3>Quelles plateformes ?</h3>
-        <p>Confirmé sur <strong>PC, PlayStation 5, iOS et Android</strong>. Aucune version Xbox n’a été annoncée. Les détails du jeu multiplateforme restent à confirmer.</p>
-        <div class="foot"><span>Info rapide</span></div>
-      </article>
-      <article class="ans rv" data-search="characters list playable roster captain taffy richie seymour shi ye wei yinglong">
-        <div class="idx">Q / PERSONNAGES</div>
-        <h3>Combien de personnages ?</h3>
-        <p>Six personnages sont présentés sur le site officiel. <strong>Captain, Taffy, Richie et Seymour</strong> sont jouables ; Shi Ye et Wei Yinglong n’ont pas de statut jouable annoncé.</p>
-        <div class="foot"><span>Info rapide</span></div>
-      </article>
-      <article class="ans rv" data-search="map cities areas nova city chongxiao weilan lake mingpu downtown">
-        <div class="idx">Q / MONDE</div>
-        <h3>Comment est la carte ?</h3>
-        <p>Deux villes : <strong>Nova City</strong> (Downtown, Veluxity Zone) et <strong>Chongxiao</strong> (Lingyun, Mingpu District, Weilan Lake, Longqi Village).</p>
-        <div class="foot"><span>Info rapide</span></div>
-      </article>
-    </div>
-    
   </div>
 </section>
 
@@ -440,10 +517,10 @@
     <button type="button" class="vm-close" data-vm-close aria-label="Close video">×</button>
   </div>
 </dialog>
-<script src="../js/i18n/home.fr.js?v=20261220-seo-audit-15"></script>
+<script src="../js/i18n/home.fr.js?v=20261221-home-v3"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261220-seo-audit-15"></script>
+<script src="../js/main.js?v=20261221-home-v3"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261220-seo-audit-15"></script>
+<script src="../js/search.js?v=20261221-home-v3"></script>
 </body>
 </html>

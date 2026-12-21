@@ -43,6 +43,8 @@ for (const row of rawRows) {
 const rows = [...rowMap.values()].sort((a, b) => b.en.length - a.en.length);
 
 for (const row of rows) {
+  // searchOnly rows only feed localized search-result names; they are not page copy.
+  if (row.searchOnly) continue;
   if (!template.includes(row.en)) {
     throw new Error(`English source not found in template: ${row.en.slice(0, 160)}`);
   }
@@ -400,7 +402,7 @@ function buildPage(locale) {
     `<link rel="canonical" href="${pageUrl(locale)}">\n${buildHreflang()}`
   );
 
-  const assetVersion = '20261220-seo-audit-15';
+  const assetVersion = '20261221-home-v3';
   const dictionarySrc = `js/i18n/home.${locale.code}.js?v=${assetVersion}`;
   if (!html.includes(`js/i18n/home.${locale.code}.js`)) {
     html = html.replace(
@@ -413,6 +415,10 @@ function buildPage(locale) {
 
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
+    `$1="$2?v=${assetVersion}"`
+  );
+  html = html.replace(
+    /\b(href)="((?:\.\.\/)*css\/home\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`
   );
   html = html.replace(

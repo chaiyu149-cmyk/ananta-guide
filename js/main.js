@@ -88,6 +88,7 @@
   /* ---- countdown to global launch ---- */
   var target = new Date('2027-01-15T00:00:00Z');
   var ids = { d: 'cdD', h: 'cdH', m: 'cdM', s: 'cdS' };
+  var lastSecond = null;
   function tick() {
     var diff = target.getTime() - Date.now();
     if (diff < 0) diff = 0;
@@ -100,6 +101,16 @@
       var el = document.getElementById(ids[k]);
       if (el) el.textContent = String(vals[k]).padStart(2, '0');
     }
+    /* subtle tick on the seconds cell of the homepage launch clock */
+    if (lastSecond !== null && lastSecond !== s) {
+      var secEl = document.getElementById('cdS');
+      if (secEl) {
+        secEl.classList.remove('flip');
+        void secEl.offsetWidth;
+        secEl.classList.add('flip');
+      }
+    }
+    lastSecond = s;
   }
   if (document.getElementById('cdD')) { tick(); setInterval(tick, 1000); }
 
