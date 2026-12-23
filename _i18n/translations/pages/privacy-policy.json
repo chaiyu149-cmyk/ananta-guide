@@ -60,14 +60,14 @@
   },
   "rows": [
     {
-      "en": "Site policies · Last updated 16 December 2026",
-      "ja": "サイトポリシー · 最終更新：2026年12月16日",
-      "ko": "사이트 정책 · 최종 업데이트: 2026년 12월 16일",
-      "de": "Website-Richtlinien · Zuletzt aktualisiert am 16. Dezember 2026",
-      "fr": "Politiques du site · Dernière mise à jour le 16 décembre 2026",
-      "es": "Políticas del sitio · Última actualización: 16 de diciembre de 2026",
-      "pt-BR": "Políticas do site · Última atualização em 16 de dezembro de 2026",
-      "zh-Hant": "網站政策 · 最後更新：2026 年 12 月 16 日"
+      "en": "Site policies · Last updated 23 December 2026",
+      "ja": "サイトポリシー · 最終更新：2026年12月23日",
+      "ko": "사이트 정책 · 최종 업데이트: 2026년 12월 23일",
+      "de": "Website-Richtlinien · Zuletzt aktualisiert am 23. Dezember 2026",
+      "fr": "Politiques du site · Dernière mise à jour le 23 décembre 2026",
+      "es": "Políticas del sitio · Última actualización: 23 de diciembre de 2026",
+      "pt-BR": "Políticas do site · Última atualização em 23 de dezembro de 2026",
+      "zh-Hant": "網站政策 · 最後更新：2026 年 12 月 23 日"
     },
     {
       "en": "Privacy policy",
@@ -220,14 +220,14 @@
       "zh-Hant": "隱私"
     },
     {
-      "en": "Updated 16 Dec 2026",
-      "ja": "2026年12月16日更新",
-      "ko": "2026년 12월 16일 업데이트",
-      "de": "Aktualisiert am 16.12.2026",
-      "fr": "Mis à jour le 16 déc. 2026",
-      "es": "Actualizado el 16 dic 2026",
-      "pt-BR": "Atualizado em 16 de dez de 2026",
-      "zh-Hant": "2026 年 12 月 16 日更新"
+      "en": "Updated 23 Dec 2026",
+      "ja": "2026年12月23日更新",
+      "ko": "2026년 12월 23일 업데이트",
+      "de": "Aktualisiert am 23.12.2026",
+      "fr": "Mis à jour le 23 déc. 2026",
+      "es": "Actualizado el 23 dic 2026",
+      "pt-BR": "Atualizado em 23 de dez de 2026",
+      "zh-Hant": "2026 年 12 月 23 日更新"
     },
     {
       "en": "This privacy policy applies to <strong>anantacompass.com</strong> (ANANTA Guide Hub), an independent fan-made guide website. It does not cover third-party websites that we link to, including the official ANANTA site, the community wiki or game storefronts. Those sites have their own privacy policies.",
@@ -308,6 +308,56 @@
       "es": "Las preguntas sobre esta política pueden enviarse a <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
       "pt-BR": "Dúvidas sobre esta política podem ser enviadas para <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>.",
       "zh-Hant": "對本政策有任何問題，可寄信至 <a href=\"mailto:contact@anantacompass.com\">contact@anantacompass.com</a>。"
+    },
+    {
+      "en": "Analytics choices",
+      "ja": "分析の選択",
+      "ko": "분석 선택",
+      "de": "Analyse-Einstellungen",
+      "fr": "Choix d’analyse",
+      "es": "Opciones de análisis",
+      "pt-BR": "Opções de análise",
+      "zh-Hant": "分析授權選擇"
+    },
+    {
+      "en": "Analytics consent and regional choices",
+      "ja": "分析の同意と地域別の選択",
+      "ko": "분석 동의 및 지역별 선택",
+      "de": "Analyse-Einwilligung und regionale Auswahl",
+      "fr": "Consentement à l’analyse et choix régionaux",
+      "es": "Consentimiento de análisis y opciones regionales",
+      "pt-BR": "Consentimento de análise e escolhas regionais",
+      "zh-Hant": "分析同意與地區選擇"
+    },
+    {
+      "en": "For visitors whose approximate country is the United Kingdom, an EEA member state, Switzerland, Iceland, Liechtenstein or Norway, Google Analytics 4 is loaded only after analytics storage is accepted through the consent banner. If the country lookup is unavailable, the site asks for a choice before loading analytics. Visitors in other regions use the normal analytics configuration described above. Your accept or decline choice is stored as a first-party cookie and in local storage for up to one year, and the banner does not appear again unless that stored choice is removed. Declining prevents the analytics script from loading; the guide remains available. Clearing this site’s cookies and local storage removes the saved choice and causes the banner to appear again on a future visit from a consent-required region.",
+      "ja": "おおよその国が英国、EEA加盟国、スイス、アイスランド、リヒテンシュタインまたはノルウェーと判定された訪問者については、同意バナーで分析ストレージを許可するまで Google アナリティクス4を読み込みません。国の判定が利用できない場合も、分析を読み込む前に選択を求めます。それ以外の地域の訪問者には、上記の通常の分析設定を使用します。許可または拒否の選択はファーストパーティ Cookie とローカルストレージに最長1年間保存され、保存された選択を削除しない限りバナーは再表示されません。拒否した場合、分析スクリプトは読み込まれませんが、ガイドは引き続き利用できます。このサイトの Cookie とローカルストレージを削除すると保存された選択も消去され、同意が必要な地域から再びアクセスした際にバナーが表示されます。",
+      "ko": "대략적인 국가가 영국, EEA 회원국, 스위스, 아이슬란드, 리히텐슈타인 또는 노르웨이로 확인된 방문자의 경우 동의 배너에서 분석 저장소를 허용한 후에만 Google 애널리틱스4를 로드합니다. 국가 조회가 불가능한 경우에도 분석을 로드하기 전에 선택을 요청합니다. 다른 지역 방문자에게는 위의 일반 분석 설정이 적용됩니다. 동의 또는 거부 선택은 자사 쿠키와 로컬 스토리지에 최대 1년간 저장되며, 저장된 선택을 삭제하지 않는 한 배너가 다시 나타나지 않습니다. 거부하면 분석 스크립트가 로드되지 않지만 가이드는 계속 이용할 수 있습니다. 이 사이트의 쿠키와 로컬 스토리지를 삭제하면 저장된 선택도 제거되어, 동의가 필요한 지역에서 다시 방문할 때 배너가 표시됩니다.",
+      "de": "Bei Besucherinnen und Besuchern, deren ungefähres Land das Vereinigte Königreich, ein EWR-Mitgliedstaat, die Schweiz, Island, Liechtenstein oder Norwegen ist, wird Google Analytics 4 erst geladen, nachdem die Analyse-Speicherung über das Einwilligungsbanner akzeptiert wurde. Ist die Länderermittlung nicht verfügbar, bittet die Website vor dem Laden der Analyse um eine Auswahl. Besucher aus anderen Regionen verwenden die oben beschriebene normale Analysekonfiguration. Ihre Annahme- oder Ablehnungsauswahl wird als Erstanbieter-Cookie und im lokalen Speicher für bis zu ein Jahr gespeichert; das Banner erscheint nicht erneut, solange diese gespeicherte Auswahl nicht entfernt wird. Bei einer Ablehnung wird das Analyseskript nicht geladen, der Guide bleibt jedoch verfügbar. Wenn Sie Cookies und lokale Speicherdaten dieser Website löschen, wird auch die gespeicherte Auswahl entfernt. Bei einem späteren Besuch aus einer einwilligungspflichtigen Region erscheint das Banner dann erneut.",
+      "fr": "Pour les visiteurs dont le pays approximatif est le Royaume-Uni, un État membre de l’EEE, la Suisse, l’Islande, le Liechtenstein ou la Norvège, Google Analytics 4 n’est chargé qu’après acceptation du stockage analytique via la bannière de consentement. Si la localisation par pays est indisponible, le site demande un choix avant de charger les analyses. Les visiteurs des autres régions utilisent la configuration analytique normale décrite ci-dessus. Votre choix d’acceptation ou de refus est enregistré dans un cookie propriétaire et dans le stockage local pendant un an maximum ; la bannière ne réapparaît pas tant que ce choix enregistré n’est pas supprimé. En cas de refus, le script analytique n’est pas chargé, mais le guide reste accessible. La suppression des cookies et du stockage local de ce site efface le choix enregistré ; la bannière réapparaîtra lors d’une prochaine visite depuis une région soumise au consentement.",
+      "es": "Para los visitantes cuyo país aproximado sea Reino Unido, un estado miembro del EEE, Suiza, Islandia, Liechtenstein o Noruega, Google Analytics 4 solo se carga después de aceptar el almacenamiento analítico mediante el banner de consentimiento. Si la consulta de país no está disponible, el sitio solicita una elección antes de cargar el análisis. Los visitantes de otras regiones utilizan la configuración analítica normal descrita anteriormente. Tu elección de aceptar o rechazar se guarda como cookie propia y en el almacenamiento local durante un máximo de un año, y el banner no vuelve a aparecer a menos que se elimine esa elección guardada. Si rechazas, el script de análisis no se carga, pero la guía sigue disponible. Borrar las cookies y el almacenamiento local de este sitio elimina la elección guardada y hace que el banner vuelva a aparecer en una visita futura desde una región que requiera consentimiento.",
+      "pt-BR": "Para visitantes cujo país aproximado seja o Reino Unido, um estado-membro do EEE, a Suíça, a Islândia, Liechtenstein ou a Noruega, o Google Analytics 4 só é carregado após aceitar o armazenamento de análise no banner de consentimento. Se a consulta de país não estiver disponível, o site solicita uma escolha antes de carregar a análise. Visitantes de outras regiões usam a configuração analítica normal descrita acima. Sua escolha de aceitar ou recusar é salva em um cookie próprio e no armazenamento local por até um ano, e o banner não aparece novamente a menos que essa escolha salva seja removida. Ao recusar, o script de análise não é carregado, mas o guia permanece disponível. Limpar os cookies e o armazenamento local deste site remove a escolha salva e faz com que o banner apareça novamente em uma visita futura de uma região que exija consentimento.",
+      "zh-Hant": "若訪客的約略國家為英國、EEA 成員國、瑞士、冰島、列支敦士登或挪威，需先在授權橫幅同意分析儲存，本站才會載入 Google Analytics 4。若無法判斷國家，本站也會在載入分析程式前先要求選擇。其他地區的訪客沿用上述一般分析設定。同意或拒絕的選擇會以第一方 Cookie 及本機儲存空間保存最長一年；除非移除已保存的選擇，否則橫幅不會再次出現。拒絕後不會載入分析程式，但攻略仍可正常使用。清除本站 Cookie 與本機儲存資料會移除已保存的選擇，日後從需授權地區再次訪問時，橫幅會重新顯示。"
+    },
+    {
+      "en": "You can also reset the saved analytics choice and reopen the consent banner with the button below.",
+      "ja": "下のボタンから、保存された分析に関する選択をリセットして同意バナーを再度開くこともできます。",
+      "ko": "아래 버튼으로 저장된 분석 선택을 재설정하고 동의 배너를 다시 열 수도 있습니다.",
+      "de": "Sie können die gespeicherte Analyseauswahl über die Schaltfläche unten zurücksetzen und das Einwilligungsbanner erneut öffnen.",
+      "fr": "Vous pouvez également réinitialiser le choix d’analyse enregistré et rouvrir la bannière de consentement avec le bouton ci-dessous.",
+      "es": "También puedes restablecer la elección de análisis guardada y volver a abrir el banner de consentimiento con el botón inferior.",
+      "pt-BR": "Você também pode redefinir a escolha de análise salva e abrir novamente o banner de consentimento com o botão abaixo.",
+      "zh-Hant": "你也可以透過下方按鈕重設已保存的分析選擇，並重新開啟授權橫幅。"
+    },
+    {
+      "en": "Manage analytics choice",
+      "ja": "分析の選択を管理",
+      "ko": "분석 선택 관리",
+      "de": "Analyseauswahl verwalten",
+      "fr": "Gérer le choix d’analyse",
+      "es": "Gestionar elección de análisis",
+      "pt-BR": "Gerenciar escolha de análise",
+      "zh-Hant": "管理分析選擇"
     }
   ]
 }
