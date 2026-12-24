@@ -26,12 +26,13 @@
       results: 'places',
       pending: 'Position pending',
       openList: 'Browse locations',
+      browse: 'Browse',
       close: 'Close',
       copy: 'Copy share link',
       copied: 'Map link copied',
       found: 'Mark as checked',
       source: 'Accuracy & sources',
-      sourceBody: 'Area rings and broad pins combine official district wording, guide directions and district-level locations visible in community maps of the September 2026 test build. They are not exact coordinates; places without a reliable area remain list entries only. Release positions may change.',
+      sourceBody: 'Nova district labels are visually aligned with label positions in the September 2026 community reference map, but remain area-level. Shop and venue pins combine official district wording, guide directions and district-level community-map locations; broad directional entries and Chongxiao positions are approximate. Places without a reliable position stay in the list. All beta positions may change in the release build.',
       editor: 'Calibration mode: click the map to copy percentage coordinates.',
       noResults: 'No matching locations.',
       link: {
@@ -84,7 +85,7 @@
         city: '都市ガイドを見る'
       },
       accuracy: {
-        area: 'おおよそのエリア',
+        area: '地区のおおよその中心',
         direction: '大まかな方向の手がかり',
         unlocated: '座標未検証'
       },
@@ -126,7 +127,7 @@
         city: '도시 가이드 보기'
       },
       accuracy: {
-        area: '근사 구역',
+        area: '근사 구역 중심',
         direction: '광범위한 방향 단서',
         unlocated: '좌표 미검증'
       },
@@ -168,7 +169,7 @@
         city: 'Stadtguide ansehen'
       },
       accuracy: {
-        area: 'Ungefähres Gebiet',
+        area: 'Ungefähres Bezirkszentrum',
         direction: 'Grobe Richtung',
         unlocated: 'Koordinate nicht verifiziert'
       },
@@ -210,7 +211,7 @@
         city: 'Voir le guide de la ville'
       },
       accuracy: {
-        area: 'Zone approximative',
+        area: 'Centre de quartier approximatif',
         direction: 'Indication directionnelle large',
         unlocated: 'Coordonnée non vérifiée'
       },
@@ -252,7 +253,7 @@
         city: 'Ver guía de la ciudad'
       },
       accuracy: {
-        area: 'Área aproximada',
+        area: 'Centro de distrito aproximado',
         direction: 'Pista direccional amplia',
         unlocated: 'Coordenada no verificada'
       },
@@ -294,7 +295,7 @@
         city: 'Ver guia da cidade'
       },
       accuracy: {
-        area: 'Área aproximada',
+        area: 'Centro de distrito aproximado',
         direction: 'Pista direcional ampla',
         unlocated: 'Coordenada não verificada'
       },
@@ -336,7 +337,7 @@
         city: '查看城市指南'
       },
       accuracy: {
-        area: '近似區域',
+        area: '近似區域中心',
         direction: '概略方位線索',
         unlocated: '坐標尚未驗證'
       },
@@ -352,10 +353,22 @@
 
   const t = I18N[locale];
   const name = (item) => item.name[locale] || item.name.en;
+  const summary = (place) => {
+    if (place.summary?.[locale]) return place.summary[locale];
+    if (locale !== 'en') return '';
+    if (!Number.isFinite(place.xPct)) return 'Listed in the guide; no reliable map coordinate is available yet.';
+    if (place.accuracy === 'direction') return 'Broad directional clue; the exact position still needs in-game verification.';
+    if (place.category === 'region') return 'District-level label for browsing; exact boundaries and coordinates remain pending.';
+    if (place.category === 'auto') return 'Vehicle-service stop from the guide, with an area-level map position.';
+    if (place.category === 'fun') return 'Food, nightlife or leisure stop from the guide, with an area-level map position.';
+    if (place.category === 'weapon') return 'Weapon or pawn retailer from the guide, with an area-level map position.';
+    return 'Guide-linked location with an area-level map position pending release verification.';
+  };
   const categoryById = new Map(DATA.categories.map((c) => [c.id, c]));
   const cityById = new Map(DATA.cities.map((c) => [c.id, c]));
   const params = new URLSearchParams(location.search);
   const editorMode = params.get('editor') === '1';
+  let blockMarkerClickUntil = 0;
 
   const state = {
     city: cityById.has(params.get('city')) ? params.get('city') : 'nova',
@@ -395,16 +408,19 @@
           <span class="imap-beta">${t.beta}</span>
         </div>
         <div class="imap" data-city="${state.city}">
-          <aside class="imap-sidebar" data-sidebar>
+          <aside class="imap-sidebar" id="anantaMapSidebar" data-sidebar>
+            <div class="imap-sidebar-head">
+              <strong>${t.openList}</strong>
+              <button class="imap-sidebar-close" type="button" data-sidebar-close aria-label="${t.close}" title="${t.close}">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
+              </button>
+            </div>
             <div class="imap-search">
               <input type="search" data-search value="${state.query.replace(/"/g, '&quot;')}" placeholder="${t.search}" aria-label="${t.search}">
             </div>
             <div class="imap-progress">
               <div><strong data-found-count>0</strong><span> / <span data-total-count>0</span> ${t.visited}</span></div>
               <div class="imap-progress-bar"><i data-progress-bar></i></div>
-            </div>
-            <div class="imap-cities" role="tablist" aria-label="Cities">
-              ${DATA.cities.map((city) => `<button type="button" data-city-tab="${city.id}" role="tab">${name(city)}</button>`).join('')}
             </div>
             <div class="imap-filters" data-filters></div>
             <div class="imap-list-head">
@@ -414,7 +430,13 @@
             <div class="imap-list" data-list></div>
           </aside>
           <div class="imap-stage">
-            <button class="imap-browse" type="button" data-browse>${t.openList}</button>
+            <div class="imap-cities imap-city-switch" role="tablist" aria-label="Cities">
+              ${DATA.cities.map((city) => `<button type="button" data-city-tab="${city.id}" role="tab">${name(city)}</button>`).join('')}
+            </div>
+            <button class="imap-browse" type="button" data-browse aria-expanded="false" aria-controls="anantaMapSidebar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+              <span>${t.browse || t.openList}</span>
+            </button>
             <div class="imap-canvas" data-canvas>
               <div class="imap-world" data-world>
                 <img data-map-image alt="" draggable="false">
@@ -429,6 +451,7 @@
             <div class="imap-toast" data-toast role="status" aria-live="polite"></div>
             <article class="imap-card" data-card hidden></article>
           </div>
+          <div class="imap-scrim" data-sidebar-scrim></div>
         </div>
         <details class="imap-source">
           <summary>${t.source}</summary>
@@ -440,13 +463,18 @@
   `;
 
   const els = {
+    shell: root.querySelector('.imap'),
     sidebar: root.querySelector('[data-sidebar]'),
+    browse: root.querySelector('[data-browse]'),
+    sidebarClose: root.querySelector('[data-sidebar-close]'),
+    sidebarScrim: root.querySelector('[data-sidebar-scrim]'),
     search: root.querySelector('[data-search]'),
     filters: root.querySelector('[data-filters]'),
     list: root.querySelector('[data-list]'),
     markers: root.querySelector('[data-markers]'),
     image: root.querySelector('[data-map-image]'),
     canvas: root.querySelector('[data-canvas]'),
+    stage: root.querySelector('.imap-stage'),
     world: root.querySelector('[data-world]'),
     card: root.querySelector('[data-card]'),
     toast: root.querySelector('[data-toast]'),
@@ -457,6 +485,9 @@
   };
 
   let toastTimer;
+  let panFrame = 0;
+  let panToken = 0;
+
   function toast(message) {
     els.toast.textContent = message;
     els.toast.classList.add('show');
@@ -521,6 +552,11 @@
         ? `<span class="imap-region-label">${name(place)}</span>`
         : `<span class="imap-pin"><svg viewBox="0 0 24 24">${icons[categoryById.get(place.category)?.icon] || icons.region}</svg></span>`;
       button.addEventListener('click', (event) => {
+        if (performance.now() < blockMarkerClickUntil) {
+          event.preventDefault();
+          event.stopPropagation();
+          return;
+        }
         event.stopPropagation();
         selectPlace(place.id);
       });
@@ -547,7 +583,7 @@
     }
     els.resultCount.textContent = `${places.length} ${t.results}`;
     els.list.querySelectorAll('[data-id]').forEach((button) => {
-      button.addEventListener('click', () => selectPlace(button.dataset.id));
+      button.addEventListener('click', () => selectPlace(button.dataset.id, { focus: true }));
     });
   }
 
@@ -563,7 +599,169 @@
     return `<a class="imap-card-link" href="${withBase(link.href)}">${t.link[link.type] || t.link.city} →</a>`;
   }
 
-  function selectPlace(id) {
+  function isNarrowCardLayout() {
+    return window.matchMedia('(max-width: 900px)').matches;
+  }
+
+  function setSidebar(open) {
+    const narrow = isNarrowCardLayout();
+    state.sidebarOpen = Boolean(open);
+    els.shell.classList.toggle('side-open', narrow && Boolean(open));
+    els.browse.setAttribute('aria-expanded', String(narrow && Boolean(open)));
+  }
+
+  function selectedMarkerElement() {
+    if (!state.selectedId) return null;
+    return els.markers.querySelector(`[data-id="${CSS.escape(state.selectedId)}"]`);
+  }
+
+  function resetCardPosition() {
+    delete els.card.dataset.placement;
+    els.card.classList.remove('is-anchored', 'is-fixed-panel');
+    els.card.style.left = '';
+    els.card.style.top = '';
+    els.card.style.right = '';
+    els.card.style.bottom = '';
+    els.card.style.maxHeight = '';
+    els.card.style.transform = '';
+  }
+
+  function positionCard() {
+    if (els.card.hidden || !state.selectedId) return;
+    if (!isNarrowCardLayout()) {
+      resetCardPosition();
+      return;
+    }
+
+    const stageRect = els.stage.getBoundingClientRect();
+    if (!stageRect.width || !stageRect.height) return;
+
+    const cardWidth = els.card.offsetWidth;
+    const cardHeight = els.card.offsetHeight;
+    const marker = selectedMarkerElement();
+
+    const topInset = isNarrowCardLayout() ? 58 : 12;
+    els.card.classList.add('is-floating');
+    els.card.style.transform = 'none';
+    els.card.style.maxHeight = `min(56vh, ${stageRect.height - topInset - 12}px)`;
+
+    if (!marker) {
+      els.card.classList.remove('is-anchored');
+      els.card.classList.add('is-fixed-panel');
+      els.card.dataset.placement = 'fixed';
+      els.card.style.left = `${Math.max(8, stageRect.width - cardWidth - 12)}px`;
+      els.card.style.top = `${topInset}px`;
+      return;
+    }
+
+    els.card.classList.remove('is-fixed-panel');
+    els.card.classList.add('is-anchored');
+    els.card.dataset.placement = 'above';
+
+    const markerRect = marker.getBoundingClientRect();
+    const anchorX = markerRect.left + markerRect.width / 2 - stageRect.left;
+    const markerTop = markerRect.top - stageRect.top;
+    const edge = 6;
+    const gap = 12;
+    const left = Math.min(
+      Math.max(edge, anchorX - cardWidth / 2),
+      Math.max(edge, stageRect.width - cardWidth - edge)
+    );
+    const top = markerTop - gap - cardHeight;
+
+    els.card.style.left = `${left}px`;
+    els.card.style.top = `${top}px`;
+  }
+
+  function cancelPanAnimation() {
+    panToken += 1;
+    if (panFrame) cancelAnimationFrame(panFrame);
+    panFrame = 0;
+  }
+
+  function easeOutCubic(value) {
+    return 1 - Math.pow(1 - value, 3);
+  }
+
+  function animatePanTo(targetX, targetY, duration = 400) {
+    cancelPanAnimation();
+    const token = panToken;
+    const startX = state.x;
+    const startY = state.y;
+    const startedAt = performance.now();
+
+    return new Promise((resolve) => {
+      const frame = (now) => {
+        if (token !== panToken) {
+          resolve(false);
+          return;
+        }
+
+        const progress = Math.min(1, (now - startedAt) / duration);
+        const eased = easeOutCubic(progress);
+        state.x = startX + (targetX - startX) * eased;
+        state.y = startY + (targetY - startY) * eased;
+        applyTransform();
+
+        if (progress < 1) {
+          panFrame = requestAnimationFrame(frame);
+        } else {
+          panFrame = 0;
+          resolve(true);
+        }
+      };
+      panFrame = requestAnimationFrame(frame);
+    });
+  }
+
+  function cardOverflowDelta() {
+    const stageRect = els.stage.getBoundingClientRect();
+    const cardRect = els.card.getBoundingClientRect();
+    const edge = 6;
+    const topEdge = isNarrowCardLayout() ? 58 : edge;
+    let dx = 0;
+    let dy = 0;
+
+    if (cardRect.left < stageRect.left + edge) {
+      dx = stageRect.left + edge - cardRect.left;
+    } else if (cardRect.right > stageRect.right - edge) {
+      dx = stageRect.right - edge - cardRect.right;
+    }
+
+    if (cardRect.top < stageRect.top + topEdge) {
+      dy = stageRect.top + topEdge - cardRect.top;
+    } else if (cardRect.bottom > stageRect.bottom - edge) {
+      dy = stageRect.bottom - edge - cardRect.bottom;
+    }
+
+    return { dx, dy };
+  }
+
+  async function settleCardInView(duration = 400) {
+    if (!isNarrowCardLayout() || els.card.hidden || !selectedMarkerElement()) return false;
+    positionCard();
+    const { dx, dy } = cardOverflowDelta();
+    if (!dx && !dy) return true;
+    return animatePanTo(state.x + dx, state.y + dy, duration);
+  }
+
+  function focusSelectedMarker() {
+    if (!isNarrowCardLayout()) return Promise.resolve(false);
+    const marker = selectedMarkerElement();
+    if (!marker) return Promise.resolve(false);
+
+    const stageRect = els.stage.getBoundingClientRect();
+    const markerRect = marker.getBoundingClientRect();
+    const currentX = markerRect.left + markerRect.width / 2 - stageRect.left;
+    const currentY = markerRect.top + markerRect.height / 2 - stageRect.top;
+    const targetX = state.x + stageRect.width / 2 - currentX;
+    const targetY = state.y + stageRect.height / 2 - currentY;
+
+    return animatePanTo(targetX, targetY, 600);
+  }
+
+  function selectPlace(id, options = {}) {
+    const { focus = false } = options;
     const place = DATA.places.find((p) => p.id === id);
     if (!place || place.city !== state.city) return;
     state.selectedId = id;
@@ -571,6 +769,8 @@
     renderList(visiblePlaces());
     const isFound = Boolean(found[id]);
     els.card.hidden = false;
+    els.card.classList.toggle('has-image', Boolean(place.image));
+    els.card.dataset.category = place.category;
     els.card.innerHTML = `
       <button class="imap-card-close" type="button" data-close aria-label="${t.close}">×</button>
       ${place.image ? `<img class="imap-card-image is-${place.category}" src="${withBase(place.image)}" alt="" loading="lazy"${place.imagePosition ? ` style="object-position:${place.imagePosition}"` : ''}>` : ''}
@@ -581,13 +781,13 @@
         </div>
         <h3>${name(place)}</h3>
         ${place.original && locale !== 'zh-Hant' && locale !== 'ja' ? `<p class="imap-original">${place.original}</p>` : ''}
-        <p class="imap-card-note">${t.sourceBody}</p>
+        ${summary(place) ? `<p class="imap-card-summary">${summary(place)}</p>` : ''}
         <div class="imap-card-actions">
           ${(place.links || []).map(linkFor).join('')}
         </div>
         <div class="imap-card-tools">
           <label><input type="checkbox" data-found ${isFound ? 'checked' : ''}> ${t.found}</label>
-          <button type="button" data-copy>${t.copy}</button>
+          <button type="button" data-copy aria-label="${t.copy}" title="${t.copy}">${t.copy}</button>
         </div>
       </div>
     `;
@@ -608,19 +808,41 @@
         toast(location.href);
       }
     });
-    if (window.matchMedia('(max-width: 900px)').matches) {
-      root.querySelector('[data-sidebar]').classList.remove('open');
+    els.markers.querySelectorAll('.imap-marker').forEach((marker) => {
+      marker.classList.toggle('is-selected', marker.dataset.id === id);
+    });
+
+    if (isNarrowCardLayout()) {
+      setSidebar(false);
+      positionCard();
+
+      if (focus) {
+        requestAnimationFrame(async () => {
+          const moved = await focusSelectedMarker();
+          if (moved) await settleCardInView(400);
+        });
+      } else {
+        requestAnimationFrame(() => settleCardInView(400));
+      }
+    } else {
+      positionCard();
     }
   }
 
   function closeCard() {
+    cancelPanAnimation();
     state.selectedId = '';
     els.card.hidden = true;
+    resetCardPosition();
+    els.markers.querySelectorAll('.imap-marker.is-selected').forEach((marker) => {
+      marker.classList.remove('is-selected');
+    });
     updateUrl();
     renderList(visiblePlaces());
   }
 
   function resetView() {
+    cancelPanAnimation();
     state.scale = 1;
     state.x = 0;
     state.y = 0;
@@ -629,6 +851,39 @@
 
   function applyTransform() {
     els.world.style.transform = `translate(${state.x}px, ${state.y}px) scale(${state.scale})`;
+    els.world.style.setProperty('--imap-marker-inverse', String(1 / state.scale));
+    positionCard();
+  }
+
+  const MIN_MAP_SCALE = 0.7;
+  const MAX_MAP_SCALE = 4;
+  function clampMapScale(scale) {
+    return Math.max(MIN_MAP_SCALE, Math.min(MAX_MAP_SCALE, scale));
+  }
+
+  function updateZoomStateAt(clientX, clientY, nextScale) {
+    const oldScale = state.scale;
+    const scale = clampMapScale(nextScale);
+    const canvasRect = els.canvas.getBoundingClientRect();
+    const worldRect = els.world.getBoundingClientRect();
+    const baseWidth = els.world.offsetWidth;
+    const baseHeight = els.world.offsetHeight;
+    const baseCenterX = els.world.offsetLeft + baseWidth / 2;
+    const baseCenterY = els.world.offsetTop + baseHeight / 2;
+    const anchorX = worldRect.width ? (clientX - worldRect.left) / worldRect.width : 0.5;
+    const anchorY = worldRect.height ? (clientY - worldRect.top) / worldRect.height : 0.5;
+    const localCenterX = (0.5 - anchorX) * baseWidth * scale;
+    const localCenterY = (0.5 - anchorY) * baseHeight * scale;
+
+    state.scale = scale;
+    state.x = clientX - canvasRect.left + localCenterX - baseCenterX;
+    state.y = clientY - canvasRect.top + localCenterY - baseCenterY;
+    return scale !== oldScale;
+  }
+
+  function zoomAt(clientX, clientY, nextScale) {
+    updateZoomStateAt(clientX, clientY, nextScale);
+    applyTransform();
   }
 
   function setCity(cityId) {
@@ -637,6 +892,11 @@
     state.activeCats.clear();
     root.dataset.city = cityId;
     const city = cityById.get(cityId);
+    const mapWidth = Number(city.width) || 1905;
+    const mapHeight = Number(city.height) || 2062;
+    els.world.style.aspectRatio = `${mapWidth} / ${mapHeight}`;
+    els.image.width = mapWidth;
+    els.image.height = mapHeight;
     els.image.src = withBase(city.image);
     els.image.alt = name(city);
     root.querySelectorAll('[data-city-tab]').forEach((button) => {
@@ -651,6 +911,7 @@
     renderList(places);
     renderProgress();
     els.card.hidden = true;
+    resetCardPosition();
     updateUrl();
   }
 
@@ -663,6 +924,7 @@
     const places = visiblePlaces();
     renderMarkers(places);
     renderList(places);
+    requestAnimationFrame(positionCard);
     updateUrl();
   });
 
@@ -676,46 +938,165 @@
     renderFilters();
     renderMarkers(places);
     renderList(places);
+    requestAnimationFrame(positionCard);
     updateUrl();
   });
 
-  root.querySelector('[data-browse]').addEventListener('click', () => {
-    els.sidebar.classList.toggle('open');
+  const sidebarMedia = window.matchMedia('(max-width: 900px)');
+  function handleSidebarBreakpointChange(event) {
+    setSidebar(!event.matches);
+    if (state.selectedId) requestAnimationFrame(positionCard);
+  }
+  if (sidebarMedia.addEventListener) sidebarMedia.addEventListener('change', handleSidebarBreakpointChange);
+  else sidebarMedia.addListener(handleSidebarBreakpointChange);
+
+  window.addEventListener('resize', () => {
+    if (state.selectedId) positionCard();
   });
 
+  els.image.addEventListener('load', () => {
+    if (state.selectedId) positionCard();
+  });
+
+  els.browse.addEventListener('click', () => {
+    setSidebar(!state.sidebarOpen);
+  });
+  els.sidebarClose.addEventListener('click', () => setSidebar(false));
+  els.sidebarScrim.addEventListener('click', () => setSidebar(false));
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && isNarrowCardLayout() && state.sidebarOpen) setSidebar(false);
+  });
+
+  function zoomCanvasButton(nextScale) {
+    cancelPanAnimation();
+    const rect = els.canvas.getBoundingClientRect();
+    zoomAt(rect.left + rect.width / 2, rect.top + rect.height / 2, nextScale);
+  }
+
   root.querySelector('[data-zoom-in]').addEventListener('click', () => {
-    state.scale = Math.min(4, state.scale + 0.25);
-    applyTransform();
+    zoomCanvasButton(state.scale + 0.25);
   });
   root.querySelector('[data-zoom-out]').addEventListener('click', () => {
-    state.scale = Math.max(0.7, state.scale - 0.25);
-    applyTransform();
+    zoomCanvasButton(state.scale - 0.25);
   });
   root.querySelector('[data-zoom-reset]').addEventListener('click', resetView);
 
   let drag = null;
   let suppressCanvasClick = false;
+  const activePointers = new Map();
+  let pinch = null;
+  let pinchStart = null;
+  let pinchMoved = false;
+
+  function pinchMetrics() {
+    const points = [...activePointers.values()].slice(0, 2);
+    if (points.length < 2) return null;
+    const [a, b] = points;
+    return {
+      x: (a.x + b.x) / 2,
+      y: (a.y + b.y) / 2,
+      distance: Math.max(1, Math.hypot(a.x - b.x, a.y - b.y))
+    };
+  }
+
   els.canvas.addEventListener('pointerdown', (event) => {
-    if (event.target.closest('.imap-marker, button')) return;
-    suppressCanvasClick = false;
-    drag = { x: event.clientX, y: event.clientY, tx: state.x, ty: state.y, moved: false };
-    els.canvas.setPointerCapture(event.pointerId);
-    els.canvas.classList.add('dragging');
+    activePointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+
+    if (activePointers.size === 1) {
+      pinch = null;
+      pinchStart = null;
+      pinchMoved = false;
+      suppressCanvasClick = false;
+
+      const startsOnInteractiveElement = event.target.closest('.imap-marker,button,a,input,label');
+      if (!startsOnInteractiveElement) {
+        cancelPanAnimation();
+        drag = { x: event.clientX, y: event.clientY, tx: state.x, ty: state.y, moved: false };
+        try { els.canvas.setPointerCapture(event.pointerId); } catch {}
+        els.canvas.classList.add('dragging');
+      } else {
+        drag = null;
+      }
+      return;
+    }
+
+    if (activePointers.size >= 2) {
+      cancelPanAnimation();
+      drag = null;
+      pinch = pinchMetrics();
+      pinchStart = pinch ? { ...pinch } : null;
+      pinchMoved = false;
+      els.canvas.classList.add('dragging');
+    }
   });
+
   els.canvas.addEventListener('pointermove', (event) => {
+    if (!activePointers.has(event.pointerId)) return;
+    activePointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+
+    if (activePointers.size >= 2) {
+      const next = pinchMetrics();
+      if (!next) return;
+      if (!pinch) {
+        pinch = next;
+        pinchStart = { ...next };
+      }
+
+      const midpointX = next.x - pinch.x;
+      const midpointY = next.y - pinch.y;
+      const distanceRatio = next.distance / pinch.distance;
+
+      if (
+        pinchStart &&
+        (Math.hypot(next.x - pinchStart.x, next.y - pinchStart.y) > 8 ||
+          Math.abs(next.distance - pinchStart.distance) > 10)
+      ) {
+        pinchMoved = true;
+      }
+
+      updateZoomStateAt(pinch.x, pinch.y, state.scale * distanceRatio);
+      state.x += midpointX;
+      state.y += midpointY;
+      applyTransform();
+      pinch = next;
+      return;
+    }
+
     if (!drag) return;
     if (Math.hypot(event.clientX - drag.x, event.clientY - drag.y) > 5) drag.moved = true;
     state.x = drag.tx + event.clientX - drag.x;
     state.y = drag.ty + event.clientY - drag.y;
     applyTransform();
   });
-  function endDrag() {
+
+  function endPointer(event) {
+    const wasPinch = activePointers.size >= 2 || Boolean(pinch);
+    activePointers.delete(event.pointerId);
+
+    if (wasPinch) {
+      if (pinchMoved) {
+        suppressCanvasClick = true;
+        blockMarkerClickUntil = performance.now() + 500;
+      }
+      if (activePointers.size < 2) {
+        pinch = null;
+        pinchStart = null;
+      }
+      drag = null;
+      if (activePointers.size === 0) {
+        pinchMoved = false;
+        els.canvas.classList.remove('dragging');
+      }
+      return;
+    }
+
     if (drag?.moved) suppressCanvasClick = true;
     drag = null;
-    els.canvas.classList.remove('dragging');
+    if (activePointers.size === 0) els.canvas.classList.remove('dragging');
   }
-  els.canvas.addEventListener('pointerup', endDrag);
-  els.canvas.addEventListener('pointercancel', endDrag);
+
+  els.canvas.addEventListener('pointerup', endPointer);
+  els.canvas.addEventListener('pointercancel', endPointer);
   els.canvas.addEventListener('click', (event) => {
     if (event.target.closest('.imap-marker, button, a, input, label')) return;
     if (suppressCanvasClick) {
@@ -736,16 +1117,19 @@
     }
   });
   els.canvas.addEventListener('wheel', (event) => {
+    cancelPanAnimation();
     event.preventDefault();
     const delta = event.deltaY > 0 ? -0.12 : 0.12;
-    state.scale = Math.max(0.7, Math.min(4, state.scale + delta));
-    applyTransform();
+    zoomAt(event.clientX, event.clientY, state.scale + delta);
   }, { passive: false });
 
   const initialPlaceId = params.get('m') || '';
+  setSidebar(!initialPlaceId);
   setCity(state.city);
   if (initialPlaceId) {
     const selected = DATA.places.find((p) => p.id === initialPlaceId);
-    if (selected && selected.city === state.city) selectPlace(initialPlaceId);
+    if (selected && selected.city === state.city) {
+      requestAnimationFrame(() => selectPlace(initialPlaceId, { focus: true }));
+    }
   }
 })();

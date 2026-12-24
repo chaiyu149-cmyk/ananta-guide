@@ -418,7 +418,7 @@
       "zh-Hant": "精確的 ANANTA 地圖標記何時會提供？"
     },
     {
-      "en": "The beta already includes area-level district and service cards. Exact shop coordinates, in-game screenshots and denser marker layers require release-version verification, so beta-sourced positions will be checked and corrected after launch.",
+      "en": "Nova district labels are visually aligned with label positions in the September 2026 community test map. Shop and service pins remain area-level, Chongxiao positions are approximate, and in-game screenshots plus release-version coordinate verification are still pending. Beta-sourced positions will be checked and corrected after launch.",
       "ja": "β版にはすでに地域レベルの地区・サービスカードがあります。正確な店舗座標、ゲーム内スクリーンショット、より密度の高いマーカーレイヤーは製品版での確認が必要で、β由来の位置はローンチ後に検証・修正されます。",
       "ko": "베타에는 이미 지역 단위 구역 및 서비스 카드가 포함되어 있습니다. 정확한 상점 좌표, 인게임 스크린샷, 더 조밀한 마커 레이어는 출시 버전 검증이 필요하며, 베타 기반 위치는 출시 후 확인하고 수정합니다.",
       "de": "Die Beta enthält bereits Gebiets- und Servicekarten auf Gebietsebene. Exakte Ladenkoordinaten, Ingame-Screenshots und dichtere Marker-Ebenen müssen nach Release verifiziert werden; Beta-Positionen werden danach geprüft und korrigiert.",
@@ -518,7 +518,7 @@
       "zh-Hant": "上市時兩座城市"
     },
     {
-      "en": "Area-level data",
+      "en": "Area-level beta data",
       "ja": "エリアレベルの情報",
       "ko": "지역 단위 데이터",
       "de": "Daten auf Gebietsebene",
@@ -548,7 +548,7 @@
       "zh-Hant": "這是官方 ANANTA 地圖嗎？"
     },
     {
-      "en": "<strong>Yes. This page includes a playable fan-made location browser for Nova City and Chongxiao, but it is not an official NetEase coordinate map.</strong> NetEase has not published a full official interactive map before the <strong>15 January 2027</strong> launch. Current positions combine official area names, guide directions and community interpretation of the September 2026 test build. They are area-level approximations rather than exact launch coordinates; entries without a reliable area remain in the list instead of receiving false pins.",
+      "en": "<strong>Yes. This page includes a playable fan-made location browser for Nova City and Chongxiao, but it is not an official NetEase coordinate map.</strong> NetEase has not published a full official interactive map before the <strong>15 January 2027</strong> launch. Nova district labels use label positions in the September 2026 community map as a visual reference; shop pins, directional clues and Chongxiao positions remain area-level interpretations rather than verified launch coordinates. Entries without a reliable position remain in the list instead of receiving false pins.",
       "ja": "<strong>はい。このページではNova Cityと重霄のプレイ可能なファン製ロケーションブラウザーを提供していますが、NetEase公式の座標マップではありません。</strong>NetEaseは<strong>2027年1月15日</strong>のローンチ前に完全な公式インタラクティブマップを公開していません。現在の位置は、公式エリア名、攻略上の方位、2026年9月テストビルドのコミュニティ解釈を組み合わせた地域レベルの推定です。正確なローンチ座標ではなく、信頼できる地域がない項目は誤ったピンにせず一覧に残します。",
       "ko": "<strong>네. 이 페이지에서 Nova City와 Chongxiao용 팬 제작 위치 브라우저를 바로 사용할 수 있지만 NetEase 공식 좌표 지도는 아닙니다.</strong> NetEase는 <strong>2027년 1월 15일</strong> 출시 전까지 완전한 공식 인터랙티브 지도를 공개하지 않았습니다. 현재 위치는 공식 지역명, 공략상 방향, 2026년 9월 테스트 빌드에 대한 커뮤니티 해석을 종합한 지역 단위 추정치입니다. 정확한 출시 좌표가 아니며, 신뢰할 수 있는 지역이 없는 항목은 잘못된 핀으로 표시하지 않고 목록에 남깁니다.",
       "de": "<strong>Ja. Diese Seite enthält einen spielbaren Fan-Standortbrowser für Nova City und Chongxiao, aber keine offizielle NetEase-Koordinatenkarte.</strong> NetEase hat vor dem Launch am <strong>15. Januar 2027</strong> keine vollständige offizielle Interactive Map veröffentlicht. Die aktuellen Positionen kombinieren offizielle Gebietsnamen, Guide-Hinweise und Community-Auswertungen des Test-Builds vom September 2026. Es sind Näherungswerte auf Gebietsebene, keine exakten Launch-Koordinaten; Einträge ohne verlässliche Gebietszuordnung bleiben in der Liste.",

@@ -1,9 +1,12 @@
 /* ANANTA Guide Hub — first-party map index data.
  * Coordinates are percentages against the supplied local map images.
+ * Nova district labels are registered against the local coastline and label
+ * positions visible in the September 2026 community reference map. Venue pins
+ * remain area-level until in-game coordinates can be verified.
  * Null coordinates mean the location is documented but not yet pinned.
  */
 window.ANANTA_MAP_DATA = {
-  version: '2026-12-24-beta-calibration-2',
+  version: '2026-12-24-region-label-calibration-5',
   cities: [
     {
       id: 'nova',
@@ -51,8 +54,8 @@ window.ANANTA_MAP_DATA = {
       city: 'nova',
       category: 'region',
       accuracy: 'area',
-      xPct: 60,
-      yPct: 47,
+      xPct: 64.6,
+      yPct: 40.8,
       image: 'assets/area-downtown.webp',
       name: {
         en: 'Downtown',
@@ -72,8 +75,8 @@ window.ANANTA_MAP_DATA = {
       city: 'nova',
       category: 'region',
       accuracy: 'area',
-      xPct: 58,
-      yPct: 29,
+      xPct: 61.2,
+      yPct: 34.0,
       image: 'assets/area-veluxity.webp',
       name: {
         en: 'Veluxity Zone',
@@ -89,12 +92,96 @@ window.ANANTA_MAP_DATA = {
       links: [{ type: 'city', href: 'cities/nova-city.html#official-areas' }]
     },
     {
+      id: 'portview-lane',
+      city: 'nova',
+      category: 'region',
+      accuracy: 'area',
+      xPct: 54.4,
+      yPct: 40.9,
+      name: {
+        en: 'Portview Lane',
+        'zh-Hant': '千泊巷'
+      },
+      original: '千泊巷',
+      links: [{ type: 'city', href: 'cities/nova-city.html' }]
+    },
+    {
+      id: 'coastal-zone',
+      city: 'nova',
+      category: 'region',
+      accuracy: 'area',
+      xPct: 53.2,
+      yPct: 57.9,
+      name: {
+        en: 'Coastal Zone',
+        'zh-Hant': '濱海區'
+      },
+      original: '滨海区',
+      links: [{ type: 'city', href: 'cities/nova-city.html' }]
+    },
+    {
+      id: 'future-port',
+      city: 'nova',
+      category: 'region',
+      accuracy: 'area',
+      xPct: 52.0,
+      yPct: 63.9,
+      name: {
+        en: 'Future Port',
+        'zh-Hant': '未來港'
+      },
+      original: '未来港',
+      links: [{ type: 'city', href: 'cities/nova-city.html' }]
+    },
+    {
+      id: 'azure-sector',
+      city: 'nova',
+      category: 'region',
+      accuracy: 'area',
+      xPct: 61.2,
+      yPct: 64.7,
+      name: {
+        en: 'Azure Sector',
+        'zh-Hant': '新岸區'
+      },
+      original: '新岸区',
+      links: [{ type: 'city', href: 'cities/nova-city.html' }]
+    },
+    {
+      id: 'pebble-bay-island',
+      city: 'nova',
+      category: 'region',
+      accuracy: 'area',
+      xPct: 30.4,
+      yPct: 12.9,
+      name: {
+        en: 'Pebble Bay Island',
+        'zh-Hant': '礫灣島'
+      },
+      original: '砾湾岛',
+      links: [{ type: 'city', href: 'cities/nova-city.html' }]
+    },
+    {
+      id: 'whale-song-islands',
+      city: 'nova',
+      category: 'region',
+      accuracy: 'area',
+      xPct: 80.8,
+      yPct: 77.2,
+      name: {
+        en: 'Whale Song Islands',
+        'zh-Hant': '鯨語群島'
+      },
+      original: '鲸语群岛',
+      links: [{ type: 'city', href: 'cities/nova-city.html' }]
+    },
+    {
       id: 'mingpu-district',
       city: 'chongxiao',
       category: 'region',
       accuracy: 'area',
-      xPct: 65,
-      yPct: 60,
+      xPct: 60,
+      yPct: 58,
       image: 'assets/area-mingpu.webp',
       name: {
         en: 'Mingpu District',
@@ -212,8 +299,8 @@ window.ANANTA_MAP_DATA = {
       city: 'chongxiao',
       category: 'region',
       accuracy: 'area',
-      xPct: 75,
-      yPct: 62,
+      xPct: 69,
+      yPct: 55,
       name: {
         en: 'East Harbor District',
         'zh-Hant': '東港區'
@@ -240,6 +327,7 @@ window.ANANTA_MAP_DATA = {
         'zh-Hant': '疾速煙塵'
       },
       original: '疾速烟尘',
+      summary: { en: 'Vehicle shop for repairs, purchases and performance customization.' },
       links: [
         { type: 'roaming', href: 'roaming-guide.html#speed-dust-garage' },
         { type: 'vehicles', href: 'vehicles.html' }
@@ -264,6 +352,7 @@ window.ANANTA_MAP_DATA = {
         'zh-Hant': '焱風車行'
       },
       original: '焱风车行',
+      summary: { en: 'A seaside repair shop in northern Nova known more for troublemaking than good reviews.' },
       links: [
         { type: 'roaming', href: 'roaming-guide.html#yanfeng-auto' },
         { type: 'vehicles', href: 'vehicles.html' }
@@ -288,6 +377,7 @@ window.ANANTA_MAP_DATA = {
         'zh-Hant': '零重力'
       },
       original: '零重力',
+      summary: { en: 'Casual bowling venue built around quick matches with friends.' },
       links: [{ type: 'roaming', href: 'roaming-guide.html#zero-gravity' }]
     },
     {
@@ -309,6 +399,7 @@ window.ANANTA_MAP_DATA = {
         'zh-Hant': '超頻海岸'
       },
       original: '超频海岸',
+      summary: { en: 'Nightlife spot known for its rhythm-focused dance floor.' },
       links: [{ type: 'roaming', href: 'roaming-guide.html#overclock-coast' }]
     },
     {
@@ -330,6 +421,7 @@ window.ANANTA_MAP_DATA = {
         'zh-Hant': '落水狗俱樂部'
       },
       original: '落水狗俱乐部',
+      summary: { en: 'Kuangbei club combining a bar, fight matches and a gritty street atmosphere.' },
       links: [{ type: 'roaming', href: 'roaming-guide.html#drowning-dog-club' }]
     },
     {
@@ -351,6 +443,7 @@ window.ANANTA_MAP_DATA = {
         'zh-Hant': '千集條商業街'
       },
       original: '千集条商业街',
+      summary: { en: 'Long-established shopping street with small shops and a merchant-led revival program.' },
       links: [{ type: 'roaming', href: 'roaming-guide.html#qianjitiao-street' }]
     },
     {
@@ -371,6 +464,7 @@ window.ANANTA_MAP_DATA = {
         'pt-BR': 'Solution Pawn',
         'zh-Hant': 'Solution Pawn 武器店'
       },
+      summary: { en: 'Weapon and pawn retailer shown in official gameplay; the exact map position remains unverified.' },
       links: [{ type: 'weapons', href: 'weapons.html#guns' }]
     },
     {
@@ -392,6 +486,7 @@ window.ANANTA_MAP_DATA = {
         'pt-BR': 'Dream Garden',
         'zh-Hant': 'Dream Garden 女僕咖啡廳'
       },
+      summary: { en: 'Aileen’s maid café and neutral meeting spot between factions.' },
       links: [{ type: 'character', href: 'characters/aileen.html' }]
     }
   ]
