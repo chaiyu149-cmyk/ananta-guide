@@ -1,0 +1,102 @@
+/* ANANTA interactive location browser — first implementation */
+.imap-section{padding:26px 0 18px}
+.imap-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:16px}
+.imap-head h2{margin:4px 0 8px;font-family:"Oxanium",sans-serif;font-size:clamp(26px,3vw,38px);line-height:1.08}
+.imap-head p{max-width:760px;margin:0;color:var(--ink2);line-height:1.72}
+.imap-beta{flex:0 0 auto;display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border:1px solid color-mix(in srgb,var(--pink) 42%,var(--line2));border-radius:999px;background:color-mix(in srgb,var(--pink) 10%,var(--surface));color:var(--ink);font-size:12px;font-weight:800;white-space:nowrap}
+.imap{display:grid;grid-template-columns:340px minmax(0,1fr);min-height:680px;border:1px solid var(--line2);border-radius:22px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow)}
+.imap-sidebar{display:flex;flex-direction:column;gap:12px;min-height:0;padding:16px;border-right:1px solid var(--line2);background:color-mix(in srgb,var(--surface-raised,var(--bg2)) 82%,transparent)}
+.imap-search input{width:100%;height:42px;padding:0 13px;border:1px solid var(--line2);border-radius:12px;background:var(--chip);color:var(--ink);outline:none;font:inherit;font-size:13px}
+.imap-search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 14%,transparent)}
+.imap-progress{padding:12px;border:1px solid var(--line2);border-radius:14px;background:var(--chip)}
+.imap-progress>div:first-child{display:flex;align-items:baseline;gap:4px;margin-bottom:9px;color:var(--muted);font-size:12px}
+.imap-progress strong{color:var(--ink);font-family:"Oxanium",sans-serif;font-size:20px}
+.imap-progress-bar{height:7px;overflow:hidden;border-radius:999px;background:color-mix(in srgb,var(--muted) 20%,transparent)}
+.imap-progress-bar i{display:block;height:100%;border-radius:inherit;background:var(--deco);transition:width .25s ease}
+.imap-cities{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.imap-cities button,.imap-filter,.imap-zoom button,.imap-browse{border:1px solid var(--line2);background:var(--chip);color:var(--ink2);cursor:pointer;font:inherit;font-weight:800;transition:border-color .18s,background .18s,color .18s,transform .18s}
+.imap-cities button{min-height:38px;padding:0 10px;border-radius:11px;font-size:12px}
+.imap-cities button.active,.imap-filter.active{border-color:color-mix(in srgb,var(--accent) 62%,var(--line2));background:color-mix(in srgb,var(--accent) 15%,var(--chip));color:var(--ink)}
+.imap-filters{display:grid;gap:7px;max-height:238px;overflow:auto;padding-right:2px}
+.imap-filter{display:grid;grid-template-columns:22px 1fr auto;align-items:center;gap:8px;min-height:38px;padding:0 10px;border-radius:11px;text-align:left;font-size:12px}
+.imap-filter svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.imap-filter em{font-style:normal;color:var(--muted);font-size:11px}
+.imap-list-head{display:flex;align-items:center;justify-content:space-between;margin-top:2px}
+.imap-list-head h3{margin:0;font-family:"Oxanium",sans-serif;font-size:14px;text-transform:uppercase;letter-spacing:.08em}
+.imap-list-head span{color:var(--muted);font-size:11px;font-weight:700}
+.imap-list{display:grid;gap:7px;min-height:120px;max-height:300px;overflow:auto;padding-right:2px}
+.imap-list-item{display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:10px;width:100%;padding:9px 10px;border:1px solid transparent;border-radius:13px;background:transparent;color:var(--ink);text-align:left;cursor:pointer}
+.imap-list-item:hover,.imap-list-item.active{border-color:var(--line2);background:var(--chip)}
+.imap-list-item>span:nth-child(2){min-width:0}
+.imap-list-item strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px}
+.imap-list-item small{display:block;margin-top:3px;color:var(--muted);font-size:11px;line-height:1.35}
+.imap-list-icon{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--line2);border-radius:11px;background:color-mix(in srgb,var(--accent) 10%,var(--chip));color:var(--accent)}
+.imap-list-icon svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.imap-check{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:color-mix(in srgb,var(--cyan) 22%,transparent);color:var(--cyan);font-size:12px;font-weight:900}
+.imap-empty{margin:8px 0;color:var(--muted);font-size:13px}
+.imap-stage{position:relative;min-width:0;min-height:680px;overflow:hidden;background:radial-gradient(circle at 50% 35%,#12345d 0,#071326 58%,#040914 100%)}
+.imap-canvas{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden;touch-action:none;cursor:grab;user-select:none}
+.imap-canvas.dragging{cursor:grabbing}
+.imap-world{position:relative;width:min(92%,calc((680px * 1905 / 2062) * .92));transform-origin:center center;will-change:transform}
+[data-city="chongxiao"] .imap-world{width:min(72%,calc((680px * 1311 / 2048) * .86))}
+.imap-world img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 30px 90px rgba(0,0,0,.55);pointer-events:none}
+.imap-markers{position:absolute;inset:0}
+.imap-marker{position:absolute;z-index:2;display:grid;place-items:center;padding:0;border:0;background:transparent;transform:translate(-50%,-50%);cursor:pointer}
+.imap-pin{display:grid;place-items:center;width:34px;height:34px;border:2px solid rgba(255,255,255,.86);border-radius:50% 50% 48% 48%;background:color-mix(in srgb,var(--accent) 82%,#172033);box-shadow:0 8px 22px rgba(0,0,0,.45);color:#fff;transition:transform .16s}
+.imap-pin svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.imap-marker:hover .imap-pin{transform:scale(1.12)}
+.imap-marker.is-area,.imap-marker.is-direction{width:44px;height:44px;border:2px solid color-mix(in srgb,var(--cyan) 80%,white);border-radius:50%;background:color-mix(in srgb,var(--cyan) 18%,transparent);box-shadow:0 0 0 7px color-mix(in srgb,var(--cyan) 10%,transparent)}
+.imap-marker.is-direction{border-style:dashed;border-color:color-mix(in srgb,var(--pink) 82%,white);background:color-mix(in srgb,var(--pink) 14%,transparent);box-shadow:0 0 0 7px color-mix(in srgb,var(--pink) 9%,transparent)}
+.imap-region-label{display:inline-flex;align-items:center;min-height:28px;padding:4px 10px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(5,10,22,.68);backdrop-filter:blur(8px);color:#fff;font-family:"Oxanium",sans-serif;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.imap-marker.cat-region{width:auto;height:auto}
+.imap-zoom{position:absolute;right:16px;bottom:16px;z-index:5;display:grid;gap:7px}
+.imap-zoom button{width:40px;height:40px;border-radius:12px;font-size:20px;background:rgba(8,14,28,.82);backdrop-filter:blur(12px)}
+.imap-browse{display:none;position:absolute;left:14px;top:14px;z-index:6;min-height:40px;padding:0 14px;border-radius:999px;background:rgba(8,14,28,.86);backdrop-filter:blur(12px)}
+.imap-card{position:absolute;right:16px;top:16px;z-index:8;width:min(360px,calc(100% - 32px));max-height:calc(100% - 32px);overflow:auto;border:1px solid var(--line2);border-radius:18px;background:color-mix(in srgb,var(--surface-solid,var(--bg)) 94%,transparent);box-shadow:var(--shadow);backdrop-filter:blur(18px)}
+.imap-card[hidden]{display:none}
+.imap-card-close{position:absolute;right:10px;top:10px;z-index:2;width:34px;height:34px;border:1px solid var(--line2);border-radius:50%;background:rgba(0,0,0,.42);color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.imap-card-image{display:block;width:100%;height:170px;object-fit:cover;border-bottom:1px solid var(--line2)}
+.imap-card-body{padding:16px}
+.imap-card-badges{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:10px}
+.imap-card-badges span{display:inline-flex;padding:5px 8px;border:1px solid var(--line2);border-radius:999px;background:var(--chip);color:var(--ink2);font-size:10.5px;font-weight:800}
+.imap-card-badges .is-area,.imap-card-badges .is-direction{color:var(--cyan);border-color:color-mix(in srgb,var(--cyan) 35%,var(--line2))}
+.imap-card-badges .is-unlocated{color:var(--pink);border-color:color-mix(in srgb,var(--pink) 35%,var(--line2))}
+.imap-card h3{margin:0 0 4px;font-family:"Oxanium",sans-serif;font-size:22px;line-height:1.18}
+.imap-original{margin:0 0 10px;color:var(--muted);font-size:13px}
+.imap-card-note{margin:10px 0 14px;color:var(--ink2);font-size:12.5px;line-height:1.65}
+.imap-card-actions{display:grid;gap:8px}
+.imap-card-link{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--line2);border-radius:12px;background:var(--chip);color:var(--ink);font-size:13px;font-weight:800}
+.imap-card-link:hover{border-color:var(--accent);color:var(--accent)}
+.imap-card-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding-top:13px;border-top:1px solid var(--line2)}
+.imap-card-tools label{display:flex;align-items:center;gap:7px;color:var(--ink2);font-size:12px;font-weight:700;cursor:pointer}
+.imap-card-tools button{border:0;background:none;color:var(--accent);font:inherit;font-size:12px;font-weight:800;cursor:pointer}
+.imap-toast{position:absolute;left:50%;bottom:18px;z-index:10;max-width:calc(100% - 32px);padding:10px 14px;border:1px solid var(--line2);border-radius:999px;background:rgba(5,10,22,.88);color:#fff;font-size:12px;opacity:0;pointer-events:none;transform:translate(-50%,10px);transition:opacity .2s,transform .2s}
+.imap-toast.show{opacity:1;transform:translate(-50%,0)}
+.imap-source{margin-top:14px;padding:14px 16px;border:1px solid var(--line2);border-radius:16px;background:var(--surface)}
+.imap-source summary{cursor:pointer;font-family:"Oxanium",sans-serif;font-weight:800;color:var(--ink)}
+.imap-source p{margin:10px 0 0;color:var(--ink2);font-size:13px;line-height:1.7}
+.imap-editor-hint{color:var(--accent)!important;font-weight:800}
+
+@media (max-width: 980px){
+  .imap{grid-template-columns:310px minmax(0,1fr)}
+  .imap-list{max-height:250px}
+}
+@media (max-width: 900px){
+  .imap-head{display:block}
+  .imap-beta{margin-top:12px}
+  .imap{display:block;min-height:0}
+  .imap-stage{height:68vh;min-height:480px}
+  .imap-sidebar{position:absolute;z-index:20;left:12px;top:66px;bottom:12px;width:min(340px,calc(100% - 24px));max-height:calc(100% - 78px);border:1px solid var(--line2);border-radius:18px;background:var(--surface-solid,var(--bg));box-shadow:var(--shadow);transform:translateX(calc(-100% - 24px));transition:transform .22s ease}
+  .imap-sidebar.open{transform:translateX(0)}
+  .imap-browse{display:inline-flex;align-items:center}
+  .imap-card{top:auto;bottom:12px;left:12px;right:12px;width:auto;max-height:58%}
+  .imap-world{width:82%!important}
+  [data-city="chongxiao"] .imap-world{width:62%!important}
+}
+@media (max-width: 560px){
+  .imap-stage{height:62vh;min-height:430px}
+  .imap-card-image{height:132px}
+  .imap-card h3{font-size:19px}
+  .imap-zoom{right:10px;bottom:10px}
+  .imap-zoom button{width:36px;height:36px}
+}

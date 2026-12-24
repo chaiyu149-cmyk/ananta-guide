@@ -1,9 +1,9 @@
 {
   "map": {
     "facts": [
-      "<strong>Estado:</strong> antes del lanzamiento no existe un mapa interactivo oficial completo; los filtros de marcadores y los pines compartibles siguen planificados para después del estreno.",
-      "<strong>Escenario confirmado:</strong> Nova City y la región de Chongxiao, incluida la ciudad menor de Lingyun, con cinco zonas nombradas documentadas hasta ahora.",
-      "<strong>Uso actual:</strong> verifica distritos y lugares emblemáticos en las páginas de ciudad hasta que se publique el mapa de marcadores."
+      "<strong>Beta activa:</strong> explora fichas de zonas y servicios de Nova City y Chongxiao en un mapa de fans; las posiciones son a nivel de área y pueden cambiar en la versión final.",
+      "<strong>Capas actuales:</strong> distritos, tiendas de vehículos, ocio, armerías o casas de empeño y lugares vinculados a personajes, como Speed Dust, Zero Gravity, Dream Garden, Longqi Village y Weilan Lake.",
+      "<strong>Herramientas:</strong> filtros y búsqueda, guías enlazadas, guardado local de lugares revisados y URL compartible de la ficha seleccionada."
     ]
   },
   "guide": {
@@ -18,10 +18,22 @@
     "faqTitle": "Preguntas frecuentes de las guías",
     "faqSubtitle": "Respuestas breves sobre cómo elegir y actualizar las guías.",
     "faqs": [
-      {"q": "¿Qué guía de ANANTA debo leer primero?", "a": "Empieza con el seguimiento de lanzamiento y plataformas y después con la guía para principiantes. Cubren estado de estreno, plataformas, primeros sistemas y planificación de cuenta."},
-      {"q": "¿Los códigos de regalo están aquí?", "a": "Los códigos se mantienen en el <a href=\"codes.html\">rastreador de códigos de ANANTA</a>, con recompensas, caducidad y límites de canje separados."},
-      {"q": "¿Repiten afirmaciones de beta no verificadas?", "a": "No. Las observaciones de beta, informes comunitarios y especulación no se presentan como hechos finales. Las mecánicas y valores inciertos permanecen marcados hasta verificarse."},
-      {"q": "¿Con qué frecuencia se actualizan?", "a": "Las páginas se revisan cuando anuncios oficiales, cambios de versión o correcciones verificadas afectan la respuesta. Las fuentes están en la página de <a href=\"corrections-sources.html\">correcciones y fuentes</a>."}
+      {
+        "q": "¿Qué guía de ANANTA debo leer primero?",
+        "a": "Empieza con el seguimiento de lanzamiento y plataformas y después con la guía para principiantes. Cubren estado de estreno, plataformas, primeros sistemas y planificación de cuenta."
+      },
+      {
+        "q": "¿Los códigos de regalo están aquí?",
+        "a": "Los códigos se mantienen en el <a href=\"codes.html\">rastreador de códigos de ANANTA</a>, con recompensas, caducidad y límites de canje separados."
+      },
+      {
+        "q": "¿Repiten afirmaciones de beta no verificadas?",
+        "a": "No. Las observaciones de beta, informes comunitarios y especulación no se presentan como hechos finales. Las mecánicas y valores inciertos permanecen marcados hasta verificarse."
+      },
+      {
+        "q": "¿Con qué frecuencia se actualizan?",
+        "a": "Las páginas se revisan cuando anuncios oficiales, cambios de versión o correcciones verificadas afectan la respuesta. Las fuentes están en la página de <a href=\"corrections-sources.html\">correcciones y fuentes</a>."
+      }
     ]
   },
   "character": {
@@ -37,13 +49,29 @@
     "kicker": "Acerca de ANANTA Guide Hub",
     "h1": "Un proyecto de guías de ANANTA independiente y centrado en respuestas",
     "lede": "ANANTA Guide Hub es una referencia creada por fans para jugadores que se preparan para el juego urbano sobrenatural de NetEase y Naked Rain. Organizamos fechas confirmadas, sistemas, personajes, códigos, mapas y preguntas de plataforma sin convertir rumores en promesas.",
-    "chips": ["Sitio de fans independiente", "Correcciones bienvenidas", "Sin afiliación oficial"],
+    "chips": [
+      "Sitio de fans independiente",
+      "Correcciones bienvenidas",
+      "Sin afiliación oficial"
+    ],
     "tocTitle": "En esta página",
     "toc": [
-      {"id": "mission", "label": "Nuestro enfoque"},
-      {"id": "editorial", "label": "Qué publicamos"},
-      {"id": "independence", "label": "Independencia"},
-      {"id": "corrections", "label": "Correcciones"}
+      {
+        "id": "mission",
+        "label": "Nuestro enfoque"
+      },
+      {
+        "id": "editorial",
+        "label": "Qué publicamos"
+      },
+      {
+        "id": "independence",
+        "label": "Independencia"
+      },
+      {
+        "id": "corrections",
+        "label": "Correcciones"
+      }
     ],
     "missionTitle": "Nuestro enfoque",
     "missionParagraphs": [
@@ -70,9 +98,18 @@
     ],
     "faqTitle": "Preguntas frecuentes del proyecto",
     "faqs": [
-      {"q": "¿ANANTA Guide Hub es oficial?", "a": "No. Es una guía de fans independiente, sin afiliación, respaldo o patrocinio de NetEase o Naked Rain."},
-      {"q": "¿Cómo se tratan los detalles no verificados?", "a": "Los rumores, observaciones exclusivas de beta y mecánicas no anunciadas se marcan como no confirmados o especulativos. La información oficial y las comprobaciones en la versión en vivo tienen prioridad."},
-      {"q": "¿Puedo enviar una corrección?", "a": "Sí. Incluye la URL de la página y una fuente oficial o contexto de captura desde la página de contacto. Las correcciones verificadas se priorizan."}
+      {
+        "q": "¿ANANTA Guide Hub es oficial?",
+        "a": "No. Es una guía de fans independiente, sin afiliación, respaldo o patrocinio de NetEase o Naked Rain."
+      },
+      {
+        "q": "¿Cómo se tratan los detalles no verificados?",
+        "a": "Los rumores, observaciones exclusivas de beta y mecánicas no anunciadas se marcan como no confirmados o especulativos. La información oficial y las comprobaciones en la versión en vivo tienen prioridad."
+      },
+      {
+        "q": "¿Puedo enviar una corrección?",
+        "a": "Sí. Incluye la URL de la página y una fuente oficial o contexto de captura desde la página de contacto. Las correcciones verificadas se priorizan."
+      }
     ]
   }
 }

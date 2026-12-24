@@ -1,9 +1,9 @@
 {
   "map": {
     "facts": [
-      "<strong>Status:</strong> Vor dem Launch gibt es keine vollständige offizielle interaktive Karte; Markerfilter und teilbare Pins sind für die Zeit nach der Veröffentlichung geplant.",
-      "<strong>Bestätigte Schauplätze:</strong> Nova City und die Region Chongxiao mit der kleineren Stadt Lingyun; bislang sind fünf benannte Gebiete dokumentiert.",
-      "<strong>Aktuelle Nutzung:</strong> Prüfe Bezirke und Wahrzeichen bis zum Erscheinen der Marker-Karte auf den Stadtseiten."
+      "<strong>Live-Beta:</strong> Durchsuche Gebiets- und Servicekarten für Nova City und Chongxiao in einer Fan-Karte; Positionen sind auf Gebietsebene und können sich im Release ändern.",
+      "<strong>Aktuelle Ebenen:</strong> Bezirke, Fahrzeugläden, Unterhaltung, Waffen- oder Pfandhäuser und Orte mit Charakterbezug, darunter Speed Dust, Zero Gravity, Dream Garden, Longqi Village und Weilan Lake.",
+      "<strong>Kartenwerkzeuge:</strong> Filtern und suchen, verlinkte Guides öffnen, Häkchen lokal speichern und eine teilbare URL für die ausgewählte Karte kopieren."
     ]
   },
   "guide": {
@@ -18,10 +18,22 @@
     "faqTitle": "ANANTA-Guide-FAQ",
     "faqSubtitle": "Kurze Antworten zur Auswahl und Aktualisierung der Guides.",
     "faqs": [
-      {"q": "Welchen ANANTA-Guide sollte ich zuerst lesen?", "a": "Starte mit dem Release- und Plattform-Tracker und dann dem Einsteiger-Guide. Beide behandeln Launch-Status, Plattformen, erste Spielsysteme und frühe Kontoplanung."},
-      {"q": "Gibt es Geschenkcodes auch hier?", "a": "Codes werden separat im <a href=\"codes.html\">ANANTA-Code-Tracker</a> gepflegt – mit Belohnungen, Ablaufstatus und Einlösebeschränkungen."},
-      {"q": "Werden unbestätigte Beta-Angaben als Fakten übernommen?", "a": "Nein. Beta-Beobachtungen, Community-Berichte und Spekulationen werden nicht als finale Release-Fakten dargestellt. Unklare Mechaniken und Werte bleiben bis zur Verifizierung markiert."},
-      {"q": "Wie oft werden die Guides aktualisiert?", "a": "Seiten werden überarbeitet, wenn offizielle Ankündigungen, Versionsänderungen oder geprüfte Korrekturen die Antwort beeinflussen. Quellen stehen auf der <a href=\"corrections-sources.html\">Korrekturen-und-Quellen-Seite</a>."}
+      {
+        "q": "Welchen ANANTA-Guide sollte ich zuerst lesen?",
+        "a": "Starte mit dem Release- und Plattform-Tracker und dann dem Einsteiger-Guide. Beide behandeln Launch-Status, Plattformen, erste Spielsysteme und frühe Kontoplanung."
+      },
+      {
+        "q": "Gibt es Geschenkcodes auch hier?",
+        "a": "Codes werden separat im <a href=\"codes.html\">ANANTA-Code-Tracker</a> gepflegt – mit Belohnungen, Ablaufstatus und Einlösebeschränkungen."
+      },
+      {
+        "q": "Werden unbestätigte Beta-Angaben als Fakten übernommen?",
+        "a": "Nein. Beta-Beobachtungen, Community-Berichte und Spekulationen werden nicht als finale Release-Fakten dargestellt. Unklare Mechaniken und Werte bleiben bis zur Verifizierung markiert."
+      },
+      {
+        "q": "Wie oft werden die Guides aktualisiert?",
+        "a": "Seiten werden überarbeitet, wenn offizielle Ankündigungen, Versionsänderungen oder geprüfte Korrekturen die Antwort beeinflussen. Quellen stehen auf der <a href=\"corrections-sources.html\">Korrekturen-und-Quellen-Seite</a>."
+      }
     ]
   },
   "character": {
@@ -37,13 +49,29 @@
     "kicker": "Über ANANTA Guide Hub",
     "h1": "Ein unabhängiges, antwortorientiertes ANANTA-Guide-Projekt",
     "lede": "ANANTA Guide Hub ist eine von Fans erstellte Referenz für Spieler, die sich auf das urbane übernatürliche Spiel von NetEase und Naked Rain vorbereiten. Wir ordnen bestätigte Termine, Systeme, Charaktere, Codes, Karten und Plattformfragen, ohne Gerüchte zu Versprechen zu machen.",
-    "chips": ["Unabhängige Fanseite", "Korrekturen willkommen", "Keine offizielle Verbindung"],
+    "chips": [
+      "Unabhängige Fanseite",
+      "Korrekturen willkommen",
+      "Keine offizielle Verbindung"
+    ],
     "tocTitle": "Auf dieser Seite",
     "toc": [
-      {"id": "mission", "label": "Unser Ansatz"},
-      {"id": "editorial", "label": "Inhalte"},
-      {"id": "independence", "label": "Unabhängigkeit"},
-      {"id": "corrections", "label": "Korrekturen"}
+      {
+        "id": "mission",
+        "label": "Unser Ansatz"
+      },
+      {
+        "id": "editorial",
+        "label": "Inhalte"
+      },
+      {
+        "id": "independence",
+        "label": "Unabhängigkeit"
+      },
+      {
+        "id": "corrections",
+        "label": "Korrekturen"
+      }
     ],
     "missionTitle": "Unser Ansatz",
     "missionParagraphs": [
@@ -70,9 +98,18 @@
     ],
     "faqTitle": "FAQ zum Projekt",
     "faqs": [
-      {"q": "Ist ANANTA Guide Hub offiziell?", "a": "Nein. Es ist ein unabhängiger Fan-Guide ohne Verbindung, Unterstützung oder Sponsoring durch NetEase oder Naked Rain."},
-      {"q": "Wie werden unbestätigte Details behandelt?", "a": "Gerüchte, Beta-Beobachtungen und nicht angekündigte Mechaniken werden als unbestätigt oder spekulativ gekennzeichnet. Offizielle Informationen und Prüfungen in der Live-Version haben Vorrang."},
-      {"q": "Kann ich eine Korrektur einreichen?", "a": "Ja. Füge über die Kontaktseite die Seiten-URL und eine offizielle Quelle oder einen Screenshot-Kontext bei. Geprüfte Korrekturen werden priorisiert."}
+      {
+        "q": "Ist ANANTA Guide Hub offiziell?",
+        "a": "Nein. Es ist ein unabhängiger Fan-Guide ohne Verbindung, Unterstützung oder Sponsoring durch NetEase oder Naked Rain."
+      },
+      {
+        "q": "Wie werden unbestätigte Details behandelt?",
+        "a": "Gerüchte, Beta-Beobachtungen und nicht angekündigte Mechaniken werden als unbestätigt oder spekulativ gekennzeichnet. Offizielle Informationen und Prüfungen in der Live-Version haben Vorrang."
+      },
+      {
+        "q": "Kann ich eine Korrektur einreichen?",
+        "a": "Ja. Füge über die Kontaktseite die Seiten-URL und eine offizielle Quelle oder einen Screenshot-Kontext bei. Geprüfte Korrekturen werden priorisiert."
+      }
     ]
   }
 }
