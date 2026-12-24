@@ -104,24 +104,6 @@ function enhanceGuides(html, copy) {
   if (!copy) return html;
   let next = html;
 
-  if (copy.orientationTitle && !next.includes('data-seo-guide-orientation')) {
-    const orientation = `<section class="catblock seo-orientation" data-seo-guide-orientation>
-  <div class="wrap">
-    <div class="prose">
-      <h2>${copy.orientationTitle}</h2>
-      <p>${copy.orientationBody}</p>
-      <h3>${copy.pathTitle}</h3>
-      ${listItems(copy.paths)}
-    </div>
-  </div>
-</section>`;
-    if (/<section\b[^>]*class="[^"]*\bcatblock\b/i.test(next)) {
-      next = next.replace(/<section\b[^>]*class="[^"]*\bcatblock\b/i, `${orientation}\n$&`);
-    } else {
-      next = next.replace(/<\/main>/i, `${orientation}\n</main>`);
-    }
-  }
-
   if (copy.faqs?.length) {
     next = injectBeforeMainEnd(next, faqSection(copy.faqTitle, copy.faqSubtitle, copy.faqs));
   }

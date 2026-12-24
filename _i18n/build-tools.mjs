@@ -439,7 +439,7 @@ function buildPage(page, locale) {
     `<div id="langSwitcher" class="lang-switch">${buildLanguageSwitcher(locale, page.file)}</div>`
   );
 
-  const assetVersion = '20261224-launch-update';
+  const assetVersion = '20261224-guide-density-2';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/(?:base|squad)\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`

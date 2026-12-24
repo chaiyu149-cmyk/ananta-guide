@@ -120,14 +120,14 @@
       "zh-Hant": "隨事實更新"
     },
     {
-      "en": "Start here if you have two minutes",
-      "ja": "2分だけならここから",
-      "ko": "2분만 있다면 여기서 시작",
-      "de": "Starte hier, wenn du zwei Minuten hast",
-      "fr": "Commencez ici si vous avez deux minutes",
-      "es": "Empieza aquí si tienes dos minutos",
-      "pt-BR": "Comece aqui se tiver dois minutos",
-      "zh-Hant": "只有兩分鐘就從這裡開始"
+      "en": "How to choose an ANANTA guide",
+      "ja": "ANANTAガイドの選び方",
+      "ko": "ANANTA 가이드 선택 방법",
+      "de": "So wählst du den passenden ANANTA-Guide",
+      "fr": "Comment choisir un guide ANANTA",
+      "es": "Cómo elegir una guía de ANANTA",
+      "pt-BR": "Como escolher um guia de ANANTA",
+      "zh-Hant": "如何選擇 ANANTA 攻略"
     },
     {
       "en": "Read the <a href=\"guides/release-date-platforms.html\">release and platform tracker</a>, then the <a href=\"guides/beginner-guide.html\">beginner guide</a>. Those two cover most first questions. For official roles and relationship charts, browse the <a href=\"characters.html\">character database</a>; for pre-launch rankings, use the <a href=\"tier-list.html\">tier list</a>; for maps and planning calculators, visit the <a href=\"tools.html\">tools hub</a>.",

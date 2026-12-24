@@ -783,9 +783,19 @@ body.codes-page{--codes-gold:#e8c775;--codes-reward-green:#65d8a5}
 .tieband .sec-head{margin-bottom:18px}
 
 /* article meta */
-.artmeta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 18px}
+.artmeta{display:flex;gap:8px;flex-wrap:nowrap;align-items:center;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding-bottom:2px}
+.artmeta::-webkit-scrollbar{display:none}
+.artmeta>*{flex:0 0 auto;white-space:nowrap}
 .artmeta .chip2{letter-spacing:.08em}
-.artmeta .when{font-family:"Oxanium",sans-serif;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.artmeta .when{display:inline-flex;align-items:center;font-family:"Oxanium",sans-serif;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.artmeta .when::before{content:"·";margin-right:8px;color:var(--line2)}
+.pagehead:has(+ section .artmeta) .chips{display:none}
+.pagehead:has(+ section .artmeta) + section{padding-top:clamp(18px,2.2vw,24px)}
+.artmeta + h2{margin-top:20px;padding-top:0}
+.guide-start-orientation{padding-bottom:10px}
+.guide-start-orientation .prose p:last-child{margin-bottom:0}
+.guide-start-orientation .prose a{color:var(--accent);border-bottom:1px solid color-mix(in srgb,var(--accent) 40%,transparent)}
+.guide-start-orientation .prose a:hover{border-color:var(--accent)}
 .qbox{border:1px solid var(--line2);border-radius:9px;background:var(--surface);padding:19px 22px;margin:22px 0}
 .qbox h3,.qbox .q-title{font-family:"Oxanium",sans-serif;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 9px}
 .qbox p{margin:0;font-size:14px;line-height:1.7;color:var(--ink)}
