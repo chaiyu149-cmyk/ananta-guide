@@ -1029,3 +1029,31 @@ body.codes-page{--codes-gold:#e8c775;--codes-reward-green:#65d8a5}
   background:color-mix(in srgb,var(--accent) 12%,var(--chip));
   transform:translateY(-1px);
 }
+
+.launch-update-20261224 .launch-update-kicker{
+  margin:0 0 8px;
+  color:var(--accent);
+  font-family:"Oxanium",sans-serif;
+  font-size:12px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+.launch-update-20261224 .launch-update-related,
+.launch-update-20261224 .launch-sources{
+  font-size:14px;
+  line-height:1.75;
+}
+.launch-update-20261224 .launch-update-related a,
+.launch-update-20261224 .launch-sources a{
+  display:inline-block;
+  margin:2px 0;
+}
+@media(max-width:720px){
+  .launch-update-20261224 .tblwrap{
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+  }
+  .launch-update-20261224 table.dt{
+    min-width:680px;
+  }
+}

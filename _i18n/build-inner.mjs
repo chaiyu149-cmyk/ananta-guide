@@ -28,6 +28,14 @@ import { replaceSiteNav } from './site-nav.mjs';
 import { enhanceNovaFactions } from './nova-factions-content.mjs';
 import { enhanceRoamingGuide } from './roaming-guide-content.mjs';
 import { enhanceChaosArchive } from './chaos-archive-content.mjs';
+import { enhanceLaunchUpdateBlocks } from './launch-update-20261224.mjs';
+import { enhanceDecemberCharacterProfiles } from './december-character-profiles.mjs';
+import {
+  applyCharacterTitleHead,
+  buildCharacterTitle,
+  characterSlugFromSource,
+  getSocialPersonEntities
+} from './character-lore-content.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -402,14 +410,16 @@ function extractListingItemList(html, locale, meta, canonical, sourcePath) {
   };
 }
 
-function extractCharacterPerson(html, meta, canonical, sourcePath) {
+function extractCharacterPerson(html, meta, canonical, sourcePath, locale) {
   if (!canonical || !/\/characters\//.test(canonical)) return null;
 
   const slug = path.basename(sourcePath || '', '.html');
   const localImage = slug ? path.join(root, 'assets', `${slug}.webp`) : '';
-  const image = localImage && fs.existsSync(localImage)
+  const image = meta.image || (localImage && fs.existsSync(localImage)
     ? `${BASE_URL}/assets/${slug}.webp`
-    : undefined;
+    : undefined);
+
+  const knows = getSocialPersonEntities(slug, locale.code, canonical);
 
   return {
     '@type': 'Person',
@@ -417,6 +427,7 @@ function extractCharacterPerson(html, meta, canonical, sourcePath) {
     description: meta.description,
     url: canonical,
     ...(image ? { image } : {}),
+    ...(knows.length ? { knows } : {}),
     knowsAbout: ['ANANTA']
   };
 }
@@ -440,7 +451,8 @@ function localizeJsonLd(html, locale, meta, canonical, sourcePath = '') {
           node.description = meta.description;
           node.inLanguage = locale.code === 'zh-Hant' ? 'zh-Hant' : locale.code;
           node.url = canonical;
-          node.datePublished = node.datePublished || node.dateModified || '2026-12-20';
+          node.datePublished = node.datePublished || meta.datePublished || node.dateModified || '2026-12-20';
+          node.dateModified = node.dateModified || meta.dateModified || node.datePublished;
           if (ogImage && !node.image) node.image = ogImage;
         }
         applyNewsJsonLd(node, sourcePath);
@@ -467,7 +479,7 @@ function localizeJsonLd(html, locale, meta, canonical, sourcePath = '') {
         }
       }
 
-      const person = extractCharacterPerson(html, meta, canonical, sourcePath);
+      const person = extractCharacterPerson(html, meta, canonical, sourcePath, locale);
       if (person) nodes.push(person);
 
       const hasBreadcrumb = nodes.some((node) => node?.['@type'] === 'BreadcrumbList');
@@ -654,6 +666,13 @@ function buildPage(page, template, locale) {
   if (!meta) throw new Error(`Missing meta.${locale.code} for ${sourcePath}`);
   applyNewsMetaOverrides(meta, sourcePath, locale.code);
 
+  const characterSlug = characterSlugFromSource(sourcePath);
+  if (characterSlug) {
+    const characterTitle = buildCharacterTitle(characterSlug, locale.code);
+    meta.title = characterTitle;
+    meta.ogTitle = characterTitle;
+  }
+
   let html = template;
   const prefix = rootPrefix(sourcePath, locale);
   const lang = locale.code === 'zh-Hant' ? 'zh-Hant' : locale.code;
@@ -707,10 +726,12 @@ function buildPage(page, template, locale) {
   html = enhanceGlossaryDepth(html, sourcePath, locale);
   html = enhanceStoreOffer(html, { sourcePath, locale });
   html = enhanceCharacterDossier(html, { sourcePath, locale, meta });
+  html = enhanceDecemberCharacterProfiles(html, { sourcePath, locale, meta });
   html = enhanceTrustSignals(html, { sourcePath, locale, meta });
   html = enhanceNovaFactions(html, { sourcePath, locale });
   html = enhanceRoamingGuide(html, { sourcePath, locale });
   html = enhanceChaosArchive(html, { sourcePath, locale });
+  html = enhanceLaunchUpdateBlocks(html, { sourcePath, locale, meta });
 
   const canonical = pageUrl(sourcePath, locale);
   html = localizeJsonLd(html, locale, meta, canonical, sourcePath);
@@ -740,7 +761,7 @@ function buildPage(page, template, locale) {
     `<script src="${dictionarySrc}"></script>\n<script src="${prefix}/js/data.js"></script>`
   );
 
-  const assetVersion = '20261223-consent-v2';
+  const assetVersion = '20261224-launch-update';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`
@@ -759,6 +780,9 @@ function buildPage(page, template, locale) {
     : path.join(root, sourcePath);
 
   html = applySeoHead(html, canonical);
+  if (characterSlug) {
+    html = applyCharacterTitleHead(html, buildCharacterTitle(characterSlug, locale.code));
+  }
   const imageResult = injectImageDimensions(html, path.dirname(outputPath));
   html = imageResult.html;
   for (const src of imageResult.missing) {

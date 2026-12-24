@@ -1,6 +1,12 @@
 #!/usr/bin/env node
 /* Official December character dossiers and platform store offer blocks. */
 
+import {
+  applySocialSeo,
+  renderLoreIntro,
+  renderSocialRelations
+} from './character-lore-content.mjs';
+
 const ASSET_BASE = '../assets/launch-2026-12';
 
 const XHS_NOTES = {
@@ -295,6 +301,10 @@ export function enhanceCharacterDossier(html, options = {}) {
   const displayName = meta.headline || slug;
   const birthplace = BIRTHPLACES[code] || 'Nova City';
   const noteId = XHS_NOTES[slug];
+  if (meta) {
+    meta.image = `https://anantacompass.com/assets/launch-2026-12/${slug}-card.webp`;
+  }
+  html = applySocialSeo(html, meta, slug, code);
 
   const section = `
 <section class="catblock launch-refresh official-dossier" data-official-dossier="2026-12">
@@ -302,6 +312,7 @@ export function enhanceCharacterDossier(html, options = {}) {
     <div class="prose">
       <h2 id="official-profile-december-2026">${copy.heading}</h2>
       <p>${copy.intro}</p>
+      ${renderLoreIntro(slug, code)}
       <div class="tblwrap">
         <table class="dt">
           <tbody>
@@ -315,8 +326,9 @@ export function enhanceCharacterDossier(html, options = {}) {
         <img src="${ASSET_BASE}/${slug}-card.webp" alt="${displayName} — ${copy.cardCaption}" loading="lazy" width="1080" height="1920" style="width:100%;max-width:720px;height:auto;border-radius:14px;border:1px solid var(--line2)">
         <figcaption>${copy.cardCaption}</figcaption>
       </figure>
+      ${renderSocialRelations(slug, code, 'h2', { includeNameNote: true })}
       <figure style="margin:22px 0">
-        <img src="${ASSET_BASE}/${slug}-relations.webp" alt="${displayName} — ${copy.relationCaption}" loading="lazy" width="1080" height="1922" style="width:100%;max-width:720px;height:auto;border-radius:14px;border:1px solid var(--line2)">
+        <img src="${ASSET_BASE}/${slug}-relations.webp" alt="${displayName} — ${copy.relationCaption}" loading="lazy" width="1080" height="1920" style="width:100%;max-width:720px;height:auto;border-radius:14px;border:1px solid var(--line2)">
         <figcaption>${copy.relationCaption}</figcaption>
       </figure>
       <p class="launch-sources"><strong>${copy.source}:</strong> <a href="${sourceUrl(noteId)}" target="_blank" rel="noopener noreferrer">${copy.sourceName}</a></p>
