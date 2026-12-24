@@ -402,7 +402,7 @@ function buildPage(locale) {
     `<link rel="canonical" href="${pageUrl(locale)}">\n${buildHreflang()}`
   );
 
-  const assetVersion = '20261224-guide-density-2';
+  const assetVersion = '20261225-map-dark-controls';
   const dictionarySrc = `js/i18n/home.${locale.code}.js?v=${assetVersion}`;
   if (!html.includes(`js/i18n/home.${locale.code}.js`)) {
     html = html.replace(

@@ -223,3 +223,29 @@ html[lang="en"] .imap-marker[data-id="azure-sector"] .imap-region-label{transfor
 @media (max-width: 380px){
   .imap-card-body{padding:10px}
 }
+
+/* Floating map chrome keeps the same dark glass treatment in both themes. */
+:root[data-theme="day"] .imap-city-switch{
+  border-color:rgba(255,255,255,.10);
+  background:rgba(8,14,28,.88);
+  box-shadow:0 16px 40px -22px rgba(0,0,0,.95);
+}
+:root[data-theme="day"] .imap-city-switch button{color:#c3cfe9}
+:root[data-theme="day"] .imap-city-switch button.active{
+  border-color:rgba(136,169,255,.62);
+  background:rgba(136,169,255,.20);
+  color:#eef3ff;
+}
+:root[data-theme="day"] .imap-zoom button{
+  border-color:rgba(255,255,255,.10);
+  background:rgba(8,14,28,.82);
+  color:#c3cfe9;
+  box-shadow:0 12px 30px -18px rgba(0,0,0,.9);
+}
+:root[data-theme="day"] .imap-browse{
+  border-color:rgba(255,255,255,.10);
+  background:rgba(10,16,31,.94);
+  color:#c3cfe9;
+  box-shadow:8px 0 24px -12px rgba(0,0,0,.85);
+}
+:root[data-theme="day"] .imap-browse svg{color:#88a9ff}
