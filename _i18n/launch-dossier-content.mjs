@@ -208,6 +208,18 @@ const OPTIONAL_LABEL = {
   'zh-Hant': '選購內容'
 };
 
+const BEGINNER_JOB_GUIDE_SLUGS = new Set(['taffy', 'richie', 'seymour']);
+const BEGINNER_JOB_GUIDE_COPY = {
+  en: 'See how {name}’s demonstrated job loop fits the first-session checklist in the <a href="../guides/beginner-guide.html#jobs">beginner guide</a>.',
+  ja: '<a href="../guides/beginner-guide.html#jobs">初心者ガイド</a>の初回プレイチェックリストで、{name}の職業ループを確認できます。',
+  ko: '<a href="../guides/beginner-guide.html#jobs">초보자 가이드</a>의 첫 플레이 체크리스트에서 {name}의 직업 루프를 확인하세요.',
+  de: 'Im <a href="../guides/beginner-guide.html#jobs">Einsteiger-Guide</a> siehst du, wie der gezeigte Berufsloop von {name} in die Checkliste für die erste Sitzung passt.',
+  fr: 'Le <a href="../guides/beginner-guide.html#jobs">guide débutant</a> replace la boucle de métier montrée pour {name} dans la checklist de première session.',
+  es: 'La <a href="../guides/beginner-guide.html#jobs">guía para principiantes</a> sitúa el ciclo de trabajo mostrado de {name} en la lista de la primera sesión.',
+  'pt-BR': 'O <a href="../guides/beginner-guide.html#jobs">guia para iniciantes</a> relaciona o ciclo de trabalho demonstrado de {name} com a checklist da primeira sessão.',
+  'zh-Hant': '可在<a href="../guides/beginner-guide.html#jobs">新手指南</a>的首次遊玩檢查清單中，對照{name}已展示的職業循環。'
+};
+
 const SUPPLY_ITEMS = {
   en: [
     ['Spotlight Invitation', '×2'],
@@ -306,13 +318,19 @@ export function enhanceCharacterDossier(html, options = {}) {
   }
   html = applySocialSeo(html, meta, slug, code);
 
+  const guideTemplate = BEGINNER_JOB_GUIDE_COPY[code] || BEGINNER_JOB_GUIDE_COPY.en;
+  const loreIntro = renderLoreIntro(slug, code);
+  const guideBlock = BEGINNER_JOB_GUIDE_SLUGS.has(slug)
+    ? `\n      ${`<p class="profile-guide-link">${guideTemplate.replaceAll('{name}', displayName)}</p>`}`
+    : '';
+
   const section = `
 <section class="catblock launch-refresh official-dossier" data-official-dossier="2026-12">
   <div class="wrap">
     <div class="prose">
       <h2 id="official-profile-december-2026">${copy.heading}</h2>
       <p>${copy.intro}</p>
-      ${renderLoreIntro(slug, code)}
+      ${loreIntro}${guideBlock}
       <div class="tblwrap">
         <table class="dt">
           <tbody>

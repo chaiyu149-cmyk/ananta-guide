@@ -520,14 +520,14 @@
       "zh-Hant": "先理解核心循環"
     },
     {
-      "en": "Nova City supports parkour-style movement, the Captain’s swinging, vehicles, public transit, boats and other traversal tools. Rooftops, streets and interiors form multiple layers, so the marked road route is not always fastest.",
-      "ja": "新啓にはパルクール風の移動、キャプテンのスイング、乗り物、公共交通機関、ボートなどの移動手段があります。屋上、街路、屋内は複数の層を成すため、表示された道路ルートが常に最速とは限りません。",
-      "ko": "신계는 파쿠르 스타일 이동, 캡틴의 스윙, 탈것, 대중교통, 보트 등 다양한 이동 수단을 지원합니다. 옥상, 거리, 실내가 여러 층으로 이어져 표시된 도로 경로가 항상 가장 빠르지는 않습니다.",
-      "de": "Nova City bietet Parkour-Bewegung, das Schwingen des Captains, Fahrzeuge, ÖPNV, Boote und weitere Fortbewegungsmittel. Dächer, Straßen und Innenräume bilden mehrere Ebenen; die markierte Straßenroute ist nicht immer die schnellste.",
-      "fr": "Nova City propose des déplacements de type parkour, le balancement du Captain, des véhicules, les transports en commun, des bateaux et d’autres outils. Toits, rues et intérieurs forment plusieurs niveaux : l’itinéraire routier marqué n’est pas toujours le plus rapide.",
-      "es": "Nova City permite movimiento estilo parkour, el balanceo del Captain, vehículos, transporte público, botes y otras herramientas. Azoteas, calles e interiores forman varias capas, así que la ruta marcada no siempre es la más rápida.",
-      "pt-BR": "Nova City tem movimento estilo parkour, o balanço do Captain, veículos, transporte público, barcos e outras ferramentas de locomoção. Telhados, ruas e interiores formam várias camadas; a rota de rua marcada nem sempre é a mais rápida.",
-      "zh-Hant": "新啟支援跑酷風格移動、隊長的擺盪、載具、大眾運輸、船隻等移動工具。屋頂、街道與室內構成多層空間，因此標記的道路路線不一定最快。"
+      "en": "Nova City supports parkour-style movement, the Captain’s swinging, vehicles, public transit, boats and other traversal tools. Rooftops, streets and interiors form multiple layers, so the marked road route is not always fastest. Compare confirmed models in the <a class=\"inline\" href=\"../vehicles.html\">vehicles list</a>.",
+      "ja": "新啓にはパルクール風の移動、キャプテンのスイング、乗り物、公共交通機関、ボートなどの移動手段があります。屋上、街路、屋内は複数の層を成すため、表示された道路ルートが常に最速とは限りません。確認済みの車種は<a class=\"inline\" href=\"../vehicles.html\">乗り物一覧</a>で比較できます。",
+      "ko": "신계는 파쿠르 스타일 이동, 캡틴의 스윙, 탈것, 대중교통, 보트 등 다양한 이동 수단을 지원합니다. 옥상, 거리, 실내가 여러 층으로 이어져 표시된 도로 경로가 항상 가장 빠르지는 않습니다.<a class=\"inline\" href=\"../vehicles.html\">탈것 목록</a>에서 확인된 모델을 비교해 보세요.",
+      "de": "Nova City bietet Parkour-Bewegung, das Schwingen des Captains, Fahrzeuge, ÖPNV, Boote und weitere Fortbewegungsmittel. Dächer, Straßen und Innenräume bilden mehrere Ebenen; die markierte Straßenroute ist nicht immer die schnellste.Bestätigte Modelle lassen sich in der <a class=\"inline\" href=\"../vehicles.html\">Fahrzeugliste</a> vergleichen.",
+      "fr": "Nova City propose des déplacements de type parkour, le balancement du Captain, des véhicules, les transports en commun, des bateaux et d’autres outils. Toits, rues et intérieurs forment plusieurs niveaux : l’itinéraire routier marqué n’est pas toujours le plus rapide.Comparez les modèles confirmés dans la <a class=\"inline\" href=\"../vehicles.html\">liste des véhicules</a>.",
+      "es": "Nova City permite movimiento estilo parkour, el balanceo del Captain, vehículos, transporte público, botes y otras herramientas. Azoteas, calles e interiores forman varias capas, así que la ruta marcada no siempre es la más rápida.Compara los modelos confirmados en la <a class=\"inline\" href=\"../vehicles.html\">lista de vehículos</a>.",
+      "pt-BR": "Nova City tem movimento estilo parkour, o balanço do Captain, veículos, transporte público, barcos e outras ferramentas de locomoção. Telhados, ruas e interiores formam várias camadas; a rota de rua marcada nem sempre é a mais rápida.Compare os modelos confirmados na <a class=\"inline\" href=\"../vehicles.html\">lista de veículos</a>.",
+      "zh-Hant": "新啟支援跑酷風格移動、隊長的擺盪、載具、大眾運輸、船隻等移動工具。屋頂、街道與室內構成多層空間，因此標記的道路路線不一定最快。可在<a class=\"inline\" href=\"../vehicles.html\">載具列表</a>比較已確認的車款。"
     },
     {
       "en": "Finish the opening sequence and unlock free movement before clearing side content.",
@@ -570,14 +570,14 @@
       "zh-Hant": "在擁擠車流中測試小型載具，並標記交通、服務與任務地點。"
     },
     {
-      "en": "Do not clear every map icon immediately. Learn how roads, rail, rooftops and special movement connect districts, and tie useful shortcuts to transit markers or mission entrances.",
-      "ja": "すべてのマップアイコンをすぐに埋めようとしないでください。道路、鉄道、屋上、特殊移動が地区をどう結ぶかを学び、便利な近道を交通マーカーやミッション入口と結びつけましょう。",
-      "ko": "모든 지도 아이콘을 즉시 정리하지 마세요. 도로, 철도, 옥상, 특수 이동이 구역을 어떻게 연결하는지 익히고 유용한 지름길을 교통 표시나 임무 입구와 연결하세요.",
-      "de": "Räume nicht sofort jedes Kartenicon ab. Lerne, wie Straßen, Schienen, Dächer und Spezialbewegungen Bezirke verbinden, und verknüpfe nützliche Abkürzungen mit Verkehrsmarkierungen oder Missionszugängen.",
-      "fr": "Ne cherchez pas à effacer toutes les icônes immédiatement. Apprenez comment routes, rails, toits et mouvements spéciaux relient les quartiers, et associez les raccourcis utiles à des marqueurs de transport ou des entrées de mission.",
-      "es": "No limpies todos los iconos del mapa de inmediato. Aprende cómo carreteras, vías, tejados y movimiento especial conectan los distritos y vincula atajos útiles con marcadores de transporte o entradas de misión.",
-      "pt-BR": "Não limpe todos os ícones do mapa imediatamente. Aprenda como ruas, trilhos, telhados e movimentos especiais conectam os distritos e associe atalhos úteis a marcadores de transporte ou entradas de missão.",
-      "zh-Hant": "不要立刻清空所有地圖圖示。先了解道路、軌道、屋頂與特殊移動如何連接各區，並把實用捷徑連結到交通標記或任務入口。"
+      "en": "Do not clear every map icon immediately. Learn how roads, rail, rooftops and special movement connect districts, and tie useful shortcuts to transit markers or mission entrances. For the current city overview and planned marker categories, see the <a class=\"inline\" href=\"../map.html\">ANANTA map guide</a>.",
+      "ja": "すべてのマップアイコンをすぐに埋めようとしないでください。道路、鉄道、屋上、特殊移動が地区をどう結ぶかを学び、便利な近道を交通マーカーやミッション入口と結びつけましょう。現在の都市概要と予定されているマーカー分類については、<a class=\"inline\" href=\"../map.html\">ANANTAマップガイド</a>を確認してください。",
+      "ko": "모든 지도 아이콘을 즉시 정리하지 마세요. 도로, 철도, 옥상, 특수 이동이 구역을 어떻게 연결하는지 익히고 유용한 지름길을 교통 표시나 임무 입구와 연결하세요.현재 도시 개요와 예정된 마커 분류는 <a class=\"inline\" href=\"../map.html\">ANANTA 지도 가이드</a>를 확인하세요.",
+      "de": "Räume nicht sofort jedes Kartenicon ab. Lerne, wie Straßen, Schienen, Dächer und Spezialbewegungen Bezirke verbinden, und verknüpfe nützliche Abkürzungen mit Verkehrsmarkierungen oder Missionszugängen.Die aktuelle Stadtübersicht und geplanten Marker-Kategorien findest du im <a class=\"inline\" href=\"../map.html\">ANANTA-Karten-Guide</a>.",
+      "fr": "Ne cherchez pas à effacer toutes les icônes immédiatement. Apprenez comment routes, rails, toits et mouvements spéciaux relient les quartiers, et associez les raccourcis utiles à des marqueurs de transport ou des entrées de mission.Pour l’aperçu actuel des villes et les catégories de marqueurs prévues, consultez le <a class=\"inline\" href=\"../map.html\">guide de la carte ANANTA</a>.",
+      "es": "No limpies todos los iconos del mapa de inmediato. Aprende cómo carreteras, vías, tejados y movimiento especial conectan los distritos y vincula atajos útiles con marcadores de transporte o entradas de misión.Para el resumen actual de ciudades y las categorías de marcadores previstas, consulta la <a class=\"inline\" href=\"../map.html\">guía del mapa de ANANTA</a>.",
+      "pt-BR": "Não limpe todos os ícones do mapa imediatamente. Aprenda como ruas, trilhos, telhados e movimentos especiais conectam os distritos e associe atalhos úteis a marcadores de transporte ou entradas de missão.Para o resumo atual das cidades e as categorias de marcadores planejadas, veja o <a class=\"inline\" href=\"../map.html\">guia do mapa da ANANTA</a>.",
+      "zh-Hant": "不要立刻清空所有地圖圖示。先了解道路、軌道、屋頂與特殊移動如何連接各區，並把實用捷徑連結到交通標記或任務入口。目前的城市總覽與規劃中的標記分類，可參考<a class=\"inline\" href=\"../map.html\">ANANTA 地圖指南</a>。"
     },
     {
       "en": "The Captain seen from behind at a Nova City crosswalk, with pedestrians and a large rabbit mascot across the street",
@@ -610,14 +610,14 @@
       "zh-Hant": "戰鬥與角色切換基礎"
     },
     {
-      "en": "Combat emphasizes dodging, blocking, counters, enemy weapons, city props and terrain. Pipes, bins, clubs and other objects can be used as temporary weapons, and disarmed enemies may provide different movesets.",
-      "ja": "戦闘では回避、ガード、カウンター、敵の武器、街のオブジェクト、地形が重視されます。パイプ、ゴミ箱、棍棒などを臨時の武器として使え、武装を奪われた敵は異なる行動を取る可能性があります。",
-      "ko": "전투는 회피, 방어, 반격, 적의 무기, 도시 소품과 지형을 강조합니다. 파이프, 쓰레기통, 몽둥이 등을 임시 무기로 쓸 수 있고 무장 해제된 적은 다른 기술을 보일 수 있습니다.",
-      "de": "Der Kampf setzt auf Ausweichen, Blocken, Konter, gegnerische Waffen, Stadtobjekte und Gelände. Rohre, Mülleimer, Knüppel und andere Objekte können als temporäre Waffen dienen; entwaffnete Gegner können andere Movesets zeigen.",
-      "fr": "Le combat met l’accent sur l’esquive, la garde, les contres, les armes ennemies, les objets urbains et le terrain. Tuyaux, poubelles, clubs et autres objets servent d’armes temporaires, et les ennemis désarmés peuvent proposer d’autres mouvements.",
-      "es": "El combate se centra en esquiva, bloqueo, contraataques, armas enemigas, objetos urbanos y terreno. Tuberías, cubos, palos y otros objetos pueden usarse como armas temporales, y los enemigos desarmados pueden tener movimientos distintos.",
-      "pt-BR": "O combate enfatiza esquiva, bloqueio, contra-ataques, armas inimigas, objetos da cidade e terreno. Canos, lixeiras, tacos e outros objetos podem ser armas temporárias; inimigos desarmados podem ter conjuntos de golpes diferentes.",
-      "zh-Hant": "戰鬥強調閃避、格擋、反擊、敵方武器、城市物件與地形。水管、垃圾桶、棍棒等物品可作為臨時武器，被繳械的敵人也可能展現不同動作。"
+      "en": "Combat emphasizes dodging, blocking, counters, enemy weapons, city props and terrain. Pipes, bins, clubs and other objects can be used as temporary weapons, and disarmed enemies may provide different movesets. Check the <a class=\"inline\" href=\"../weapons.html\">weapons list</a> for reported firearm and melee options; final values remain subject to the live build.",
+      "ja": "戦闘では回避、ガード、カウンター、敵の武器、街のオブジェクト、地形が重視されます。パイプ、ゴミ箱、棍棒などを臨時の武器として使え、武装を奪われた敵は異なる行動を取る可能性があります。報告されている銃器と近接武器は<a class=\"inline\" href=\"../weapons.html\">武器一覧</a>で確認できます。最終的な性能は正式版の確認を待ちます。",
+      "ko": "전투는 회피, 방어, 반격, 적의 무기, 도시 소품과 지형을 강조합니다. 파이프, 쓰레기통, 몽둥이 등을 임시 무기로 쓸 수 있고 무장 해제된 적은 다른 기술을 보일 수 있습니다.보고된 총기와 근접 무기는 <a class=\"inline\" href=\"../weapons.html\">무기 목록</a>에서 확인할 수 있으며, 최종 수치는 라이브 빌드에서 달라질 수 있습니다.",
+      "de": "Der Kampf setzt auf Ausweichen, Blocken, Konter, gegnerische Waffen, Stadtobjekte und Gelände. Rohre, Mülleimer, Knüppel und andere Objekte können als temporäre Waffen dienen; entwaffnete Gegner können andere Movesets zeigen.Die <a class=\"inline\" href=\"../weapons.html\">Waffenliste</a> zeigt berichtete Schuss- und Nahkampfwaffen; die endgültigen Werte bleiben der Live-Version vorbehalten.",
+      "fr": "Le combat met l’accent sur l’esquive, la garde, les contres, les armes ennemies, les objets urbains et le terrain. Tuyaux, poubelles, clubs et autres objets servent d’armes temporaires, et les ennemis désarmés peuvent proposer d’autres mouvements.La <a class=\"inline\" href=\"../weapons.html\">liste des armes</a> recense les options à feu et de mêlée rapportées ; les valeurs finales restent susceptibles d’évoluer dans la version en ligne.",
+      "es": "El combate se centra en esquiva, bloqueo, contraataques, armas enemigas, objetos urbanos y terreno. Tuberías, cubos, palos y otros objetos pueden usarse como armas temporales, y los enemigos desarmados pueden tener movimientos distintos.La <a class=\"inline\" href=\"../weapons.html\">lista de armas</a> reúne las opciones de fuego y cuerpo a cuerpo reportadas; los valores finales dependen de la versión activa.",
+      "pt-BR": "O combate enfatiza esquiva, bloqueio, contra-ataques, armas inimigas, objetos da cidade e terreno. Canos, lixeiras, tacos e outros objetos podem ser armas temporárias; inimigos desarmados podem ter conjuntos de golpes diferentes.A <a class=\"inline\" href=\"../weapons.html\">lista de armas</a> reúne as opções de armas de fogo e corpo a corpo relatadas; os valores finais seguem sujeitos à versão ao vivo.",
+      "zh-Hant": "戰鬥強調閃避、格擋、反擊、敵方武器、城市物件與地形。水管、垃圾桶、棍棒等物品可作為臨時武器，被繳械的敵人也可能展現不同動作。已報導的槍械與近戰選項可查看<a class=\"inline\" href=\"../weapons.html\">武器列表</a>；最終數值仍以正式版本為準。"
     },
     {
       "en": "Watch attack wind-ups instead of mashing through every combo.",

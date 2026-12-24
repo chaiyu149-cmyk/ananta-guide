@@ -512,7 +512,10 @@ function tocLinks(copy) {
 function buildCharacterSection(copy, sources, code) {
   const routeRows = copy.routes.map((row) => `<tr><td><strong>${esc(row[0])}</strong></td><td>${esc(row[1])}</td><td>${esc(row[2])}</td></tr>`).join('');
   const profileLabel = PROFILE_LABEL[code] || PROFILE_LABEL.en;
-  const rosterRows = copy.roster.map((row) => `<tr><td><strong>${esc(row[0])}</strong></td><td>${esc(row[1])}</td><td><a href="${row[2]}.html">${esc(profileLabel)}</a></td></tr>`).join('');
+  const rosterRows = copy.roster.map((row) => {
+    const profileHref = `../characters/${row[2]}.html`;
+    return `<tr><td><strong><a href="${profileHref}">${esc(row[0])}</a></strong></td><td>${esc(row[1])}</td><td><a href="${profileHref}">${esc(profileLabel)}</a></td></tr>`;
+  }).join('');
   const steps = copy.steps.map((step) => `<li>${esc(step)}</li>`).join('');
   const faqs = copy.faqs.map(([q, a]) => `<div class="ans rv"><h3>${esc(q)}</h3><p>${esc(a)}</p></div>`).join('');
 
