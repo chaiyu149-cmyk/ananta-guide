@@ -761,9 +761,13 @@ function buildPage(page, template, locale) {
     `<script src="${dictionarySrc}"></script>\n<script src="${prefix}/js/data.js"></script>`
   );
 
-  const assetVersion = '20261225-map-dark-controls';
+  const assetVersion = '20261225-map-controls-fix';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
+    `$1="$2?v=${assetVersion}"`
+  );
+  html = html.replace(
+    /\b(href|src)="((?:\.\.\/)*(?:css|js)\/interactive-map\.(?:css|js))(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`
   );
   html = html.replace(
