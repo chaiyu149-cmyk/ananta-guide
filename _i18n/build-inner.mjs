@@ -452,7 +452,7 @@ function localizeJsonLd(html, locale, meta, canonical, sourcePath = '') {
           node.inLanguage = locale.code === 'zh-Hant' ? 'zh-Hant' : locale.code;
           node.url = canonical;
           node.datePublished = node.datePublished || meta.datePublished || node.dateModified || '2026-12-20';
-          node.dateModified = node.dateModified || meta.dateModified || node.datePublished;
+          node.dateModified = meta.dateModified || node.dateModified || node.datePublished;
           if (ogImage && !node.image) node.image = ogImage;
         }
         applyNewsJsonLd(node, sourcePath);

@@ -3,12 +3,13 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
 const sitemapPath = path.join(root, 'sitemap.xml');
-const TODAY = '2026-12-15';
+const BUILD_DATE = new Date().toISOString().slice(0, 10);
 
 function walkHtml(dir) {
   const out = [];
@@ -34,6 +35,79 @@ function escapeXml(value) {
     .replace(/'/g, '&apos;');
 }
 
+function normalizeDate(value) {
+  const match = String(value || '').match(/(\d{4}-\d{2}-\d{2})/);
+  return match ? match[1] : null;
+}
+
+function metaContent(html, key) {
+  const patterns = [
+    new RegExp(`<meta\\b[^>]+(?:name|property)=["']${key}["'][^>]+content=["']([^"']*)`, 'i'),
+    new RegExp(`<meta\\b[^>]+content=["']([^"']*)["'][^>]+(?:name|property)=["']${key}["']`, 'i')
+  ];
+  for (const pattern of patterns) {
+    const match = html.match(pattern);
+    if (match) return match[1];
+  }
+  return null;
+}
+
+function extractJsonLdModifiedDates(html) {
+  const dates = [];
+  const blocks = html.matchAll(/<script\b[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi);
+
+  const visit = (node) => {
+    if (!node || typeof node !== 'object') return;
+    if (Array.isArray(node)) {
+      node.forEach(visit);
+      return;
+    }
+    const modified = normalizeDate(node.dateModified);
+    if (modified) dates.push(modified);
+    for (const value of Object.values(node)) {
+      if (value && typeof value === 'object') visit(value);
+    }
+  };
+
+  for (const block of blocks) {
+    try {
+      visit(JSON.parse(block[1]));
+    } catch {
+      // Ignore malformed JSON-LD here; validation elsewhere reports structured data errors.
+    }
+  }
+  return dates.sort().at(-1) || null;
+}
+
+function extractContentLastmod(html) {
+  const metaDate = normalizeDate(
+    metaContent(html, 'article:modified_time')
+      || metaContent(html, 'dateModified')
+      || metaContent(html, 'last-modified')
+  );
+  if (metaDate) return metaDate;
+
+  const jsonLdDate = extractJsonLdModifiedDates(html);
+  if (jsonLdDate) return jsonLdDate;
+
+  const visibleDate = html.match(/(?:Last reviewed|Updated)\s*:?\s*(\d{4}-\d{2}-\d{2})/i)?.[1];
+  return normalizeDate(visibleDate);
+}
+
+function gitLastmod(file) {
+  try {
+    const relativeFile = path.relative(root, file);
+    const date = execFileSync('git', ['log', '-1', '--format=%cs', '--', relativeFile], {
+      cwd: root,
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore']
+    }).trim();
+    return normalizeDate(date);
+  } catch {
+    return null;
+  }
+}
+
 function parsePage(file) {
   const html = fs.readFileSync(file, 'utf8');
   const robots = html.match(/<meta\b[^>]*name=["']robots["'][^>]*content=["']([^"']*)["']/i)?.[1] || '';
@@ -54,7 +128,8 @@ function parsePage(file) {
     if (hreflang && href) alternates.push({ hreflang, href });
   }
 
-  return { file, loc, alternates };
+  const lastmod = extractContentLastmod(html);
+  return { file, loc, alternates, lastmod };
 }
 
 const previousLastmod = new Map();
@@ -73,20 +148,16 @@ const pages = walkHtml(root)
   .sort((a, b) => a.loc.localeCompare(b.loc));
 
 const seen = new Set();
-const clusterLocs = new Set();
 for (const page of pages) {
   if (seen.has(page.loc)) throw new Error(`Duplicate canonical URL: ${page.loc}`);
   seen.add(page.loc);
-  if (page.alternates.length) {
-    clusterLocs.add(page.loc);
-    for (const alt of page.alternates) clusterLocs.add(alt.href);
-  }
 }
 
 const urlBlocks = pages.map((page) => {
-  const lastmod = clusterLocs.has(page.loc)
-    ? TODAY
-    : (previousLastmod.get(page.loc) || TODAY);
+  const lastmod = page.lastmod
+    || previousLastmod.get(page.loc)
+    || gitLastmod(page.file)
+    || BUILD_DATE;
 
   const links = page.alternates
     .map((alt) => `    <xhtml:link rel="alternate" hreflang="${escapeXml(alt.hreflang)}" href="${escapeXml(alt.href)}"/>`)

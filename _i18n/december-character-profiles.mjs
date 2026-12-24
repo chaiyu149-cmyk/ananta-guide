@@ -362,6 +362,7 @@ function updateIndex(html, code, meta) {
   let next = html;
 
   if (meta) {
+    meta.dateModified = RELATION_UPDATE_DATE;
     for (const key of ['description', 'ogDescription']) {
       if (typeof meta[key] === 'string') meta[key] = updateRosterCounts(meta[key]);
     }
@@ -404,6 +405,13 @@ function setMetaContent(html, key, value, property = false) {
   return html;
 }
 
+const RELATION_UPDATE_DATE = '2026-12-24';
+const RELATION_UPDATE_SLUGS = new Set([
+  'taffy', 'richie', 'seymour', 'mimiko', 'ringo', 'enomi',
+  'garm', 'mechanika', 'alan', 'hendrick', 'lykaia', 'bai-jing'
+]);
+const DECEMBER_PROFILE_REBUILD_SLUGS = new Set(['alan', 'hendrick', 'lykaia', 'bai-jing']);
+
 function updateProfilePage(html, slug, code, meta) {
   const ui = UI[code] || UI.en;
   const englishName = NAMES[slug].en;
@@ -413,8 +421,8 @@ function updateProfilePage(html, slug, code, meta) {
   if (meta) {
     meta.headline = localizedName;
     meta.image = imageUrl;
-    meta.dateModified = '2026-12-24';
-    if (slug === 'hendrick' || slug === 'bai-jing') meta.datePublished = '2026-12-24';
+    meta.dateModified = RELATION_UPDATE_DATE;
+    if (slug === 'hendrick' || slug === 'bai-jing') meta.datePublished = RELATION_UPDATE_DATE;
   }
 
   let next = html;
@@ -437,9 +445,15 @@ export function enhanceDecemberCharacterProfiles(html, options = {}) {
     return updateIndex(html, code, meta);
   }
 
-  const match = sourcePath.match(/^characters\/(alan|hendrick|lykaia|bai-jing)\.html$/);
+  const match = sourcePath.match(/^characters\/([^/]+)\.html$/);
   if (match) {
-    return updateProfilePage(html, match[1], code, meta);
+    const slug = match[1];
+    if (meta && RELATION_UPDATE_SLUGS.has(slug)) {
+      meta.dateModified = RELATION_UPDATE_DATE;
+    }
+    if (DECEMBER_PROFILE_REBUILD_SLUGS.has(slug)) {
+      return updateProfilePage(html, slug, code, meta);
+    }
   }
 
   return html;

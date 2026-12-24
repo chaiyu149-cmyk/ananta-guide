@@ -700,34 +700,34 @@
       "zh-Hant": "官方資料將角色連結到不同的職業循環："
     },
     {
-      "en": "<strong>Taffy / Cat Express:</strong> motorcycle deliveries and courier career story progression.",
-      "ja": "<strong>タフィー / Cat Express：</strong>バイク配送と配達員キャリアのストーリー進行。",
-      "ko": "<strong>타피 / Cat Express:</strong> 오토바이 배송과 택배 기사 커리어 스토리 진행.",
-      "de": "<strong>Taffy / Cat Express:</strong> Motorradlieferungen und die Geschichte des Kurierberufs.",
-      "fr": "<strong>Taffy / Cat Express :</strong> livraisons à moto et progression narrative de coursier.",
-      "es": "<strong>Taffy / Cat Express:</strong> entregas en motocicleta y progresión de historia como mensajera.",
-      "pt-BR": "<strong>Taffy / Cat Express:</strong> entregas de moto e progressão na história como entregadora.",
-      "zh-Hant": "<strong>塔菲／藍貓物流：</strong>機車配送與快遞職業故事推進。"
+      "en": "<strong><a href=\"../characters/taffy.html\">Taffy</a> / Cat Express:</strong> motorcycle deliveries and courier career story progression.",
+      "ja": "<strong><a href=\"../characters/taffy.html\">タフィー</a> / Cat Express：</strong>バイク配送と配達員キャリアのストーリー進行。",
+      "ko": "<strong><a href=\"../characters/taffy.html\">타피</a> / Cat Express:</strong> 오토바이 배송과 택배 기사 커리어 스토리 진행.",
+      "de": "<strong><a href=\"../characters/taffy.html\">Taffy</a> / Cat Express:</strong> Motorradlieferungen und die Geschichte des Kurierberufs.",
+      "fr": "<strong><a href=\"../characters/taffy.html\">Taffy</a> / Cat Express :</strong> livraisons à moto et progression narrative de coursier.",
+      "es": "<strong><a href=\"../characters/taffy.html\">Taffy</a> / Cat Express:</strong> entregas en motocicleta y progresión de historia como mensajera.",
+      "pt-BR": "<strong><a href=\"../characters/taffy.html\">Taffy</a> / Cat Express:</strong> entregas de moto e progressão na história como entregadora.",
+      "zh-Hant": "<strong><a href=\"../characters/taffy.html\">塔菲</a>／藍貓物流：</strong>機車配送與快遞職業故事推進。"
     },
     {
-      "en": "<strong>Richie / police duties:</strong> patrol, identity checks, searches and arrests.",
-      "ja": "<strong>リキ / 警察業務：</strong>パトロール、身分確認、捜索、逮捕。",
-      "ko": "<strong>리키 / 경찰 업무:</strong> 순찰, 신원 확인, 수색과 체포.",
-      "de": "<strong>Richie / Polizeidienst:</strong> Streife, Ausweiskontrollen, Durchsuchungen und Verhaftungen.",
-      "fr": "<strong>Richie / police :</strong> patrouille, contrôles d’identité, fouilles et arrestations.",
-      "es": "<strong>Richie / deberes policiales:</strong> patrulla, controles de identidad, registros y arrestos.",
-      "pt-BR": "<strong>Richie / funções policiais:</strong> patrulha, verificação de identidade, buscas e prisões.",
-      "zh-Hant": "<strong>里希／警察勤務：</strong>巡邏、身分檢查、搜索與逮捕。"
+      "en": "<strong><a href=\"../characters/richie.html\">Richie</a> / police duties:</strong> patrol, identity checks, searches and arrests.",
+      "ja": "<strong><a href=\"../characters/richie.html\">リキ</a> / 警察業務：</strong>パトロール、身分確認、捜索、逮捕。",
+      "ko": "<strong><a href=\"../characters/richie.html\">리키</a> / 경찰 업무:</strong> 순찰, 신원 확인, 수색과 체포.",
+      "de": "<strong><a href=\"../characters/richie.html\">Richie</a> / Polizeidienst:</strong> Streife, Ausweiskontrollen, Durchsuchungen und Verhaftungen.",
+      "fr": "<strong><a href=\"../characters/richie.html\">Richie</a> / police :</strong> patrouille, contrôles d’identité, fouilles et arrestations.",
+      "es": "<strong><a href=\"../characters/richie.html\">Richie</a> / deberes policiales:</strong> patrulla, controles de identidad, registros y arrestos.",
+      "pt-BR": "<strong><a href=\"../characters/richie.html\">Richie</a> / funções policiais:</strong> patrulha, verificação de identidade, buscas e prisões.",
+      "zh-Hant": "<strong><a href=\"../characters/richie.html\">里希</a>／警察勤務：</strong>巡邏、身分檢查、搜索與逮捕。"
     },
     {
-      "en": "<strong>Seymour / hacking:</strong> surveillance infiltration and electronic access bypasses.",
-      "ja": "<strong>セモア / ハッキング：</strong>監視網への侵入と電子認証の回避。",
-      "ko": "<strong>세이머 / 해킹:</strong> 감시망 침투와 전자 접근 인증 우회.",
-      "de": "<strong>Seymour / Hacking:</strong> Infiltration von Überwachung und Umgehen elektronischer Zugangssperren.",
-      "fr": "<strong>Seymour / piratage :</strong> infiltration de surveillance et contournement des verrous électroniques.",
-      "es": "<strong>Seymour / hackeo:</strong> infiltración de vigilancia y elusión de cerraduras electrónicas.",
-      "pt-BR": "<strong>Seymour / hacking:</strong> infiltração de vigilância e contorno de fechaduras eletrônicas.",
-      "zh-Hant": "<strong>賽默／駭入：</strong>滲透監視系統並繞過電子門禁權限。"
+      "en": "<strong><a href=\"../characters/seymour.html\">Seymour</a> / hacking:</strong> surveillance infiltration and electronic access bypasses.",
+      "ja": "<strong><a href=\"../characters/seymour.html\">セモア</a> / ハッキング：</strong>監視網への侵入と電子認証の回避。",
+      "ko": "<strong><a href=\"../characters/seymour.html\">세이머</a> / 해킹:</strong> 감시망 침투와 전자 접근 인증 우회.",
+      "de": "<strong><a href=\"../characters/seymour.html\">Seymour</a> / Hacking:</strong> Infiltration von Überwachung und Umgehen elektronischer Zugangssperren.",
+      "fr": "<strong><a href=\"../characters/seymour.html\">Seymour</a> / piratage :</strong> infiltration de surveillance et contournement des verrous électroniques.",
+      "es": "<strong><a href=\"../characters/seymour.html\">Seymour</a> / hackeo:</strong> infiltración de vigilancia y elusión de cerraduras electrónicas.",
+      "pt-BR": "<strong><a href=\"../characters/seymour.html\">Seymour</a> / hacking:</strong> infiltração de vigilância e contorno de fechaduras eletrônicas.",
+      "zh-Hant": "<strong><a href=\"../characters/seymour.html\">賽默</a>／駭入：</strong>滲透監視系統並繞過電子門禁權限。"
     },
     {
       "en": "<strong>Captain / public attention:</strong> social fame and followers may lead to attention, allies or connections.",
