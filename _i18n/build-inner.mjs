@@ -761,7 +761,7 @@ function buildPage(page, template, locale) {
     `<script src="${dictionarySrc}"></script>\n<script src="${prefix}/js/data.js"></script>`
   );
 
-  const assetVersion = '20261225-map-controls-fix';
+  const assetVersion = '20261227-world-db-v9';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`

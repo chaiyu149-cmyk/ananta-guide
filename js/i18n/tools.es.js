@@ -166,5 +166,11 @@ window.ANANTA_TOOLS_I18N = {
   "db.weapons.desc": "Armas de fuego, equipo cuerpo a cuerpo y material de combate.",
   "nav.toolsHub": "Todas las herramientas",
   "nav.squadBuilder": "Squad Builder",
-  "nav.evidenceBoard": "Tablero de evidencia"
+  "nav.evidenceBoard": "Tablero de evidencia",
+  "nav.locations": "Lugares",
+  "nav.jobs": "Trabajos",
+  "nav.items": "Objetos y materiales",
+  "nav.activities": "Actividades y minijuegos",
+  "nav.residents": "Residentes y PNJ",
+  "nav.quests": "Misiones y escenas de trabajo"
 };

@@ -166,5 +166,11 @@ window.ANANTA_TOOLS_I18N = {
   "db.weapons.desc": "총기, 근접 장비와 전투 장비.",
   "nav.toolsHub": "전체 도구",
   "nav.squadBuilder": "분대 빌더",
-  "nav.evidenceBoard": "캐릭터 증거 보드"
+  "nav.evidenceBoard": "캐릭터 증거 보드",
+  "nav.locations": "지역",
+  "nav.jobs": "직업",
+  "nav.items": "아이템과 재료",
+  "nav.activities": "활동과 미니게임",
+  "nav.residents": "주민과 NPC",
+  "nav.quests": "퀘스트와 직업 장면"
 };

@@ -166,5 +166,11 @@ window.ANANTA_TOOLS_I18N = {
   "db.weapons.desc": "Armes à feu, équipement de mêlée et matériel de combat.",
   "nav.toolsHub": "Tous les outils",
   "nav.squadBuilder": "Squad Builder",
-  "nav.evidenceBoard": "Tableau de preuves"
+  "nav.evidenceBoard": "Tableau de preuves",
+  "nav.locations": "Lieux",
+  "nav.jobs": "Métiers",
+  "nav.items": "Objets et matériaux",
+  "nav.activities": "Activités et mini-jeux",
+  "nav.residents": "Résidents et PNJ",
+  "nav.quests": "Quêtes et scènes de métier"
 };

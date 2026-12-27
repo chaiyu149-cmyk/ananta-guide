@@ -113,20 +113,20 @@ export default {
 <p>PS5予約の開始と上海オフラインテスト募集も同じ時期に行われましたが、世界リリース日は<strong>2027年1月15日</strong>のままで、グローバルβや延期は発表されていません。</p>
 <div class="tblwrap"><table class="dt"><thead><tr><th>テーマ</th><th>映像で示された内容</th><th>状態</th></tr></thead><tbody>
 <tr><td><b>女性隊長</b></td><td>Zhaozhaoが男性隊長Chenxiuとともに登場。</td><td>PlayStation.Blogと公式資料で確認。</td></tr>
-<tr><td><b>職業活動</b></td><td>Taffyの配送、Richieの職務質問・逮捕、Seymourの監視・ハッキング支援。</td><td>公式ゲームプレイで描写。</td></tr>
+<tr><td><b>職業活動</b></td><td>タフィーの配送、リキの職務質問・逮捕、セモアの監視・ハッキング支援。</td><td>公式ゲームプレイで描写。</td></tr>
 <tr><td><b>戦闘</b></td><td>武術、キャラクター切り替え、環境オブジェクトの使用。</td><td>数値や解放条件は製品版で確認が必要。</td></tr>
 <tr><td><b>PS5</b></td><td>予約と追加パックが利用可能に。</td><td>価格と内容は地域のPlayStation Storeで確認。</td></tr>
 </tbody></table></div>
 
 <h2 id="captains">ChenxiuとZhaozhaoの共通点と差</h2>
-<p>PlayStation.Blogは男女の隊長を<strong>ChenxiuとZhaozhao</strong>と紹介しています。二人は反混沌局（ACD）の新しい隊長としてNova Cityに到着し、弱体化した組織の再建という同じ主軸の物語を担います。</p>
+<p>PlayStation.Blogは男女の隊長を<strong>ChenxiuとZhaozhao</strong>と紹介しています。二人は混厄対策局（A.C.D.）の新しい隊長として新啓に到着し、弱体化した組織の再建という同じ主軸の物語を担います。</p>
 <p>メディア報道では外見切り替え時のクールダウン表示があったとされます。ただし、戦闘キットや専用ルートが完全に異なるとまでは公式に確定されていないため、現時点では外見・一部演出の差として扱うのが安全です。<a href="../characters/captain-female.html">女性隊長ページ</a>と<a href="../characters/captain.html">隊長総合ページ</a>も参照してください。</p>
 
 <h2 id="activities">職業はキャラクター能力と結びつく</h2>
 <ul>
-<li><strong>Taffy：</strong>愛用のバイクでCat Expressの配送を行い、配送キャリアと関連物語が展開されます。</li>
-<li><strong>Richie：</strong>NPCの身分確認、対象捜索、逮捕などの警察活動を行います。</li>
-<li><strong>Seymour：</strong>監視カメラや情報システムへのアクセスで任務を支援します。</li>
+<li><strong>タフィー：</strong>愛用のバイクでCat Expressの配送を行い、配送キャリアと関連物語が展開されます。</li>
+<li><strong>リキ：</strong>NPCの身分確認、対象捜索、逮捕などの警察活動を行います。</li>
+<li><strong>セモア：</strong>監視カメラや情報システムへのアクセスで任務を支援します。</li>
 </ul>
 <p>これらは単なるミニゲーム集ではなく、各キャラクターの職業生活を操作するというANANTAの前提に対応します。詳細は<a href="../guides/gameplay-systems.html">ゲームシステム解説</a>をご覧ください。</p>
 
@@ -159,7 +159,7 @@ export default {
       { q: '概要トレイラーはいつ公開されましたか？', a: '2026年12月8日に約8分間の映像が公開されました。PlayStation.Blogの記事は地域により12月7日付です。' },
       { q: '女性隊長の名前は？', a: 'Zhaozhaoです。以前から示されていた男性隊長はChenxiuです。' },
       { q: '男女の隊長を切り替えられますか？', a: 'メディア報道では外見切り替えとクールダウンを示すUIがあったとされます。正確なルールや性能差は製品版で確認が必要です。' },
-      { q: 'どの職業が紹介されましたか？', a: 'Taffyの配送、Richieの警察活動、Seymourの監視・情報支援が描かれました。' },
+      { q: 'どの職業が紹介されましたか？', a: 'タフィーの配送、リキの警察活動、セモアの監視・情報支援が描かれました。' },
       { q: 'βや延期は発表されましたか？', a: 'いいえ。世界リリース日は2027年1月15日のままで、上海の限定オフラインテストがグローバルβに代わるものではありません。' }
     ]
   },

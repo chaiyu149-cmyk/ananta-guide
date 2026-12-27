@@ -116,10 +116,10 @@ export default {
 
 <h2 id="cast">本ガイドの既存キャラページ</h2>
 <div class="tblwrap"><table class="dt"><thead><tr><th>キャラ</th><th>公式映像での役割</th><th>ページ</th></tr></thead><tbody>
-<tr><td><img src="../assets/captain.webp" alt="" loading="lazy" width="56" height="56"> <b>Captain</b></td><td>反混沌局の隊長として描かれる中心主人公。男女の外見が公開。</td><td><a href="../characters/captain.html">隊長</a>・<a href="../characters/captain-female.html">女性版</a></td></tr>
-<tr><td><img src="../assets/taffy.webp" alt="" loading="lazy" width="56" height="56"> <b>Taffy</b></td><td>Cat Expressのバイク配送と関連付けられています。</td><td><a href="../characters/taffy.html">Taffy</a></td></tr>
-<tr><td><img src="../assets/richie.webp" alt="" loading="lazy" width="56" height="56"> <b>Richie</b></td><td>職務質問、捜索、逮捕などの警察活動が描写されました。</td><td><a href="../characters/richie.html">Richie</a></td></tr>
-<tr><td><img src="../assets/seymour.webp" alt="" loading="lazy" width="56" height="56"> <b>Seymour</b></td><td>監視や情報アクセスで任務を支援します。</td><td><a href="../characters/seymour.html">Seymour</a></td></tr>
+<tr><td><img src="../assets/captain.webp" alt="" loading="lazy" width="56" height="56"> <b>キャプテン</b></td><td>混厄対策局の隊長として描かれる中心主人公。男女の外見が公開。</td><td><a href="../characters/captain.html">隊長</a>・<a href="../characters/captain-female.html">女性版</a></td></tr>
+<tr><td><img src="../assets/taffy.webp" alt="" loading="lazy" width="56" height="56"> <b>タフィー</b></td><td>Cat Expressのバイク配送と関連付けられています。</td><td><a href="../characters/taffy.html">タフィー</a></td></tr>
+<tr><td><img src="../assets/richie.webp" alt="" loading="lazy" width="56" height="56"> <b>リキ</b></td><td>職務質問、捜索、逮捕などの警察活動が描写されました。</td><td><a href="../characters/richie.html">リキ</a></td></tr>
+<tr><td><img src="../assets/seymour.webp" alt="" loading="lazy" width="56" height="56"> <b>セモア</b></td><td>監視や情報アクセスで任務を支援します。</td><td><a href="../characters/seymour.html">セモア</a></td></tr>
 </tbody></table></div>
 <p>その他の人物は<a href="../characters.html">キャラクター一覧</a>を参照してください。ファン制作の<a href="../tools.html">編成ツール</a>は概念検討用で、公式のガチャやティア表ではありません。</p>
 
@@ -181,9 +181,9 @@ export default {
 
 <h2 id="exploration">都市探索とキャラの職業</h2>
 <ul>
-<li><strong>配送：</strong>TaffyのバイクとCat Expressの仕事で交通を抜ける時間制の任務。</li>
-<li><strong>警察活動：</strong>Richieの職務質問、捜索、追跡、逮捕。</li>
-<li><strong>監視・情報：</strong>Seymourがカメラや情報システムにアクセスする支援。</li>
+<li><strong>配送：</strong>タフィーのバイクとCat Expressの仕事で交通を抜ける時間制の任務。</li>
+<li><strong>警察活動：</strong>リキの職務質問、捜索、追跡、逮捕。</li>
+<li><strong>監視・情報：</strong>セモアがカメラや情報システムにアクセスする支援。</li>
 <li><strong>乗り物と街の移動：</strong>車やバイクなどが映像に登場しますが、最終的な乗り物一覧と操作は製品版待ちです。</li>
 </ul>
 <p>システムの詳細は<a href="../guides/gameplay-systems.html">ゲームシステム解説</a>、12月映像は<a href="overview-trailer.html">概要トレイラー記事</a>を参照してください。</p>

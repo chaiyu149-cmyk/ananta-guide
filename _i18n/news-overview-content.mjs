@@ -127,7 +127,7 @@ export default {
     <thead><tr><th>主題</th><th>12 月素材展示的內容</th><th>狀態</th></tr></thead>
     <tbody>
       <tr><td><b>女性隊長</b></td><td>Zhaozhao 與先前展示的男性隊長 Chenxiu 一同出現。</td><td>PlayStation.Blog 與官方新聞稿確認。</td></tr>
-      <tr><td><b>角色職業</b></td><td>Taffy 從事配送、Richie 執行警察檢查與逮捕、Seymour 使用監控或駭入支援。</td><td>官方玩法展示內容。</td></tr>
+      <tr><td><b>角色職業</b></td><td>塔菲從事配送、里希執行警察檢查與逮捕、賽默使用監控或駭入支援。</td><td>官方玩法展示內容。</td></tr>
       <tr><td><b>戰鬥</b></td><td>武術風格、角色切換與環境物品攻擊。</td><td>已展示；數值與解鎖規則仍以上市版本為準。</td></tr>
       <tr><td><b>PS5 商店</b></td><td>開放預購與可選的預購補給包。</td><td>各地價格與內容以當地 PlayStation Store 為準。</td></tr>
       <tr><td><b>上海試玩</b></td><td>2026 年 12 月 8–18 日報名，2027 年 1 月 8–9 日實體試玩。</td><td>獨立的限定線下活動，不是全球 Beta。</td></tr>
@@ -136,16 +136,16 @@ export default {
 </div>
 
 <h2 id="captains">男女隊長的故事定位與外觀切換</h2>
-<p>PlayStation.Blog 將兩位隊長介紹為 <strong>Chenxiu 與 Zhaozhao</strong>。兩人承擔相近的核心故事身分：新上任的反混沌局（ACD）隊長，與 Taffy 抵達 Nova City 後，發現組織正面臨關閉與重建壓力。</p>
+<p>PlayStation.Blog 將兩位隊長介紹為 <strong>Chenxiu 與 Zhaozhao</strong>。兩人承擔相近的核心故事身分：新上任的混厄對策局（A.C.D.）隊長，與塔菲抵達新啟後，發現組織正面臨關閉與重建壓力。</p>
 <p>媒體根據預告介面報導，玩家可在男性與女性外觀之間切換，且畫面中出現冷卻時間提示。官方文章強調共同的故事主線，並提到部分對話、動作與呈現可能不同。在實際玩到上市版本前，不宜直接宣稱兩人擁有完全不同的戰鬥技能組或獨立主線。</p>
 <p>目前已知的主角資料可查看<a href="../characters/captain-female.html">女性隊長角色頁</a>與<a href="../characters/captain.html">隊長總覽</a>。</p>
 
 <h2 id="activities">職業玩法與角色能力綁定</h2>
 <p>預告中較清楚的設計，是把城市工作與特定角色的職業、能力連在一起，而不是全部放成通用選單：</p>
 <ul>
-  <li><strong>Taffy：</strong>使用招牌機車透過藍貓物流承接配送工作，並隨快遞職業進展解鎖相關故事。</li>
-  <li><strong>Richie：</strong>執行巡邏警官工作，包括檢查 NPC 身分、搜索目標與逮捕嫌疑人。</li>
-  <li><strong>Seymour：</strong>在任務中使用技術、監控或資訊取得能力提供支援。</li>
+  <li><strong>塔菲：</strong>使用招牌機車透過藍貓物流承接配送工作，並隨快遞職業進展解鎖相關故事。</li>
+  <li><strong>里希：</strong>執行巡邏警官工作，包括檢查 NPC 身分、搜索目標與逮捕嫌疑人。</li>
+  <li><strong>賽默：</strong>在任務中使用技術、監控或資訊取得能力提供支援。</li>
 </ul>
 <p>這對應官方「在一座城市中體驗多種人生」的方向：每名可操作角色不只是戰鬥輪替位，也代表不同的日常生活與職業模擬。已展示系統與尚未完整公布的系統，可參考<a href="../guides/gameplay-systems.html">玩法系統指南</a>。</p>
 
@@ -191,7 +191,7 @@ export default {
         },
         {
           q: '預告展示了哪些職業玩法？',
-          a: 'Taffy 騎機車為藍貓物流配送，Richie 執行身分檢查、搜索與逮捕，Seymour 則提供監控或資訊駭入支援。'
+          a: '塔菲騎機車為藍貓物流配送，里希執行身分檢查、搜索與逮捕，賽默則提供監控或資訊駭入支援。'
         },
         {
           q: '預告有宣布 Beta 或延期嗎？',

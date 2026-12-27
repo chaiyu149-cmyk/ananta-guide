@@ -1,0 +1,683 @@
+{
+  "source": "items.html",
+  "meta": {
+    "en": {
+      "title": "ANANTA Items and materials — ANANTA Guide Hub",
+      "description": "Launch currencies, pre-registration milestone rewards, account cosmetics and the PS5 pre-order supply pack.",
+      "ogTitle": "ANANTA Items and materials",
+      "ogDescription": "Launch currencies, pre-registration milestone rewards, account cosmetics and the PS5 pre-order supply pack.",
+      "headline": "Items and materials"
+    },
+    "ja": {
+      "title": "ANANTA アイテム・素材 — ANANTA Guide Hub",
+      "description": "リリース通貨、事前登録マイルストーン報酬、アカウント向けコスメ、PS5予約特典パックを整理。用途や色の一覧、交換価値が示されていない場合は推測せずそのまま記しています。",
+      "ogTitle": "ANANTA アイテム・素材",
+      "ogDescription": "リリース通貨、事前登録マイルストーン報酬、アカウント向けコスメ、PS5予約特典パックを整理。用途や色の一覧、交換価値が示されていない場合は推測せずそのまま記しています。",
+      "headline": "アイテム・素材"
+    },
+    "ko": {
+      "title": "ANANTA 아이템과 재료 — ANANTA Guide Hub",
+      "description": "출시 재화, 사전 등록 마일스톤 보상, 계정 외형 아이템, PS5 예약 구매 특전 팩을 정리했습니다. 용도, 색상 목록, 교환 가치가 공개되지 않은 항목은 추측하지 않고 그대로 적었습니다.",
+      "ogTitle": "ANANTA 아이템과 재료",
+      "ogDescription": "출시 재화, 사전 등록 마일스톤 보상, 계정 외형 아이템, PS5 예약 구매 특전 팩을 정리했습니다. 용도, 색상 목록, 교환 가치가 공개되지 않은 항목은 추측하지 않고 그대로 적었습니다.",
+      "headline": "아이템과 재료"
+    },
+    "de": {
+      "title": "ANANTA Gegenstände und Materialien — ANANTA Guide Hub",
+      "description": "Launch-Währungen, Vorregistrierungsprämien, Konto-Kosmetik und das PS5-Vorbestellpaket.",
+      "ogTitle": "ANANTA Gegenstände und Materialien",
+      "ogDescription": "Launch-Währungen, Vorregistrierungsprämien, Konto-Kosmetik und das PS5-Vorbestellpaket.",
+      "headline": "Gegenstände und Materialien"
+    },
+    "fr": {
+      "title": "ANANTA Objets et matériaux — ANANTA Guide Hub",
+      "description": "Monnaies de lancement, paliers de préinscription, cosmétiques de compte et pack de précommande PS5.",
+      "ogTitle": "ANANTA Objets et matériaux",
+      "ogDescription": "Monnaies de lancement, paliers de préinscription, cosmétiques de compte et pack de précommande PS5.",
+      "headline": "Objets et matériaux"
+    },
+    "es": {
+      "title": "ANANTA Objetos y materiales — ANANTA Guide Hub",
+      "description": "Monedas de lanzamiento, hitos de prerregistro, cosméticos de cuenta y el pack de reserva de PS5.",
+      "ogTitle": "ANANTA Objetos y materiales",
+      "ogDescription": "Monedas de lanzamiento, hitos de prerregistro, cosméticos de cuenta y el pack de reserva de PS5.",
+      "headline": "Objetos y materiales"
+    },
+    "pt-BR": {
+      "title": "ANANTA Itens e materiais — ANANTA Guide Hub",
+      "description": "Moedas de lançamento, metas de pré-registro, cosméticos de conta e o pacote de pré-venda do PS5.",
+      "ogTitle": "ANANTA Itens e materiais",
+      "ogDescription": "Moedas de lançamento, metas de pré-registro, cosméticos de conta e o pacote de pré-venda do PS5.",
+      "headline": "Itens e materiais"
+    },
+    "zh-Hant": {
+      "title": "ANANTA 物品與材料 — ANANTA Guide Hub",
+      "description": "上市貨幣、預先註冊里程碑獎勵、帳號外觀與 PS5 預購補給包；若用途、色票或兌換價值未展示，條目會直接說明而不自行猜測。",
+      "ogTitle": "ANANTA 物品與材料",
+      "ogDescription": "上市貨幣、預先註冊里程碑獎勵、帳號外觀與 PS5 預購補給包；若用途、色票或兌換價值未展示，條目會直接說明而不自行猜測。",
+      "headline": "物品與材料"
+    }
+  },
+  "rows": [
+    {
+      "en": "City-life database",
+      "ja": "都市生活データベース",
+      "ko": "도시 생활 데이터베이스",
+      "de": "Stadtleben-Datenbank",
+      "fr": "Base de données urbaine",
+      "es": "Base de datos de la ciudad",
+      "pt-BR": "Banco de dados da cidade",
+      "zh-Hant": "城市生活資料庫"
+    },
+    {
+      "en": "Browse records",
+      "ja": "記録を見る",
+      "ko": "기록 보기",
+      "de": "Einträge durchsuchen",
+      "fr": "Parcourir les fiches",
+      "es": "Explorar registros",
+      "pt-BR": "Explorar registros",
+      "zh-Hant": "瀏覽條目"
+    },
+    {
+      "en": "How to read these records",
+      "ja": "この記録の読み方",
+      "ko": "기록 읽는 법",
+      "de": "So sind die Einträge zu lesen",
+      "fr": "Comment lire ces fiches",
+      "es": "Cómo leer estos registros",
+      "pt-BR": "Como ler estes registros",
+      "zh-Hant": "如何閱讀這些記錄"
+    },
+    {
+      "en": "Official profiles, store listings, trailers and playable-demo observations are kept separate. A linked guide carries the fuller source notes; names, rewards, schedules or mechanics not shown in available materials are not filled in from other games.",
+      "ja": "公式プロフィール、ストア情報、トレイラー、プレイアブルデモの観察を分けています。リンク先ガイドに詳しい出典があり、未公開の名前・報酬・日程・仕組みを他作品から補うことはしません。",
+      "ko": "공식 프로필, 스토어 정보, 트레일러, 체험 버전 관찰을 구분합니다. 연결된 가이드에 자세한 출처가 있으며, 공개되지 않은 이름·보상·일정·방식을 다른 게임에서 가져와 채우지 않습니다.",
+      "de": "Offizielle Profile, Shop-Einträge, Trailer und Demo-Beobachtungen werden getrennt. Verlinkte Guides enthalten die Quellen; nicht gezeigte Namen, Belohnungen, Termine oder Mechaniken werden nicht aus anderen Spielen ergänzt.",
+      "fr": "Profils officiels, fiches boutique, bandes-annonces et observations de démo sont séparés. Les guides liés portent les sources ; les noms, récompenses, calendriers ou mécaniques non montrés ne sont pas complétés par d’autres jeux.",
+      "es": "Se separan perfiles oficiales, fichas de tienda, tráilers y observaciones de demos. Las guías enlazadas incluyen las fuentes; las recompensas, horarios o mecánicas no mostrados no se rellenan con otros juegos.",
+      "pt-BR": "Perfis oficiais, listas de lojas, trailers e observações de demos são separados. Os guias vinculados trazem as fontes; nomes, recompensas, horários ou mecânicas não exibidos não são preenchidos com outros jogos.",
+      "zh-Hant": "官方檔案、商店頁面、預告片與試玩觀察會分開記錄。完整來源放在連結攻略中；未展示的名稱、獎勵、時程或機制不會用其他遊戲內容補齊。"
+    },
+    {
+      "en": "Database",
+      "ja": "データベース",
+      "ko": "데이터베이스",
+      "de": "Datenbank",
+      "fr": "Base de données",
+      "es": "Base de datos",
+      "pt-BR": "Banco de dados",
+      "zh-Hant": "資料庫"
+    },
+    {
+      "en": "Related pages",
+      "ja": "関連ページ",
+      "ko": "관련 페이지",
+      "de": "Verwandte Seiten",
+      "fr": "Pages liées",
+      "es": "Páginas relacionadas",
+      "pt-BR": "Páginas relacionadas",
+      "zh-Hant": "相關頁面"
+    },
+    {
+      "en": "Search entries",
+      "ja": "エントリーを検索",
+      "ko": "항목 검색",
+      "de": "Einträge durchsuchen",
+      "fr": "Rechercher une fiche",
+      "es": "Buscar fichas",
+      "pt-BR": "Pesquisar registros",
+      "zh-Hant": "搜尋條目"
+    },
+    {
+      "en": "All",
+      "ja": "すべて",
+      "ko": "전체",
+      "de": "Alle",
+      "fr": "Tous",
+      "es": "Todos",
+      "pt-BR": "Todos",
+      "zh-Hant": "全部"
+    },
+    {
+      "en": "View details",
+      "ja": "詳細を見る",
+      "ko": "자세히 보기",
+      "de": "Details ansehen",
+      "fr": "Voir les détails",
+      "es": "Ver detalles",
+      "pt-BR": "Ver detalhes",
+      "zh-Hant": "查看詳情"
+    },
+    {
+      "en": "Close",
+      "ja": "閉じる",
+      "ko": "닫기",
+      "de": "Schließen",
+      "fr": "Fermer",
+      "es": "Cerrar",
+      "pt-BR": "Fechar",
+      "zh-Hant": "關閉"
+    },
+    {
+      "en": "No entries match this search.",
+      "ja": "条件に一致する項目はありません。",
+      "ko": "조건에 맞는 항목이 없습니다.",
+      "de": "Keine Einträge passen zu dieser Suche.",
+      "fr": "Aucune fiche ne correspond à cette recherche.",
+      "es": "Ninguna ficha coincide con esta búsqueda.",
+      "pt-BR": "Nenhum registro corresponde a esta pesquisa.",
+      "zh-Hant": "沒有符合這項搜尋的條目。"
+    },
+    {
+      "en": "Show more",
+      "ja": "もっと見る",
+      "ko": "더 보기",
+      "de": "Mehr anzeigen",
+      "fr": "Afficher plus",
+      "es": "Mostrar más",
+      "pt-BR": "Mostrar mais",
+      "zh-Hant": "顯示更多"
+    },
+    {
+      "en": "Filter by type",
+      "ja": "種類で絞り込み",
+      "ko": "유형별 필터",
+      "de": "Nach Typ filtern",
+      "fr": "Filtrer par type",
+      "es": "Filtrar por tipo",
+      "pt-BR": "Filtrar por tipo",
+      "zh-Hant": "依類型篩選"
+    },
+    {
+      "en": "Entry details",
+      "ja": "項目の詳細",
+      "ko": "항목 상세",
+      "de": "Eintragsdetails",
+      "fr": "Détails de la fiche",
+      "es": "Detalles de la ficha",
+      "pt-BR": "Detalhes do registro",
+      "zh-Hant": "條目詳情"
+    },
+    {
+      "en": "Locations",
+      "ja": "ロケーション",
+      "ko": "지역",
+      "de": "Schauplätze",
+      "fr": "Lieux",
+      "es": "Lugares",
+      "pt-BR": "Locais",
+      "zh-Hant": "地點"
+    },
+    {
+      "en": "Jobs and professions",
+      "ja": "仕事・職業",
+      "ko": "직업",
+      "de": "Jobs und Berufe",
+      "fr": "Métiers",
+      "es": "Trabajos",
+      "pt-BR": "Empregos",
+      "zh-Hant": "工作與職業"
+    },
+    {
+      "en": "Items and materials",
+      "ja": "アイテム・素材",
+      "ko": "아이템과 재료",
+      "de": "Gegenstände und Materialien",
+      "fr": "Objets et matériaux",
+      "es": "Objetos y materiales",
+      "pt-BR": "Itens e materiais",
+      "zh-Hant": "物品與材料"
+    },
+    {
+      "en": "Activities and minigames",
+      "ja": "アクティビティ・ミニゲーム",
+      "ko": "활동과 미니게임",
+      "de": "Aktivitäten und Minispiele",
+      "fr": "Activités et mini-jeux",
+      "es": "Actividades y minijuegos",
+      "pt-BR": "Atividades e minijogos",
+      "zh-Hant": "活動與小遊戲"
+    },
+    {
+      "en": "Residents and NPCs",
+      "ja": "住民・NPC",
+      "ko": "주민과 NPC",
+      "de": "Bewohner und NPCs",
+      "fr": "Résidents et PNJ",
+      "es": "Residentes y PNJ",
+      "pt-BR": "Moradores e NPCs",
+      "zh-Hant": "居民與 NPC"
+    },
+    {
+      "en": "Quests and job scenes",
+      "ja": "クエスト・仕事シーン",
+      "ko": "퀘스트와 직업 장면",
+      "de": "Quests und Job-Szenen",
+      "fr": "Quêtes et scènes de métier",
+      "es": "Misiones y escenas de trabajo",
+      "pt-BR": "Missões e cenas de emprego",
+      "zh-Hant": "任務與工作場景"
+    },
+    {
+      "en": "Launch currencies, pre-registration milestone rewards, account cosmetics and the PS5 pre-order supply pack. Where a use, color list or exchange value has not been shown, the entry says so instead of guessing.",
+      "ja": "リリース通貨、事前登録マイルストーン報酬、アカウント向けコスメ、PS5予約特典パックを整理。用途や色の一覧、交換価値が示されていない場合は推測せずそのまま記しています。",
+      "ko": "출시 재화, 사전 등록 마일스톤 보상, 계정 외형 아이템, PS5 예약 구매 특전 팩을 정리했습니다. 용도, 색상 목록, 교환 가치가 공개되지 않은 항목은 추측하지 않고 그대로 적었습니다.",
+      "de": "Launch-Währungen, Vorregistrierungsprämien, Konto-Kosmetik und das PS5-Vorbestellpaket. Fehlen Verwendung, Farbliste oder Tauschwert, sagt der Eintrag es offen, statt zu raten.",
+      "fr": "Monnaies de lancement, paliers de préinscription, cosmétiques de compte et pack de précommande PS5. Quand usage, liste de couleurs ou valeur d’échange ne sont pas montrés, la fiche le dit sans deviner.",
+      "es": "Monedas de lanzamiento, hitos de prerregistro, cosméticos de cuenta y el pack de reserva de PS5. Cuando no se muestran uso, lista de colores o valor de canje, la ficha lo indica sin adivinar.",
+      "pt-BR": "Moedas de lançamento, metas de pré-registro, cosméticos de conta e o pacote de pré-venda do PS5. Quando uso, lista de cores ou valor de troca não aparecem, o registro diz isso sem adivinhar.",
+      "zh-Hant": "上市貨幣、預先註冊里程碑獎勵、帳號外觀與 PS5 預購補給包；若用途、色票或兌換價值未展示，條目會直接說明而不自行猜測。"
+    },
+    {
+      "en": "Currency",
+      "ja": "通貨",
+      "ko": "재화",
+      "de": "Währung",
+      "fr": "Monnaie",
+      "es": "Moneda",
+      "pt-BR": "Moeda",
+      "zh-Hant": "貨幣"
+    },
+    {
+      "en": "Golvent",
+      "ja": "Golvent",
+      "ko": "Golvent",
+      "de": "Golvent",
+      "fr": "Golvent",
+      "es": "Golvent",
+      "pt-BR": "Golvent",
+      "zh-Hant": "金約幣"
+    },
+    {
+      "en": "The currency tracked across pre-registration rewards and the PS5 pre-order supply pack. Event milestones hand it out in batches, and the PS5 pack adds a large bonus; how it is spent in game has not been detailed.",
+      "ja": "事前登録報酬とPS5予約特典パックで配布される通貨。イベントのマイルストーンごとにまとめて付与され、PS5パックではさらに大きなボーナスが付きます。ゲーム内での使い道はまだ詳しく示されていません。",
+      "ko": "사전 등록 보상과 PS5 예약 구매 특전 팩에서 지급되는 재화다. 이벤트 마일스톤마다 묶음으로 지급되고 PS5 팩에서는 큰 보너스가 더해진다. 게임 내 사용처는 아직 자세히 공개되지 않았다.",
+      "de": "Die Währung aus Vorregistrierungs-Prämien und dem PS5-Vorbestellpaket. Event-Meilensteine geben sie in Paketen aus, das PS5-Paket legt einen großen Bonus drauf; die Verwendung im Spiel ist nicht beschrieben.",
+      "fr": "La monnaie distribuée dans les récompenses de préinscription et le pack de précommande PS5. Les paliers événementiels la versent par lots et le pack PS5 ajoute un gros bonus ; son usage en jeu n’est pas détaillé.",
+      "es": "La moneda que reparten las recompensas de prerregistro y el pack de reserva de PS5. Los hitos del evento la entregan por lotes y el pack PS5 añade un gran extra; su uso en el juego no se detalla.",
+      "pt-BR": "A moeda distribuída nas recompensas de pré-registro e no pacote de pré-venda do PS5. Marcos de evento a entregam em lotes e o pacote PS5 soma um bônus grande; o uso no jogo não é detalhado.",
+      "zh-Hant": "預先註冊獎勵與 PS5 預購補給包中都會發放的金約幣。活動里程碑會分批贈送，PS5 組合包再加大筆數量；遊戲內具體用途尚未詳細公開。"
+    },
+    {
+      "en": "15M registrations",
+      "ja": "事前登録1500万",
+      "ko": "사전 등록 1500만",
+      "de": "15 Mio. Registrierungen",
+      "fr": "15 M d’inscriptions",
+      "es": "15 M de registros",
+      "pt-BR": "15 mi de inscrições",
+      "zh-Hant": "1500 萬人預先註冊"
+    },
+    {
+      "en": "Pre-registration",
+      "ja": "事前登録",
+      "ko": "사전 등록",
+      "de": "Vorregistrierung",
+      "fr": "Préinscription",
+      "es": "Prerregistro",
+      "pt-BR": "Pré-registro",
+      "zh-Hant": "預先註冊"
+    },
+    {
+      "en": "Release date and platforms",
+      "ja": "配信日と対応機種",
+      "ko": "출시일과 플랫폼",
+      "de": "Release und Plattformen",
+      "fr": "Sortie et plateformes",
+      "es": "Lanzamiento y plataformas",
+      "pt-BR": "Lançamento e plataformas",
+      "zh-Hant": "上市日與平台"
+    },
+    {
+      "en": "Is ANANTA a gacha game?",
+      "ja": "ANANTAはガチャゲーム？",
+      "ko": "ANANTA는 가챠 게임인가?",
+      "de": "Ist ANANTA ein Gacha-Spiel?",
+      "fr": "ANANTA est-il un gacha ?",
+      "es": "¿ANANTA es un juego gacha?",
+      "pt-BR": "ANANTA é um jogo gacha?",
+      "zh-Hant": "ANANTA 是抽卡遊戲嗎？"
+    },
+    {
+      "en": "Material",
+      "ja": "素材",
+      "ko": "재료",
+      "de": "Material",
+      "fr": "Matériau",
+      "es": "Material",
+      "pt-BR": "Material",
+      "zh-Hant": "材料"
+    },
+    {
+      "en": "Clothing Dye",
+      "ja": "染色剤",
+      "ko": "의상 염색약",
+      "de": "Kleiderfarbe",
+      "fr": "Teinture pour vêtements",
+      "es": "Tinte para ropa",
+      "pt-BR": "Tinta para roupas",
+      "zh-Hant": "服裝染色劑"
+    },
+    {
+      "en": "A cosmetic material for recoloring outfits, offered at the 20M pre-registration milestone. Available previews do not show the dye interface or a full color list.",
+      "ja": "衣装の色を変えるコスメ素材で、事前登録2000万人のマイルストーンで配布されます。公開されている映像では染色画面や全カラー一覧は確認できません。",
+      "ko": "의상 색을 바꾸는 외형 재료로, 사전 등록 2,000만 달성 마일스톤에서 지급된다. 공개된 영상에서는 염색 화면과 전체 색상 목록을 볼 수 없다.",
+      "de": "Ein Kosmetikmaterial zum Umfärben von Outfits, ausgegeben am Vorregistrierungsziel von 20 Mio. Öffentliche Vorschauen zeigen weder Färbeoberfläche noch eine vollständige Farbenliste.",
+      "fr": "Un matériau cosmétique pour recolorer les tenues, offert au palier de 20 M d’inscriptions. Les aperçus publics ne montrent ni l’interface de teinture ni une liste complète de couleurs.",
+      "es": "Un material cosmético para teñir atuendos, ofrecido en el hito de 20 M de registros. Las vistas públicas no muestran la interfaz de teñido ni una lista completa de colores.",
+      "pt-BR": "Um material cosmético para recolorir trajes, oferecido na meta de 20 mi de inscrições. As prévias públicas não mostram a interface de tingimento nem uma lista completa de cores.",
+      "zh-Hant": "用來替服裝重新染色的外觀材料，於 2,000 萬人預先註冊里程碑發放。目前公開的畫面沒有展示染色介面或完整色票清單。"
+    },
+    {
+      "en": "20M registrations",
+      "ja": "事前登録2000万",
+      "ko": "사전 등록 2000만",
+      "de": "20 Mio. Registrierungen",
+      "fr": "20 M d’inscriptions",
+      "es": "20 M de registros",
+      "pt-BR": "20 mi de inscrições",
+      "zh-Hant": "2000 萬人預先註冊"
+    },
+    {
+      "en": "Profile",
+      "ja": "プロフィール",
+      "ko": "프로필",
+      "de": "Profil",
+      "fr": "Profil",
+      "es": "Perfil",
+      "pt-BR": "Perfil",
+      "zh-Hant": "個人檔案"
+    },
+    {
+      "en": "Profile Card",
+      "ja": "プロフィールカード",
+      "ko": "프로필 카드",
+      "de": "Profilkarte",
+      "fr": "Carte de profil",
+      "es": "Tarjeta de perfil",
+      "pt-BR": "Cartão de perfil",
+      "zh-Hant": "個人檔案卡"
+    },
+    {
+      "en": "A profile customization item unlocked at the 25M registration goal. Its design options and how it shows on a player card have not been shown.",
+      "ja": "事前登録2500万人の達成で解放されるプロフィール用カスタムアイテム。デザインの種類やプレイヤーカードでの表示方法は示されていません。",
+      "ko": "사전 등록 2,500만 달성으로 해금되는 프로필 꾸미기 아이템이다. 디자인 종류와 플레이어 카드에서의 표시 방식은 공개되지 않았다.",
+      "de": "Ein Anpassungsgegenstand fürs Profil, freigeschaltet beim Ziel von 25 Mio. Registrierungen. Designoptionen und Darstellung auf der Spielerkarte sind nicht gezeigt.",
+      "fr": "Un objet de personnalisation de profil débloqué au palier de 25 M d’inscriptions. Ses variantes de design et son affichage sur la carte de joueur n’ont pas été montrés.",
+      "es": "Un objeto de personalización de perfil que se desbloquea en la meta de 25 M de registros. No se han mostrado sus diseños ni cómo luce en la tarjeta de jugador.",
+      "pt-BR": "Um item de personalização de perfil liberado na meta de 25 mi de inscrições. Os modelos e a exibição no cartão do jogador não foram mostrados.",
+      "zh-Hant": "於 2,500 萬人預先註冊目標解鎖的個人檔案裝飾物品；目前未展示可選樣式，也未說明它在玩家卡片上的實際顯示方式。"
+    },
+    {
+      "en": "25M registrations",
+      "ja": "事前登録2500万",
+      "ko": "사전 등록 2500만",
+      "de": "25 Mio. Registrierungen",
+      "fr": "25 M d’inscriptions",
+      "es": "25 M de registros",
+      "pt-BR": "25 mi de inscrições",
+      "zh-Hant": "2500 萬人預先註冊"
+    },
+    {
+      "en": "Voucher",
+      "ja": "引換券",
+      "ko": "교환권",
+      "de": "Gutschein",
+      "fr": "Bon",
+      "es": "Vale",
+      "pt-BR": "Voucher",
+      "zh-Hant": "兌換券"
+    },
+    {
+      "en": "Jillion Voucher",
+      "ja": "Jillion 引換券",
+      "ko": "Jillion 교환권",
+      "de": "Jillion-Gutschein",
+      "fr": "Bon Jillion",
+      "es": "Vale Jillion",
+      "pt-BR": "Voucher Jillion",
+      "zh-Hant": "Jillion 兌換券"
+    },
+    {
+      "en": "A voucher promised for the 30M registration milestone. What it can be exchanged for has not been published.",
+      "ja": "事前登録3000万人のマイルストーンで約束されている引換券。何と交換できるのかは公開されていません。",
+      "ko": "사전 등록 3,000만 마일스톤 보상으로 약속된 교환권이다. 무엇과 교환되는지는 공개되지 않았다.",
+      "de": "Ein Gutschein, der beim Meilenstein von 30 Mio. Registrierungen versprochen ist. Wofür er eingelöst werden kann, wurde nicht veröffentlicht.",
+      "fr": "Un bon promis au palier de 30 M d’inscriptions. Ce contre quoi il s’échange n’a pas été publié.",
+      "es": "Un vale prometido para el hito de 30 M de registros. Con qué se canjea no se ha publicado.",
+      "pt-BR": "Um voucher prometido para a meta de 30 mi de inscrições. Pelo que pode ser trocado não foi divulgado.",
+      "zh-Hant": "3,000 萬人預先註冊里程碑承諾贈送的兌換券；可以兌換什麼內容尚未公布。"
+    },
+    {
+      "en": "30M registrations",
+      "ja": "事前登録3000万",
+      "ko": "사전 등록 3000만",
+      "de": "30 Mio. Registrierungen",
+      "fr": "30 M d’inscriptions",
+      "es": "30 M de registros",
+      "pt-BR": "30 mi de inscrições",
+      "zh-Hant": "3000 萬人預先註冊"
+    },
+    {
+      "en": "Style",
+      "ja": "スタイル",
+      "ko": "스타일",
+      "de": "Stil",
+      "fr": "Style",
+      "es": "Estilo",
+      "pt-BR": "Estilo",
+      "zh-Hant": "外觀"
+    },
+    {
+      "en": "Character Outfit",
+      "ja": "キャラ衣装",
+      "ko": "캐릭터 의상",
+      "de": "Charakter-Outfit",
+      "fr": "Tenue de personnage",
+      "es": "Atuendo de personaje",
+      "pt-BR": "Traje de personagem",
+      "zh-Hant": "角色服裝"
+    },
+    {
+      "en": "A full outfit reward at the 35M registration goal. Previews show cosmetic outfit screens, but which character or set is included has not been confirmed.",
+      "ja": "事前登録3500万人の達成報酬にあたる衣装一式。体験版では衣装画面が確認できますが、どのキャラクターのどのセットかは未確認です。",
+      "ko": "사전 등록 3,500만 달성 보상인 의상 한 벌이다. 체험판에는 의상 화면이 보이지만 어느 캐릭터의 어떤 세트인지는 확인되지 않았다.",
+      "de": "Ein komplettes Outfit als Belohnung beim Ziel von 35 Mio. Registrierungen. Vorschauen zeigen Kleidungsbildschirme, aber weder Figur noch Set sind bestätigt.",
+      "fr": "Une tenue complète offerte au palier de 35 M d’inscriptions. Les aperçus montrent des écrans de tenues, mais ni le personnage ni l’ensemble ne sont confirmés.",
+      "es": "Un atuendo completo como recompensa en la meta de 35 M de registros. Las vistas muestran pantallas de ropa, pero no se confirma qué personaje ni conjunto incluye.",
+      "pt-BR": "Um traje completo como recompensa na meta de 35 mi de inscrições. As prévias mostram telas de roupas, mas não confirmam qual personagem ou conjunto está incluído.",
+      "zh-Hant": "3,500 萬人預先註冊目標的整套服裝獎勵。試玩畫面能看到服裝介面，但尚未確認收錄哪位角色的哪一套造型。"
+    },
+    {
+      "en": "35M registrations",
+      "ja": "事前登録3500万",
+      "ko": "사전 등록 3500만",
+      "de": "35 Mio. Registrierungen",
+      "fr": "35 M d’inscriptions",
+      "es": "35 M de registros",
+      "pt-BR": "35 mi de inscrições",
+      "zh-Hant": "3500 萬人預先註冊"
+    },
+    {
+      "en": "Car Paint Selector",
+      "ja": "カーペイント選択権",
+      "ko": "차량 도색 선택권",
+      "de": "Lackauswahl für Autos",
+      "fr": "Choix de peinture auto",
+      "es": "Selector de pintura",
+      "pt-BR": "Seletor de pintura",
+      "zh-Hant": "車漆選擇器"
+    },
+    {
+      "en": "A vehicle cosmetic that lets a player choose a paint finish, awarded at 7M followers. Eligible cars and available colors are not listed.",
+      "ja": "塗装仕上げを選べる車両コスメで、フォロワー700万人で付与されます。対象車種や選べる色は示されていません。",
+      "ko": "도색 마감을 고를 수 있는 차량 외형 아이템으로, 팔로워 700만 명 달성 시 지급된다. 대상 차종과 선택 가능한 색상은 나오지 않았다.",
+      "de": "Ein Fahrzeug-Kosmetikartikel zur Wahl eines Lackfinishs, vergeben bei 7 Mio. Followern. Passende Wagen und Farben sind nicht gelistet.",
+      "fr": "Un cosmétique véhicule permettant de choisir une finition de peinture, offert à 7 M d’abonnés. Véhicules éligibles et couleurs ne sont pas listés.",
+      "es": "Un cosmético de vehículo que permite elegir acabado de pintura, otorgado a los 7 M de seguidores. No se listan coches elegibles ni colores.",
+      "pt-BR": "Um cosmético de veículo que permite escolher o acabamento da pintura, dado ao atingir 7 mi de seguidores. Carros elegíveis e cores não são listados.",
+      "zh-Hant": "讓玩家選擇車漆質感的外觀道具，於 700 萬追蹤者里程碑發放；適用車款與可選顏色未列出。"
+    },
+    {
+      "en": "7M followers",
+      "ja": "フォロワー700万人",
+      "ko": "팔로워 700만 명",
+      "de": "7 Mio. Follower",
+      "fr": "7 M d’abonnés",
+      "es": "7 M de seguidores",
+      "pt-BR": "7 mi de seguidores",
+      "zh-Hant": "700 萬追蹤者"
+    },
+    {
+      "en": "Vehicles",
+      "ja": "車両",
+      "ko": "차량",
+      "de": "Fahrzeuge",
+      "fr": "Véhicules",
+      "es": "Vehículos",
+      "pt-BR": "Veículos",
+      "zh-Hant": "載具"
+    },
+    {
+      "en": "PS5 pack",
+      "ja": "PS5パック",
+      "ko": "PS5 팩",
+      "de": "PS5-Paket",
+      "fr": "Pack PS5",
+      "es": "Pack PS5",
+      "pt-BR": "Pacote PS5",
+      "zh-Hant": "PS5 組合包"
+    },
+    {
+      "en": "Spotlight Invitation",
+      "ja": "特集招待状",
+      "ko": "스포트라이트 초대장",
+      "de": "Spotlight-Einladung",
+      "fr": "Invitation Spotlight",
+      "es": "Invitación Spotlight",
+      "pt-BR": "Convite Spotlight",
+      "zh-Hant": "特輯請柬"
+    },
+    {
+      "en": "An invitation-style item included in the PS5 pre-order supply pack (×2). Its in-game use has not been explained.",
+      "ja": "PS5予約特典パックに含まれる招待状風アイテム（×2）。ゲーム内での用途は説明されていません。",
+      "ko": "PS5 예약 구매 특전 팩에 포함된 초대장 형태 아이템(×2)이다. 게임 내 용도는 설명되지 않았다.",
+      "de": "Ein einladungsartiger Gegenstand aus dem PS5-Vorbestellpaket (×2). Seine Verwendung im Spiel wurde nicht erklärt.",
+      "fr": "Un objet de type invitation inclus dans le pack de précommande PS5 (×2). Son utilité en jeu n’a pas été expliquée.",
+      "es": "Un objeto tipo invitación incluido en el pack de reserva de PS5 (×2). Su uso en el juego no se ha explicado.",
+      "pt-BR": "Um item em formato de convite incluído no pacote de pré-venda do PS5 (×2). O uso no jogo não foi explicado.",
+      "zh-Hant": "PS5 預購補給包內附的請柬造型道具（×2）；遊戲內用途尚未說明。"
+    },
+    {
+      "en": "Energy Recharge Brick",
+      "ja": "活力充填ブリック",
+      "ko": "활력 충전 브릭",
+      "de": "Energie-Ladebaustein",
+      "fr": "Brique de recharge d’énergie",
+      "es": "Ladrillo de recarga de energía",
+      "pt-BR": "Tijolo de recarga de energia",
+      "zh-Hant": "活力充能磚"
+    },
+    {
+      "en": "A consumable from the PS5 pre-order supply pack (×2), drawn as a brick-shaped charge. The pack does not state how much energy one brick restores.",
+      "ja": "PS5予約特典パックに含まれる消費アイテム（×2）。レンガ型のチャージとして描かれていますが、1個でどれだけ回復するかは書かれていません。",
+      "ko": "PS5 예약 구매 특전 팩에 든 소모품(×2)이다. 벽돌 모양 충전재로 그려져 있지만 하나당 얼마나 회복하는지는 적혀 있지 않다.",
+      "de": "Ein Verbrauchsgegenstand aus dem PS5-Vorbestellpaket (×2), gezeichnet als ladesteinartige Energie. Wie viel Energie ein Stein wiederherstellt, steht nicht im Paket.",
+      "fr": "Un consommable du pack de précommande PS5 (×2), illustré comme une recharge en forme de brique. Le pack ne précise pas combien d’énergie une brique restaure.",
+      "es": "Un consumible del pack de reserva de PS5 (×2), dibujado como una carga en forma de ladrillo. El pack no indica cuánta energía recupera cada ladrillo.",
+      "pt-BR": "Um consumível do pacote de pré-venda do PS5 (×2), ilustrado como uma carga em forma de tijolo. O pacote não diz quanta energia cada tijolo restaura.",
+      "zh-Hant": "PS5 預購補給包內的消耗道具（×2），外觀是一塊磚形充能；補給包沒有說明每塊能回復多少活力。"
+    },
+    {
+      "en": "Advanced Combat Guide",
+      "ja": "上級戦闘ガイド",
+      "ko": "고급 전투 가이드",
+      "de": "Fortgeschrittener Kampfleitfaden",
+      "fr": "Guide de combat avancé",
+      "es": "Guía de combate avanzada",
+      "pt-BR": "Guia de combate avançado",
+      "zh-Hant": "進階作戰指南"
+    },
+    {
+      "en": "A combat manual bundled with the PS5 pre-order supply pack (×5). The pack does not say what the manual unlocks or how it is used.",
+      "ja": "PS5予約特典パックに同梱される戦闘マニュアル（×5）。何が解放されるか、どう使うかはパックに書かれていません。",
+      "ko": "PS5 예약 구매 특전 팩에 동봉되는 전투 매뉴얼(×5)이다. 무엇이 해금되고 어떻게 쓰는지는 팩에 적혀 있지 않다.",
+      "de": "Ein Kampfhandbuch im PS5-Vorbestellpaket (×5). Das Paket sagt nicht, was das Handbuch freischaltet oder wie man es nutzt.",
+      "fr": "Un manuel de combat fourni avec le pack de précommande PS5 (×5). Le pack ne dit ni ce que le manuel débloque ni comment l’utiliser.",
+      "es": "Un manual de combate incluido en el pack de reserva de PS5 (×5). El pack no dice qué desbloquea ni cómo se usa.",
+      "pt-BR": "Um manual de combate incluído no pacote de pré-venda do PS5 (×5). O pacote não diz o que o manual desbloqueia nem como usá-lo.",
+      "zh-Hant": "PS5 預購補給包隨附的戰鬥手冊（×5）；補給包沒有說明它能解鎖什麼或如何使用。"
+    },
+    {
+      "en": "Combat guide",
+      "ja": "戦闘ガイド",
+      "ko": "전투 가이드",
+      "de": "Kampf-Guide",
+      "fr": "Guide de combat",
+      "es": "Guía de combate",
+      "pt-BR": "Guia de combate",
+      "zh-Hant": "戰鬥攻略"
+    },
+    {
+      "en": "Whetstone",
+      "ja": "砥石",
+      "ko": "숫돌",
+      "de": "Wetzstein",
+      "fr": "Pierre à aiguiser",
+      "es": "Piedra de afilar",
+      "pt-BR": "Pedra de amolar",
+      "zh-Hant": "磨刀石"
+    },
+    {
+      "en": "A weapon-care item included in the PS5 pre-order supply pack (×5). The art shows a compact sharpener; how many upgrades one stone covers is not stated.",
+      "ja": "PS5予約特典パックに含まれる武器メンテナンス用アイテム（×5）。小さな研ぎ器として描かれていますが、1個で何回強化できるかは書かれていません。",
+      "ko": "PS5 예약 구매 특전 팩에 포함된 무기 관리 아이템(×5)이다. 작은 연마 도구로 그려져 있지만 하나로 몇 번 강화할 수 있는지는 적혀 있지 않다.",
+      "de": "Ein Pflegegegenstand für Waffen aus dem PS5-Vorbestellpaket (×5). Die Grafik zeigt einen kompakten Schärfer; wie viele Verbesserungen ein Stein abdeckt, ist nicht genannt.",
+      "fr": "Un objet d’entretien d’arme du pack de précommande PS5 (×5). L’illustration montre un affûteur compact ; le nombre d’améliorations couvert par une pierre n’est pas indiqué.",
+      "es": "Un objeto de mantenimiento de armas del pack de reserva de PS5 (×5). La ilustración muestra un afilador compacto; no se indica cuántas mejoras cubre una piedra.",
+      "pt-BR": "Um item de manutenção de armas incluído no pacote de pré-venda do PS5 (×5). A arte mostra um afiador compacto; não diz quantas melhorias uma pedra cobre.",
+      "zh-Hant": "PS5 預購補給包內的武器保養道具（×5），圖示是一塊小巧的磨具；一塊能對應多少次強化並未說明。"
+    },
+    {
+      "en": "Weapons",
+      "ja": "武器",
+      "ko": "무기",
+      "de": "Waffen",
+      "fr": "Armes",
+      "es": "Armas",
+      "pt-BR": "Armas",
+      "zh-Hant": "武器"
+    },
+    {
+      "en": "Milestone",
+      "ja": "マイルストーン",
+      "ko": "마일스톤",
+      "de": "Meilenstein",
+      "fr": "Palier",
+      "es": "Hito",
+      "pt-BR": "Marco",
+      "zh-Hant": "里程碑"
+    },
+    {
+      "en": "Event qty",
+      "ja": "イベント数量",
+      "ko": "이벤트 수량",
+      "de": "Event-Menge",
+      "fr": "Qté événement",
+      "es": "Cant. evento",
+      "pt-BR": "Qtd. evento",
+      "zh-Hant": "活動數量"
+    },
+    {
+      "en": "—",
+      "ja": "—",
+      "ko": "—",
+      "de": "—",
+      "fr": "—",
+      "es": "—",
+      "pt-BR": "—",
+      "zh-Hant": "—"
+    }
+  ]
+}

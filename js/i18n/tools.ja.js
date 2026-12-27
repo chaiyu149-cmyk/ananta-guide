@@ -166,5 +166,11 @@ window.ANANTA_TOOLS_I18N = {
   "db.weapons.desc": "銃器、近接装備、戦闘用装備。",
   "nav.toolsHub": "ツール一覧",
   "nav.squadBuilder": "スクワッドビルダー",
-  "nav.evidenceBoard": "キャラクター証拠ボード"
+  "nav.evidenceBoard": "キャラクター証拠ボード",
+  "nav.locations": "ロケーション",
+  "nav.jobs": "仕事・職業",
+  "nav.items": "アイテム・素材",
+  "nav.activities": "アクティビティ・ミニゲーム",
+  "nav.residents": "住民・NPC",
+  "nav.quests": "クエスト・仕事シーン"
 };

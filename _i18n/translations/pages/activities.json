@@ -1,0 +1,873 @@
+{
+  "source": "activities.html",
+  "meta": {
+    "en": {
+      "title": "ANANTA Activities and minigames — ANANTA Guide Hub",
+      "description": "Street sports, vehicle culture, nightlife, tabletop play, rural village games, local food and martial-arts training seen in official city material.",
+      "ogTitle": "ANANTA Activities and minigames",
+      "ogDescription": "Street sports, vehicle culture, nightlife, tabletop play, rural village games, local food and martial-arts training seen in official city material.",
+      "headline": "Activities and minigames"
+    },
+    "ja": {
+      "title": "ANANTA アクティビティ・ミニゲーム — ANANTA Guide Hub",
+      "description": "公式の都市映像で見られるストリートスポーツ、車文化、ナイトライフ、卓上ゲーム、村の遊び、ご当地グルメ、武術トレーニング。直接示されていない限り、正確なルール・報酬・マッチング・スケジュールは未確認です。",
+      "ogTitle": "ANANTA アクティビティ・ミニゲーム",
+      "ogDescription": "公式の都市映像で見られるストリートスポーツ、車文化、ナイトライフ、卓上ゲーム、村の遊び、ご当地グルメ、武術トレーニング。直接示されていない限り、正確なルール・報酬・マッチング・スケジュールは未確認です。",
+      "headline": "アクティビティ・ミニゲーム"
+    },
+    "ko": {
+      "title": "ANANTA 활동과 미니게임 — ANANTA Guide Hub",
+      "description": "공식 도시 자료에 보이는 거리 스포츠, 자동차 문화, 나이트라이프, 테이블 게임, 마을 놀이, 향토 음식, 무술 수련을 모았습니다. 직접 보이지 않은 규칙, 보상, 매치메이킹, 일정은 확인되지 않은 상태입니다.",
+      "ogTitle": "ANANTA 활동과 미니게임",
+      "ogDescription": "공식 도시 자료에 보이는 거리 스포츠, 자동차 문화, 나이트라이프, 테이블 게임, 마을 놀이, 향토 음식, 무술 수련을 모았습니다. 직접 보이지 않은 규칙, 보상, 매치메이킹, 일정은 확인되지 않은 상태입니다.",
+      "headline": "활동과 미니게임"
+    },
+    "de": {
+      "title": "ANANTA Aktivitäten und Minispiele — ANANTA Guide Hub",
+      "description": "Street-Sport, Autokultur, Nachtleben, Tischspiele, Dorfspiele, lokale Küche und Kampfkunst-Training aus offiziellem Stadtmaterial.",
+      "ogTitle": "ANANTA Aktivitäten und Minispiele",
+      "ogDescription": "Street-Sport, Autokultur, Nachtleben, Tischspiele, Dorfspiele, lokale Küche und Kampfkunst-Training aus offiziellem Stadtmaterial.",
+      "headline": "Aktivitäten und Minispiele"
+    },
+    "fr": {
+      "title": "ANANTA Activités et mini-jeux — ANANTA Guide Hub",
+      "description": "Sport de rue, culture auto, vie nocturne, jeux de table, jeux du village, cuisine locale et arts martiaux vus dans les documents officiels.",
+      "ogTitle": "ANANTA Activités et mini-jeux",
+      "ogDescription": "Sport de rue, culture auto, vie nocturne, jeux de table, jeux du village, cuisine locale et arts martiaux vus dans les documents officiels.",
+      "headline": "Activités et mini-jeux"
+    },
+    "es": {
+      "title": "ANANTA Actividades y minijuegos — ANANTA Guide Hub",
+      "description": "Deporte urbano, cultura del automóvil, vida nocturna, juegos de mesa, juegos de aldea, cocina local y artes marciales vistos en el material oficial.",
+      "ogTitle": "ANANTA Actividades y minijuegos",
+      "ogDescription": "Deporte urbano, cultura del automóvil, vida nocturna, juegos de mesa, juegos de aldea, cocina local y artes marciales vistos en el material oficial.",
+      "headline": "Actividades y minijuegos"
+    },
+    "pt-BR": {
+      "title": "ANANTA Atividades e minijogos — ANANTA Guide Hub",
+      "description": "Esportes de rua, cultura automotiva, vida noturna, jogos de mesa, brincadeiras da vila, culinária local e artes marciais vistos no material oficial.",
+      "ogTitle": "ANANTA Atividades e minijogos",
+      "ogDescription": "Esportes de rua, cultura automotiva, vida noturna, jogos de mesa, brincadeiras da vila, culinária local e artes marciais vistos no material oficial.",
+      "headline": "Atividades e minijogos"
+    },
+    "zh-Hant": {
+      "title": "ANANTA 活動與小遊戲 — ANANTA Guide Hub",
+      "description": "官方城市資料中出現的街頭運動、車輛文化、夜生活、桌上遊戲、鄉村遊戲、在地美食與武術訓練；除非畫面直接展示，否則規則、獎勵、配對與時程均未確認。",
+      "ogTitle": "ANANTA 活動與小遊戲",
+      "ogDescription": "官方城市資料中出現的街頭運動、車輛文化、夜生活、桌上遊戲、鄉村遊戲、在地美食與武術訓練；除非畫面直接展示，否則規則、獎勵、配對與時程均未確認。",
+      "headline": "活動與小遊戲"
+    }
+  },
+  "rows": [
+    {
+      "en": "City-life database",
+      "ja": "都市生活データベース",
+      "ko": "도시 생활 데이터베이스",
+      "de": "Stadtleben-Datenbank",
+      "fr": "Base de données urbaine",
+      "es": "Base de datos de la ciudad",
+      "pt-BR": "Banco de dados da cidade",
+      "zh-Hant": "城市生活資料庫"
+    },
+    {
+      "en": "Browse records",
+      "ja": "記録を見る",
+      "ko": "기록 보기",
+      "de": "Einträge durchsuchen",
+      "fr": "Parcourir les fiches",
+      "es": "Explorar registros",
+      "pt-BR": "Explorar registros",
+      "zh-Hant": "瀏覽條目"
+    },
+    {
+      "en": "How to read these records",
+      "ja": "この記録の読み方",
+      "ko": "기록 읽는 법",
+      "de": "So sind die Einträge zu lesen",
+      "fr": "Comment lire ces fiches",
+      "es": "Cómo leer estos registros",
+      "pt-BR": "Como ler estes registros",
+      "zh-Hant": "如何閱讀這些記錄"
+    },
+    {
+      "en": "Official profiles, store listings, trailers and playable-demo observations are kept separate. A linked guide carries the fuller source notes; names, rewards, schedules or mechanics not shown in available materials are not filled in from other games.",
+      "ja": "公式プロフィール、ストア情報、トレイラー、プレイアブルデモの観察を分けています。リンク先ガイドに詳しい出典があり、未公開の名前・報酬・日程・仕組みを他作品から補うことはしません。",
+      "ko": "공식 프로필, 스토어 정보, 트레일러, 체험 버전 관찰을 구분합니다. 연결된 가이드에 자세한 출처가 있으며, 공개되지 않은 이름·보상·일정·방식을 다른 게임에서 가져와 채우지 않습니다.",
+      "de": "Offizielle Profile, Shop-Einträge, Trailer und Demo-Beobachtungen werden getrennt. Verlinkte Guides enthalten die Quellen; nicht gezeigte Namen, Belohnungen, Termine oder Mechaniken werden nicht aus anderen Spielen ergänzt.",
+      "fr": "Profils officiels, fiches boutique, bandes-annonces et observations de démo sont séparés. Les guides liés portent les sources ; les noms, récompenses, calendriers ou mécaniques non montrés ne sont pas complétés par d’autres jeux.",
+      "es": "Se separan perfiles oficiales, fichas de tienda, tráilers y observaciones de demos. Las guías enlazadas incluyen las fuentes; las recompensas, horarios o mecánicas no mostrados no se rellenan con otros juegos.",
+      "pt-BR": "Perfis oficiais, listas de lojas, trailers e observações de demos são separados. Os guias vinculados trazem as fontes; nomes, recompensas, horários ou mecânicas não exibidos não são preenchidos com outros jogos.",
+      "zh-Hant": "官方檔案、商店頁面、預告片與試玩觀察會分開記錄。完整來源放在連結攻略中；未展示的名稱、獎勵、時程或機制不會用其他遊戲內容補齊。"
+    },
+    {
+      "en": "Database",
+      "ja": "データベース",
+      "ko": "데이터베이스",
+      "de": "Datenbank",
+      "fr": "Base de données",
+      "es": "Base de datos",
+      "pt-BR": "Banco de dados",
+      "zh-Hant": "資料庫"
+    },
+    {
+      "en": "Related pages",
+      "ja": "関連ページ",
+      "ko": "관련 페이지",
+      "de": "Verwandte Seiten",
+      "fr": "Pages liées",
+      "es": "Páginas relacionadas",
+      "pt-BR": "Páginas relacionadas",
+      "zh-Hant": "相關頁面"
+    },
+    {
+      "en": "Search entries",
+      "ja": "エントリーを検索",
+      "ko": "항목 검색",
+      "de": "Einträge durchsuchen",
+      "fr": "Rechercher une fiche",
+      "es": "Buscar fichas",
+      "pt-BR": "Pesquisar registros",
+      "zh-Hant": "搜尋條目"
+    },
+    {
+      "en": "All",
+      "ja": "すべて",
+      "ko": "전체",
+      "de": "Alle",
+      "fr": "Tous",
+      "es": "Todos",
+      "pt-BR": "Todos",
+      "zh-Hant": "全部"
+    },
+    {
+      "en": "View details",
+      "ja": "詳細を見る",
+      "ko": "자세히 보기",
+      "de": "Details ansehen",
+      "fr": "Voir les détails",
+      "es": "Ver detalles",
+      "pt-BR": "Ver detalhes",
+      "zh-Hant": "查看詳情"
+    },
+    {
+      "en": "Close",
+      "ja": "閉じる",
+      "ko": "닫기",
+      "de": "Schließen",
+      "fr": "Fermer",
+      "es": "Cerrar",
+      "pt-BR": "Fechar",
+      "zh-Hant": "關閉"
+    },
+    {
+      "en": "No entries match this search.",
+      "ja": "条件に一致する項目はありません。",
+      "ko": "조건에 맞는 항목이 없습니다.",
+      "de": "Keine Einträge passen zu dieser Suche.",
+      "fr": "Aucune fiche ne correspond à cette recherche.",
+      "es": "Ninguna ficha coincide con esta búsqueda.",
+      "pt-BR": "Nenhum registro corresponde a esta pesquisa.",
+      "zh-Hant": "沒有符合這項搜尋的條目。"
+    },
+    {
+      "en": "Show more",
+      "ja": "もっと見る",
+      "ko": "더 보기",
+      "de": "Mehr anzeigen",
+      "fr": "Afficher plus",
+      "es": "Mostrar más",
+      "pt-BR": "Mostrar mais",
+      "zh-Hant": "顯示更多"
+    },
+    {
+      "en": "Filter by type",
+      "ja": "種類で絞り込み",
+      "ko": "유형별 필터",
+      "de": "Nach Typ filtern",
+      "fr": "Filtrer par type",
+      "es": "Filtrar por tipo",
+      "pt-BR": "Filtrar por tipo",
+      "zh-Hant": "依類型篩選"
+    },
+    {
+      "en": "Entry details",
+      "ja": "項目の詳細",
+      "ko": "항목 상세",
+      "de": "Eintragsdetails",
+      "fr": "Détails de la fiche",
+      "es": "Detalles de la ficha",
+      "pt-BR": "Detalhes do registro",
+      "zh-Hant": "條目詳情"
+    },
+    {
+      "en": "Locations",
+      "ja": "ロケーション",
+      "ko": "지역",
+      "de": "Schauplätze",
+      "fr": "Lieux",
+      "es": "Lugares",
+      "pt-BR": "Locais",
+      "zh-Hant": "地點"
+    },
+    {
+      "en": "Jobs and professions",
+      "ja": "仕事・職業",
+      "ko": "직업",
+      "de": "Jobs und Berufe",
+      "fr": "Métiers",
+      "es": "Trabajos",
+      "pt-BR": "Empregos",
+      "zh-Hant": "工作與職業"
+    },
+    {
+      "en": "Items and materials",
+      "ja": "アイテム・素材",
+      "ko": "아이템과 재료",
+      "de": "Gegenstände und Materialien",
+      "fr": "Objets et matériaux",
+      "es": "Objetos y materiales",
+      "pt-BR": "Itens e materiais",
+      "zh-Hant": "物品與材料"
+    },
+    {
+      "en": "Activities and minigames",
+      "ja": "アクティビティ・ミニゲーム",
+      "ko": "활동과 미니게임",
+      "de": "Aktivitäten und Minispiele",
+      "fr": "Activités et mini-jeux",
+      "es": "Actividades y minijuegos",
+      "pt-BR": "Atividades e minijogos",
+      "zh-Hant": "活動與小遊戲"
+    },
+    {
+      "en": "Residents and NPCs",
+      "ja": "住民・NPC",
+      "ko": "주민과 NPC",
+      "de": "Bewohner und NPCs",
+      "fr": "Résidents et PNJ",
+      "es": "Residentes y PNJ",
+      "pt-BR": "Moradores e NPCs",
+      "zh-Hant": "居民與 NPC"
+    },
+    {
+      "en": "Quests and job scenes",
+      "ja": "クエスト・仕事シーン",
+      "ko": "퀘스트와 직업 장면",
+      "de": "Quests und Job-Szenen",
+      "fr": "Quêtes et scènes de métier",
+      "es": "Misiones y escenas de trabajo",
+      "pt-BR": "Missões e cenas de emprego",
+      "zh-Hant": "任務與工作場景"
+    },
+    {
+      "en": "Street sports, vehicle culture, nightlife, tabletop play, rural village games, local food and martial-arts training seen in official city material. Exact rules, rewards, matchmaking and schedules remain unconfirmed unless shown directly.",
+      "ja": "公式の都市映像で見られるストリートスポーツ、車文化、ナイトライフ、卓上ゲーム、村の遊び、ご当地グルメ、武術トレーニング。直接示されていない限り、正確なルール・報酬・マッチング・スケジュールは未確認です。",
+      "ko": "공식 도시 자료에 보이는 거리 스포츠, 자동차 문화, 나이트라이프, 테이블 게임, 마을 놀이, 향토 음식, 무술 수련을 모았습니다. 직접 보이지 않은 규칙, 보상, 매치메이킹, 일정은 확인되지 않은 상태입니다.",
+      "de": "Street-Sport, Autokultur, Nachtleben, Tischspiele, Dorfspiele, lokale Küche und Kampfkunst-Training aus offiziellem Stadtmaterial. Genaue Regeln, Belohnungen, Matching und Termine gelten nur als bestätigt, wenn sie direkt gezeigt werden.",
+      "fr": "Sport de rue, culture auto, vie nocturne, jeux de table, jeux du village, cuisine locale et arts martiaux vus dans les documents officiels. Règles, récompenses, matchmaking et horaires restent non confirmés sauf s’ils sont montrés.",
+      "es": "Deporte urbano, cultura del automóvil, vida nocturna, juegos de mesa, juegos de aldea, cocina local y artes marciales vistos en el material oficial. Reglas, recompensas, emparejamiento y horarios solo se confirman si aparecen directamente.",
+      "pt-BR": "Esportes de rua, cultura automotiva, vida noturna, jogos de mesa, brincadeiras da vila, culinária local e artes marciais vistos no material oficial. Regras, recompensas, matchmaking e horários só são confirmados se exibidos diretamente.",
+      "zh-Hant": "官方城市資料中出現的街頭運動、車輛文化、夜生活、桌上遊戲、鄉村遊戲、在地美食與武術訓練；除非畫面直接展示，否則規則、獎勵、配對與時程均未確認。"
+    },
+    {
+      "en": "Sport",
+      "ja": "スポーツ",
+      "ko": "스포츠",
+      "de": "Sport",
+      "fr": "Sport",
+      "es": "Deporte",
+      "pt-BR": "Esporte",
+      "zh-Hant": "運動"
+    },
+    {
+      "en": "Street basketball",
+      "ja": "ストリートバスケ",
+      "ko": "스트리트 농구",
+      "de": "Streetbasketball",
+      "fr": "Basket de rue",
+      "es": "Baloncesto callejero",
+      "pt-BR": "Basquete de rua",
+      "zh-Hant": "街頭籃球"
+    },
+    {
+      "en": "Pickup basketball on outdoor courts around Nova City, from neighborhood hoops to courts tucked under the overpass. Alan is the character tied to the streetball scenes; rules, rewards and matchmaking have not been confirmed.",
+      "ja": "新啓の屋外コートで楽しむストリートバスケ。住宅街のゴールから高架下のコートまで舞台はさまざまです。Alanがこの場面に結びつくキャラクターで、ルールや報酬、マッチングは未確認です。",
+      "ko": "신계 곳곳의 야외 코트에서 즐기는 길거리 농구로, 동네 골대부터 고가도로 아래 코트까지 무대가 다양하다. Alan이 이 장면과 연결되는 캐릭터이며 규칙, 보상, 매치메이킹은 확인되지 않았다.",
+      "de": "Pick-up-Basketball auf Außenplätzen in Nova City – von Korbständen in Wohnvierteln bis zu Courts unter der Überführung. Alan ist die Figur hinter den Streetball-Szenen; Regeln, Belohnungen und Matching sind nicht bestätigt.",
+      "fr": "Basket de rue sur les terrains extérieurs de Nova City, des paniers de quartier aux terrains nichés sous le viaduc. Alan est le personnage associé aux scènes de streetball ; règles, récompenses et matchmaking ne sont pas confirmés.",
+      "es": "Baloncesto informal en las canchas exteriores de Nova City, desde aros de barrio hasta pistas bajo el viaducto. Alan es el personaje vinculado a las escenas de streetball; reglas, recompensas y emparejamiento no se confirman.",
+      "pt-BR": "Basquete de rua nas quadras externas de Nova City, de cestas de bairro a quadras sob o viaduto. Alan é o personagem ligado às cenas de streetball; regras, recompensas e matchmaking não são confirmados.",
+      "zh-Hant": "在新啟各處戶外球場進行的街頭籃球，從社區球框到高架橋下的球場都有；亞蘭是與此場景關聯的角色，規則、獎勵與配對機制尚未確認。"
+    },
+    {
+      "en": "Nova City",
+      "ja": "新啓",
+      "ko": "신계",
+      "de": "Nova City",
+      "fr": "Nova City",
+      "es": "Nova City",
+      "pt-BR": "Nova City",
+      "zh-Hant": "新啟"
+    },
+    {
+      "en": "Full guide",
+      "ja": "詳細ガイド",
+      "ko": "상세 가이드",
+      "de": "Vollständiger Guide",
+      "fr": "Guide complet",
+      "es": "Guía completa",
+      "pt-BR": "Guia completo",
+      "zh-Hant": "完整攻略"
+    },
+    {
+      "en": "Interactive map",
+      "ja": "インタラクティブマップ",
+      "ko": "인터랙티브 지도",
+      "de": "Interaktive Karte",
+      "fr": "Carte interactive",
+      "es": "Mapa interactivo",
+      "pt-BR": "Mapa interativo",
+      "zh-Hant": "互動地圖"
+    },
+    {
+      "en": "Alan",
+      "ja": "Alan",
+      "ko": "Alan",
+      "de": "Alan",
+      "fr": "Alan",
+      "es": "Alan",
+      "pt-BR": "Alan",
+      "zh-Hant": "亞蘭"
+    },
+    {
+      "en": "Nightlife",
+      "ja": "ナイトライフ",
+      "ko": "나이트라이프",
+      "de": "Nachtleben",
+      "fr": "Vie nocturne",
+      "es": "Vida nocturna",
+      "pt-BR": "Vida noturna",
+      "zh-Hant": "夜生活"
+    },
+    {
+      "en": "Live concerts",
+      "ja": "ライブコンサート",
+      "ko": "라이브 콘서트",
+      "de": "Live-Konzerte",
+      "fr": "Concerts live",
+      "es": "Conciertos en vivo",
+      "pt-BR": "Shows ao vivo",
+      "zh-Hant": "現場演唱會"
+    },
+    {
+      "en": "Stage shows and open-air sets that pack the plaza after dark, complete with lighting rigs and big screens. A nightlife highlight of Nova City; line-ups and rewards are not listed.",
+      "ja": "夜の広場を埋め尽くすステージや野外ライブ。照明や大型スクリーンも登場します。新啓のナイトライフの見どころですが、出演者や報酬は示されていません。",
+      "ko": "해 질 녘 광장을 채우는 무대와 야외 공연으로, 조명과 대형 스크린이 함께한다. 신계의 대표 야간 볼거리지만 출연진과 보상은 나오지 않는다.",
+      "de": "Bühnenshows und Open-Air-Auftritte, die nachts den Platz füllen, mit Lichtanlagen und Großleinwänden. Ein Nachtleben-Highlight von Nova City; Line-up und Belohnungen fehlen.",
+      "fr": "Des spectacles scéniques et en plein air qui remplissent la place à la nuit, avec jeux de lumière et grands écrans. Un point fort de la vie nocturne de Nova City ; programmation et récompenses ne sont pas listées.",
+      "es": "Shows de escenario y conciertos al aire libre que llenan la plaza de noche, con luces y pantallas gigantes. Un punto fuerte de la vida nocturna de Nova City; no se listan artistas ni recompensas.",
+      "pt-BR": "Shows de palco e apresentações ao ar livre que lotam a praça à noite, com iluminação e telões. Destaque da vida noturna de Nova City; atrações e recompensas não são listadas.",
+      "zh-Hant": "入夜後擠滿廣場的舞台表演與戶外演出，配有燈光架與大型螢幕；這是新啟夜生活的亮點之一，但演出名單與獎勵未列出。"
+    },
+    {
+      "en": "Overview",
+      "ja": "概要",
+      "ko": "개요",
+      "de": "Übersicht",
+      "fr": "Aperçu",
+      "es": "Resumen",
+      "pt-BR": "Visão geral",
+      "zh-Hant": "概要"
+    },
+    {
+      "en": "Exploration and traversal",
+      "ja": "探索と移動",
+      "ko": "탐험과 이동",
+      "de": "Erkundung und Fortbewegung",
+      "fr": "Exploration et déplacement",
+      "es": "Exploración y desplazamiento",
+      "pt-BR": "Exploração e deslocamento",
+      "zh-Hant": "探索與移動"
+    },
+    {
+      "en": "Countryside",
+      "ja": "田舎",
+      "ko": "시골",
+      "de": "Landleben",
+      "fr": "Campagne",
+      "es": "Campo",
+      "pt-BR": "Interior",
+      "zh-Hant": "鄉村"
+    },
+    {
+      "en": "Tea picking",
+      "ja": "茶摘み",
+      "ko": "차 따기",
+      "de": "Teepflücken",
+      "fr": "Cueillette du thé",
+      "es": "Recolección de té",
+      "pt-BR": "Colheita de chá",
+      "zh-Hant": "採茶"
+    },
+    {
+      "en": "Tea-leaf picking on the terraces of Chongxiao &amp; Lingyun, shown with Yinglong. A slower rural pastime; yields, tools and rewards are not stated.",
+      "ja": "重霄・凌雲の段々畑でおこなう茶摘みで、瓔瓏の姿も見られます。ゆったりとした田園の遊びですが、収穫量や道具、報酬は明らかにされていません。",
+      "ko": "중소·능운의 계단식 차밭에서 찻잎을 따는 활동으로, Yinglong도 등장한다. 느긋한 시골 놀이지만 수확량, 도구, 보상은 밝혀지지 않았다.",
+      "de": "Teeblätter pflücken auf den Terrassen von Chongxiao &amp; Lingyun, mit Yinglong gezeigt. Ein ruhiger Landzeitvertreib; Erträge, Werkzeuge und Belohnungen fehlen.",
+      "fr": "Cueillir les feuilles de thé sur les terrasses de Chongxiao &amp; Lingyun, avec Yinglong. Un passe-temps champêtre plus lent ; rendements, outils et récompenses ne sont pas indiqués.",
+      "es": "Recoger hojas de té en las terrazas de Chongxiao &amp; Lingyun, con Yinglong. Un pasatiempo rural más pausado; no se indican rendimientos, herramientas ni recompensas.",
+      "pt-BR": "Colher folhas de chá nos terraços de Chongxiao &amp; Lingyun, com Yinglong. Um passatempo rural mais lento; rendimento, ferramentas e recompensas não são indicados.",
+      "zh-Hant": "在重霄與凌雲的茶園梯田採茶，畫面中還有瓔瓏。這是步調較慢的鄉村活動，產量、工具與獎勵未說明。"
+    },
+    {
+      "en": "Chongxiao &amp; Lingyun",
+      "ja": "重霄・凌雲",
+      "ko": "중소·능운",
+      "de": "Chongxiao &amp; Lingyun",
+      "fr": "Chongxiao &amp; Lingyun",
+      "es": "Chongxiao &amp; Lingyun",
+      "pt-BR": "Chongxiao &amp; Lingyun",
+      "zh-Hant": "重霄與凌雲"
+    },
+    {
+      "en": "Wei Yinglong",
+      "ja": "瓔瓏",
+      "ko": "Wei Yinglong",
+      "de": "Wei Yinglong",
+      "fr": "Wei Yinglong",
+      "es": "Wei Yinglong",
+      "pt-BR": "Wei Yinglong",
+      "zh-Hant": "瓔瓏"
+    },
+    {
+      "en": "Street racing",
+      "ja": "ストリートレース",
+      "ko": "스트리트 레이스",
+      "de": "Street-Rennen",
+      "fr": "Courses de rue",
+      "es": "Carreras callejeras",
+      "pt-BR": "Corridas de rua",
+      "zh-Hant": "街頭賽車"
+    },
+    {
+      "en": "Night street racing on an illuminated boulevard, with sports cars, checkpoint gates and rival drivers ahead. Tied to the vehicle system; entry rules and prizes are not confirmed.",
+      "ja": "ライトアップされた大通りをスポーツカーで駆け抜ける夜のストリートレース。チェックポイントゲートや先行するライバル車が登場します。車両システムと結びついていますが、参加条件や賞品は未確認です。",
+      "ko": "조명이 밝은 대로를 스포츠카로 달리는 야간 스트리트 레이스다. 체크포인트 게이트와 앞서가는 라이벌 차량이 등장한다. 차량 시스템과 연결되지만 참가 조건과 상품은 확인되지 않았다.",
+      "de": "Nächtliche Straßenrennen auf einer beleuchteten Boulevardstrecke mit Sportwagen, Kontrollpunkten und vorausfahrenden Rivalen. An das Fahrzeugsystem gekoppelt; Regeln und Preise sind nicht bestätigt.",
+      "fr": "Des courses de rue nocturnes sur un boulevard illuminé, avec voitures de sport, portiques de contrôle et rivaux devant vous. Liées au système de véhicules ; règles et prix ne sont pas confirmés.",
+      "es": "Carreras callejeras nocturnas en un bulevar iluminado, con deportivos, arcos de control y rivales por delante. Ligadas al sistema de vehículos; reglas y premios no se confirman.",
+      "pt-BR": "Corridas de rua noturnas em um bulevar iluminado, com carros esportivos, pórticos de controle e rivais à frente. Ligadas ao sistema de veículos; regras e prêmios não são confirmados.",
+      "zh-Hant": "在燈火通明的大道上展開的夜間街頭競速，場景中有跑車、檢查點拱門與前方對手；此活動與載具系統相連，參賽規則與獎品尚未確認。"
+    },
+    {
+      "en": "Vehicles",
+      "ja": "車両",
+      "ko": "차량",
+      "de": "Fahrzeuge",
+      "fr": "Véhicules",
+      "es": "Vehículos",
+      "pt-BR": "Veículos",
+      "zh-Hant": "載具"
+    },
+    {
+      "en": "Dancing",
+      "ja": "ダンス",
+      "ko": "댄스",
+      "de": "Tanzen",
+      "fr": "Danse",
+      "es": "Baile",
+      "pt-BR": "Dança",
+      "zh-Hant": "跳舞"
+    },
+    {
+      "en": "Club dancing on the nightclub floor: step into the crowd, switch moves and keep a routine going with the other guests. Shown as a social minigame; scoring and rewards are not published.",
+      "ja": "ナイトクラブのフロアで楽しむダンス。客の輪に入り、動きを切り替えながら一緒に踊ります。交流系のミニゲームとして描かれていますが、採点や報酬は公開されていません。",
+      "ko": "나이트클럽 플로어에서 즐기는 댄스다. 손님들 사이로 들어가 동작을 바꿔 가며 함께 춤을 춘다. 사교형 미니게임으로 그려지지만 점수와 보상은 공개되지 않았다.",
+      "de": "Clubtanz auf der Tanzfläche: Rein in die Menge, Schritte wechseln und mit den anderen Gästen im Takt bleiben. Als soziales Minigame gezeigt; Wertung und Belohnungen sind nicht veröffentlicht.",
+      "fr": "Danse sur la piste d’une boîte de nuit : se mêler à la foule, changer de pas et suivre le rythme avec les autres invités. Présenté comme un mini-jeu social ; notation et récompenses ne sont pas publiées.",
+      "es": "Baile en la pista de una discoteca: mezclarse con la gente, cambiar de pasos y seguir el ritmo junto a los demás invitados. Se muestra como minijuego social; puntuación y recompensas no se publican.",
+      "pt-BR": "Dança na pista de uma boate: entrar no meio da multidão, trocar os passos e acompanhar o ritmo com os outros convidados. Apresentado como minijogo social; pontuação e recompensas não são divulgadas.",
+      "zh-Hant": "在夜店舞池裡跳舞：走進人群、切換舞步，和其他客人一起跟上節奏；畫面將它呈現為社交型小遊戲，評分與獎勵未公布。"
+    },
+    {
+      "en": "Downtown",
+      "ja": "城中区",
+      "ko": "Downtown",
+      "de": "Downtown",
+      "fr": "Centre-ville",
+      "es": "Centro",
+      "pt-BR": "Centro",
+      "zh-Hant": "城中區"
+    },
+    {
+      "en": "Bowling",
+      "ja": "ボウリング",
+      "ko": "볼링",
+      "de": "Bowling",
+      "fr": "Bowling",
+      "es": "Bolos",
+      "pt-BR": "Boliche",
+      "zh-Hant": "保齡球"
+    },
+    {
+      "en": "Ten-pin bowling inside a neon-lit alley with ball-return ramps and a retro scoreboard. Shown as a leisure stop; scoring systems and rewards are not documented.",
+      "ja": "ボール戻しレーンとレトロなスコアボードがある、ネオン照明のボウリング場。余暇スポットとして紹介されていますが、採点方式や報酬は記録されていません。",
+      "ko": "볼 리턴 레인과 레트로 점수판이 있는 네온 볼링장이다. 여가 장소로 소개되지만 점수 방식과 보상은 기록되어 있지 않다.",
+      "de": "Zehn-Pin-Bowling in einer neonbeleuchteten Bahn mit Kugelrückläufen und Retro-Anzeige. Als Freizeitstopp gezeigt; Wertung und Belohnungen sind nicht dokumentiert.",
+      "fr": "Bowling à dix quilles dans une salle néon avec retours de boules et tableau rétro. Montré comme halte loisir ; système de score et récompenses ne sont pas documentés.",
+      "es": "Bolos de diez pinos en una pista de neón con retorno de bolas y marcador retro. Se muestra como parada de ocio; puntuación y recompensas no se documentan.",
+      "pt-BR": "Boliche de dez pinos em pista de neon, com rampas de retorno e placar retrô. Aparece como parada de lazer; pontuação e recompensas não são documentadas.",
+      "zh-Hant": "霓虹燈光球館裡的十瓶保齡球，有回球道與復古計分板；目前將它記錄為休閒去處，計分方式與獎勵未記載。"
+    },
+    {
+      "en": "Field note",
+      "ja": "フィールドメモ",
+      "ko": "현장 메모",
+      "de": "Feldnotiz",
+      "fr": "Note de terrain",
+      "es": "Nota de campo",
+      "pt-BR": "Nota de campo",
+      "zh-Hant": "現場筆記"
+    },
+    {
+      "en": "Video arcades",
+      "ja": "ゲームセンター",
+      "ko": "오락실",
+      "de": "Spielhallen",
+      "fr": "Salles d’arcade",
+      "es": "Salones de arcade",
+      "pt-BR": "Fliperamas",
+      "zh-Hant": "街機電玩"
+    },
+    {
+      "en": "Arcade cabinets in a purple-lit hall, playable as a break between city errands. The cabinet line-up and prize rules are not shown.",
+      "ja": "紫の照明が灯るホールに並ぶアーケード筐体。街の用事の合間に遊べる休憩スポットです。設置台や景品ルールは示されていません。",
+      "ko": "보라빛 조명의 홀에 놓인 아케이드 기기다. 도시 일과 사이에 즐기는 휴식처지만 기기 목록과 경품 규칙은 나오지 않는다.",
+      "de": "Arcade-Automaten in einer violett beleuchteten Halle, spielbar als Pause zwischen Stadterledigungen. Automatenliste und Gewinnregeln sind nicht gezeigt.",
+      "fr": "Des bornes d’arcade dans une salle éclairée en violet, à jouer comme pause entre deux courses. La liste des machines et les règles des prix ne sont pas montrées.",
+      "es": "Máquinas arcade en una sala iluminada en violeta, jugables como pausa entre recados. No se muestran la lista de máquinas ni las reglas de premios.",
+      "pt-BR": "Fliperamas em um salão iluminado de roxo, jogáveis como pausa entre tarefas. A lista de máquinas e as regras de prêmios não são mostradas.",
+      "zh-Hant": "紫色燈光機廳裡的一排排街機，可在城市跑腿之餘來一局；機台陣容與獎品規則沒有展示。"
+    },
+    {
+      "en": "Tabletop",
+      "ja": "卓上ゲーム",
+      "ko": "테이블 게임",
+      "de": "Tischspiel",
+      "fr": "Jeu de table",
+      "es": "Juego de mesa",
+      "pt-BR": "Jogo de tabuleiro",
+      "zh-Hant": "桌上遊戲"
+    },
+    {
+      "en": "Mahjong",
+      "ja": "麻雀",
+      "ko": "마작",
+      "de": "Mahjong",
+      "fr": "Mahjong",
+      "es": "Mahjong",
+      "pt-BR": "Mahjong",
+      "zh-Hant": "麻將"
+    },
+    {
+      "en": "Four-player mahjong seen from your seat at the table, with tiles, scoreboard and a hand to play against the other seats. A slower evening pastime in Nova City; rule variants, stakes and rewards are not confirmed.",
+      "ja": "卓に座った視点で楽しむ4人打ち麻雀。手牌や点棒表示を見ながら対局します。新啓の夜のゆったりした娯楽ですが、ルールの種類や点数、報酬は未確認です。",
+      "ko": "자리에 앉은 시점으로 즐기는 4인 마작이다. 손패와 점수판을 보며 다른 자리와 겨룬다. 신계의 느긋한 저녁 놀이지만 규칙 변형, 점수, 보상은 확인되지 않았다.",
+      "de": "Mahjong zu viert aus der Sitzperspektive am Tisch, mit Steinen, Punktanzeige und eigener Hand gegen die anderen Plätze. Ein ruhigerer Abendzeitvertreib in Nova City; Regelvarianten, Einsätze und Belohnungen sind nicht bestätigt.",
+      "fr": "Mahjong à quatre vu depuis votre place à la table, avec tuiles, compteur et main à jouer contre les autres sièges. Un passe-temps du soir plus calme à Nova City ; variantes, mises et récompenses ne sont pas confirmées.",
+      "es": "Mahjong para cuatro visto desde tu asiento en la mesa, con fichas, marcador y una mano para jugar contra los demás puestos. Un pasatiempo nocturno más pausado en Nova City; variantes, apuestas y recompensas no se confirman.",
+      "pt-BR": "Mahjong para quatro visto do seu assento à mesa, com peças, placar e uma mão para jogar contra os outros lugares. Passatempo noturno mais calmo em Nova City; variantes, apostas e recompensas não são confirmados.",
+      "zh-Hant": "四人圍桌的麻將，以座位視角操作手牌與牌桌，右上方顯示分數；這是新啟節奏較慢的夜間消遣，規則版本、輸贏賭注與獎勵尚未確認。"
+    },
+    {
+      "en": "Gym training",
+      "ja": "ジムトレーニング",
+      "ko": "헬스 트레이닝",
+      "de": "Fitnesstraining",
+      "fr": "Entraînement en salle",
+      "es": "Entrenamiento de gimnasio",
+      "pt-BR": "Treino de academia",
+      "zh-Hant": "健身房訓練"
+    },
+    {
+      "en": "Timed treadmill runs and fitness challenges inside a city gym, with a speed gauge and a COMPLETE result screen. Tied to the combat system; stat gains, routines and costs are not published.",
+      "ja": "街のジムでおこなうタイム制のランニングマシンやフィットネス挑戦。速度ゲージとCOMPLETE表示が登場します。戦闘システムと結びついていますが、ステータス上昇やメニュー、費用は公開されていません。",
+      "ko": "도시 헬스장에서 하는 시간제 러닝머신과 피트니스 도전이다. 속도 게이지와 COMPLETE 결과 화면이 나온다. 전투 시스템과 연결되지만 능력치 상승, 운동 코스, 비용은 공개되지 않았다.",
+      "de": "Zeitbasierte Laufbandläufe und Fitnessaufgaben in einem Stadtstudio, mit Tempoanzeige und COMPLETE-Ergebnis. An das Kampfsystem gekoppelt; Wertsteigerungen, Pläne und Kosten sind nicht veröffentlicht.",
+      "fr": "Courses chronométrées sur tapis de course et défis de remise en forme dans une salle de la ville, avec jauge de vitesse et écran COMPLETE. Liés au système de combat ; gains de statistiques, programmes et coûts ne sont pas publiés.",
+      "es": "Carreras cronometradas en cinta y retos de forma física en un gimnasio de la ciudad, con indicador de velocidad y pantalla COMPLETE. Ligados al sistema de combate; mejoras de estadísticas, rutinas y costos no se publican.",
+      "pt-BR": "Corridas cronometradas na esteira e desafios de condicionamento em uma academia da cidade, com medidor de velocidade e tela COMPLETE. Ligados ao sistema de combate; ganhos de atributos, rotinas e custos não são divulgados.",
+      "zh-Hant": "在城市健身房進行的計時跑步機與健身挑戰，畫面有速度儀表與 COMPLETE 結算提示；此訓練與戰鬥系統相連，屬性成長幅度、課表與費用均未公布。"
+    },
+    {
+      "en": "Combat guide",
+      "ja": "戦闘ガイド",
+      "ko": "전투 가이드",
+      "de": "Kampf-Guide",
+      "fr": "Guide de combat",
+      "es": "Guía de combate",
+      "pt-BR": "Guia de combate",
+      "zh-Hant": "戰鬥攻略"
+    },
+    {
+      "en": "Village games",
+      "ja": "村の遊び",
+      "ko": "마을 놀이",
+      "de": "Dorfspiele",
+      "fr": "Jeux du village",
+      "es": "Juegos de aldea",
+      "pt-BR": "Brincadeiras da vila",
+      "zh-Hant": "鄉村遊戲"
+    },
+    {
+      "en": "Ring toss",
+      "ja": "輪投げ",
+      "ko": "고리 던지기",
+      "de": "Ringewerfen",
+      "fr": "Lancer d’anneaux",
+      "es": "Lanzamiento de aros",
+      "pt-BR": "Jogo de argolas",
+      "zh-Hant": "套圈圈"
+    },
+    {
+      "en": "A fairground game in Longqi Village: hold to set the throw angle and charge, then toss rings onto prizes laid out on a red mat. Prizes, fees and best scores are not listed.",
+      "ja": "龍棲村の縁日ゲーム。投げる角度と力を溜めて、赤い台に並ぶ景品へ輪を投げ入れます。景品や料金、最高記録は示されていません。",
+      "ko": "Longqi Village의 놀이동산 게임이다. 각도와 힘을 모아 붉은 매트에 놓인 상품 위로 고리를 던진다. 상품, 비용, 최고 기록은 나오지 않는다.",
+      "de": "Ein Jahrmarktspiel in Longqi Village: Winkel und Wurfkraft einstellen und Ringe über die Preise auf einer roten Matte werfen. Preise, Gebühren und Bestwerte sind nicht gelistet.",
+      "fr": "Un jeu de fête foraine à Longqi Village : régler l’angle et la puissance, puis lancer des anneaux sur les lots disposés sur un tapis rouge. Lots, tarifs et meilleurs scores ne sont pas listés.",
+      "es": "Un juego de feria en la aldea Longqi: ajustar el ángulo y la fuerza y lanzar aros sobre los premios colocados en una alfombra roja. No se listan premios, tarifas ni mejores puntuaciones.",
+      "pt-BR": "Uma brincadeira de parque na vila Longqi: ajustar o ângulo e a força e jogar argolas sobre os prêmios dispostos em um tapete vermelho. Prêmios, preços e recordes não são listados.",
+      "zh-Hant": "龍棲村的廟會遊戲：按住調整投擲角度與力道，再把圓環套向擺在紅色地墊上的獎品；獎品內容、收費與最高分數未列出。"
+    },
+    {
+      "en": "Longqi Village",
+      "ja": "龍棲村",
+      "ko": "Longqi Village",
+      "de": "Longqi Village",
+      "fr": "Longqi Village",
+      "es": "Longqi Village",
+      "pt-BR": "Longqi Village",
+      "zh-Hant": "龍棲村"
+    },
+    {
+      "en": "Gomoku",
+      "ja": "五目並べ",
+      "ko": "오목",
+      "de": "Gomoku",
+      "fr": "Gomoku",
+      "es": "Gomoku",
+      "pt-BR": "Gomoku",
+      "zh-Hant": "五子棋"
+    },
+    {
+      "en": "Five-in-a-row on a wooden board in Longqi Village — a quiet village pastime. Stakes and rewards are not shown.",
+      "ja": "龍棲村で木の盤を囲む五目並べ。静かな村の娯楽ですが、賭けや報酬は示されていません。",
+      "ko": "Longqi Village에서 나무 판으로 두는 오목이다. 조용한 마을 놀이지만 점수나 보상은 나오지 않는다.",
+      "de": "Fünf in einer Reihe auf einem Holzbrett in Longqi Village – ein ruhiger Dorfzeitvertreib. Einsätze und Belohnungen sind nicht gezeigt.",
+      "fr": "Un alignement de cinq pions sur un damier en bois à Longqi Village — un passe-temps paisible du village. Mises et récompenses ne sont pas montrées.",
+      "es": "Cinco en línea sobre un tablero de madera en la aldea Longqi: un pasatiempo tranquilo del pueblo. No se muestran apuestas ni recompensas.",
+      "pt-BR": "Cinco em linha em um tabuleiro de madeira na vila Longqi: um passatempo tranquilo da vila. Apostas e recompensas não são mostradas.",
+      "zh-Hant": "在龍棲村用木製棋盤下的五子棋，是寧靜的鄉村消遣；賭注與獎勵未展示。"
+    },
+    {
+      "en": "Shuttlecock kicking",
+      "ja": "蹴鞠（シャトルコック蹴り）",
+      "ko": "제기차기",
+      "de": "Federball-Treten",
+      "fr": "Jeu de volant au pied",
+      "es": "Juego del volante",
+      "pt-BR": "Empinar pipa",
+      "zh-Hant": "踢毽子"
+    },
+    {
+      "en": "Kicking a feathered shuttlecock in the village square, one of the countryside games shown around Longqi. Scoring and rewards are not detailed.",
+      "ja": "村の広場で羽根のシャトルコックを蹴る遊び。龍棲周辺で見られる田舎の遊びのひとつですが、採点や報酬は詳しく示されていません。",
+      "ko": "마을 광장에서 깃털 제기를 차는 놀이로, 룽치 주변에서 보이는 시골 놀이 중 하나다. 점수와 보상은 자세히 나오지 않는다.",
+      "de": "Einen gefiederten Federball auf dem Dorfplatz kicken – eines der Landspiele rund um Longqi. Wertung und Belohnungen sind nicht ausgeführt.",
+      "fr": "Jongler au pied avec un volant à plumes sur la place du village, l’un des jeux ruraux montrés autour de Longqi. Notation et récompenses ne sont pas détaillées.",
+      "es": "Golpear con el pie un volante de plumas en la plaza de la aldea, uno de los juegos rurales que se ven en Longqi. Puntuación y recompensas no se detallan.",
+      "pt-BR": "Empinar um pega com penas na praça da vila, uma das brincadeiras rurais vistas em Longqi. Pontuação e recompensas não são detalhadas.",
+      "zh-Hant": "在村中廣場踢羽毛毽子，是龍棲一帶展示的鄉村遊戲之一；計分與獎勵沒有詳細說明。"
+    },
+    {
+      "en": "Pan-firing tea",
+      "ja": "茶葉の釜炒り",
+      "ko": "찻잎 덖기",
+      "de": "Teeröstung in der Pfanne",
+      "fr": "Torréfaction du thé à la poêle",
+      "es": "Tostado de té en sartén",
+      "pt-BR": "Torra de chá na panela",
+      "zh-Hant": "炒茶"
+    },
+    {
+      "en": "Pan-firing tea leaves in Longqi Village, one of the local tea minigames: stir the leaves in a hot wok at the right temperature and pace so they neither burn nor come out under-roasted. A successful batch is rewarded with boxed tea leaves.",
+      "ja": "龍棲村の茶葉を使ったミニゲームのひとつ、釜炒り。熱い釜の中で温度とタイミングを見ながら茶葉を混ぜ、焦がさず、炒り不足にもならないように仕上げます。成功すると箱入りの茶葉がもらえます。",
+      "ko": "Longqi Village의 차 미니게임 중 하나인 솥 덖기다. 뜨거운 솥 안에서 온도와 속도를 맞춰 찻잎을 저으며 타지도, 덜 익지도 않게 볶는다. 성공하면 상자에 담긴 찻잎을 보상으로 받는다.",
+      "de": "Teeröstung in der Pfanne in Longqi Village, eines der Tee-Minispiele: Die Blätter bei richtiger Temperatur und im passenden Tempo im heißen Wok rühren, damit sie weder verbrennen noch zu roh bleiben. Eine gelungene Charge wird mit Teeblättern in der Schachtel belohnt.",
+      "fr": "Torréfaction du thé à la poêle à Longqi Village, l’un des mini-jeux du thé : remuer les feuilles dans un wok chaud à la bonne température et au bon rythme pour qu’elles ne brûlent pas et ne restent pas sous-torréfiées. Une fournée réussie est récompensée par des feuilles de thé en boîte.",
+      "es": "Tostado de té en sartén en la aldea Longqi, uno de los minijuegos del té: remover las hojas en un wok caliente a la temperatura y el ritmo adecuados para que no se quemen ni queden poco tostadas. Una tanda lograda se premia con hojas de té en caja.",
+      "pt-BR": "Torra de chá na panela na vila Longqi, um dos minijogos do chá: mexer as folhas em um wok quente na temperatura e no ritmo certos para que não queimem nem fiquem mal torradas. Uma fornada bem-sucedida rende folhas de chá embaladas.",
+      "zh-Hant": "龍棲村的茶葉小遊戲之一「炒茶」：在熱鍋中掌握溫度與節奏翻炒茶葉，避免炒焦或炒得不夠透；成功完成後可獲得盒裝茶葉作為獎勵。"
+    },
+    {
+      "en": "Food",
+      "ja": "フード",
+      "ko": "음식",
+      "de": "Essen",
+      "fr": "Gastronomie",
+      "es": "Comida",
+      "pt-BR": "Comida",
+      "zh-Hant": "美食"
+    },
+    {
+      "en": "Chestnut roasting",
+      "ja": "栗の焙煎",
+      "ko": "군밤 굽기",
+      "de": "Maronenrösten",
+      "fr": "Torréfaction des châtaignes",
+      "es": "Tostado de castañas",
+      "pt-BR": "Assar castanhas",
+      "zh-Hant": "糖炒栗子"
+    },
+    {
+      "en": "Roasting chestnuts in a wide iron wok filled with black sand; the clip shows a timed stirring minigame with a slow-to-fast heat gauge. Recorded as a street snack activity; stall location and price are not confirmed.",
+      "ja": "黒い砂を敷き詰めた大きな鉄釜で栗を炒る屋台。ゆっくり→速くの火加減ゲージを見ながら混ぜるタイム制ミニゲームが確認できます。街の軽食として記録していますが、場所や価格は未確認です。",
+      "ko": "검은 모래를 채운 커다란 무쇠 솥에 밤을 볶는 노점이다. 느림→빠름 화력 게이지를 보며 저어야 하는 제한 시간 미니게임이 확인된다. 도시 간식으로 기록하지만 위치와 가격은 확인되지 않았다.",
+      "de": "Maronen in einem großen Eisenwok voller schwarzem Sand rösten; der Clip zeigt ein zeitbasiertes Rühr-Minispiel mit einer Skala von langsam bis schnell. Als städtischer Snack erfasst; Standort und Preis sind nicht bestätigt.",
+      "fr": "Des châtaignes grillées dans un grand wok en fer rempli de sable noir ; l’extrait montre un mini-jeu de remuage chronométré avec une jauge du lent au rapide. Notées comme snack de rue ; lieu et prix ne sont pas confirmés.",
+      "es": "Castañas asadas en un gran wok de hierro lleno de arena negra; el clip muestra un minijuego cronometrado de remover con un medidor de lento a rápido. Registradas como aperitivo callejero; lugar y precio no se confirman.",
+      "pt-BR": "Castanhas assadas em um grande wok de ferro cheio de areia preta; o clipe mostra um minijogo cronometrado de mexer com um medidor de lento a rápido. Registradas como lanche de rua; local e preço não são confirmados.",
+      "zh-Hant": "在填滿黑砂的大鐵鍋裡翻炒栗子，畫面中是有時間限制、需依「慢→快」火候條攪拌的小遊戲；這裡將它記為街頭小吃活動，攤位位置與價格尚未確認。"
+    },
+    {
+      "en": "Dice poker",
+      "ja": "ダイス・ポーカー",
+      "ko": "주사위 포커",
+      "de": "Würfelpoker",
+      "fr": "Poker aux dés",
+      "es": "Póquer de dados",
+      "pt-BR": "Pôquer de dados",
+      "zh-Hant": "骰子"
+    },
+    {
+      "en": "A five-dice table game played against an NPC opponent at a tavern table. Mark dice, reroll the rest and build poker-style hands such as a pair, two pair, three of a kind or five of a kind; the clip shows a Pair vs Pair round with reroll, mark and checkout prompts. Rules and rewards beyond the demo are not confirmed.",
+      "ja": "酒場の卓でNPCと遊ぶ5個のサイコロを使ったゲーム。残すサイコロを選んで残りを振り直し、ペアやスリーカード、ファイブカードなどの役を狙います。映像では Pair vs Pair の対戦と、振り直し・マーク・チェックアウトの表示が確認できます。体験版以外のルールや報酬は未確認です。",
+      "ko": "선술집 테이블에서 NPC와 즐기는 주사위 5개 게임이다. 남길 주사위를 표시하고 나머지를 다시 굴려 페어, 투 페어, 트리플, 파이브 카드 같은 족보를 노린다. 영상에는 Pair vs Pair 대전과 리롤·마크·체크아웃 안내가 확인된다. 체험판 외의 규칙과 보상은 확인되지 않았다.",
+      "de": "Ein Tischspiel mit fünf Würfeln gegen einen NPC am Wirtshaustisch. Würfel markieren, die übrigen neu werfen und Pokerblätter wie Paar, Zwei Paare, Drilling oder Fünfling sammeln; der Clip zeigt eine Pair-vs-Pair-Runde mit Hinweisen für Neuwurf, Markieren und Auszahlen. Regeln und Belohnungen über die Demo hinaus sind nicht bestätigt.",
+      "fr": "Un jeu de table à cinq dés contre un PNJ dans une taverne. Marquez les dés à garder, relancez les autres et visez des combinaisons de poker comme la paire, la double paire, le brelan ou le quinté ; l’extrait montre une manche Pair vs Pair avec relance, marquage et validation. Règles et récompenses au-delà de la démo ne sont pas confirmées.",
+      "es": "Un juego de mesa con cinco dados contra un PNJ en una taberna. Marca los dados que quieres guardar, vuelve a lanzar el resto y busca combinaciones de póker como pareja, doble pareja, trío o repóker; el clip muestra una ronda Pair vs Pair con indicaciones de relanzar, marcar y cobrar. No se confirman reglas ni recompensas más allá de la demo.",
+      "pt-BR": "Um jogo de mesa com cinco dados contra um NPC em uma taverna. Marque os dados para guardar, role os restantes de novo e forme combinações de pôquer como par, dois pares, trinca ou cinco iguais; o clipe mostra uma rodada Pair vs Pair com avisos de rolar de novo, marcar e finalizar. Regras e recompensas além da demo não são confirmadas.",
+      "zh-Hant": "在酒館桌上與 NPC 對戰的五顆骰子小遊戲：標記要保留的骰子、重擲其餘骰子，湊出對子、兩對、三條或五條等撲克牌型；畫面可見 Pair VS Pair 對局，以及重擲、標記與結算提示。試玩之外的規則與獎勵尚未確認。"
+    },
+    {
+      "en": "Martial arts",
+      "ja": "武術",
+      "ko": "무술",
+      "de": "Kampfkunst",
+      "fr": "Arts martiaux",
+      "es": "Artes marciales",
+      "pt-BR": "Artes marciais",
+      "zh-Hant": "武術"
+    },
+    {
+      "en": "Iron palm training",
+      "ja": "鉄砂掌",
+      "ko": "철사장",
+      "de": "Eisenhand-Training",
+      "fr": "Entraînement de paume de fer",
+      "es": "Entrenamiento de palma de hierro",
+      "pt-BR": "Treino de palma de ferro",
+      "zh-Hant": "鐵砂掌"
+    },
+    {
+      "en": "A martial-arts training minigame in Chongxiao: drive both hands into a wok of heated iron sand and hit the L2/R2 prompts while watching the heat gauge. It belongs to the region’s hidden-master training; exact stat effects are not published.",
+      "ja": "重霄で体験できる武術トレーニングのミニゲーム。加熱した鉄砂を入れた大鍋に両手を入れ、火加減ゲージを見ながらL2／R2の合図に合わせて動かします。重霄の隠れた師匠たちの修行の一つですが、具体的なステータス効果は公開されていません。",
+      "ko": "중소에서 즐기는 무술 훈련용 미니게임이다. 뜨겁게 달군 쇠모래가 담긴 큰 솥에 양손을 넣고, 화력 게이지를 보며 L2/R2 입력에 맞춰 손을 움직인다. 숨은 고수들의 수련 중 하나지만 구체적인 능력치 효과는 공개되지 않았다.",
+      "de": "Ein Kampfkunst-Trainingsminispiel in Chongxiao: Beide Hände in einen Wok mit erhitztem Eisensand tauchen und die L2/R2-Aufforderungen im Blick auf die Hitzeskala ausführen. Es gehört zur Ausbildung bei verborgenen Meistern der Region; genaue Werteffekte sind nicht veröffentlicht.",
+      "fr": "Un mini-jeu d’entraînement aux arts martiaux à Chongxiao : plonger les deux mains dans un wok de sable de fer chauffé et suivre les invites L2/R2 en surveillant la jauge de chaleur. Il fait partie de la formation auprès des maîtres cachés de la région ; les effets précis sur les statistiques ne sont pas publiés.",
+      "es": "Un minijuego de entrenamiento de artes marciales en Chongxiao: meter ambas manos en un wok de arena de hierro caliente y responder a las indicaciones L2/R2 vigilando el medidor de calor. Forma parte del entrenamiento con maestros ocultos de la región; los efectos exactos en las estadísticas no se publican.",
+      "pt-BR": "Um minijogo de treino de artes marciais em Chongxiao: mergulhar as duas mãos em um wok de areia de ferro aquecida e acertar os comandos L2/R2 enquanto acompanha o medidor de calor. Faz parte do treino com mestres ocultos da região; os efeitos exatos nos atributos não são divulgados.",
+      "zh-Hant": "在重霄進行的武術訓練小遊戲：把雙手插入裝滿灼熱鐵砂的大鍋，盯著火候條並依 L2／R2 提示行動；這是當地隱世名師傳功的一部分，但實際的屬性效果尚未公布。"
+    },
+    {
+      "en": "Wok stir-fry",
+      "ja": "炒め物",
+      "ko": "웍 볶음 요리",
+      "de": "Wok-Braten",
+      "fr": "Sauté au wok",
+      "es": "Salteado al wok",
+      "pt-BR": "Refogado na wok",
+      "zh-Hant": "炒菜"
+    },
+    {
+      "en": "The Blazing Toss wok minigame: toss shrimp and other ingredients over a high flame, balance salt, sugar, MSG, chili powder, vinegar and soy sauce against the Sweet, Savory, Sour, Umami and Spicy flavor axes, and keep the heat in range. Shown with Longqi Shrimp; recipe unlocks and rewards are not listed.",
+      "ja": "炎を上げる中華鍋のミニゲーム「Blazing Toss」。エビなどの具材を炒めながら、塩・砂糖・味の素・唐辛子粉・酢・醤油を「甘味・塩味・酸味・うま味・辛味」の5軸で調整し、火加減を適正に保ちます。Longqi Shrimpの料理が表示されますが、レシピ解放や報酬は示されていません。",
+      "ko": "불꽃이 오르는 웍 미니게임 「Blazing Toss」다. 새우 등의 재료를 볶으면서 소금·설탕·MSG·고춧가루·식초·간장을 단맛·짠맛·신맛·감칠맛·매운맛의 다섯 축에 맞춰 조절하고 화력을 적정 범위로 유지한다. Longqi Shrimp 요리가 표시되지만 레시피 해금과 보상은 나오지 않는다.",
+      "de": "Das Wok-Minispiel „Blazing Toss“: Garnelen und andere Zutaten über hoher Flamme schwenken, Salz, Zucker, MSG, Chilipulver, Essig und Sojasauce an den fünf Achsen süß, herzhaft, sauer, umami und scharf ausbalancieren und die Hitze im richtigen Bereich halten. Gezeigt wird Longqi Shrimp; Rezept-Freischaltungen und Belohnungen sind nicht gelistet.",
+      "fr": "Le mini-jeu de wok Blazing Toss : faire sauter crevettes et autres ingrédients à feu vif, équilibrer sel, sucre, MSG, piment en poudre, vinaigre et sauce soja sur les axes sucré, salé, acide, umami et épicé, et garder la cuisson dans la bonne plage. Le plat Longqi Shrimp est montré ; déblocages de recettes et récompenses ne sont pas listés.",
+      "es": "El minijuego de wok Blazing Toss: saltear gambas y otros ingredientes a fuego alto, equilibrar sal, azúcar, glutamato, chile en polvo, vinagre y salsa de soja en los ejes dulce, salado, ácido, umami y picante, y mantener el calor en el rango adecuado. Se muestra el plato Longqi Shrimp; no se listan recetas ni recompensas.",
+      "pt-BR": "O minijogo de wok Blazing Toss: saltear camarões e outros ingredientes em fogo alto, equilibrar sal, açúcar, MSG, pimenta em pó, vinagre e molho de soja nos eixos doce, salgado, ácido, umami e picante, e manter o calor na faixa certa. O prato Longqi Shrimp aparece; receitas e recompensas não são listadas.",
+      "zh-Hant": "鐵鍋火焰小遊戲「Blazing Toss」：大火翻炒蝦仁等食材，用鹽、糖、味精、辣椒粉、醋與醬油調整甜、鹹、酸、鮮、辣五個風味軸，同時把火候維持在合適區間；畫面示範的是龍棲蝦仁，解鎖食譜與獎勵未列出。"
+    },
+    {
+      "en": "Hopscotch",
+      "ja": "けんけんぱ",
+      "ko": "사방치기",
+      "de": "Himmel und Hölle",
+      "fr": "Marelle",
+      "es": "Rayuela",
+      "pt-BR": "Amarelinha",
+      "zh-Hant": "跳房子"
+    },
+    {
+      "en": "Chalk hopscotch squares painted along a Nova City alley; move down the numbered grid with Leap and Jump prompts. The clip shows the route challenge only; scoring and rewards are not listed.",
+      "ja": "新啓の路地に描かれたチョークのけんけんぱ。数字のマスをLeapとJumpの操作で進んでいきます。映像ではルート挑戦のみが確認でき、採点や報酬は示されていません。",
+      "ko": "신계 골목에 분필로 그려진 사방치기다. 숫자가 적힌 칸을 Leap와 Jump 조작으로 따라가며 이동한다. 영상에서는 경로 도전만 확인되며 점수와 보상은 나오지 않는다.",
+      "de": "Mit Kreide auf eine Gasse in Nova City gemalte Himmel-und-Hölle-Felder; bewege dich mit Leap- und Jump-Eingaben über das nummerierte Raster. Der Clip zeigt nur die Streckenaufgabe; Wertung und Belohnungen sind nicht gelistet.",
+      "fr": "Une marelle à la craie tracée dans une ruelle de Nova City ; avancez sur les cases numérotées avec les commandes Leap et Jump. L’extrait ne montre que le parcours ; notation et récompenses ne sont pas listées.",
+      "es": "Una rayuela dibujada con tiza en un callejón de Nova City; avanza por las casillas numeradas con las indicaciones Leap y Jump. El clip solo muestra el recorrido; no se listan puntuación ni recompensas.",
+      "pt-BR": "Uma amarelinha desenhada a giz em um beco de Nova City; avance pelas casas numeradas com os comandos Leap e Jump. O clipe mostra apenas o percurso; pontuação e recompensas não são listadas.",
+      "zh-Hant": "畫在新啟巷弄地面的粉筆跳房子，需依 Leap／Jump 提示踩著數字格前進；畫面只展示路線挑戰，計分與獎勵未列出。"
+    },
+    {
+      "en": "Location",
+      "ja": "場所",
+      "ko": "위치",
+      "de": "Ort",
+      "fr": "Lieu",
+      "es": "Lugar",
+      "pt-BR": "Local",
+      "zh-Hant": "位置"
+    },
+    {
+      "en": "Entry",
+      "ja": "記録",
+      "ko": "기록",
+      "de": "Eintrag",
+      "fr": "Fiche",
+      "es": "Ficha",
+      "pt-BR": "Registro",
+      "zh-Hant": "條目"
+    },
+    {
+      "en": "—",
+      "ja": "—",
+      "ko": "—",
+      "de": "—",
+      "fr": "—",
+      "es": "—",
+      "pt-BR": "—",
+      "zh-Hant": "—"
+    },
+    {
+      "en": "Filter by area",
+      "ja": "エリアで絞り込み",
+      "ko": "지역별 필터",
+      "de": "Nach Gebiet filtern",
+      "fr": "Filtrer par zone",
+      "es": "Filtrar por zona",
+      "pt-BR": "Filtrar por área",
+      "zh-Hant": "依地區篩選"
+    }
+  ]
+}

@@ -93,7 +93,7 @@ export default {
 
   'overview-trailer.html': {
     seoTitle: 'ANANTA 최신 게임플레이 트레일러 해설: 여성 캡틴, 직업, 전투',
-    metaDescription: '2026년 12월 8일 공개된 약 8분 분량의 ANANTA 게임플레이 영상을 정리했습니다. 여성 캡틴 Zhaozhao, Taffy 배달, Richie 경찰 활동, Seymour 지원과 PS5 예약 정보.',
+    metaDescription: '2026년 12월 8일 공개된 약 8분 분량의 ANANTA 게임플레이 영상을 정리했습니다. 여성 캡틴 Zhaozhao, 타피 배달, 리키 경찰 활동, 세이머 지원과 PS5 예약 정보.',
     h1: 'ANANTA 개요 트레일러에서 확인된 직업, 전투, 캡틴 정보',
     lede: '2026년 12월의 약 8분 게임플레이 영상을 공식 정보와 매체 보도를 구분해 해설합니다.',
     updatedLabel: '공개: 2026-12-08 · 가이드 업데이트: 2026-12-17',
@@ -113,20 +113,20 @@ export default {
 <p>PS5 예약 시작과 상하이 오프라인 테스트 모집도 같은 시기에 이뤄졌지만, 글로벌 출시일은 <strong>2027년 1월 15일</strong>로 유지됐고 글로벌 베타나 연기 발표는 없었습니다.</p>
 <div class="tblwrap"><table class="dt"><thead><tr><th>주제</th><th>영상 내용</th><th>상태</th></tr></thead><tbody>
 <tr><td><b>여성 캡틴</b></td><td>Zhaozhao가 남성 캡틴 Chenxiu와 함께 등장합니다.</td><td>PlayStation.Blog와 공식 자료에서 확인.</td></tr>
-<tr><td><b>직업 활동</b></td><td>Taffy의 배달, Richie의 검문·체포, Seymour의 감시·해킹 지원.</td><td>공식 게임플레이에서 묘사.</td></tr>
+<tr><td><b>직업 활동</b></td><td>타피의 배달, 리키의 검문·체포, 세이머의 감시·해킹 지원.</td><td>공식 게임플레이에서 묘사.</td></tr>
 <tr><td><b>전투</b></td><td>무술, 캐릭터 전환, 주변 오브젝트 활용.</td><td>수치와 해금 조건은 정식 버전 확인 필요.</td></tr>
 <tr><td><b>PS5</b></td><td>사전 예약과 추가 팩이 제공되었습니다.</td><td>가격과 구성은 지역 PlayStation Store에서 확인.</td></tr>
 </tbody></table></div>
 
 <h2 id="captains">Chenxiu와 Zhaozhao의 공통점과 차이</h2>
-<p>PlayStation.Blog는 남녀 캡틴을 <strong>Chenxiu와 Zhaozhao</strong>로 소개했습니다. 두 인물은 반혼돈국(ACD)의 새로운 캡틴으로 신계에 도착해 약해진 조직을 재건한다는 같은 줄거리 축을 공유합니다.</p>
+<p>PlayStation.Blog는 남녀 캡틴을 <strong>Chenxiu와 Zhaozhao</strong>로 소개했습니다. 두 인물은 혼돈대책국(A.C.D.)의 새로운 캡틴으로 신계에 도착해 약해진 조직을 재건한다는 같은 줄거리 축을 공유합니다.</p>
 <p>일부 매체는 외형 전환 시 재사용 대기시간 UI가 보였다고 보도했습니다. 다만 전투 스킬이나 전용 스토리 경로가 완전히 다르다고 공식 확정된 것은 아니므로, 현재는 외형과 일부 연출의 차이로 보는 것이 안전합니다. <a href="../characters/captain-female.html">여성 캡틴 페이지</a>와 <a href="../characters/captain.html">캡틴 종합 페이지</a>도 참고하세요.</p>
 
 <h2 id="activities">직업은 캐릭터 능력과 연결됩니다</h2>
 <ul>
-<li><strong>Taffy:</strong> 애용하는 바이크로 Cat Express 배달을 수행하고 배달 경력과 관련 이야기가 전개됩니다.</li>
-<li><strong>Richie:</strong> NPC 신원 확인, 대상 수색, 체포 등 경찰 활동을 진행합니다.</li>
-<li><strong>Seymour:</strong> 감시 카메라와 정보 시스템 접근으로 임무를 지원합니다.</li>
+<li><strong>타피:</strong> 애용하는 바이크로 Cat Express 배달을 수행하고 배달 경력과 관련 이야기가 전개됩니다.</li>
+<li><strong>리키:</strong> NPC 신원 확인, 대상 수색, 체포 등 경찰 활동을 진행합니다.</li>
+<li><strong>세이머:</strong> 감시 카메라와 정보 시스템 접근으로 임무를 지원합니다.</li>
 </ul>
 <p>이 활동은 단순한 미니게임 모음이 아니라 각 캐릭터의 직업 생활을 조작한다는 ANANTA의 기본 전제와 연결됩니다. 자세한 시스템은 <a href="../guides/gameplay-systems.html">게임 시스템 해설</a>을 참고하세요.</p>
 
@@ -159,7 +159,7 @@ export default {
       { q: '개요 트레일러는 언제 공개되었나요?', a: '2026년 12월 8일 약 8분 분량의 영상이 공개되었습니다. PlayStation.Blog 글은 지역에 따라 12월 7일자입니다.' },
       { q: '여성 캡틴 이름은 무엇인가요?', a: 'Zhaozhao입니다. 기존에 공개된 남성 캡틴은 Chenxiu입니다.' },
       { q: '남녀 캡틴을 전환할 수 있나요?', a: '일부 매체는 외형 전환과 재사용 대기시간 UI를 보았다고 보도했습니다. 정확한 규칙과 성능 차이는 정식 버전에서 확인해야 합니다.' },
-      { q: '어떤 직업이 소개되었나요?', a: 'Taffy의 배달, Richie의 경찰 활동, Seymour의 감시 및 정보 지원이 묘사되었습니다.' },
+      { q: '어떤 직업이 소개되었나요?', a: '타피의 배달, 리키의 경찰 활동, 세이머의 감시 및 정보 지원이 묘사되었습니다.' },
       { q: '베타나 연기가 발표되었나요?', a: '아니요. 글로벌 출시일은 2027년 1월 15일로 유지되며 상하이 한정 오프라인 테스트가 글로벌 베타를 대체하지 않습니다.' }
     ]
   },

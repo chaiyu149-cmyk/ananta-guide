@@ -158,7 +158,7 @@ const ENTRIES = [
       en: 'The intelligent assistant of the Anti-Chaos Directorate. She responds to every request and can be consulted about any problem. After the Directorate was disbanded, however, many records were lost, which sometimes makes her seem not very bright……',
       'zh-Hant': '混厄對策局的智能助手，有求必應，遇到任何問題，都可以向她求助。但對策局解散後，大量資料隨之遺失，讓她有時顯得不太聰明……',
       ja: '混厄対策局の智能アシスタント。頼めば何でも応え、どんな問題でも相談できる。だが対策局の解散後に多くの資料が失われ、ときどきあまり賢く見えないことも……',
-      ko: '혼돈 대책국의 지능형 어시스턴트. 요청에는 모두 응답하며 어떤 문제든 상담할 수 있다. 하지만 대책국 해산 후 많은 자료가 유실되어, 가끔은 그다지 똑똑해 보이지 않기도 한다……',
+      ko: '혼돈대책국의 지능형 어시스턴트. 요청에는 모두 응답하며 어떤 문제든 상담할 수 있다. 하지만 대책국 해산 후 많은 자료가 유실되어, 가끔은 그다지 똑똑해 보이지 않기도 한다……',
       de: 'Die intelligente Assistentin des Anti-Chaos Directorate. Sie erfüllt jede Bitte und ist bei allen Problemen ansprechbar. Nach der Auflösung der Behörde gingen jedoch viele Daten verloren, weshalb sie manchmal nicht sehr klug wirkt ……',
       fr: 'L’assistante intelligente de l’Anti-Chaos Directorate. Elle répond à toutes les demandes et peut être consultée pour le moindre problème. Après la dissolution de l’organisation, de nombreuses archives ont disparu, ce qui la rend parfois moins brillante……',
       es: 'La asistente inteligente de la Anti-Chaos Directorate. Responde a todas las peticiones y puede ayudar con cualquier problema. Tras la disolución de la dirección, sin embargo, se perdieron muchos datos, lo que a veces la hace parecer poco inteligente……',

@@ -166,5 +166,11 @@ window.ANANTA_TOOLS_I18N = {
   "db.weapons.desc": "Schusswaffen, Nahkampfausrüstung und Kampfausrüstung.",
   "nav.toolsHub": "Alle Tools",
   "nav.squadBuilder": "Squad Builder",
-  "nav.evidenceBoard": "Charakter-Evidenzboard"
+  "nav.evidenceBoard": "Charakter-Evidenzboard",
+  "nav.locations": "Schauplätze",
+  "nav.jobs": "Jobs und Berufe",
+  "nav.items": "Gegenstände und Materialien",
+  "nav.activities": "Aktivitäten und Minispiele",
+  "nav.residents": "Bewohner und NPCs",
+  "nav.quests": "Quests und Job-Szenen"
 };

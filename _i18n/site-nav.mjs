@@ -43,6 +43,12 @@ export function buildSiteNav(t = {}, prefix = '') {
     characters: t['nav.characters'] || 'Characters & Factions',
     vehicles: t['nav.vehicles'] || 'Vehicles',
     weapons: t['nav.weapons'] || 'Weapons',
+    locations: t['nav.locations'] || 'Locations',
+    jobs: t['nav.jobs'] || 'Jobs and professions',
+    items: t['nav.items'] || 'Items and materials',
+    activities: t['nav.activities'] || 'Activities and minigames',
+    residents: t['nav.residents'] || 'Residents and NPCs',
+    quests: t['nav.quests'] || 'Quests and job scenes',
     squad: t['nav.squadBuilder'] || t['hub.squad.title'] || 'Squad Builder',
     evidence: t['nav.evidenceBoard'] || t['hub.tier.title'] || 'Character Evidence Board'
   };
@@ -52,7 +58,13 @@ export function buildSiteNav(t = {}, prefix = '') {
       ${navMenu(p, 'navDatabase', 'database.html', labels.database, labels.database, [
         ['characters.html', labels.characters],
         ['vehicles.html', labels.vehicles],
-        ['weapons.html', labels.weapons]
+        ['weapons.html', labels.weapons],
+        ['locations.html', labels.locations],
+        ['jobs.html', labels.jobs],
+        ['items.html', labels.items],
+        ['activities.html', labels.activities],
+        ['residents.html', labels.residents],
+        ['quests.html', labels.quests]
       ])}
       ${navMenu(p, 'navTools', 'tools.html', labels.tools, labels.tools, [
         ['map.html', labels.map],

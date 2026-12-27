@@ -113,7 +113,13 @@
     "db.weapons.desc": "Firearms, melee gear and combat equipment.",
     "nav.toolsHub": "All Tools",
     "nav.squadBuilder": "Squad Builder",
-    "nav.evidenceBoard": "Character Evidence Board"
+    "nav.evidenceBoard": "Character Evidence Board",
+    "nav.locations": "Locations",
+    "nav.jobs": "Jobs and professions",
+    "nav.items": "Items and materials",
+    "nav.activities": "Activities and minigames",
+    "nav.residents": "Residents and NPCs",
+    "nav.quests": "Quests and job scenes"
   },
   "ja": {
     "meta.title": "ANANTAツール — スクワッドビルダーとプレイヤー向けユーティリティ",
@@ -229,7 +235,13 @@
     "db.weapons.desc": "銃器、近接装備、戦闘用装備。",
     "nav.toolsHub": "ツール一覧",
     "nav.squadBuilder": "スクワッドビルダー",
-    "nav.evidenceBoard": "キャラクター証拠ボード"
+    "nav.evidenceBoard": "キャラクター証拠ボード",
+    "nav.locations": "ロケーション",
+    "nav.jobs": "仕事・職業",
+    "nav.items": "アイテム・素材",
+    "nav.activities": "アクティビティ・ミニゲーム",
+    "nav.residents": "住民・NPC",
+    "nav.quests": "クエスト・仕事シーン"
   },
   "ko": {
     "meta.title": "ANANTA 도구 — 스쿼드 빌더와 플레이어 유틸리티",
@@ -345,7 +357,13 @@
     "db.weapons.desc": "총기, 근접 장비와 전투 장비.",
     "nav.toolsHub": "전체 도구",
     "nav.squadBuilder": "분대 빌더",
-    "nav.evidenceBoard": "캐릭터 증거 보드"
+    "nav.evidenceBoard": "캐릭터 증거 보드",
+    "nav.locations": "지역",
+    "nav.jobs": "직업",
+    "nav.items": "아이템과 재료",
+    "nav.activities": "활동과 미니게임",
+    "nav.residents": "주민과 NPC",
+    "nav.quests": "퀘스트와 직업 장면"
   },
   "de": {
     "meta.title": "ANANTA Tools — Squad Builder und Spieler-Werkzeuge",
@@ -461,7 +479,13 @@
     "db.weapons.desc": "Schusswaffen, Nahkampfausrüstung und Kampfausrüstung.",
     "nav.toolsHub": "Alle Tools",
     "nav.squadBuilder": "Squad Builder",
-    "nav.evidenceBoard": "Charakter-Evidenzboard"
+    "nav.evidenceBoard": "Charakter-Evidenzboard",
+    "nav.locations": "Schauplätze",
+    "nav.jobs": "Jobs und Berufe",
+    "nav.items": "Gegenstände und Materialien",
+    "nav.activities": "Aktivitäten und Minispiele",
+    "nav.residents": "Bewohner und NPCs",
+    "nav.quests": "Quests und Job-Szenen"
   },
   "fr": {
     "meta.title": "Outils ANANTA — Créateur d'escouade et utilitaires",
@@ -577,7 +601,13 @@
     "db.weapons.desc": "Armes à feu, équipement de mêlée et matériel de combat.",
     "nav.toolsHub": "Tous les outils",
     "nav.squadBuilder": "Squad Builder",
-    "nav.evidenceBoard": "Tableau de preuves"
+    "nav.evidenceBoard": "Tableau de preuves",
+    "nav.locations": "Lieux",
+    "nav.jobs": "Métiers",
+    "nav.items": "Objets et matériaux",
+    "nav.activities": "Activités et mini-jeux",
+    "nav.residents": "Résidents et PNJ",
+    "nav.quests": "Quêtes et scènes de métier"
   },
   "es": {
     "meta.title": "Herramientas de ANANTA — Creador de escuadras y utilidades",
@@ -693,7 +723,13 @@
     "db.weapons.desc": "Armas de fuego, equipo cuerpo a cuerpo y material de combate.",
     "nav.toolsHub": "Todas las herramientas",
     "nav.squadBuilder": "Squad Builder",
-    "nav.evidenceBoard": "Tablero de evidencia"
+    "nav.evidenceBoard": "Tablero de evidencia",
+    "nav.locations": "Lugares",
+    "nav.jobs": "Trabajos",
+    "nav.items": "Objetos y materiales",
+    "nav.activities": "Actividades y minijuegos",
+    "nav.residents": "Residentes y PNJ",
+    "nav.quests": "Misiones y escenas de trabajo"
   },
   "pt-BR": {
     "meta.title": "Ferramentas de ANANTA — Montador de esquadrão e utilitários",
@@ -809,7 +845,13 @@
     "db.weapons.desc": "Armas de fogo, equipamentos de combate corpo a corpo e equipamentos.",
     "nav.toolsHub": "Todas as ferramentas",
     "nav.squadBuilder": "Squad Builder",
-    "nav.evidenceBoard": "Quadro de evidências"
+    "nav.evidenceBoard": "Quadro de evidências",
+    "nav.locations": "Locais",
+    "nav.jobs": "Empregos",
+    "nav.items": "Itens e materiais",
+    "nav.activities": "Atividades e minijogos",
+    "nav.residents": "Moradores e NPCs",
+    "nav.quests": "Missões e cenas de emprego"
   },
   "zh-Hant": {
     "meta.title": "ANANTA 工具中心 — 配隊建構器與玩家實用工具",
@@ -925,6 +967,12 @@
     "db.weapons.desc": "槍械、近戰裝備與戰鬥裝備。",
     "nav.toolsHub": "所有工具",
     "nav.squadBuilder": "配隊模擬器",
-    "nav.evidenceBoard": "角色證據排行"
+    "nav.evidenceBoard": "角色證據排行",
+    "nav.locations": "地點",
+    "nav.jobs": "工作與職業",
+    "nav.items": "物品與材料",
+    "nav.activities": "活動與小遊戲",
+    "nav.residents": "居民與 NPC",
+    "nav.quests": "任務與工作場景"
   }
 }

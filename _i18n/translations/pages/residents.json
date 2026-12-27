@@ -1,0 +1,543 @@
+{
+  "source": "residents.html",
+  "meta": {
+    "en": {
+      "title": "ANANTA Residents and NPCs — ANANTA Guide Hub",
+      "description": "Five recognizable faces from the official city and Chongxiao tours, tagged by district.",
+      "ogTitle": "ANANTA Residents and NPCs",
+      "ogDescription": "Five recognizable faces from the official city and Chongxiao tours, tagged by district.",
+      "headline": "Residents and NPCs"
+    },
+    "ja": {
+      "title": "ANANTA 住民・NPC — ANANTA Guide Hub",
+      "description": "公式の都市ツアーと重霄ツアーで見分けられる5人を地区別に整理。カードを開くと見た目の目印、関連地区、関連ページを確認できます。名前のない役割に架空の氏名は付けません。",
+      "ogTitle": "ANANTA 住民・NPC",
+      "ogDescription": "公式の都市ツアーと重霄ツアーで見分けられる5人を地区別に整理。カードを開くと見た目の目印、関連地区、関連ページを確認できます。名前のない役割に架空の氏名は付けません。",
+      "headline": "住民・NPC"
+    },
+    "ko": {
+      "title": "ANANTA 주민과 NPC — ANANTA Guide Hub",
+      "description": "공식 도시 투어와 중소 투어에서 알아볼 수 있는 다섯 명을 구역별로 정리했습니다. 카드를 열면 외형 특징, 연결 구역, 관련 페이지를 볼 수 있으며 이름 없는 역할에 가짜 성명을 붙이지 않습니다.",
+      "ogTitle": "ANANTA 주민과 NPC",
+      "ogDescription": "공식 도시 투어와 중소 투어에서 알아볼 수 있는 다섯 명을 구역별로 정리했습니다. 카드를 열면 외형 특징, 연결 구역, 관련 페이지를 볼 수 있으며 이름 없는 역할에 가짜 성명을 붙이지 않습니다.",
+      "headline": "주민과 NPC"
+    },
+    "de": {
+      "title": "ANANTA Bewohner und NPCs — ANANTA Guide Hub",
+      "description": "Fünf erkennbare Gesichter aus den offiziellen Stadt- und Chongxiao-Touren, nach Bezirk sortiert.",
+      "ogTitle": "ANANTA Bewohner und NPCs",
+      "ogDescription": "Fünf erkennbare Gesichter aus den offiziellen Stadt- und Chongxiao-Touren, nach Bezirk sortiert.",
+      "headline": "Bewohner und NPCs"
+    },
+    "fr": {
+      "title": "ANANTA Résidents et PNJ — ANANTA Guide Hub",
+      "description": "Cinq visages reconnaissables des visites officielles de la ville et de Chongxiao, classés par quartier.",
+      "ogTitle": "ANANTA Résidents et PNJ",
+      "ogDescription": "Cinq visages reconnaissables des visites officielles de la ville et de Chongxiao, classés par quartier.",
+      "headline": "Résidents et PNJ"
+    },
+    "es": {
+      "title": "ANANTA Residentes y PNJ — ANANTA Guide Hub",
+      "description": "Cinco rostros reconocibles de los recorridos oficiales de la ciudad y de Chongxiao, agrupados por distrito.",
+      "ogTitle": "ANANTA Residentes y PNJ",
+      "ogDescription": "Cinco rostros reconocibles de los recorridos oficiales de la ciudad y de Chongxiao, agrupados por distrito.",
+      "headline": "Residentes y PNJ"
+    },
+    "pt-BR": {
+      "title": "ANANTA Moradores e NPCs — ANANTA Guide Hub",
+      "description": "Cinco rostos reconhecíveis dos tours oficiais da cidade e de Chongxiao, agrupados por distrito.",
+      "ogTitle": "ANANTA Moradores e NPCs",
+      "ogDescription": "Cinco rostos reconhecíveis dos tours oficiais da cidade e de Chongxiao, agrupados por distrito.",
+      "headline": "Moradores e NPCs"
+    },
+    "zh-Hant": {
+      "title": "ANANTA 居民與 NPC — ANANTA Guide Hub",
+      "description": "官方城市導覽與重霄導覽中可辨認的五位居民，依行政區分類；點開可查看外觀特徵、關聯地區與相關頁面，未命名的角色不會被加上虛構全名。",
+      "ogTitle": "ANANTA 居民與 NPC",
+      "ogDescription": "官方城市導覽與重霄導覽中可辨認的五位居民，依行政區分類；點開可查看外觀特徵、關聯地區與相關頁面，未命名的角色不會被加上虛構全名。",
+      "headline": "居民與 NPC"
+    }
+  },
+  "rows": [
+    {
+      "en": "City-life database",
+      "ja": "都市生活データベース",
+      "ko": "도시 생활 데이터베이스",
+      "de": "Stadtleben-Datenbank",
+      "fr": "Base de données urbaine",
+      "es": "Base de datos de la ciudad",
+      "pt-BR": "Banco de dados da cidade",
+      "zh-Hant": "城市生活資料庫"
+    },
+    {
+      "en": "Browse records",
+      "ja": "記録を見る",
+      "ko": "기록 보기",
+      "de": "Einträge durchsuchen",
+      "fr": "Parcourir les fiches",
+      "es": "Explorar registros",
+      "pt-BR": "Explorar registros",
+      "zh-Hant": "瀏覽條目"
+    },
+    {
+      "en": "How to read these records",
+      "ja": "この記録の読み方",
+      "ko": "기록 읽는 법",
+      "de": "So sind die Einträge zu lesen",
+      "fr": "Comment lire ces fiches",
+      "es": "Cómo leer estos registros",
+      "pt-BR": "Como ler estes registros",
+      "zh-Hant": "如何閱讀這些記錄"
+    },
+    {
+      "en": "Official profiles, store listings, trailers and playable-demo observations are kept separate. A linked guide carries the fuller source notes; names, rewards, schedules or mechanics not shown in available materials are not filled in from other games.",
+      "ja": "公式プロフィール、ストア情報、トレイラー、プレイアブルデモの観察を分けています。リンク先ガイドに詳しい出典があり、未公開の名前・報酬・日程・仕組みを他作品から補うことはしません。",
+      "ko": "공식 프로필, 스토어 정보, 트레일러, 체험 버전 관찰을 구분합니다. 연결된 가이드에 자세한 출처가 있으며, 공개되지 않은 이름·보상·일정·방식을 다른 게임에서 가져와 채우지 않습니다.",
+      "de": "Offizielle Profile, Shop-Einträge, Trailer und Demo-Beobachtungen werden getrennt. Verlinkte Guides enthalten die Quellen; nicht gezeigte Namen, Belohnungen, Termine oder Mechaniken werden nicht aus anderen Spielen ergänzt.",
+      "fr": "Profils officiels, fiches boutique, bandes-annonces et observations de démo sont séparés. Les guides liés portent les sources ; les noms, récompenses, calendriers ou mécaniques non montrés ne sont pas complétés par d’autres jeux.",
+      "es": "Se separan perfiles oficiales, fichas de tienda, tráilers y observaciones de demos. Las guías enlazadas incluyen las fuentes; las recompensas, horarios o mecánicas no mostrados no se rellenan con otros juegos.",
+      "pt-BR": "Perfis oficiais, listas de lojas, trailers e observações de demos são separados. Os guias vinculados trazem as fontes; nomes, recompensas, horários ou mecânicas não exibidos não são preenchidos com outros jogos.",
+      "zh-Hant": "官方檔案、商店頁面、預告片與試玩觀察會分開記錄。完整來源放在連結攻略中；未展示的名稱、獎勵、時程或機制不會用其他遊戲內容補齊。"
+    },
+    {
+      "en": "Database",
+      "ja": "データベース",
+      "ko": "데이터베이스",
+      "de": "Datenbank",
+      "fr": "Base de données",
+      "es": "Base de datos",
+      "pt-BR": "Banco de dados",
+      "zh-Hant": "資料庫"
+    },
+    {
+      "en": "Related pages",
+      "ja": "関連ページ",
+      "ko": "관련 페이지",
+      "de": "Verwandte Seiten",
+      "fr": "Pages liées",
+      "es": "Páginas relacionadas",
+      "pt-BR": "Páginas relacionadas",
+      "zh-Hant": "相關頁面"
+    },
+    {
+      "en": "Search entries",
+      "ja": "エントリーを検索",
+      "ko": "항목 검색",
+      "de": "Einträge durchsuchen",
+      "fr": "Rechercher une fiche",
+      "es": "Buscar fichas",
+      "pt-BR": "Pesquisar registros",
+      "zh-Hant": "搜尋條目"
+    },
+    {
+      "en": "All",
+      "ja": "すべて",
+      "ko": "전체",
+      "de": "Alle",
+      "fr": "Tous",
+      "es": "Todos",
+      "pt-BR": "Todos",
+      "zh-Hant": "全部"
+    },
+    {
+      "en": "View details",
+      "ja": "詳細を見る",
+      "ko": "자세히 보기",
+      "de": "Details ansehen",
+      "fr": "Voir les détails",
+      "es": "Ver detalles",
+      "pt-BR": "Ver detalhes",
+      "zh-Hant": "查看詳情"
+    },
+    {
+      "en": "Close",
+      "ja": "閉じる",
+      "ko": "닫기",
+      "de": "Schließen",
+      "fr": "Fermer",
+      "es": "Cerrar",
+      "pt-BR": "Fechar",
+      "zh-Hant": "關閉"
+    },
+    {
+      "en": "No entries match this search.",
+      "ja": "条件に一致する項目はありません。",
+      "ko": "조건에 맞는 항목이 없습니다.",
+      "de": "Keine Einträge passen zu dieser Suche.",
+      "fr": "Aucune fiche ne correspond à cette recherche.",
+      "es": "Ninguna ficha coincide con esta búsqueda.",
+      "pt-BR": "Nenhum registro corresponde a esta pesquisa.",
+      "zh-Hant": "沒有符合這項搜尋的條目。"
+    },
+    {
+      "en": "Show more",
+      "ja": "もっと見る",
+      "ko": "더 보기",
+      "de": "Mehr anzeigen",
+      "fr": "Afficher plus",
+      "es": "Mostrar más",
+      "pt-BR": "Mostrar mais",
+      "zh-Hant": "顯示更多"
+    },
+    {
+      "en": "Filter by type",
+      "ja": "種類で絞り込み",
+      "ko": "유형별 필터",
+      "de": "Nach Typ filtern",
+      "fr": "Filtrer par type",
+      "es": "Filtrar por tipo",
+      "pt-BR": "Filtrar por tipo",
+      "zh-Hant": "依類型篩選"
+    },
+    {
+      "en": "Entry details",
+      "ja": "項目の詳細",
+      "ko": "항목 상세",
+      "de": "Eintragsdetails",
+      "fr": "Détails de la fiche",
+      "es": "Detalles de la ficha",
+      "pt-BR": "Detalhes do registro",
+      "zh-Hant": "條目詳情"
+    },
+    {
+      "en": "Locations",
+      "ja": "ロケーション",
+      "ko": "지역",
+      "de": "Schauplätze",
+      "fr": "Lieux",
+      "es": "Lugares",
+      "pt-BR": "Locais",
+      "zh-Hant": "地點"
+    },
+    {
+      "en": "Jobs and professions",
+      "ja": "仕事・職業",
+      "ko": "직업",
+      "de": "Jobs und Berufe",
+      "fr": "Métiers",
+      "es": "Trabajos",
+      "pt-BR": "Empregos",
+      "zh-Hant": "工作與職業"
+    },
+    {
+      "en": "Items and materials",
+      "ja": "アイテム・素材",
+      "ko": "아이템과 재료",
+      "de": "Gegenstände und Materialien",
+      "fr": "Objets et matériaux",
+      "es": "Objetos y materiales",
+      "pt-BR": "Itens e materiais",
+      "zh-Hant": "物品與材料"
+    },
+    {
+      "en": "Activities and minigames",
+      "ja": "アクティビティ・ミニゲーム",
+      "ko": "활동과 미니게임",
+      "de": "Aktivitäten und Minispiele",
+      "fr": "Activités et mini-jeux",
+      "es": "Actividades y minijuegos",
+      "pt-BR": "Atividades e minijogos",
+      "zh-Hant": "活動與小遊戲"
+    },
+    {
+      "en": "Residents and NPCs",
+      "ja": "住民・NPC",
+      "ko": "주민과 NPC",
+      "de": "Bewohner und NPCs",
+      "fr": "Résidents et PNJ",
+      "es": "Residentes y PNJ",
+      "pt-BR": "Moradores e NPCs",
+      "zh-Hant": "居民與 NPC"
+    },
+    {
+      "en": "Quests and job scenes",
+      "ja": "クエスト・仕事シーン",
+      "ko": "퀘스트와 직업 장면",
+      "de": "Quests und Job-Szenen",
+      "fr": "Quêtes et scènes de métier",
+      "es": "Misiones y escenas de trabajo",
+      "pt-BR": "Missões e cenas de emprego",
+      "zh-Hant": "任務與工作場景"
+    },
+    {
+      "en": "Five recognizable faces from the official city and Chongxiao tours, tagged by district. Open a resident to see what to look for, the linked district and related pages; unnamed roles are not given invented full names.",
+      "ja": "公式の都市ツアーと重霄ツアーで見分けられる5人を地区別に整理。カードを開くと見た目の目印、関連地区、関連ページを確認できます。名前のない役割に架空の氏名は付けません。",
+      "ko": "공식 도시 투어와 중소 투어에서 알아볼 수 있는 다섯 명을 구역별로 정리했습니다. 카드를 열면 외형 특징, 연결 구역, 관련 페이지를 볼 수 있으며 이름 없는 역할에 가짜 성명을 붙이지 않습니다.",
+      "de": "Fünf erkennbare Gesichter aus den offiziellen Stadt- und Chongxiao-Touren, nach Bezirk sortiert. Öffne einen Bewohner für Erkennungsmerkmale, zugehörigen Bezirk und verwandte Seiten; unbenannte Rollen erhalten keine erfundenen Namen.",
+      "fr": "Cinq visages reconnaissables des visites officielles de la ville et de Chongxiao, classés par quartier. Ouvrez une fiche pour le signe distinctif, le quartier lié et les pages liées ; les rôles sans nom ne reçoivent pas de nom inventé.",
+      "es": "Cinco rostros reconocibles de los recorridos oficiales de la ciudad y de Chongxiao, agrupados por distrito. Abre una ficha para ver rasgos visibles, distrito vinculado y páginas relacionadas; a los papeles sin nombre no se les inventa nombre.",
+      "pt-BR": "Cinco rostos reconhecíveis dos tours oficiais da cidade e de Chongxiao, agrupados por distrito. Abra um morador para ver características, distrito vinculado e páginas relacionadas; papéis sem nome não recebem nomes inventados.",
+      "zh-Hant": "官方城市導覽與重霄導覽中可辨認的五位居民，依行政區分類；點開可查看外觀特徵、關聯地區與相關頁面，未命名的角色不會被加上虛構全名。"
+    },
+    {
+      "en": "Downtown",
+      "ja": "ダウンタウン",
+      "ko": "Downtown",
+      "de": "Downtown",
+      "fr": "Centre-ville",
+      "es": "Centro",
+      "pt-BR": "Centro",
+      "zh-Hant": "城中區"
+    },
+    {
+      "en": "Victor",
+      "ja": "Victor",
+      "ko": "Victor",
+      "de": "Victor",
+      "fr": "Victor",
+      "es": "Victor",
+      "pt-BR": "Victor",
+      "zh-Hant": "維克多"
+    },
+    {
+      "en": "A would-be hero who works the Downtown tour in a blue suit, red cape and eye mask. He waves and cheers passers-by on; only the costume and cheering role are shown, with no dedicated quest or reward.",
+      "ja": "青いスーツ、赤マント、アイマスクでダウンタウンのツアーを盛り上げる“ヒーロー気取り”の人物。道行く人に声をかけて応援する姿だけが確認でき、専用クエストや報酬は示されていません。",
+      "ko": "파란 슈트와 빨간 망토, 눈가면을 갖춰 입고 Downtown 투어에서 분위기를 띄우는 영웅 지망생이다. 지나가는 사람들을 응원하는 모습만 확인되며 전용 퀘스트나 보상은 공개되지 않았습니다.",
+      "de": "Ein Möchtegern-Held, der die Downtown-Tour in blauem Anzug, rotem Umhang und Augenmaske bereichert. Er winkt und feuert Passanten an; belegt sind nur Kostüm und Rolle, weder eigene Quest noch Belohnung.",
+      "fr": "Un apprenti héros qui anime la visite de Downtown en costume bleu, cape rouge et masque. Il salue et encourage les passants ; seuls le costume et ce rôle sont montrés, sans quête ni récompense dédiée.",
+      "es": "Un aspirante a héroe que anima el recorrido de Downtown con traje azul, capa roja y antifaz. Saluda y anima a los transeúntes; solo se muestran el disfraz y esa función, sin misión ni recompensa propia.",
+      "pt-BR": "Um aspirante a herói que anima o tour de Downtown com traje azul, capa vermelha e máscara. Ele acena e incentiva quem passa; só o figurino e essa função aparecem, sem missão ou recompensa exclusiva.",
+      "zh-Hant": "維克多穿著藍色英雄服、紅披風與眼罩，在城中區導覽路線上向路人揮手打氣。畫面只確認他的服裝與應援角色，沒有專屬任務或獎勵。"
+    },
+    {
+      "en": "Nova City",
+      "ja": "新啓",
+      "ko": "신계",
+      "de": "Nova City",
+      "fr": "Nova City",
+      "es": "Nova City",
+      "pt-BR": "Nova City",
+      "zh-Hant": "新啟"
+    },
+    {
+      "en": "Look for",
+      "ja": "見た目の目印",
+      "ko": "외형 특징",
+      "de": "Erkennungsmerkmal",
+      "fr": "Signe distinctif",
+      "es": "Rasgo visible",
+      "pt-BR": "Característica",
+      "zh-Hant": "外觀特徵"
+    },
+    {
+      "en": "Blue suit, red cape, eye mask",
+      "ja": "青いスーツ・赤マント・アイマスク",
+      "ko": "파란 슈트, 빨간 망토, 눈가면",
+      "de": "Blauer Anzug, roter Umhang, Augenmaske",
+      "fr": "Costume bleu, cape rouge, masque",
+      "es": "Traje azul, capa roja, antifaz",
+      "pt-BR": "Traje azul, capa vermelha, máscara",
+      "zh-Hant": "藍色英雄服、紅披風、眼罩"
+    },
+    {
+      "en": "Linked area",
+      "ja": "関連エリア",
+      "ko": "연결 지역",
+      "de": "Zugehöriges Gebiet",
+      "fr": "Zone liée",
+      "es": "Zona vinculada",
+      "pt-BR": "Área vinculada",
+      "zh-Hant": "關聯區域"
+    },
+    {
+      "en": "Captain",
+      "ja": "キャプテン",
+      "ko": "캡틴",
+      "de": "Captain",
+      "fr": "Capitaine",
+      "es": "Capitán",
+      "pt-BR": "Capitão",
+      "zh-Hant": "隊長"
+    },
+    {
+      "en": "Frank Forker",
+      "ja": "Frank Forker",
+      "ko": "Frank Forker",
+      "de": "Frank Forker",
+      "fr": "Frank Forker",
+      "es": "Frank Forker",
+      "pt-BR": "Frank Forker",
+      "zh-Hant": "弗蘭克·福克"
+    },
+    {
+      "en": "A walking hot-dog mascot who pitches Rodriguez hot dogs near Downtown's food trucks and shopfronts. The costume and sales patter identify the brand, but who owns the business and what the menu includes are left open.",
+      "ja": "ダウンタウンのフードトラックや店先でRodriguezのホットドッグを売り込む、歩くホットドッグのマスコット。着ぐるみと口上からブランドは分かるものの、経営者やメニューの中身は明かされていません。",
+      "ko": "Downtown의 푸드트럭과 상점 앞에서 Rodriguez 핫도그를 홍보하는 움직이는 핫도그 마스코트다. 코스튬과 판매 멘트로 브랜드는 알 수 있지만 실제 운영 주체와 전체 메뉴는 밝혀지지 않았습니다.",
+      "de": "Ein wandelndes Hotdog-Maskottchen, das vor Foodtrucks und Läden in Downtown für Rodriguez-Hotdogs wirbt. Kostüm und Verkaufsspruch zeigen die Marke; Inhaber und vollständiges Menü bleiben offen.",
+      "fr": "Une mascotte hot-dog ambulante qui vante les hot-dogs Rodriguez devant les food-trucks et boutiques de Downtown. Le costume et le boniment trahissent la marque, sans confirmer le propriétaire ni le menu.",
+      "es": "Una mascota hot-dog andante que promociona los perritos de Rodriguez junto a los food trucks y escaparates de Downtown. El disfraz y el pregón identifican la marca, pero no al dueño ni al menú completo.",
+      "pt-BR": "Um mascote de cachorro-quente ambulante que anuncia os hot dogs Rodriguez perto dos food trucks e vitrines de Downtown. O figurino e o discurso identificam a marca, mas dono e cardápio completo seguem em aberto.",
+      "zh-Hant": "在城中區餐車與店面前叫賣 Rodriguez 熱狗的移動人偶。香腸裝與叫賣台詞點出品牌，但店鋪經營者與菜單內容仍未確認。"
+    },
+    {
+      "en": "Sausage costume and sales pitch",
+      "ja": "ソーセージの着ぐるみと売り込み",
+      "ko": "소시지 코스튬과 판매 멘트",
+      "de": "Wurstkostüm und Verkaufsspruch",
+      "fr": "Costume de saucisse et boniment",
+      "es": "Disfraz de salchicha y pregón",
+      "pt-BR": "Fantasia de salsicha e propaganda",
+      "zh-Hant": "香腸裝與叫賣"
+    },
+    {
+      "en": "Veluxity Zone",
+      "ja": "夕速区",
+      "ko": "Veluxity Zone",
+      "de": "Veluxity Zone",
+      "fr": "Veluxity Zone",
+      "es": "Veluxity Zone",
+      "pt-BR": "Veluxity Zone",
+      "zh-Hant": "夕速區"
+    },
+    {
+      "en": "Arms",
+      "ja": "Arms",
+      "ko": "Arms",
+      "de": "Arms",
+      "fr": "Arms",
+      "es": "Arms",
+      "pt-BR": "Arms",
+      "zh-Hant": "阿姆斯"
+    },
+    {
+      "en": "A merchant from the Veluxity tour who keeps his cap pulled low and answers with a running joke about selling his own hands. His stock and prices have not been shown in any footage.",
+      "ja": "キャップを深くかぶり、自分の手を売るという冗談を繰り返すVeluxityツアーの商人。品揃えや価格は映像で示されていません。",
+      "ko": "모자를 깊게 눌러쓰고 자신의 손을 판다는 농담을 반복하는 Veluxity 투어의 상인이다. 상품 목록과 가격은 아직 어떤 영상에도 나오지 않았습니다.",
+      "de": "Ein Händler aus der Veluxity-Tour, der die Kappe tief trägt und mit einem Dauerwitz über den Verkauf seiner eigenen Hände antwortet. Sortiment und Preise sind nicht gezeigt.",
+      "fr": "Un marchand de la visite de Veluxity, casquette vissée bas et blague récurrente sur la vente de ses propres mains. Son stock et ses prix n’ont pas été montrés.",
+      "es": "Un comerciante del recorrido de Veluxity que lleva la gorra bien calada y responde con el chiste recurrente de vender sus propias manos. No se ha mostrado su inventario ni sus precios.",
+      "pt-BR": "Um comerciante do tour de Veluxity que usa o boné bem baixo e responde com a piada recorrente de vender as próprias mãos. Estoque e preços ainda não apareceram em nenhuma filmagem.",
+      "zh-Hant": "帽簷壓低的夕速區商人，總愛用「把自己的手賣掉」的冷面玩笑回應。他的商品與價格至今沒有在畫面中出現。"
+    },
+    {
+      "en": "Low cap and hand-selling joke",
+      "ja": "深いキャップと「手を売る」冗談",
+      "ko": "낮은 모자와 손을 판다는 농담",
+      "de": "Tiefe Kappe und Handverkauf-Witz",
+      "fr": "Casquette basse et blague des mains",
+      "es": "Gorra baja y chiste de las manos",
+      "pt-BR": "Boné baixo e piada das mãos",
+      "zh-Hant": "低帽簷與賣手玩笑"
+    },
+    {
+      "en": "Faction handbook",
+      "ja": "勢力手冊",
+      "ko": "세력 핸드북",
+      "de": "Fraktionshandbuch",
+      "fr": "Manuel des factions",
+      "es": "Manual de facciones",
+      "pt-BR": "Manual de facções",
+      "zh-Hant": "勢力手冊"
+    },
+    {
+      "en": "Weilan Lake",
+      "ja": "未瀾湖",
+      "ko": "Weilan Lake",
+      "de": "Weilan Lake",
+      "fr": "Weilan Lake",
+      "es": "Weilan Lake",
+      "pt-BR": "Weilan Lake",
+      "zh-Hant": "未瀾湖"
+    },
+    {
+      "en": "Broadcast Goose",
+      "ja": "Broadcast Goose",
+      "ko": "Broadcast Goose",
+      "de": "Broadcast Goose",
+      "fr": "Broadcast Goose",
+      "es": "Broadcast Goose",
+      "pt-BR": "Broadcast Goose",
+      "zh-Hant": "廣播鵝"
+    },
+    {
+      "en": "A goose with a loudspeaker that announces snack deals for Joy Cart Market across the Weilan Lake tour. Follow the call to spot the market connection; no stall list, prices or interaction reward are shown.",
+      "ja": "拡声器を携えたガチョウで、未瀾湖ツアーでJoy Cart Marketの軽食セールを告げる。呼び声をたどると市場とのつながりが分かるが、屋台一覧・価格・交流報酬は示されていない。",
+      "ko": "확성기를 든 거위로, Weilan Lake 투어에서 Joy Cart Market의 간식 할인을 알린다. 소리를 따라가면 시장과의 연결을 알 수 있지만 노점 목록, 가격, 상호작용 보상은 나오지 않는다.",
+      "de": "Eine Gans mit Megafon, die auf der Weilan-See-Tour Snack-Angebote für den Joy Cart Market ausruft. Folge dem Ruf, um die Verbindung zum Markt zu erkennen; Standliste, Preise oder Belohnung sind nicht gezeigt.",
+      "fr": "Une oie munie d’un mégaphone qui annonce les promos snacks du Joy Cart Market pendant la visite du lac Weilan. Suivez l’appel pour repérer le lien avec le marché ; liste des étals, prix et récompense ne sont pas montrés.",
+      "es": "Una oca con megáfono que anuncia ofertas de aperitivos del Joy Cart Market durante el recorrido del lago Weilan. Sigue la llamada para detectar el vínculo con el mercado; no se muestran puestos, precios ni recompensa.",
+      "pt-BR": "Um ganso com megafone que anuncia promoções de lanches do Joy Cart Market no tour do lago Weilan. Siga o chamado para perceber a ligação com o mercado; barracas, preços e recompensa não são mostrados.",
+      "zh-Hant": "帶著擴音器的鵝，在未瀾湖導覽中以叫賣聲宣傳 Joy Cart 市集的點心優惠。循著聲音能找到與市集的關聯，但攤位清單、價格與互動獎勵都沒有公開。"
+    },
+    {
+      "en": "Chongxiao &amp; Lingyun",
+      "ja": "重霄・凌雲",
+      "ko": "중소·능운",
+      "de": "Chongxiao &amp; Lingyun",
+      "fr": "Chongxiao &amp; Lingyun",
+      "es": "Chongxiao &amp; Lingyun",
+      "pt-BR": "Chongxiao &amp; Lingyun",
+      "zh-Hant": "重霄與凌雲"
+    },
+    {
+      "en": "Loudspeaker and red cap",
+      "ja": "拡声器と赤い帽子",
+      "ko": "확성기와 빨간 모자",
+      "de": "Megafon und rote Kappe",
+      "fr": "Mégaphone et casquette rouge",
+      "es": "Megáfono y gorra roja",
+      "pt-BR": "Megafone e boné vermelho",
+      "zh-Hant": "擴音器與紅帽"
+    },
+    {
+      "en": "Longqi Village",
+      "ja": "龍棲村",
+      "ko": "Longqi Village",
+      "de": "Longqi Village",
+      "fr": "Longqi Village",
+      "es": "Longqi Village",
+      "pt-BR": "Longqi Village",
+      "zh-Hant": "龍棲村"
+    },
+    {
+      "en": "Tie Shan",
+      "ja": "Tie Shan",
+      "ko": "Tie Shan",
+      "de": "Tie Shan",
+      "fr": "Tie Shan",
+      "es": "Tie Shan",
+      "pt-BR": "Tie Shan",
+      "zh-Hant": "鐵山"
+    },
+    {
+      "en": "A metallic figure in training clothes, found in the Longqi Village tour, who gives pointers on stance and footwork. He is tied to practice and movement, but the preview does not lay out his lessons.",
+      "ja": "龍棲村ツアーに現れる、修行着をまとった金属質の人物。構えや足運びの助言を与える。稽古と動きに関わることは分かるが、体験版では教えられる内容の詳細は明かされていない。",
+      "ko": "Longqi Village 투어에 등장하는, 수련복 차림의 금속질 인물이다. 자세와 발놀림을 조언한다. 수행과 이동에 연결되지만 체험판은 가르치는 과정의 세부를 밝히지 않는다.",
+      "de": "Eine metallische Figur in Trainingskleidung, die auf der Longqi-Dorf-Tour Haltung und Fußarbeit erklärt. Er ist mit Übung und Bewegung verbunden; die Vorschau nennt keine Details seiner Lektionen.",
+      "fr": "Une silhouette métallique en tenue d’entraînement, rencontrée lors de la visite de Longqi, qui conseille sur les postures et les appuis. Lié à la pratique et au mouvement, il ne détaille pas ses leçons dans l’aperçu.",
+      "es": "Una figura metálica con ropa de entrenamiento que aparece en el recorrido de la aldea Longqi y aconseja sobre posturas y pasos. Está ligado a la práctica y el movimiento, pero la vista previa no detalla sus lecciones.",
+      "pt-BR": "Uma figura metálica com roupa de treino, vista no tour da vila Longqi, que dá dicas de postura e jogo de pés. Está ligado à prática e ao movimento, mas a prévia não detalha suas lições.",
+      "zh-Hant": "身穿練功服的金屬質人物，出現在龍棲村導覽中，會指點架勢與步法。他與習練和移動有關，但試玩內容未說明他究竟能傳授什麼課程。"
+    },
+    {
+      "en": "Metallic figure in training clothes",
+      "ja": "修行着の金属質の人物",
+      "ko": "수련복 차림의 금속질 인물",
+      "de": "Metallische Figur in Trainingskleidung",
+      "fr": "Figure métallique en tenue d’entraînement",
+      "es": "Figura metálica con ropa de entrenamiento",
+      "pt-BR": "Figura metálica com roupa de treino",
+      "zh-Hant": "練功服金屬人物"
+    },
+    {
+      "en": "Gameplay systems",
+      "ja": "ゲームシステム",
+      "ko": "게임 시스템",
+      "de": "Spielsysteme",
+      "fr": "Systèmes de jeu",
+      "es": "Sistemas de juego",
+      "pt-BR": "Sistemas de jogo",
+      "zh-Hant": "戰鬥與系統"
+    },
+    {
+      "en": "Filter by area",
+      "ja": "エリアで絞り込み",
+      "ko": "지역별 필터",
+      "de": "Nach Gebiet filtern",
+      "fr": "Filtrer par zone",
+      "es": "Filtrar por zona",
+      "pt-BR": "Filtrar por área",
+      "zh-Hant": "依地區篩選"
+    }
+  ]
+}

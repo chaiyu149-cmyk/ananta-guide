@@ -165,7 +165,7 @@ export default {
 
     'official-character-roster.html': {
       seoTitle: 'Does ANANTA Have Character Gacha? Unlock and Monetization Explained',
-      metaDescription: 'ANANTA producer Ash said characters are intended to be obtainable outside gacha through story and character-life content. Here is what is confirmed, what monetization may include, and which cast pages are available.',
+      metaDescription: 'ANANTA producer Ash says characters are meant to unlock through story and life content, not only gacha. Here is what is confirmed and which cast pages are available.',
       h1: 'Does ANANTA Have Character Gacha? Unlock Methods and Monetization Explained',
       lede: 'Producer interviews explain why character pulls were removed from the current design, while cosmetics and limited-time content remain the main monetization direction.',
       updatedLabel: 'Guide update 17 Dec 2026 · Interview reporting from Sep 2025',
@@ -541,7 +541,7 @@ export default {
 
 <h2 id="why">為什麼團隊認為抽卡與 ANANTA 衝突</h2>
 <p>Ash 在訪談中提到，ANANTA 的核心是「體驗一名角色的人生」，並希望玩家能自由選擇不同角色、體驗多種生活。Automaton 的英文整理進一步連結到角色故事段落、每名角色在城市中的職業、自由探索，以及在不同角色視角之間切換。</p>
-<p>具體來說，如果 Taffy 的藍貓物流配送、Richie 的警察勤務、Seymour 的監控與資訊支援，以及隊長主線共同構成一張城市模擬網，隨機角色卡池可能打斷「想體驗某種職業生活」的節奏。不過，不使用抽卡不等於所有角色一開始就免費解鎖；仍可能需要完成主線、支線、聲望、好感或陣營任務。</p>
+<p>具體來說，如果塔菲的藍貓物流配送、里希的警察勤務、賽默的監控與資訊支援，以及隊長主線共同構成一張城市模擬網，隨機角色卡池可能打斷「想體驗某種職業生活」的節奏。不過，不使用抽卡不等於所有角色一開始就免費解鎖；仍可能需要完成主線、支線、聲望、好感或陣營任務。</p>
 <p>本站另設<a href="../guides/gacha-monetization.html">抽卡與付費模式指南</a>，會在最終經濟系統與訪談說法不同時更新。</p>
 
 <h2 id="monetization">角色不抽卡，那可能賣什麼？</h2>
@@ -563,10 +563,10 @@ export default {
   <table class="dt">
     <thead><tr><th>角色</th><th>已知定位／展示內容</th><th>指南頁</th></tr></thead>
     <tbody>
-      <tr><td><img src="../assets/captain.webp" alt="" loading="lazy" width="56" height="56"> <b>隊長</b></td><td>反混沌局主線中的核心主角，已展示男性與女性外觀。</td><td><a href="../characters/captain.html">隊長總覽</a> · <a href="../characters/captain-female.html">女性版本</a></td></tr>
-      <tr><td><img src="../assets/taffy.webp" alt="" loading="lazy" width="56" height="56"> <b>Taffy</b></td><td>與藍貓物流和機車配送玩法有關。</td><td><a href="../characters/taffy.html">Taffy 頁面</a></td></tr>
-      <tr><td><img src="../assets/richie.webp" alt="" loading="lazy" width="56" height="56"> <b>Richie</b></td><td>玩法展示中出現巡邏、身分檢查、搜索與逮捕等警察工作。</td><td><a href="../characters/richie.html">Richie 頁面</a></td></tr>
-      <tr><td><img src="../assets/seymour.webp" alt="" loading="lazy" width="56" height="56"> <b>Seymour</b></td><td>任務中提供監控、資訊取得或技術支援。</td><td><a href="../characters/seymour.html">Seymour 頁面</a></td></tr>
+      <tr><td><img src="../assets/captain.webp" alt="" loading="lazy" width="56" height="56"> <b>隊長</b></td><td>混厄對策局主線中的核心主角，已展示男性與女性外觀。</td><td><a href="../characters/captain.html">隊長總覽</a> · <a href="../characters/captain-female.html">女性版本</a></td></tr>
+      <tr><td><img src="../assets/taffy.webp" alt="" loading="lazy" width="56" height="56"> <b>塔菲</b></td><td>與藍貓物流和機車配送玩法有關。</td><td><a href="../characters/taffy.html">塔菲頁面</a></td></tr>
+      <tr><td><img src="../assets/richie.webp" alt="" loading="lazy" width="56" height="56"> <b>里希</b></td><td>玩法展示中出現巡邏、身分檢查、搜索與逮捕等警察工作。</td><td><a href="../characters/richie.html">里希頁面</a></td></tr>
+      <tr><td><img src="../assets/seymour.webp" alt="" loading="lazy" width="56" height="56"> <b>賽默</b></td><td>任務中提供監控、資訊取得或技術支援。</td><td><a href="../characters/seymour.html">賽默頁面</a></td></tr>
     </tbody>
   </table>
 </div>
@@ -628,7 +628,7 @@ export default {
   <table class="dt">
     <thead><tr><th>場景</th><th>官方呈現</th><th>尚未公布的細節</th></tr></thead>
     <tbody>
-      <tr><td><b>Nova（新啟）</b></td><td>較早宣傳素材中的現代濱海都市，包含市中心街道、車流、商店與反混沌局相關故事。</td><td>最終行政區數量、地圖規模與可進入建築。</td></tr>
+      <tr><td><b>Nova（新啟）</b></td><td>較早宣傳素材中的現代濱海都市，包含市中心街道、車流、商店與混厄對策局相關故事。</td><td>最終行政區數量、地圖規模與可進入建築。</td></tr>
       <tr><td><b>Chongxiao（重霄）</b></td><td>2026 年上市周期公開的第二座主要城市，官方描述包含中式風格建築、老城街巷、茶山式環境與舊城區。</td><td>確切分區名稱、解鎖順序與載入邊界。</td></tr>
     </tbody>
   </table>
@@ -649,9 +649,9 @@ export default {
 <h2 id="exploration">城市探索與角色職業相連</h2>
 <p>ANANTA 的城市不只是戰鬥背景。官方玩法展示把探索與角色專屬的日常活動連在一起：</p>
 <ul>
-  <li><strong>配送路線：</strong>Taffy 的機車與藍貓物流工作展示車流穿梭和限時都市任務。</li>
-  <li><strong>警察巡邏：</strong>Richie 的段落包含身分檢查、搜索、追逐與逮捕。</li>
-  <li><strong>監控與駭入：</strong>Seymour 的能力連結攝影機、資訊系統與任務滲透。</li>
+  <li><strong>配送路線：</strong>塔菲的機車與藍貓物流工作展示車流穿梭和限時都市任務。</li>
+  <li><strong>警察巡邏：</strong>里希的段落包含身分檢查、搜索、追逐與逮捕。</li>
+  <li><strong>監控與駭入：</strong>賽默的能力連結攝影機、資訊系統與任務滲透。</li>
   <li><strong>載具與街道移動：</strong>宣傳影片出現汽車、機車等移動方式，但最終載具清單與操作規則仍以上市版本為準。</li>
 </ul>
 <p>這些片段對應的系統可查看<a href="../guides/gameplay-systems.html">玩法系統指南</a>；12 月預告的單篇整理見<a href="overview-trailer.html">總覽預告說明</a>。</p>

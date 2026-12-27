@@ -166,5 +166,11 @@ window.ANANTA_TOOLS_I18N = {
   "db.weapons.desc": "Firearms, melee gear and combat equipment.",
   "nav.toolsHub": "All Tools",
   "nav.squadBuilder": "Squad Builder",
-  "nav.evidenceBoard": "Character Evidence Board"
+  "nav.evidenceBoard": "Character Evidence Board",
+  "nav.locations": "Locations",
+  "nav.jobs": "Jobs and professions",
+  "nav.items": "Items and materials",
+  "nav.activities": "Activities and minigames",
+  "nav.residents": "Residents and NPCs",
+  "nav.quests": "Quests and job scenes"
 };

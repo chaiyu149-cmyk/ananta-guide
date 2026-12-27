@@ -86,7 +86,11 @@
       localMeta || row[1],
       typeLabel(typeKey)
     ].filter(Boolean).join(' ');
-    return score(visibleText, terms, q);
+    var s = score(visibleText, terms, q);
+    if (s >= 0) return s;
+    /* Fall back to hidden synonyms/keywords, ranked below visible matches. */
+    var k = score(row[3] || '', terms, q);
+    return k >= 0 ? k + 80 : -1;
   }
 
   function cleanTargetUrl(target) {

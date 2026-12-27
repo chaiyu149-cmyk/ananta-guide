@@ -1,0 +1,533 @@
+{
+  "source": "jobs.html",
+  "meta": {
+    "en": {
+      "title": "ANANTA Jobs and professions — ANANTA Guide Hub",
+      "description": "The job showcases tied to named characters: patrol checks, courier deliveries, hacker work, cab driving and an early kitchen glimpse.",
+      "ogTitle": "ANANTA Jobs and professions",
+      "ogDescription": "The job showcases tied to named characters: patrol checks, courier deliveries, hacker work, cab driving and an early kitchen glimpse.",
+      "headline": "Jobs and professions"
+    },
+    "ja": {
+      "title": "ANANTA 仕事・職業 — ANANTA Guide Hub",
+      "description": "指名キャラクターと結びつく仕事の実演：巡回、配送、ハッカー、タクシー運転、そして初期の厨房映像。給与表や階級、解放条件はまだ公開されていません。",
+      "ogTitle": "ANANTA 仕事・職業",
+      "ogDescription": "指名キャラクターと結びつく仕事の実演：巡回、配送、ハッカー、タクシー運転、そして初期の厨房映像。給与表や階級、解放条件はまだ公開されていません。",
+      "headline": "仕事・職業"
+    },
+    "ko": {
+      "title": "ANANTA 직업 — ANANTA Guide Hub",
+      "description": "이름 있는 캐릭터와 연결된 직업 시연: 순찰, 배달, 해킹, 택시 운전, 초기 주방 장면. 급여표, 계급, 해금 규칙은 아직 공개되지 않았습니다.",
+      "ogTitle": "ANANTA 직업",
+      "ogDescription": "이름 있는 캐릭터와 연결된 직업 시연: 순찰, 배달, 해킹, 택시 운전, 초기 주방 장면. 급여표, 계급, 해금 규칙은 아직 공개되지 않았습니다.",
+      "headline": "직업"
+    },
+    "de": {
+      "title": "ANANTA Jobs und Berufe — ANANTA Guide Hub",
+      "description": "Die Job-Demos mit benannten Figuren: Streifenkontrolle, Kurierfahrten, Hackerarbeit, Taxifahren und ein früher Küchenblick.",
+      "ogTitle": "ANANTA Jobs und Berufe",
+      "ogDescription": "Die Job-Demos mit benannten Figuren: Streifenkontrolle, Kurierfahrten, Hackerarbeit, Taxifahren und ein früher Küchenblick.",
+      "headline": "Jobs und Berufe"
+    },
+    "fr": {
+      "title": "ANANTA Métiers — ANANTA Guide Hub",
+      "description": "Les démonstrations de métiers liées aux personnages nommés : contrôles, livraisons, piratage, taxi et un aperçu de cuisine.",
+      "ogTitle": "ANANTA Métiers",
+      "ogDescription": "Les démonstrations de métiers liées aux personnages nommés : contrôles, livraisons, piratage, taxi et un aperçu de cuisine.",
+      "headline": "Métiers"
+    },
+    "es": {
+      "title": "ANANTA Trabajos — ANANTA Guide Hub",
+      "description": "Las muestras de oficios ligadas a personajes con nombre: controles, entregas, hackeo, taxi y un vistazo a la cocina.",
+      "ogTitle": "ANANTA Trabajos",
+      "ogDescription": "Las muestras de oficios ligadas a personajes con nombre: controles, entregas, hackeo, taxi y un vistazo a la cocina.",
+      "headline": "Trabajos"
+    },
+    "pt-BR": {
+      "title": "ANANTA Empregos — ANANTA Guide Hub",
+      "description": "As demonstrações de empregos ligadas a personagens nomeados: abordagens, entregas, hacking, táxi e um vislumbre da cozinha.",
+      "ogTitle": "ANANTA Empregos",
+      "ogDescription": "As demonstrações de empregos ligadas a personagens nomeados: abordagens, entregas, hacking, táxi e um vislumbre da cozinha.",
+      "headline": "Empregos"
+    },
+    "zh-Hant": {
+      "title": "ANANTA 工作與職業 — ANANTA Guide Hub",
+      "description": "與具名角色連結的工作展示：巡邏、配送、駭客、計程車駕駛與早期廚房畫面。薪資表、階級與解鎖規則尚未公布。",
+      "ogTitle": "ANANTA 工作與職業",
+      "ogDescription": "與具名角色連結的工作展示：巡邏、配送、駭客、計程車駕駛與早期廚房畫面。薪資表、階級與解鎖規則尚未公布。",
+      "headline": "工作與職業"
+    }
+  },
+  "rows": [
+    {
+      "en": "City-life database",
+      "ja": "都市生活データベース",
+      "ko": "도시 생활 데이터베이스",
+      "de": "Stadtleben-Datenbank",
+      "fr": "Base de données urbaine",
+      "es": "Base de datos de la ciudad",
+      "pt-BR": "Banco de dados da cidade",
+      "zh-Hant": "城市生活資料庫"
+    },
+    {
+      "en": "Browse records",
+      "ja": "記録を見る",
+      "ko": "기록 보기",
+      "de": "Einträge durchsuchen",
+      "fr": "Parcourir les fiches",
+      "es": "Explorar registros",
+      "pt-BR": "Explorar registros",
+      "zh-Hant": "瀏覽條目"
+    },
+    {
+      "en": "How to read these records",
+      "ja": "この記録の読み方",
+      "ko": "기록 읽는 법",
+      "de": "So sind die Einträge zu lesen",
+      "fr": "Comment lire ces fiches",
+      "es": "Cómo leer estos registros",
+      "pt-BR": "Como ler estes registros",
+      "zh-Hant": "如何閱讀這些記錄"
+    },
+    {
+      "en": "Official profiles, store listings, trailers and playable-demo observations are kept separate. A linked guide carries the fuller source notes; names, rewards, schedules or mechanics not shown in available materials are not filled in from other games.",
+      "ja": "公式プロフィール、ストア情報、トレイラー、プレイアブルデモの観察を分けています。リンク先ガイドに詳しい出典があり、未公開の名前・報酬・日程・仕組みを他作品から補うことはしません。",
+      "ko": "공식 프로필, 스토어 정보, 트레일러, 체험 버전 관찰을 구분합니다. 연결된 가이드에 자세한 출처가 있으며, 공개되지 않은 이름·보상·일정·방식을 다른 게임에서 가져와 채우지 않습니다.",
+      "de": "Offizielle Profile, Shop-Einträge, Trailer und Demo-Beobachtungen werden getrennt. Verlinkte Guides enthalten die Quellen; nicht gezeigte Namen, Belohnungen, Termine oder Mechaniken werden nicht aus anderen Spielen ergänzt.",
+      "fr": "Profils officiels, fiches boutique, bandes-annonces et observations de démo sont séparés. Les guides liés portent les sources ; les noms, récompenses, calendriers ou mécaniques non montrés ne sont pas complétés par d’autres jeux.",
+      "es": "Se separan perfiles oficiales, fichas de tienda, tráilers y observaciones de demos. Las guías enlazadas incluyen las fuentes; las recompensas, horarios o mecánicas no mostrados no se rellenan con otros juegos.",
+      "pt-BR": "Perfis oficiais, listas de lojas, trailers e observações de demos são separados. Os guias vinculados trazem as fontes; nomes, recompensas, horários ou mecânicas não exibidos não são preenchidos com outros jogos.",
+      "zh-Hant": "官方檔案、商店頁面、預告片與試玩觀察會分開記錄。完整來源放在連結攻略中；未展示的名稱、獎勵、時程或機制不會用其他遊戲內容補齊。"
+    },
+    {
+      "en": "Database",
+      "ja": "データベース",
+      "ko": "데이터베이스",
+      "de": "Datenbank",
+      "fr": "Base de données",
+      "es": "Base de datos",
+      "pt-BR": "Banco de dados",
+      "zh-Hant": "資料庫"
+    },
+    {
+      "en": "Related pages",
+      "ja": "関連ページ",
+      "ko": "관련 페이지",
+      "de": "Verwandte Seiten",
+      "fr": "Pages liées",
+      "es": "Páginas relacionadas",
+      "pt-BR": "Páginas relacionadas",
+      "zh-Hant": "相關頁面"
+    },
+    {
+      "en": "Search entries",
+      "ja": "エントリーを検索",
+      "ko": "항목 검색",
+      "de": "Einträge durchsuchen",
+      "fr": "Rechercher une fiche",
+      "es": "Buscar fichas",
+      "pt-BR": "Pesquisar registros",
+      "zh-Hant": "搜尋條目"
+    },
+    {
+      "en": "All",
+      "ja": "すべて",
+      "ko": "전체",
+      "de": "Alle",
+      "fr": "Tous",
+      "es": "Todos",
+      "pt-BR": "Todos",
+      "zh-Hant": "全部"
+    },
+    {
+      "en": "View details",
+      "ja": "詳細を見る",
+      "ko": "자세히 보기",
+      "de": "Details ansehen",
+      "fr": "Voir les détails",
+      "es": "Ver detalles",
+      "pt-BR": "Ver detalhes",
+      "zh-Hant": "查看詳情"
+    },
+    {
+      "en": "Close",
+      "ja": "閉じる",
+      "ko": "닫기",
+      "de": "Schließen",
+      "fr": "Fermer",
+      "es": "Cerrar",
+      "pt-BR": "Fechar",
+      "zh-Hant": "關閉"
+    },
+    {
+      "en": "No entries match this search.",
+      "ja": "条件に一致する項目はありません。",
+      "ko": "조건에 맞는 항목이 없습니다.",
+      "de": "Keine Einträge passen zu dieser Suche.",
+      "fr": "Aucune fiche ne correspond à cette recherche.",
+      "es": "Ninguna ficha coincide con esta búsqueda.",
+      "pt-BR": "Nenhum registro corresponde a esta pesquisa.",
+      "zh-Hant": "沒有符合這項搜尋的條目。"
+    },
+    {
+      "en": "Show more",
+      "ja": "もっと見る",
+      "ko": "더 보기",
+      "de": "Mehr anzeigen",
+      "fr": "Afficher plus",
+      "es": "Mostrar más",
+      "pt-BR": "Mostrar mais",
+      "zh-Hant": "顯示更多"
+    },
+    {
+      "en": "Filter by type",
+      "ja": "種類で絞り込み",
+      "ko": "유형별 필터",
+      "de": "Nach Typ filtern",
+      "fr": "Filtrer par type",
+      "es": "Filtrar por tipo",
+      "pt-BR": "Filtrar por tipo",
+      "zh-Hant": "依類型篩選"
+    },
+    {
+      "en": "Entry details",
+      "ja": "項目の詳細",
+      "ko": "항목 상세",
+      "de": "Eintragsdetails",
+      "fr": "Détails de la fiche",
+      "es": "Detalles de la ficha",
+      "pt-BR": "Detalhes do registro",
+      "zh-Hant": "條目詳情"
+    },
+    {
+      "en": "Locations",
+      "ja": "ロケーション",
+      "ko": "지역",
+      "de": "Schauplätze",
+      "fr": "Lieux",
+      "es": "Lugares",
+      "pt-BR": "Locais",
+      "zh-Hant": "地點"
+    },
+    {
+      "en": "Jobs and professions",
+      "ja": "仕事・職業",
+      "ko": "직업",
+      "de": "Jobs und Berufe",
+      "fr": "Métiers",
+      "es": "Trabajos",
+      "pt-BR": "Empregos",
+      "zh-Hant": "工作與職業"
+    },
+    {
+      "en": "Items and materials",
+      "ja": "アイテム・素材",
+      "ko": "아이템과 재료",
+      "de": "Gegenstände und Materialien",
+      "fr": "Objets et matériaux",
+      "es": "Objetos y materiales",
+      "pt-BR": "Itens e materiais",
+      "zh-Hant": "物品與材料"
+    },
+    {
+      "en": "Activities and minigames",
+      "ja": "アクティビティ・ミニゲーム",
+      "ko": "활동과 미니게임",
+      "de": "Aktivitäten und Minispiele",
+      "fr": "Activités et mini-jeux",
+      "es": "Actividades y minijuegos",
+      "pt-BR": "Atividades e minijogos",
+      "zh-Hant": "活動與小遊戲"
+    },
+    {
+      "en": "Residents and NPCs",
+      "ja": "住民・NPC",
+      "ko": "주민과 NPC",
+      "de": "Bewohner und NPCs",
+      "fr": "Résidents et PNJ",
+      "es": "Residentes y PNJ",
+      "pt-BR": "Moradores e NPCs",
+      "zh-Hant": "居民與 NPC"
+    },
+    {
+      "en": "Quests and job scenes",
+      "ja": "クエスト・仕事シーン",
+      "ko": "퀘스트와 직업 장면",
+      "de": "Quests und Job-Szenen",
+      "fr": "Quêtes et scènes de métier",
+      "es": "Misiones y escenas de trabajo",
+      "pt-BR": "Missões e cenas de emprego",
+      "zh-Hant": "任務與工作場景"
+    },
+    {
+      "en": "The job showcases tied to named characters: patrol checks, courier deliveries, hacker work, cab driving and an early kitchen glimpse. Pay tables, ranks and unlock rules have not been published.",
+      "ja": "指名キャラクターと結びつく仕事の実演：巡回、配送、ハッカー、タクシー運転、そして初期の厨房映像。給与表や階級、解放条件はまだ公開されていません。",
+      "ko": "이름 있는 캐릭터와 연결된 직업 시연: 순찰, 배달, 해킹, 택시 운전, 초기 주방 장면. 급여표, 계급, 해금 규칙은 아직 공개되지 않았습니다.",
+      "de": "Die Job-Demos mit benannten Figuren: Streifenkontrolle, Kurierfahrten, Hackerarbeit, Taxifahren und ein früher Küchenblick. Lohntabellen, Ränge und Freischaltregeln sind nicht veröffentlicht.",
+      "fr": "Les démonstrations de métiers liées aux personnages nommés : contrôles, livraisons, piratage, taxi et un aperçu de cuisine. Grilles de paie, grades et déblocages ne sont pas publiés.",
+      "es": "Las muestras de oficios ligadas a personajes con nombre: controles, entregas, hackeo, taxi y un vistazo a la cocina. Tablas de pago, rangos y desbloqueos no se publican.",
+      "pt-BR": "As demonstrações de empregos ligadas a personagens nomeados: abordagens, entregas, hacking, táxi e um vislumbre da cozinha. Tabelas de pagamento, patentes e requisitos não são divulgados.",
+      "zh-Hant": "與具名角色連結的工作展示：巡邏、配送、駭客、計程車駕駛與早期廚房畫面。薪資表、階級與解鎖規則尚未公布。"
+    },
+    {
+      "en": "Investigation",
+      "ja": "捜査",
+      "ko": "수사",
+      "de": "Ermittlung",
+      "fr": "Enquête",
+      "es": "Investigación",
+      "pt-BR": "Investigação",
+      "zh-Hant": "調查"
+    },
+    {
+      "en": "Patrol officer",
+      "ja": "巡回警官",
+      "ko": "순찰 경관",
+      "de": "Streifenpolizist",
+      "fr": "Agent de patrouille",
+      "es": "Agente de patrulla",
+      "pt-BR": "Agente de patrulha",
+      "zh-Hant": "巡邏警官"
+    },
+    {
+      "en": "A city investigation job shown with Richie and Lykaia: officers stop pedestrians for checks and keep order on the street. Pay, ranks and unlock conditions are not published.",
+      "ja": "リキとLykaiaが登場する街の捜査職。歩行者を呼び止めて職務質問をし、街の秩序を保つ姿が確認できます。給与や階級、解放条件は公開されていません。",
+      "ko": "리키와 Lykaia가 등장하는 도시 수사 직업이다. 경관이 보행자를 세워 조회하고 거리 질서를 유지한다. 급여, 계급, 해금 조건은 공개되지 않았다.",
+      "de": "Ein Ermittlungsjob der Stadt mit Richie und Lykaia: Beamte halten Passanten für Kontrollen an und sorgen für Ordnung. Lohn, Ränge und Freischaltbedingungen sind nicht veröffentlicht.",
+      "fr": "Un métier d’enquête urbaine montré avec Richie et Lykaia : les agents contrôlent les passants et maintiennent l’ordre. Salaire, grades et conditions de déblocage ne sont pas publiés.",
+      "es": "Un trabajo de investigación urbana mostrado con Richie y Lykaia: los agentes detienen a peatones para controles y mantienen el orden. Sueldo, rangos y requisitos no se publican.",
+      "pt-BR": "Um emprego de investigação urbana mostrado com Richie e Lykaia: agentes abordam pedestres para verificações e mantêm a ordem na rua. Salário, patentes e requisitos não são divulgados.",
+      "zh-Hant": "與里希（里希）、萊卡婭（Lykaia）一同展示的城市調查工作：警官會攔查路人、維持街頭秩序。薪資、階級與解鎖條件均未公布。"
+    },
+    {
+      "en": "Nova City",
+      "ja": "新啓",
+      "ko": "신계",
+      "de": "Nova City",
+      "fr": "Nova City",
+      "es": "Nova City",
+      "pt-BR": "Nova City",
+      "zh-Hant": "新啟"
+    },
+    {
+      "en": "Characters",
+      "ja": "キャラクター",
+      "ko": "캐릭터",
+      "de": "Charaktere",
+      "fr": "Personnages",
+      "es": "Personajes",
+      "pt-BR": "Personagens",
+      "zh-Hant": "角色"
+    },
+    {
+      "en": "Richie · Lykaia",
+      "ja": "リキ・Lykaia",
+      "ko": "리키 · Lykaia",
+      "de": "Richie · Lykaia",
+      "fr": "Richie · Lykaia",
+      "es": "Richie · Lykaia",
+      "pt-BR": "Richie · Lykaia",
+      "zh-Hant": "里希・萊卡婭"
+    },
+    {
+      "en": "Richie",
+      "ja": "リキ",
+      "ko": "리키",
+      "de": "Richie",
+      "fr": "Richie",
+      "es": "Richie",
+      "pt-BR": "Richie",
+      "zh-Hant": "里希"
+    },
+    {
+      "en": "Lykaia",
+      "ja": "Lykaia",
+      "ko": "Lykaia",
+      "de": "Lykaia",
+      "fr": "Lykaia",
+      "es": "Lykaia",
+      "pt-BR": "Lykaia",
+      "zh-Hant": "萊卡婭"
+    },
+    {
+      "en": "Factions",
+      "ja": "勢力",
+      "ko": "세력",
+      "de": "Fraktionen",
+      "fr": "Factions",
+      "es": "Facciones",
+      "pt-BR": "Facções",
+      "zh-Hant": "勢力"
+    },
+    {
+      "en": "Delivery",
+      "ja": "配送",
+      "ko": "배달",
+      "de": "Lieferung",
+      "fr": "Livraison",
+      "es": "Reparto",
+      "pt-BR": "Entrega",
+      "zh-Hant": "配送"
+    },
+    {
+      "en": "Courier",
+      "ja": "配送員",
+      "ko": "배달원",
+      "de": "Kurier",
+      "fr": "Coursier",
+      "es": "Repartidor",
+      "pt-BR": "Entregador",
+      "zh-Hant": "配送員"
+    },
+    {
+      "en": "A delivery job built around pick-up, hauling and drop-off runs, with Taffy's footage showing parcels handled through city traffic. Route rewards and vehicle requirements are not confirmed.",
+      "ja": "荷物を受け取り、運び、届ける配送の仕事。タフィーの映像では街の交通を縫って荷物を届ける様子が確認できます。ルート報酬や必要車両は未確認です。",
+      "ko": "짐을 받아 나르고 전달하는 배달 직업이다. 타피의 영상에서 도심 교통을 뚫고 소포를 옮기는 모습이 확인된다. 노선 보상과 필요 차량은 확인되지 않았다.",
+      "de": "Ein Lieferjob aus Abholen, Transportieren und Zustellen; Taffys Aufnahmen zeigen Pakete im Stadtverkehr. Routenbelohnungen und Fahrzeuganforderungen sind nicht bestätigt.",
+      "fr": "Un métier de livraison enchaînant prise en charge, transport et dépôt, avec des images de Taffy montrant des colis dans la circulation. Récompenses et véhicules requis ne sont pas confirmés.",
+      "es": "Un trabajo de reparto basado en recoger, cargar y entregar, con imágenes de Taffy manejando paquetes entre el tráfico. Recompensas de ruta y vehículos necesarios no se confirman.",
+      "pt-BR": "Um emprego de entrega baseado em coletar, transportar e entregar, com imagens de Taffy levando pacotes pelo trânsito. Recompensas de rota e veículos exigidos não são confirmados.",
+      "zh-Hant": "以取貨、運送、交付為核心的配送工作，塔菲（塔菲）的畫面展示她在車陣中運送包裹。路線獎勵與車輛需求尚未確認。"
+    },
+    {
+      "en": "Taffy",
+      "ja": "タフィー",
+      "ko": "타피",
+      "de": "Taffy",
+      "fr": "Taffy",
+      "es": "Taffy",
+      "pt-BR": "Taffy",
+      "zh-Hant": "塔菲"
+    },
+    {
+      "en": "Vehicles",
+      "ja": "車両",
+      "ko": "차량",
+      "de": "Fahrzeuge",
+      "fr": "Véhicules",
+      "es": "Vehículos",
+      "pt-BR": "Veículos",
+      "zh-Hant": "載具"
+    },
+    {
+      "en": "Hacker",
+      "ja": "ハッカー",
+      "ko": "해커",
+      "de": "Hacker",
+      "fr": "Pirate informatique",
+      "es": "Hacker",
+      "pt-BR": "Hacker",
+      "zh-Hant": "駭客"
+    },
+    {
+      "en": "A surveillance and signal-tracing job shown with Seymour: read terminals, follow targets and feed data back to the team. How the checks are resolved is not detailed.",
+      "ja": "セモアとともに描かれる監視・信号追跡の仕事。端末を読み、対象を追い、チームへデータを送る流れが確認できます。判定方法の詳細は示されていません。",
+      "ko": "세이머와 함께 그려지는 감시·신호 추적 직업이다. 단말을 읽고 대상을 추적해 팀에 데이터를 넘긴다. 판정 방식의 세부는 공개되지 않았다.",
+      "de": "Ein Überwachungs- und Signalverfolgungsjob mit Seymour: Terminals lesen, Ziele verfolgen und Daten ans Team geben. Wie die Proben aufgelöst werden, ist nicht beschrieben.",
+      "fr": "Un métier de surveillance et de traque de signaux montré avec Seymour : lire des terminaux, suivre des cibles et renvoyer les données à l’équipe. Le mode de résolution n’est pas détaillé.",
+      "es": "Un trabajo de vigilancia y rastreo de señales mostrado con Seymour: leer terminales, seguir objetivos y pasar datos al equipo. No se detalla cómo se resuelven las pruebas.",
+      "pt-BR": "Um emprego de vigilância e rastreamento de sinais mostrado com Seymour: ler terminais, seguir alvos e enviar dados à equipe. Como as checagens são resolvidas não é detalhado.",
+      "zh-Hant": "與賽默（賽默）一同展示的監控與訊號追蹤工作：讀取終端、追蹤目標、把資料回傳給團隊。實際判定方式沒有詳細說明。"
+    },
+    {
+      "en": "Seymour",
+      "ja": "セモア",
+      "ko": "세이머",
+      "de": "Seymour",
+      "fr": "Seymour",
+      "es": "Seymour",
+      "pt-BR": "Seymour",
+      "zh-Hant": "賽默"
+    },
+    {
+      "en": "Driving",
+      "ja": "運転",
+      "ko": "운전",
+      "de": "Fahren",
+      "fr": "Conduite",
+      "es": "Conducción",
+      "pt-BR": "Direção",
+      "zh-Hant": "駕駛"
+    },
+    {
+      "en": "Cab driver",
+      "ja": "タクシー運転手",
+      "ko": "택시 기사",
+      "de": "Taxifahrer",
+      "fr": "Chauffeur de taxi",
+      "es": "Taxista",
+      "pt-BR": "Motorista de táxi",
+      "zh-Hant": "計程車司機"
+    },
+    {
+      "en": "A driving job linked to Bai Jing: pick up fares and drive them through Nova City traffic for a calmer change from street races. Fare rules and vehicle requirements are not listed.",
+      "ja": "Bai Jingと結びつく運転の仕事。乗客を拾って新啓の交通の中を送り届ける、ストリートレースとはまた違う落ち着いた走りができます。運賃規定や必要車両は示されていません。",
+      "ko": "Bai Jing과 연결된 운전 직업이다. 손님을 태워 신계 교통 속을 달리며 스트리트 레이스와는 다른 차분한 운전을 한다. 요금 규칙과 필요 차량은 나오지 않는다.",
+      "de": "Ein Fahrjob rund um Bai Jing: Fahrgäste aufnehmen und durch den Verkehr von Nova City kutschieren – ruhiger als Straßenrennen. Tarifregeln und Fahrzeuganforderungen fehlen.",
+      "fr": "Un métier de conduite lié à Bai Jing : prendre des clients et les conduire dans la circulation de Nova City, plus calme que les courses de rue. Tarifs et véhicules requis ne sont pas listés.",
+      "es": "Un trabajo de conducción vinculado a Bai Jing: recoger pasajeros y llevarlos por el tráfico de Nova City, más tranquilo que las carreras. No se listan tarifas ni vehículos necesarios.",
+      "pt-BR": "Um emprego de motorista ligado a Bai Jing: pegar passageiros e levá-los pelo trânsito de Nova City, mais tranquilo que as corridas. Tarifas e veículos exigidos não são listados.",
+      "zh-Hant": "與白璟（Bai Jing）連結的駕駛工作：接載乘客、穿梭新啟車陣，比街頭賽車輕鬆許多。計費規則與車輛需求未列出。"
+    },
+    {
+      "en": "Bai Jing",
+      "ja": "Bai Jing",
+      "ko": "Bai Jing",
+      "de": "Bai Jing",
+      "fr": "Bai Jing",
+      "es": "Bai Jing",
+      "pt-BR": "Bai Jing",
+      "zh-Hant": "白璟"
+    },
+    {
+      "en": "Food service",
+      "ja": "調理",
+      "ko": "조리",
+      "de": "Gastronomie",
+      "fr": "Restauration",
+      "es": "Cocina",
+      "pt-BR": "Culinária",
+      "zh-Hant": "餐飲服務"
+    },
+    {
+      "en": "Chef",
+      "ja": "シェフ",
+      "ko": "셰프",
+      "de": "Koch",
+      "fr": "Chef cuisinier",
+      "es": "Cocinero",
+      "pt-BR": "Cozinheiro",
+      "zh-Hant": "廚師"
+    },
+    {
+      "en": "Kitchen work glimpsed in early footage: prepare food at a counter and serve hungry customers. The cook's identity and the full job details remain unconfirmed.",
+      "ja": "初期映像で垣間見える厨房の仕事。カウンターで料理を作り、お腹をすかせた客に提供します。料理人の正体や仕事の全容は未確認です。",
+      "ko": "초기 영상에서 엿보이는 주방 직업이다. 카운터에서 음식을 만들어 배고픈 손님에게 제공한다. 요리사의 정체와 직업의 전체 내용은 확인되지 않았다.",
+      "de": "Küchenarbeit aus frühem Material: am Tresen Essen zubereiten und hungrige Gäste bedienen. Identität der Köchin oder des Kochs und alle Details bleiben unbestätigt.",
+      "fr": "Un travail de cuisine entrevu dans les premières images : préparer des plats au comptoir et servir des clients affamés. L’identité du cuisinier et les détails complets restent à confirmer.",
+      "es": "Trabajo de cocina visto en imágenes tempranas: preparar comida en la barra y servir a clientes hambrientos. La identidad del cocinero y los detalles completos no se confirman.",
+      "pt-BR": "Trabalho de cozinha visto em imagens iniciais: preparar comida no balcão e servir clientes famintos. A identidade do cozinheiro e todos os detalhes não são confirmados.",
+      "zh-Hant": "早期畫面中驚鴻一瞥的廚房工作：在櫃檯備餐並端給飢腸轆轆的客人。廚師身分與工作完整內容尚未確認。"
+    },
+    {
+      "en": "—",
+      "ja": "—",
+      "ko": "—",
+      "de": "—",
+      "fr": "—",
+      "es": "—",
+      "pt-BR": "—",
+      "zh-Hant": "—"
+    },
+    {
+      "en": "Beginner’s guide",
+      "ja": "初心者ガイド",
+      "ko": "초보자 가이드",
+      "de": "Einsteiger-Guide",
+      "fr": "Guide du débutant",
+      "es": "Guía para principiantes",
+      "pt-BR": "Guia para iniciantes",
+      "zh-Hant": "新手指南"
+    }
+  ]
+}

@@ -116,10 +116,10 @@ export default {
 
 <h2 id="cast">가이드의 기존 캐릭터 페이지</h2>
 <div class="tblwrap"><table class="dt"><thead><tr><th>캐릭터</th><th>공식 영상의 역할</th><th>페이지</th></tr></thead><tbody>
-<tr><td><img src="../assets/captain.webp" alt="" loading="lazy" width="56" height="56"> <b>Captain</b></td><td>반혼돈국의 캡틴으로 묘사되는 중심 주인공. 남녀 외형이 공개되었습니다.</td><td><a href="../characters/captain.html">캡틴</a>·<a href="../characters/captain-female.html">여성 버전</a></td></tr>
-<tr><td><img src="../assets/taffy.webp" alt="" loading="lazy" width="56" height="56"> <b>Taffy</b></td><td>Cat Express 바이크 배달과 연결되어 있습니다.</td><td><a href="../characters/taffy.html">Taffy</a></td></tr>
-<tr><td><img src="../assets/richie.webp" alt="" loading="lazy" width="56" height="56"> <b>Richie</b></td><td>검문, 수색, 체포 등 경찰 활동이 묘사되었습니다.</td><td><a href="../characters/richie.html">Richie</a></td></tr>
-<tr><td><img src="../assets/seymour.webp" alt="" loading="lazy" width="56" height="56"> <b>Seymour</b></td><td>감시와 정보 접근으로 임무를 지원합니다.</td><td><a href="../characters/seymour.html">Seymour</a></td></tr>
+<tr><td><img src="../assets/captain.webp" alt="" loading="lazy" width="56" height="56"> <b>캡틴</b></td><td>혼돈대책국의 캡틴으로 묘사되는 중심 주인공. 남녀 외형이 공개되었습니다.</td><td><a href="../characters/captain.html">캡틴</a>·<a href="../characters/captain-female.html">여성 버전</a></td></tr>
+<tr><td><img src="../assets/taffy.webp" alt="" loading="lazy" width="56" height="56"> <b>타피</b></td><td>Cat Express 바이크 배달과 연결되어 있습니다.</td><td><a href="../characters/taffy.html">타피</a></td></tr>
+<tr><td><img src="../assets/richie.webp" alt="" loading="lazy" width="56" height="56"> <b>리키</b></td><td>검문, 수색, 체포 등 경찰 활동이 묘사되었습니다.</td><td><a href="../characters/richie.html">리키</a></td></tr>
+<tr><td><img src="../assets/seymour.webp" alt="" loading="lazy" width="56" height="56"> <b>세이머</b></td><td>감시와 정보 접근으로 임무를 지원합니다.</td><td><a href="../characters/seymour.html">세이머</a></td></tr>
 </tbody></table></div>
 <p>다른 인물은 <a href="../characters.html">캐릭터 목록</a>을 참고하세요. 팬 제작 <a href="../tools.html">편성 도구</a>는 개념 검토용이며 공식 가챠나 티어표가 아닙니다.</p>
 
@@ -181,9 +181,9 @@ export default {
 
 <h2 id="exploration">도시 탐험과 캐릭터 직업</h2>
 <ul>
-<li><strong>배달:</strong> Taffy의 바이크와 Cat Express 업무로 교통을 뚫는 시간 제한 임무.</li>
-<li><strong>경찰 활동:</strong> Richie의 검문, 수색, 추적, 체포.</li>
-<li><strong>감시·정보:</strong> Seymour가 카메라와 정보 시스템에 접근하는 지원.</li>
+<li><strong>배달:</strong> 타피의 바이크와 Cat Express 업무로 교통을 뚫는 시간 제한 임무.</li>
+<li><strong>경찰 활동:</strong> 리키의 검문, 수색, 추적, 체포.</li>
+<li><strong>감시·정보:</strong> 세이머가 카메라와 정보 시스템에 접근하는 지원.</li>
 <li><strong>탈것과 이동:</strong> 자동차와 바이크 등이 영상에 등장하지만 최종 탈것 목록과 조작은 정식 버전을 기다려야 합니다.</li>
 </ul>
 <p>시스템 세부 내용은 <a href="../guides/gameplay-systems.html">게임 시스템 해설</a>, 12월 영상은 <a href="overview-trailer.html">개요 트레일러 글</a>을 참고하세요.</p>

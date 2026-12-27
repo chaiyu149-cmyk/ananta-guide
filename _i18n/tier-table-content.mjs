@@ -18,7 +18,7 @@ export const TIER_ROWS = [
 const en = {
   tableKicker: 'Pre-launch projected table',
   tableTitle: 'ANANTA Character Strength Tier List',
-  tableBody: 'T0–T3, role summaries, weapon labels and difficulty stars are editorial estimates based on public footage and competing pre-launch tables. They are not official balance values or tested launch rankings.',
+  tableBody: 'T0–T3, role summaries, weapon labels and difficulty stars are editorial estimates from public footage. They are not official balance values or tested launch rankings.',
   filterTier: 'Filter tier',
   sortLabel: 'Sort',
   sortTier: 'By tier',

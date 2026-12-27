@@ -329,7 +329,16 @@ function buildSearchIndexData(code) {
   function translatedMeta(meta, source) {
     const parts = String(meta || '')
       .split(/\s*[·•|]\s*/)
-      .map((part) => translatedExact(part, source) || stripSearchHtml(part))
+      .map((part) => {
+        const typeKey = {
+          Character: 'search.type.character', Guide: 'search.type.guide', City: 'search.type.city',
+          Faction: 'search.type.faction', FAQ: 'search.type.faq', Vehicle: 'search.type.vehicle',
+          Weapon: 'search.type.weapon', Video: 'search.type.video', News: 'search.type.news',
+          Page: 'search.type.page'
+        }[part];
+        if (typeKey) return runtimeByLocale[code]?.[typeKey] || part;
+        return translatedExact(part, source) || stripSearchHtml(part);
+      })
       .filter(Boolean);
     return parts.join(' ');
   }
@@ -402,7 +411,7 @@ function buildPage(locale) {
     `<link rel="canonical" href="${pageUrl(locale)}">\n${buildHreflang()}`
   );
 
-  const assetVersion = '20261225-map-controls-fix';
+  const assetVersion = '20261227-world-db-v9';
   const dictionarySrc = `js/i18n/home.${locale.code}.js?v=${assetVersion}`;
   if (!html.includes(`js/i18n/home.${locale.code}.js`)) {
     html = html.replace(

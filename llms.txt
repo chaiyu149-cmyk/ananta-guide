@@ -1,0 +1,48 @@
+# ANANTA Guide Hub
+
+> Independent, source-aware fan reference for ANANTA, covering release details, beginner guides, characters, cities, vehicles, weapons, the interactive map and a six-part city-life database. Unconfirmed rewards, schedules and mechanics are labeled instead of estimated.
+
+Site: https://anantacompass.com
+Sitemap: https://anantacompass.com/sitemap.xml
+Languages: English (default), 日本語, 한국어, Deutsch, Français, Español, Português (Brasil), 繁體中文
+
+## Start here
+
+- [Home](https://anantacompass.com/): Release date, platform and pre-registration overview, quick facts and FAQ.
+- [Beginner guide](https://anantacompass.com/guides/beginner-guide): First login, settings and early-game tips.
+- [Gameplay systems](https://anantacompass.com/guides/gameplay-systems): Combat, traversal, jobs and Chaos systems explained.
+- [Gacha and monetization](https://anantacompass.com/guides/gacha-monetization): What is known about character unlocks, paid cosmetics and currencies.
+- [Release date and platforms](https://anantacompass.com/guides/release-date-platforms): Confirmed platforms, launch timing and related announcements.
+- [Glossary](https://anantacompass.com/guides/glossary): ANANTA terminology and official translations.
+
+## Database
+
+- [Database hub](https://anantacompass.com/database): Index of characters, vehicles, weapons and the city-life database.
+- [Locations](https://anantacompass.com/locations): Districts, landmarks, shops, venues and dining spots grouped by area.
+- [Jobs and professions](https://anantacompass.com/jobs): Character-linked job showcases such as patrol, delivery, hacking and cab driving.
+- [Items and materials](https://anantacompass.com/items): Currencies, pre-registration rewards and account cosmetics.
+- [Activities and minigames](https://anantacompass.com/activities): Street sports, nightlife, tabletop games and local activities.
+- [Residents and NPCs](https://anantacompass.com/residents): Recurring residents and their districts.
+- [Quests and job scenes](https://anantacompass.com/quests): Story beats and city-job scenes shown in official footage.
+
+## Characters, world and tools
+
+- [Characters and factions](https://anantacompass.com/characters): Character profiles, factions and relationship details.
+- [Nova City](https://anantacompass.com/cities/nova-city): Districts, landmarks, transport and factions in Nova City.
+- [Chongxiao and Lingyun](https://anantacompass.com/cities/chongxiao): Official area details, motifs and landmarks.
+- [Interactive map](https://anantacompass.com/map): City map with switchable areas and points of interest.
+- [Vehicles](https://anantacompass.com/vehicles): Confirmed vehicles and driving features.
+- [Weapons](https://anantacompass.com/weapons): Confirmed weapon types and combat details.
+- [Codes](https://anantacompass.com/codes): Current code status and redemption notes.
+- [News](https://anantacompass.com/news): Announcement breakdowns and trailers.
+- [Chaos archive](https://anantacompass.com/chaos-archive): Chaos types, related organizations and glossary.
+
+## Localized editions
+
+- [日本語](https://anantacompass.com/ja/)
+- [한국어](https://anantacompass.com/ko/)
+- [Deutsch](https://anantacompass.com/de/)
+- [Français](https://anantacompass.com/fr/)
+- [Español](https://anantacompass.com/es/)
+- [Português (Brasil)](https://anantacompass.com/pt-br/)
+- [繁體中文](https://anantacompass.com/zh-hant/)

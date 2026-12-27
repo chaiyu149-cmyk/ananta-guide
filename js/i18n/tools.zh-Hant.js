@@ -166,5 +166,11 @@ window.ANANTA_TOOLS_I18N = {
   "db.weapons.desc": "槍械、近戰裝備與戰鬥裝備。",
   "nav.toolsHub": "所有工具",
   "nav.squadBuilder": "配隊模擬器",
-  "nav.evidenceBoard": "角色證據排行"
+  "nav.evidenceBoard": "角色證據排行",
+  "nav.locations": "地點",
+  "nav.jobs": "工作與職業",
+  "nav.items": "物品與材料",
+  "nav.activities": "活動與小遊戲",
+  "nav.residents": "居民與 NPC",
+  "nav.quests": "任務與工作場景"
 };

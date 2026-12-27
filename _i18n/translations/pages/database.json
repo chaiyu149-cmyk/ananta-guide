@@ -60,16 +60,6 @@
   },
   "rows": [
     {
-      "en": "Database",
-      "ja": "データベース",
-      "ko": "데이터베이스",
-      "de": "Datenbank",
-      "fr": "Base de données",
-      "es": "Base de datos",
-      "pt-BR": "Banco de dados",
-      "zh-Hant": "資料庫"
-    },
-    {
       "en": "ANANTA archive",
       "ja": "ANANTAアーカイブ",
       "ko": "ANANTA 아카이브",
@@ -98,16 +88,6 @@
       "es": "Registros de personajes, vehículos y armas, además de manuales de facciones, guías urbanas y el Archivo del Caos, separados de las especulaciones, con enlaces rápidos.",
       "pt-BR": "Registros de personagens, veículos e armas, além de manuais de facções, guias urbanos e o Arquivo do Caos, separados das especulações, com atalhos.",
       "zh-Hant": "將角色、載具、武器記錄與官方勢力手冊、城市指南、混厄檔案和上市前推測分開整理，並提供各分類快速連結。"
-    },
-    {
-      "en": "6 curated entries",
-      "ja": "6つの厳選エントリー",
-      "ko": "6개 정리 항목",
-      "de": "6 kuratierte Bereiche",
-      "fr": "6 entrées sélectionnées",
-      "es": "6 entradas cuidadas",
-      "pt-BR": "6 entradas selecionadas",
-      "zh-Hant": "6 個精選入口"
     },
     {
       "en": "Confirmation labels",
@@ -412,7 +392,7 @@
     {
       "en": "Ten lore entries from the official archive: Chaos types, anomalous spaces, Chaosification, the Anti-Chaos Directorate and Akasha.",
       "ja": "公式アーカイブの10項目：混厄の種類、異常空間、混厄化、混厄対策局、アカシャ。",
-      "ko": "공식 아카이브의 10개 항목: 혼돈 유형, 이상 공간, 혼돈화, 혼돈 대책국, 아카샤.",
+      "ko": "공식 아카이브의 10개 항목: 혼돈 유형, 이상 공간, 혼돈화, 혼돈대책국, 아카샤.",
       "de": "Zehn Einträge aus dem offiziellen Archiv: Chaos-Typen, anomale Räume, Chaosification, das Anti-Chaos Directorate und Akasha.",
       "fr": "Dix entrées des archives officielles : types de Chaos, espaces anormaux, Chaosification, Anti-Chaos Directorate et Akasha.",
       "es": "Diez entradas del archivo oficial: tipos de Caos, espacios anómalos, Caosificación, la Anti-Chaos Directorate y Akasha.",
@@ -888,6 +868,226 @@
       "es": "Las páginas se actualizan tras revelaciones oficiales, cambios en tiendas, nuevo gameplay y verificación de la versión de lanzamiento. Los enlaces de fuentes y correcciones se mantienen en la página correspondiente.",
       "pt-BR": "As páginas são atualizadas após revelações oficiais, atualizações de lojas, novas imagens de gameplay e verificação da versão de lançamento. Links de fontes e correções são mantidos na página própria.",
       "zh-Hant": "頁面會在官方公布、商店更新、新實機影片及上市版本查證後更新；來源連結與修正記錄維護於修正頁面。"
+    },
+    {
+      "en": "City-life database",
+      "ja": "都市生活データベース",
+      "ko": "도시 생활 데이터베이스",
+      "de": "Stadtleben-Datenbank",
+      "fr": "Base de données urbaine",
+      "es": "Base de datos de la ciudad",
+      "pt-BR": "Banco de dados da cidade",
+      "zh-Hant": "城市生活資料庫"
+    },
+    {
+      "en": "Browse records",
+      "ja": "記録を見る",
+      "ko": "기록 보기",
+      "de": "Einträge durchsuchen",
+      "fr": "Parcourir les fiches",
+      "es": "Explorar registros",
+      "pt-BR": "Explorar registros",
+      "zh-Hant": "瀏覽條目"
+    },
+    {
+      "en": "Locations",
+      "ja": "ロケーション",
+      "ko": "지역",
+      "de": "Schauplätze",
+      "fr": "Lieux",
+      "es": "Lugares",
+      "pt-BR": "Locais",
+      "zh-Hant": "地點"
+    },
+    {
+      "en": "Jobs and professions",
+      "ja": "仕事・職業",
+      "ko": "직업",
+      "de": "Jobs und Berufe",
+      "fr": "Métiers",
+      "es": "Trabajos",
+      "pt-BR": "Empregos",
+      "zh-Hant": "工作與職業"
+    },
+    {
+      "en": "Items and materials",
+      "ja": "アイテム・素材",
+      "ko": "아이템과 재료",
+      "de": "Gegenstände und Materialien",
+      "fr": "Objets et matériaux",
+      "es": "Objetos y materiales",
+      "pt-BR": "Itens e materiais",
+      "zh-Hant": "物品與材料"
+    },
+    {
+      "en": "Activities and minigames",
+      "ja": "アクティビティ・ミニゲーム",
+      "ko": "활동과 미니게임",
+      "de": "Aktivitäten und Minispiele",
+      "fr": "Activités et mini-jeux",
+      "es": "Actividades y minijuegos",
+      "pt-BR": "Atividades e minijogos",
+      "zh-Hant": "活動與小遊戲"
+    },
+    {
+      "en": "Residents and NPCs",
+      "ja": "住民・NPC",
+      "ko": "주민과 NPC",
+      "de": "Bewohner und NPCs",
+      "fr": "Résidents et PNJ",
+      "es": "Residentes y PNJ",
+      "pt-BR": "Moradores e NPCs",
+      "zh-Hant": "居民與 NPC"
+    },
+    {
+      "en": "Quests and job scenes",
+      "ja": "クエスト・仕事シーン",
+      "ko": "퀘스트와 직업 장면",
+      "de": "Quests und Job-Szenen",
+      "fr": "Quêtes et scènes de métier",
+      "es": "Misiones y escenas de trabajo",
+      "pt-BR": "Missões e cenas de emprego",
+      "zh-Hant": "任務與工作場景"
+    },
+    {
+      "en": "Database",
+      "ja": "データベース",
+      "ko": "데이터베이스",
+      "de": "Datenbank",
+      "fr": "Base de données",
+      "es": "Base de datos",
+      "pt-BR": "Banco de dados",
+      "zh-Hant": "資料庫"
+    },
+    {
+      "en": "Every district, landmark, shop, venue and dining spot from the official city material, grouped by area. Open a card for its linked area, entry type, atlas note and related pages.",
+      "ja": "公式の都市情報に登場する地区・ランドマーク・店舗・施設・飲食店をエリア別に整理。カードを開くと関連エリア、記録の種類、アトラス情報、関連ページを確認できます。",
+      "ko": "공식 도시 자료에 나오는 구역, 랜드마크, 상점, 시설, 식당을 지역별로 모았습니다. 카드를 열면 연결 지역, 기록 유형, 지도 정보, 관련 페이지를 볼 수 있습니다.",
+      "de": "Alle Bezirke, Wahrzeichen, Läden, Orte und Restaurants aus dem offiziellen Stadtmaterial, nach Gebiet sortiert. Öffne eine Karte für zugehöriges Gebiet, Eintragsart, Atlas-Hinweis und verwandte Seiten.",
+      "fr": "Tous les quartiers, monuments, boutiques, lieux et restaurants des documents urbains officiels, classés par zone. Ouvrez une fiche pour voir la zone liée, le type de fiche, la note d’atlas et les pages liées.",
+      "es": "Todos los distritos, monumentos, tiendas, locales y restaurantes del material urbano oficial, agrupados por zona. Abre una ficha para ver zona vinculada, tipo de registro, nota del atlas y páginas relacionadas.",
+      "pt-BR": "Todos os distritos, marcos, lojas, locais e restaurantes do material urbano oficial, agrupados por área. Abra um card para ver a área vinculada, o tipo de registro, a nota do atlas e páginas relacionadas.",
+      "zh-Hant": "官方城市資料中出現的行政區、地標、商店、場所與餐飲店，依地區整理；點開卡片可查看關聯區域、條目類型、地圖集註記與相關頁面。"
+    },
+    {
+      "en": "The job showcases tied to named characters: patrol checks, courier deliveries, hacker work, cab driving and an early kitchen glimpse. Pay tables, ranks and unlock rules have not been published.",
+      "ja": "指名キャラクターと結びつく仕事の実演：巡回、配送、ハッカー、タクシー運転、そして初期の厨房映像。給与表や階級、解放条件はまだ公開されていません。",
+      "ko": "이름 있는 캐릭터와 연결된 직업 시연: 순찰, 배달, 해킹, 택시 운전, 초기 주방 장면. 급여표, 계급, 해금 규칙은 아직 공개되지 않았습니다.",
+      "de": "Die Job-Demos mit benannten Figuren: Streifenkontrolle, Kurierfahrten, Hackerarbeit, Taxifahren und ein früher Küchenblick. Lohntabellen, Ränge und Freischaltregeln sind nicht veröffentlicht.",
+      "fr": "Les démonstrations de métiers liées aux personnages nommés : contrôles, livraisons, piratage, taxi et un aperçu de cuisine. Grilles de paie, grades et déblocages ne sont pas publiés.",
+      "es": "Las muestras de oficios ligadas a personajes con nombre: controles, entregas, hackeo, taxi y un vistazo a la cocina. Tablas de pago, rangos y desbloqueos no se publican.",
+      "pt-BR": "As demonstrações de empregos ligadas a personagens nomeados: abordagens, entregas, hacking, táxi e um vislumbre da cozinha. Tabelas de pagamento, patentes e requisitos não são divulgados.",
+      "zh-Hant": "與具名角色連結的工作展示：巡邏、配送、駭客、計程車駕駛與早期廚房畫面。薪資表、階級與解鎖規則尚未公布。"
+    },
+    {
+      "en": "Launch currencies, pre-registration milestone rewards, account cosmetics and the PS5 pre-order supply pack. Where a use, color list or exchange value has not been shown, the entry says so instead of guessing.",
+      "ja": "リリース通貨、事前登録マイルストーン報酬、アカウント向けコスメ、PS5予約特典パックを整理。用途や色の一覧、交換価値が示されていない場合は推測せずそのまま記しています。",
+      "ko": "출시 재화, 사전 등록 마일스톤 보상, 계정 외형 아이템, PS5 예약 구매 특전 팩을 정리했습니다. 용도, 색상 목록, 교환 가치가 공개되지 않은 항목은 추측하지 않고 그대로 적었습니다.",
+      "de": "Launch-Währungen, Vorregistrierungsprämien, Konto-Kosmetik und das PS5-Vorbestellpaket. Fehlen Verwendung, Farbliste oder Tauschwert, sagt der Eintrag es offen, statt zu raten.",
+      "fr": "Monnaies de lancement, paliers de préinscription, cosmétiques de compte et pack de précommande PS5. Quand usage, liste de couleurs ou valeur d’échange ne sont pas montrés, la fiche le dit sans deviner.",
+      "es": "Monedas de lanzamiento, hitos de prerregistro, cosméticos de cuenta y el pack de reserva de PS5. Cuando no se muestran uso, lista de colores o valor de canje, la ficha lo indica sin adivinar.",
+      "pt-BR": "Moedas de lançamento, metas de pré-registro, cosméticos de conta e o pacote de pré-venda do PS5. Quando uso, lista de cores ou valor de troca não aparecem, o registro diz isso sem adivinhar.",
+      "zh-Hant": "上市貨幣、預先註冊里程碑獎勵、帳號外觀與 PS5 預購補給包；若用途、色票或兌換價值未展示，條目會直接說明而不自行猜測。"
+    },
+    {
+      "en": "Five recognizable faces from the official city and Chongxiao tours, tagged by district. Open a resident to see what to look for, the linked district and related pages; unnamed roles are not given invented full names.",
+      "ja": "公式の都市ツアーと重霄ツアーで見分けられる5人を地区別に整理。カードを開くと見た目の目印、関連地区、関連ページを確認できます。名前のない役割に架空の氏名は付けません。",
+      "ko": "공식 도시 투어와 Chongxiao 투어에서 알아볼 수 있는 다섯 명을 구역별로 정리했습니다. 카드를 열면 외형 특징, 연결 구역, 관련 페이지를 볼 수 있으며 이름 없는 역할에 가짜 성명을 붙이지 않습니다.",
+      "de": "Fünf erkennbare Gesichter aus den offiziellen Stadt- und Chongxiao-Touren, nach Bezirk sortiert. Öffne einen Bewohner für Erkennungsmerkmale, zugehörigen Bezirk und verwandte Seiten; unbenannte Rollen erhalten keine erfundenen Namen.",
+      "fr": "Cinq visages reconnaissables des visites officielles de la ville et de Chongxiao, classés par quartier. Ouvrez une fiche pour le signe distinctif, le quartier lié et les pages liées ; les rôles sans nom ne reçoivent pas de nom inventé.",
+      "es": "Cinco rostros reconocibles de los recorridos oficiales de la ciudad y de Chongxiao, agrupados por distrito. Abre una ficha para ver rasgos visibles, distrito vinculado y páginas relacionadas; a los papeles sin nombre no se les inventa nombre.",
+      "pt-BR": "Cinco rostos reconhecíveis dos tours oficiais da cidade e de Chongxiao, agrupados por distrito. Abra um morador para ver características, distrito vinculado e páginas relacionadas; papéis sem nome não recebem nomes inventados.",
+      "zh-Hant": "官方城市導覽與重霄導覽中可辨認的五位居民，依行政區分類；點開可查看外觀特徵、關聯地區與相關頁面，未命名的角色不會被加上虛構全名。"
+    },
+    {
+      "en": "Recognizable story beats and city-job scenes, with Captain, Taffy, Richie and Seymour. Titles here are descriptive navigation labels, not claimed official quest names; rewards and repeatability remain unconfirmed.",
+      "ja": "見分けやすい物語の場面と街の仕事シーンを、Captain・Taffy・Richie・Seymourとともに整理。見出しは説明用のラベルで公式クエスト名ではなく、報酬や繰り返し可否は未確認です。",
+      "ko": "알아보기 쉬운 스토리 장면과 도시 직업 장면을 Captain, Taffy, Richie, Seymour와 함께 정리했습니다. 제목은 설명용 라벨이며 공식 퀘스트명이 아니고 보상과 반복 가능 여부는 확인되지 않았습니다.",
+      "de": "Erkennbare Story-Momente und Stadtjob-Szenen mit Captain, Taffy, Richie und Seymour. Die Titel sind beschreibende Navigationslabels, keine offiziellen Questnamen; Belohnungen und Wiederholbarkeit bleiben unbestätigt.",
+      "fr": "Des moments d’histoire et des scènes de métier reconnaissables, avec Captain, Taffy, Richie et Seymour. Les titres sont des libellés descriptifs, pas des noms officiels ; récompenses et répétabilité restent à confirmer.",
+      "es": "Momentos argumentales y escenas de oficios reconocibles, con Captain, Taffy, Richie y Seymour. Los títulos son etiquetas descriptivas, no nombres oficiales; recompensas y repetibilidad no se confirman.",
+      "pt-BR": "Momentos marcantes da história e cenas de emprego urbano, com Captain, Taffy, Richie e Seymour. Os títulos são rótulos descritivos, não nomes oficiais; recompensas e repetibilidade não são confirmadas.",
+      "zh-Hant": "可辨識的故事片段與城市工作場景，涵蓋 Captain、Taffy、Richie 與 Seymour。此處標題是描述性導航標籤，並非官方任務名；獎勵與可否重複尚未確認。"
+    },
+    {
+      "en": "Street sports, vehicle culture, nightlife, tabletop play, rural village games, local food and martial-arts training seen in official city material. Exact rules, rewards, matchmaking and schedules remain unconfirmed unless shown directly.",
+      "ja": "公式の都市映像で見られるストリートスポーツ、車文化、ナイトライフ、卓上ゲーム、村の遊び、ご当地グルメ、武術トレーニング。直接示されていない限り、正確なルール・報酬・マッチング・スケジュールは未確認です。",
+      "ko": "공식 도시 자료에 보이는 거리 스포츠, 자동차 문화, 나이트라이프, 테이블 게임, 마을 놀이, 향토 음식, 무술 수련을 모았습니다. 직접 보이지 않은 규칙, 보상, 매치메이킹, 일정은 확인되지 않은 상태입니다.",
+      "de": "Street-Sport, Autokultur, Nachtleben, Tischspiele, Dorfspiele, lokale Küche und Kampfkunst-Training aus offiziellem Stadtmaterial. Genaue Regeln, Belohnungen, Matching und Termine gelten nur als bestätigt, wenn sie direkt gezeigt werden.",
+      "fr": "Sport de rue, culture auto, vie nocturne, jeux de table, jeux du village, cuisine locale et arts martiaux vus dans les documents officiels. Règles, récompenses, matchmaking et horaires restent non confirmés sauf s’ils sont montrés.",
+      "es": "Deporte urbano, cultura del automóvil, vida nocturna, juegos de mesa, juegos de aldea, cocina local y artes marciales vistos en el material oficial. Reglas, recompensas, emparejamiento y horarios solo se confirman si aparecen directamente.",
+      "pt-BR": "Esportes de rua, cultura automotiva, vida noturna, jogos de mesa, brincadeiras da vila, culinária local e artes marciais vistos no material oficial. Regras, recompensas, matchmaking e horários só são confirmados se exibidos diretamente.",
+      "zh-Hant": "官方城市資料中出現的街頭運動、車輛文化、夜生活、桌上遊戲、鄉村遊戲、在地美食與武術訓練；除非畫面直接展示，否則規則、獎勵、配對與時程均未確認。"
+    },
+    {
+      "en": "12 category entries",
+      "ja": "12カテゴリ",
+      "ko": "12개 카테고리",
+      "de": "12 Kategorien",
+      "fr": "12 catégories",
+      "es": "12 categorías",
+      "pt-BR": "12 categorias",
+      "zh-Hant": "12 個分類入口"
+    },
+    {
+      "en": "Twelve indexes across characters and lore, vehicles and weapons, and everyday city life. Every category is labeled by source and confirmation level.",
+      "ja": "キャラクターと設定、乗り物と武器、日々の都市生活を扱う12の索引。各カテゴリには出典と確認レベルを表示しています。",
+      "ko": "캐릭터와 설정, 탈것과 무기, 일상 도시 생활을 다루는 12개 색인입니다. 각 카테고리에는 출처와 확인 수준이 표시됩니다.",
+      "de": "Zwölf Register zu Charakteren und Lore, Fahrzeugen und Waffen sowie dem städtischen Alltag. Jede Kategorie ist nach Quelle und Bestätigungsgrad gekennzeichnet.",
+      "fr": "Douze index couvrant personnages et univers, véhicules et armes, et la vie urbaine quotidienne. Chaque catégorie indique sa source et son niveau de confirmation.",
+      "es": "Doce índices sobre personajes y trasfondo, vehículos y armas, y la vida cotidiana de la ciudad. Cada categoría indica su fuente y nivel de confirmación.",
+      "pt-BR": "Doze índices sobre personagens e universo, veículos e armas, e a vida urbana cotidiana. Cada categoria indica a fonte e o nível de confirmação.",
+      "zh-Hant": "收錄角色與世界觀、載具與武器、日常城市生活共 12 個索引分類；每類皆標示資料來源與確認程度。"
+    },
+    {
+      "en": "Filter categories",
+      "ja": "カテゴリを絞り込む",
+      "ko": "카테고리 필터",
+      "de": "Kategorien filtern",
+      "fr": "Filtrer les catégories",
+      "es": "Filtrar categorías",
+      "pt-BR": "Filtrar categorias",
+      "zh-Hant": "篩選分類"
+    },
+    {
+      "en": "All 12",
+      "ja": "すべて 12",
+      "ko": "전체 12",
+      "de": "Alle 12",
+      "fr": "Les 12",
+      "es": "Todos 12",
+      "pt-BR": "Todos 12",
+      "zh-Hant": "全部 12"
+    },
+    {
+      "en": "World &amp; characters 4",
+      "ja": "世界観・キャラクター 4",
+      "ko": "세계관과 캐릭터 4",
+      "de": "Welt &amp; Charaktere 4",
+      "fr": "Univers et personnages 4",
+      "es": "Mundo y personajes 4",
+      "pt-BR": "Mundo e personagens 4",
+      "zh-Hant": "世界觀與角色 4"
+    },
+    {
+      "en": "Vehicles &amp; weapons 2",
+      "ja": "乗り物・武器 2",
+      "ko": "탈것과 무기 2",
+      "de": "Fahrzeuge &amp; Waffen 2",
+      "fr": "Véhicules et armes 2",
+      "es": "Vehículos y armas 2",
+      "pt-BR": "Veículos e armas 2",
+      "zh-Hant": "載具與武器 2"
+    },
+    {
+      "en": "City life 6",
+      "ja": "都市生活 6",
+      "ko": "도시 생활 6",
+      "de": "Stadtleben 6",
+      "fr": "Vie urbaine 6",
+      "es": "Vida urbana 6",
+      "pt-BR": "Vida urbana 6",
+      "zh-Hant": "城市生活 6"
     }
   ]
 }

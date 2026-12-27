@@ -1,0 +1,573 @@
+{
+  "source": "quests.html",
+  "meta": {
+    "en": {
+      "title": "ANANTA Quests and job scenes — ANANTA Guide Hub",
+      "description": "Recognizable story beats and city-job scenes, with Captain, Taffy, Richie and Seymour.",
+      "ogTitle": "ANANTA Quests and job scenes",
+      "ogDescription": "Recognizable story beats and city-job scenes, with Captain, Taffy, Richie and Seymour.",
+      "headline": "Quests and job scenes"
+    },
+    "ja": {
+      "title": "ANANTA クエスト・仕事シーン — ANANTA Guide Hub",
+      "description": "見分けやすい物語の場面と街の仕事シーンを、キャプテン・タフィー・リキ・セモアとともに整理。見出しは説明用のラベルで公式クエスト名ではなく、報酬や繰り返し可否は未確認です。",
+      "ogTitle": "ANANTA クエスト・仕事シーン",
+      "ogDescription": "見分けやすい物語の場面と街の仕事シーンを、キャプテン・タフィー・リキ・セモアとともに整理。見出しは説明用のラベルで公式クエスト名ではなく、報酬や繰り返し可否は未確認です。",
+      "headline": "クエスト・仕事シーン"
+    },
+    "ko": {
+      "title": "ANANTA 퀘스트와 직업 장면 — ANANTA Guide Hub",
+      "description": "알아보기 쉬운 스토리 장면과 도시 직업 장면을 캡틴, 타피, 리키, 세이머와 함께 정리했습니다. 제목은 설명용 라벨이며 공식 퀘스트명이 아니고 보상과 반복 가능 여부는 확인되지 않았습니다.",
+      "ogTitle": "ANANTA 퀘스트와 직업 장면",
+      "ogDescription": "알아보기 쉬운 스토리 장면과 도시 직업 장면을 캡틴, 타피, 리키, 세이머와 함께 정리했습니다. 제목은 설명용 라벨이며 공식 퀘스트명이 아니고 보상과 반복 가능 여부는 확인되지 않았습니다.",
+      "headline": "퀘스트와 직업 장면"
+    },
+    "de": {
+      "title": "ANANTA Quests und Job-Szenen — ANANTA Guide Hub",
+      "description": "Erkennbare Story-Momente und Stadtjob-Szenen mit Captain, Taffy, Richie und Seymour.",
+      "ogTitle": "ANANTA Quests und Job-Szenen",
+      "ogDescription": "Erkennbare Story-Momente und Stadtjob-Szenen mit Captain, Taffy, Richie und Seymour.",
+      "headline": "Quests und Job-Szenen"
+    },
+    "fr": {
+      "title": "ANANTA Quêtes et scènes de métier — ANANTA Guide Hub",
+      "description": "Des moments d’histoire et des scènes de métier reconnaissables, avec Captain, Taffy, Richie et Seymour.",
+      "ogTitle": "ANANTA Quêtes et scènes de métier",
+      "ogDescription": "Des moments d’histoire et des scènes de métier reconnaissables, avec Captain, Taffy, Richie et Seymour.",
+      "headline": "Quêtes et scènes de métier"
+    },
+    "es": {
+      "title": "ANANTA Misiones y escenas de trabajo — ANANTA Guide Hub",
+      "description": "Momentos argumentales y escenas de oficios reconocibles, con Captain, Taffy, Richie y Seymour.",
+      "ogTitle": "ANANTA Misiones y escenas de trabajo",
+      "ogDescription": "Momentos argumentales y escenas de oficios reconocibles, con Captain, Taffy, Richie y Seymour.",
+      "headline": "Misiones y escenas de trabajo"
+    },
+    "pt-BR": {
+      "title": "ANANTA Missões e cenas de emprego — ANANTA Guide Hub",
+      "description": "Momentos marcantes da história e cenas de emprego urbano, com Captain, Taffy, Richie e Seymour.",
+      "ogTitle": "ANANTA Missões e cenas de emprego",
+      "ogDescription": "Momentos marcantes da história e cenas de emprego urbano, com Captain, Taffy, Richie e Seymour.",
+      "headline": "Missões e cenas de emprego"
+    },
+    "zh-Hant": {
+      "title": "ANANTA 任務與工作場景 — ANANTA Guide Hub",
+      "description": "可辨識的故事片段與城市工作場景，涵蓋 隊長、塔菲、里希 與 賽默。此處標題是描述性導航標籤，並非官方任務名；獎勵與可否重複尚未確認。",
+      "ogTitle": "ANANTA 任務與工作場景",
+      "ogDescription": "可辨識的故事片段與城市工作場景，涵蓋 隊長、塔菲、里希 與 賽默。此處標題是描述性導航標籤，並非官方任務名；獎勵與可否重複尚未確認。",
+      "headline": "任務與工作場景"
+    }
+  },
+  "rows": [
+    {
+      "en": "City-life database",
+      "ja": "都市生活データベース",
+      "ko": "도시 생활 데이터베이스",
+      "de": "Stadtleben-Datenbank",
+      "fr": "Base de données urbaine",
+      "es": "Base de datos de la ciudad",
+      "pt-BR": "Banco de dados da cidade",
+      "zh-Hant": "城市生活資料庫"
+    },
+    {
+      "en": "Browse records",
+      "ja": "記録を見る",
+      "ko": "기록 보기",
+      "de": "Einträge durchsuchen",
+      "fr": "Parcourir les fiches",
+      "es": "Explorar registros",
+      "pt-BR": "Explorar registros",
+      "zh-Hant": "瀏覽條目"
+    },
+    {
+      "en": "How to read these records",
+      "ja": "この記録の読み方",
+      "ko": "기록 읽는 법",
+      "de": "So sind die Einträge zu lesen",
+      "fr": "Comment lire ces fiches",
+      "es": "Cómo leer estos registros",
+      "pt-BR": "Como ler estes registros",
+      "zh-Hant": "如何閱讀這些記錄"
+    },
+    {
+      "en": "Official profiles, store listings, trailers and playable-demo observations are kept separate. A linked guide carries the fuller source notes; names, rewards, schedules or mechanics not shown in available materials are not filled in from other games.",
+      "ja": "公式プロフィール、ストア情報、トレイラー、プレイアブルデモの観察を分けています。リンク先ガイドに詳しい出典があり、未公開の名前・報酬・日程・仕組みを他作品から補うことはしません。",
+      "ko": "공식 프로필, 스토어 정보, 트레일러, 체험 버전 관찰을 구분합니다. 연결된 가이드에 자세한 출처가 있으며, 공개되지 않은 이름·보상·일정·방식을 다른 게임에서 가져와 채우지 않습니다.",
+      "de": "Offizielle Profile, Shop-Einträge, Trailer und Demo-Beobachtungen werden getrennt. Verlinkte Guides enthalten die Quellen; nicht gezeigte Namen, Belohnungen, Termine oder Mechaniken werden nicht aus anderen Spielen ergänzt.",
+      "fr": "Profils officiels, fiches boutique, bandes-annonces et observations de démo sont séparés. Les guides liés portent les sources ; les noms, récompenses, calendriers ou mécaniques non montrés ne sont pas complétés par d’autres jeux.",
+      "es": "Se separan perfiles oficiales, fichas de tienda, tráilers y observaciones de demos. Las guías enlazadas incluyen las fuentes; las recompensas, horarios o mecánicas no mostrados no se rellenan con otros juegos.",
+      "pt-BR": "Perfis oficiais, listas de lojas, trailers e observações de demos são separados. Os guias vinculados trazem as fontes; nomes, recompensas, horários ou mecânicas não exibidos não são preenchidos com outros jogos.",
+      "zh-Hant": "官方檔案、商店頁面、預告片與試玩觀察會分開記錄。完整來源放在連結攻略中；未展示的名稱、獎勵、時程或機制不會用其他遊戲內容補齊。"
+    },
+    {
+      "en": "Database",
+      "ja": "データベース",
+      "ko": "데이터베이스",
+      "de": "Datenbank",
+      "fr": "Base de données",
+      "es": "Base de datos",
+      "pt-BR": "Banco de dados",
+      "zh-Hant": "資料庫"
+    },
+    {
+      "en": "Related pages",
+      "ja": "関連ページ",
+      "ko": "관련 페이지",
+      "de": "Verwandte Seiten",
+      "fr": "Pages liées",
+      "es": "Páginas relacionadas",
+      "pt-BR": "Páginas relacionadas",
+      "zh-Hant": "相關頁面"
+    },
+    {
+      "en": "Search entries",
+      "ja": "エントリーを検索",
+      "ko": "항목 검색",
+      "de": "Einträge durchsuchen",
+      "fr": "Rechercher une fiche",
+      "es": "Buscar fichas",
+      "pt-BR": "Pesquisar registros",
+      "zh-Hant": "搜尋條目"
+    },
+    {
+      "en": "All",
+      "ja": "すべて",
+      "ko": "전체",
+      "de": "Alle",
+      "fr": "Tous",
+      "es": "Todos",
+      "pt-BR": "Todos",
+      "zh-Hant": "全部"
+    },
+    {
+      "en": "View details",
+      "ja": "詳細を見る",
+      "ko": "자세히 보기",
+      "de": "Details ansehen",
+      "fr": "Voir les détails",
+      "es": "Ver detalles",
+      "pt-BR": "Ver detalhes",
+      "zh-Hant": "查看詳情"
+    },
+    {
+      "en": "Close",
+      "ja": "閉じる",
+      "ko": "닫기",
+      "de": "Schließen",
+      "fr": "Fermer",
+      "es": "Cerrar",
+      "pt-BR": "Fechar",
+      "zh-Hant": "關閉"
+    },
+    {
+      "en": "No entries match this search.",
+      "ja": "条件に一致する項目はありません。",
+      "ko": "조건에 맞는 항목이 없습니다.",
+      "de": "Keine Einträge passen zu dieser Suche.",
+      "fr": "Aucune fiche ne correspond à cette recherche.",
+      "es": "Ninguna ficha coincide con esta búsqueda.",
+      "pt-BR": "Nenhum registro corresponde a esta pesquisa.",
+      "zh-Hant": "沒有符合這項搜尋的條目。"
+    },
+    {
+      "en": "Show more",
+      "ja": "もっと見る",
+      "ko": "더 보기",
+      "de": "Mehr anzeigen",
+      "fr": "Afficher plus",
+      "es": "Mostrar más",
+      "pt-BR": "Mostrar mais",
+      "zh-Hant": "顯示更多"
+    },
+    {
+      "en": "Filter by type",
+      "ja": "種類で絞り込み",
+      "ko": "유형별 필터",
+      "de": "Nach Typ filtern",
+      "fr": "Filtrer par type",
+      "es": "Filtrar por tipo",
+      "pt-BR": "Filtrar por tipo",
+      "zh-Hant": "依類型篩選"
+    },
+    {
+      "en": "Entry details",
+      "ja": "項目の詳細",
+      "ko": "항목 상세",
+      "de": "Eintragsdetails",
+      "fr": "Détails de la fiche",
+      "es": "Detalles de la ficha",
+      "pt-BR": "Detalhes do registro",
+      "zh-Hant": "條目詳情"
+    },
+    {
+      "en": "Locations",
+      "ja": "ロケーション",
+      "ko": "지역",
+      "de": "Schauplätze",
+      "fr": "Lieux",
+      "es": "Lugares",
+      "pt-BR": "Locais",
+      "zh-Hant": "地點"
+    },
+    {
+      "en": "Jobs and professions",
+      "ja": "仕事・職業",
+      "ko": "직업",
+      "de": "Jobs und Berufe",
+      "fr": "Métiers",
+      "es": "Trabajos",
+      "pt-BR": "Empregos",
+      "zh-Hant": "工作與職業"
+    },
+    {
+      "en": "Items and materials",
+      "ja": "アイテム・素材",
+      "ko": "아이템과 재료",
+      "de": "Gegenstände und Materialien",
+      "fr": "Objets et matériaux",
+      "es": "Objetos y materiales",
+      "pt-BR": "Itens e materiais",
+      "zh-Hant": "物品與材料"
+    },
+    {
+      "en": "Activities and minigames",
+      "ja": "アクティビティ・ミニゲーム",
+      "ko": "활동과 미니게임",
+      "de": "Aktivitäten und Minispiele",
+      "fr": "Activités et mini-jeux",
+      "es": "Actividades y minijuegos",
+      "pt-BR": "Atividades e minijogos",
+      "zh-Hant": "活動與小遊戲"
+    },
+    {
+      "en": "Residents and NPCs",
+      "ja": "住民・NPC",
+      "ko": "주민과 NPC",
+      "de": "Bewohner und NPCs",
+      "fr": "Résidents et PNJ",
+      "es": "Residentes y PNJ",
+      "pt-BR": "Moradores e NPCs",
+      "zh-Hant": "居民與 NPC"
+    },
+    {
+      "en": "Quests and job scenes",
+      "ja": "クエスト・仕事シーン",
+      "ko": "퀘스트와 직업 장면",
+      "de": "Quests und Job-Szenen",
+      "fr": "Quêtes et scènes de métier",
+      "es": "Misiones y escenas de trabajo",
+      "pt-BR": "Missões e cenas de emprego",
+      "zh-Hant": "任務與工作場景"
+    },
+    {
+      "en": "Recognizable story beats and city-job scenes, with Captain, Taffy, Richie and Seymour. Titles here are descriptive navigation labels, not claimed official quest names; rewards and repeatability remain unconfirmed.",
+      "ja": "見分けやすい物語の場面と街の仕事シーンを、キャプテン・タフィー・リキ・セモアとともに整理。見出しは説明用のラベルで公式クエスト名ではなく、報酬や繰り返し可否は未確認です。",
+      "ko": "알아보기 쉬운 스토리 장면과 도시 직업 장면을 캡틴, 타피, 리키, 세이머와 함께 정리했습니다. 제목은 설명용 라벨이며 공식 퀘스트명이 아니고 보상과 반복 가능 여부는 확인되지 않았습니다.",
+      "de": "Erkennbare Story-Momente und Stadtjob-Szenen mit Captain, Taffy, Richie und Seymour. Die Titel sind beschreibende Navigationslabels, keine offiziellen Questnamen; Belohnungen und Wiederholbarkeit bleiben unbestätigt.",
+      "fr": "Des moments d’histoire et des scènes de métier reconnaissables, avec Captain, Taffy, Richie et Seymour. Les titres sont des libellés descriptifs, pas des noms officiels ; récompenses et répétabilité restent à confirmer.",
+      "es": "Momentos argumentales y escenas de oficios reconocibles, con Captain, Taffy, Richie y Seymour. Los títulos son etiquetas descriptivas, no nombres oficiales; recompensas y repetibilidad no se confirman.",
+      "pt-BR": "Momentos marcantes da história e cenas de emprego urbano, com Captain, Taffy, Richie e Seymour. Os títulos são rótulos descritivos, não nomes oficiais; recompensas e repetibilidade não são confirmadas.",
+      "zh-Hant": "可辨識的故事片段與城市工作場景，涵蓋 隊長、塔菲、里希 與 賽默。此處標題是描述性導航標籤，並非官方任務名；獎勵與可否重複尚未確認。"
+    },
+    {
+      "en": "Story",
+      "ja": "ストーリー",
+      "ko": "스토리",
+      "de": "Story",
+      "fr": "Histoire",
+      "es": "Historia",
+      "pt-BR": "História",
+      "zh-Hant": "故事"
+    },
+    {
+      "en": "The traffic jam",
+      "ja": "渋滞の一場面",
+      "ko": "교통 체증 장면",
+      "de": "Der Stau",
+      "fr": "L’embouteillage",
+      "es": "El atasco",
+      "pt-BR": "O engarrafamento",
+      "zh-Hant": "塞車事件"
+    },
+    {
+      "en": "The opening beat where a traffic jam tangles Captain and Taffy into the story. Treat this as a descriptive scene label rather than an official quest name, and note that rewards have not been published.",
+      "ja": "渋滞に巻き込まれたキャプテンとタフィーが物語へ引き込まれる序盤の一場面。公式クエスト名ではなく説明用のラベルで、報酬は公開されていません。",
+      "ko": "교통 체증에 얽힌 캡틴과 타피가 이야기로 끌려 들어가는 초반 장면이다. 공식 퀘스트명이 아닌 설명용 라벨이며 보상은 공개되지 않았다.",
+      "de": "Der Einstiegsmoment, in dem ein Stau Captain und Taffy in die Geschichte zieht. Beschreibendes Szenenlabel, kein offizieller Questname; Belohnungen sind nicht veröffentlicht.",
+      "fr": "Le moment d’ouverture où un embouteillage entraîne Captain et Taffy dans l’histoire. Libellé descriptif de scène, pas un nom officiel de quête ; les récompenses ne sont pas publiées.",
+      "es": "La escena inicial en la que un atasco enreda a Captain y Taffy en la historia. Es una etiqueta descriptiva, no un nombre oficial de misión; no se publican recompensas.",
+      "pt-BR": "A cena de abertura em que um engarrafamento envolve Captain e Taffy na história. É um rótulo descritivo de cena, não um nome oficial de missão; recompensas não são divulgadas.",
+      "zh-Hant": "開場時，隊長 與 塔菲 因交通事故塞車而被捲入故事。請把它視為描述性的場景標籤，而非官方任務名；獎勵未公布。"
+    },
+    {
+      "en": "Nova City",
+      "ja": "新啓",
+      "ko": "신계",
+      "de": "Nova City",
+      "fr": "Nova City",
+      "es": "Nova City",
+      "pt-BR": "Nova City",
+      "zh-Hant": "新啟"
+    },
+    {
+      "en": "—",
+      "ja": "—",
+      "ko": "—",
+      "de": "—",
+      "fr": "—",
+      "es": "—",
+      "pt-BR": "—",
+      "zh-Hant": "—"
+    },
+    {
+      "en": "Captain · Taffy",
+      "ja": "キャプテン・タフィー",
+      "ko": "캡틴 · 타피",
+      "de": "Captain · Taffy",
+      "fr": "Captain · Taffy",
+      "es": "Captain · Taffy",
+      "pt-BR": "Captain · Taffy",
+      "zh-Hant": "隊長・塔菲"
+    },
+    {
+      "en": "Captain",
+      "ja": "キャプテン",
+      "ko": "캡틴",
+      "de": "Captain",
+      "fr": "Capitaine",
+      "es": "Capitán",
+      "pt-BR": "Capitão",
+      "zh-Hant": "隊長"
+    },
+    {
+      "en": "Taffy",
+      "ja": "タフィー",
+      "ko": "타피",
+      "de": "Taffy",
+      "fr": "Taffy",
+      "es": "Taffy",
+      "pt-BR": "Taffy",
+      "zh-Hant": "塔菲"
+    },
+    {
+      "en": "Factions",
+      "ja": "勢力",
+      "ko": "세력",
+      "de": "Fraktionen",
+      "fr": "Factions",
+      "es": "Facciones",
+      "pt-BR": "Facções",
+      "zh-Hant": "勢力"
+    },
+    {
+      "en": "Beginner’s guide",
+      "ja": "初心者ガイド",
+      "ko": "초보자 가이드",
+      "de": "Einsteiger-Guide",
+      "fr": "Guide du débutant",
+      "es": "Guía para principiantes",
+      "pt-BR": "Guia para iniciantes",
+      "zh-Hant": "新手指南"
+    },
+    {
+      "en": "Return to Chongxiao",
+      "ja": "重霄へ戻る",
+      "ko": "중소로의 귀환",
+      "de": "Rückkehr nach Chongxiao",
+      "fr": "Retour à Chongxiao",
+      "es": "Regreso a Chongxiao",
+      "pt-BR": "Retorno a Chongxiao",
+      "zh-Hant": "重返重霄"
+    },
+    {
+      "en": "A story step that brings the cast back to Chongxiao &amp; Lingyun. The name describes the scene; no official quest title, route or reward has been shown.",
+      "ja": "一行が重霄・凌雲へ戻る物語の一歩。名称は場面を説明するもので、公式のクエスト名や行程、報酬は示されていません。",
+      "ko": "일행이 중소·능운으로 돌아오는 스토리 단계다. 이름은 장면을 설명하는 말이며 공식 퀘스트명, 경로, 보상은 나오지 않았다.",
+      "de": "Ein Storyschritt, der die Gruppe nach Chongxiao &amp; Lingyun zurückbringt. Der Name beschreibt die Szene; offizieller Questtitel, Route oder Belohnung fehlen.",
+      "fr": "Une étape scénarisée qui ramène le groupe à Chongxiao &amp; Lingyun. Le nom décrit la scène ; pas de titre officiel, d’itinéraire ni de récompense montrés.",
+      "es": "Un paso argumental que devuelve al grupo a Chongxiao &amp; Lingyun. El nombre describe la escena; no se muestran título oficial, ruta ni recompensa.",
+      "pt-BR": "Uma etapa da história que leva o grupo de volta a Chongxiao &amp; Lingyun. O nome descreve a cena; título oficial, rota e recompensa não são mostrados.",
+      "zh-Hant": "故事中讓一行人回到重霄與凌雲的段落。這個名稱只是在描述場景，官方任務名、路線與獎勵都未展示。"
+    },
+    {
+      "en": "Chongxiao &amp; Lingyun",
+      "ja": "重霄・凌雲",
+      "ko": "중소·능운",
+      "de": "Chongxiao &amp; Lingyun",
+      "fr": "Chongxiao &amp; Lingyun",
+      "es": "Chongxiao &amp; Lingyun",
+      "pt-BR": "Chongxiao &amp; Lingyun",
+      "zh-Hant": "重霄與凌雲"
+    },
+    {
+      "en": "Game overview trailer breakdown",
+      "ja": "ゲーム概要トレーラー解説",
+      "ko": "게임 개요 트레일러 해설",
+      "de": "Gameplay-Trailer im Detail",
+      "fr": "Analyse du trailer de présentation",
+      "es": "Análisis del tráiler de presentación",
+      "pt-BR": "Análise do trailer de apresentação",
+      "zh-Hant": "遊戲總覽預告解析"
+    },
+    {
+      "en": "City job",
+      "ja": "街の仕事",
+      "ko": "도시 직업",
+      "de": "Stadtberuf",
+      "fr": "Métier urbain",
+      "es": "Trabajo urbano",
+      "pt-BR": "Emprego urbano",
+      "zh-Hant": "城市工作"
+    },
+    {
+      "en": "Richie’s patrol",
+      "ja": "リキの巡回",
+      "ko": "리키의 순찰",
+      "de": "Richies Streife",
+      "fr": "La patrouille de Richie",
+      "es": "La patrulla de Richie",
+      "pt-BR": "A patrulha de Richie",
+      "zh-Hant": "里希的巡邏"
+    },
+    {
+      "en": "Patrol checks and street stops played with Richie — the playable slice of the patrol officer job. It stands for a job showcase, not a confirmed repeatable mission or reward list.",
+      "ja": "リキとともに体験する職務質問や呼び止め。巡回警官という仕事のプレイアブルな一場面を表すラベルで、繰り返し可能な任務や報酬一覧の確認ではありません。",
+      "ko": "리키와 함께하는 조회와 검문 장면으로, 순찰 경관 직업의 플레이 가능한 일부다. 반복 가능한 임무나 보상 목록이 확인된 것은 아니다.",
+      "de": "Kontrollen und Anhalte mit Richie – der spielbare Ausschnitt des Jobs Streifenpolizist. Steht für eine Job-Demo, nicht für eine bestätigte wiederholbare Mission oder Belohnungsliste.",
+      "fr": "Contrôles et interpellations joués avec Richie : l’extrait jouable du métier d’agent de patrouille. Représente une démo de métier, pas une mission répétable ni une liste de récompenses confirmées.",
+      "es": "Controles y paradas callejeras jugadas con Richie: la porción jugable del oficio de agente de patrulla. Representa una muestra de oficio, no una misión repetible ni recompensas confirmadas.",
+      "pt-BR": "Verificações e abordagens jogadas com Richie: o trecho jogável do ofício de agente de patrulha. Representa uma demonstração de emprego, não uma missão repetível ou lista de recompensas.",
+      "zh-Hant": "與里希一起經歷的盤查與臨檢，是巡邏警官工作的可玩片段。它代表的是職業展示，不是已確認可重複的任務或獎勵清單。"
+    },
+    {
+      "en": "Patrol officer",
+      "ja": "巡回警官",
+      "ko": "순찰 경관",
+      "de": "Streifenpolizist",
+      "fr": "Agent de patrouille",
+      "es": "Agente de patrulla",
+      "pt-BR": "Agente de patrulha",
+      "zh-Hant": "巡邏警官"
+    },
+    {
+      "en": "Richie",
+      "ja": "リキ",
+      "ko": "리키",
+      "de": "Richie",
+      "fr": "Richie",
+      "es": "Richie",
+      "pt-BR": "Richie",
+      "zh-Hant": "里希"
+    },
+    {
+      "en": "Seymour’s signal work",
+      "ja": "セモアの信号業務",
+      "ko": "세이머의 신호 작업",
+      "de": "Seymours Signalarbeit",
+      "fr": "Le travail de signal de Seymour",
+      "es": "El trabajo de señal de Seymour",
+      "pt-BR": "O trabalho de sinal de Seymour",
+      "zh-Hant": "賽默的訊號作業"
+    },
+    {
+      "en": "A hacking segment with Seymour: tracing a signal across terminals while the team watches. It stands for the hacker job in play; rewards and repeatability are unconfirmed.",
+      "ja": "セモアと進めるハッキングの一幕。端末をたどって信号を追い、チームが見守ります。ハッカーという仕事のプレイ場面を表すラベルで、報酬や繰り返し可否は未確認です。",
+      "ko": "세이머와 함께하는 해킹 장면이다. 단말을 오가며 신호를 추적하고 팀이 지켜본다. 해커 직업의 플레이 장면을 나타내며 보상과 반복 가능 여부는 확인되지 않았다.",
+      "de": "Ein Hacking-Abschnitt mit Seymour: ein Signal über Terminals verfolgen, während das Team zusieht. Steht für den Job Hacker im Spiel; Belohnungen und Wiederholbarkeit sind unbestätigt.",
+      "fr": "Une séquence de piratage avec Seymour : suivre un signal d’un terminal à l’autre sous les yeux de l’équipe. Représente le métier de pirate en jeu ; récompenses et répétabilité ne sont pas confirmées.",
+      "es": "Una secuencia de hackeo con Seymour: rastrear una señal entre terminales mientras el equipo observa. Representa el oficio de hacker en juego; recompensas y repetibilidad no se confirman.",
+      "pt-BR": "Um trecho de hacking com Seymour: rastrear um sinal entre terminais enquanto a equipe observa. Representa o ofício de hacker em jogo; recompensas e repetibilidade não são confirmadas.",
+      "zh-Hant": "與賽默一起進行的駭客片段：在終端之間追蹤訊號，團隊從旁關注。它代表駭客工作的實際遊玩場面，獎勵與可否重複尚未確認。"
+    },
+    {
+      "en": "Hacker",
+      "ja": "ハッカー",
+      "ko": "해커",
+      "de": "Hacker",
+      "fr": "Pirate informatique",
+      "es": "Hacker",
+      "pt-BR": "Hacker",
+      "zh-Hant": "駭客"
+    },
+    {
+      "en": "Seymour",
+      "ja": "セモア",
+      "ko": "세이머",
+      "de": "Seymour",
+      "fr": "Seymour",
+      "es": "Seymour",
+      "pt-BR": "Seymour",
+      "zh-Hant": "賽默"
+    },
+    {
+      "en": "Vehicles",
+      "ja": "車両",
+      "ko": "차량",
+      "de": "Fahrzeuge",
+      "fr": "Véhicules",
+      "es": "Vehículos",
+      "pt-BR": "Veículos",
+      "zh-Hant": "載具"
+    },
+    {
+      "en": "Courier deliveries",
+      "ja": "配送の仕事",
+      "ko": "배달 업무",
+      "de": "Kurierlieferungen",
+      "fr": "Livraisons de coursier",
+      "es": "Entregas de repartidor",
+      "pt-BR": "Entregas de entregador",
+      "zh-Hant": "配送員送貨"
+    },
+    {
+      "en": "Taffy's parcel runs show how courier work moves through traffic. The scene is a job showcase; pay, routes and progression are not published.",
+      "ja": "タフィーが荷物を届ける様子から、配送の仕事が交通の中をどう動くかが分かります。仕事の実演場面であり、報酬やルート、成長要素は公開されていません。",
+      "ko": "타피가 소포를 옮기는 모습을 통해 배달 업무가 교통 속을 어떻게 움직이는지 보여 준다. 직업 시연 장면이며 급여, 노선, 성장 요소는 공개되지 않았다.",
+      "de": "Taffys Paketfahrten zeigen, wie Kurierarbeit durch den Verkehr fließt. Die Szene ist eine Job-Demo; Lohn, Routen und Fortschritt sind nicht veröffentlicht.",
+      "fr": "Les tournées de colis de Taffy montrent comment le métier de coursier circule dans le trafic. La scène est une démo de métier ; paie, itinéraires et progression ne sont pas publiés.",
+      "es": "Los repartos de paquetes de Taffy muestran cómo el trabajo de repartidor avanza entre el tráfico. La escena es una muestra de oficio; sueldo, rutas y progresión no se publican.",
+      "pt-BR": "As entregas de pacotes de Taffy mostram como o trabalho de entregador circula pelo trânsito. A cena é uma demonstração de emprego; pagamento, rotas e progressão não são divulgados.",
+      "zh-Hant": "塔菲運送包裹的過程展示配送工作如何穿梭車陣。這是職業展示片段，薪資、路線與成長機制均未公布。"
+    },
+    {
+      "en": "Courier",
+      "ja": "配送員",
+      "ko": "배달원",
+      "de": "Kurier",
+      "fr": "Coursier",
+      "es": "Repartidor",
+      "pt-BR": "Entregador",
+      "zh-Hant": "配送員"
+    },
+    {
+      "en": "Job / area",
+      "ja": "仕事・エリア",
+      "ko": "직업/지역",
+      "de": "Beruf / Gebiet",
+      "fr": "Métier / zone",
+      "es": "Trabajo / zona",
+      "pt-BR": "Emprego / área",
+      "zh-Hant": "工作／區域"
+    },
+    {
+      "en": "Characters",
+      "ja": "キャラクター",
+      "ko": "캐릭터",
+      "de": "Charaktere",
+      "fr": "Personnages",
+      "es": "Personajes",
+      "pt-BR": "Personagens",
+      "zh-Hant": "角色"
+    },
+    {
+      "en": "Filter by area",
+      "ja": "エリアで絞り込み",
+      "ko": "지역별 필터",
+      "de": "Nach Gebiet filtern",
+      "fr": "Filtrer par zone",
+      "es": "Filtrar por zona",
+      "pt-BR": "Filtrar por área",
+      "zh-Hant": "依地區篩選"
+    }
+  ]
+}
