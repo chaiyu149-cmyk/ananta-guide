@@ -15,6 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="ANANTA Guides — ANANTA Guide Hub">
 <meta property="og:description" content="Answer-first guides for release, platforms, accounts, systems, PC setup and terminology.">
+    <meta name="twitter:card" content="summary_large_image">
 <meta property="og:image" content="https://anantacompass.com/assets/kv.webp">
 <link rel="canonical" href="https://anantacompass.com/guides">
 <link rel="alternate" hreflang="en" href="https://anantacompass.com/guides">
@@ -31,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/base.css?v=20261225-map-controls-fix">
+<link rel="stylesheet" href="css/base.css?v=20261227-world-db-v9">
 <link rel="stylesheet" href="./css/i18n.css">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Independent fan-made guide and database for ANANTA players.","inLanguage":"en","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com/"}},{"@type":"CollectionPage","name":"ANANTA Guides","description":"Independent ANANTA guides for release date and platforms, beginner prep, accounts, cross-save, PC requirements, pre-registration, beta tests, character unlocks and terminology.","headline":"ANANTA Guides","inLanguage":"en","url":"https://anantacompass.com/guides","datePublished":"2026-12-20","dateModified":"2026-12-20","image":"https://anantacompass.com/assets/kv.webp"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","description":"An independent fan-made guide site. Not affiliated with NetEase or Naked Rain.","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which ANANTA guide should I read first?","acceptedAnswer":{"@type":"Answer","text":"Start with the release and platform tracker, then the beginner guide. They cover launch status, platforms, first-session systems and early account planning."}},{"@type":"Question","name":"Are gift codes included here?","acceptedAnswer":{"@type":"Answer","text":"Codes are maintained on the separate ANANTA codes tracker , with reported rewards, expiry status and redemption limits separated."}},{"@type":"Question","name":"Do you repeat unverified beta claims?","acceptedAnswer":{"@type":"Answer","text":"No. Beta observations, community reports and speculation are not presented as final release facts. Unclear mechanics and values remain marked until verified."}},{"@type":"Question","name":"How often are guides updated?","acceptedAnswer":{"@type":"Answer","text":"Pages are revised when official announcements, version changes or verified corrections affect the answer. Sources are kept on the corrections and sources page ."}}]},{"@type":"ItemList","name":"ANANTA Guides","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":11,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://anantacompass.com/guides/release-date-platforms","name":"Release date and platforms"},{"@type":"ListItem","position":2,"url":"https://anantacompass.com/guides/crossplay-cross-save","name":"Crossplay and cross-save tracker"},{"@type":"ListItem","position":3,"url":"https://anantacompass.com/guides/beta-tests","name":"Beta and playtest tracker"},{"@type":"ListItem","position":4,"url":"https://anantacompass.com/guides/beginner-guide","name":"Beginner guide: before day one"},{"@type":"ListItem","position":5,"url":"https://anantacompass.com/guides/reroll-guide","name":"Reroll and account reset guide"},{"@type":"ListItem","position":6,"url":"https://anantacompass.com/guides/pre-registration","name":"Pre-registration guide"},{"@type":"ListItem","position":7,"url":"https://anantacompass.com/guides/gameplay-systems","name":"Core systems guide"},{"@type":"ListItem","position":8,"url":"https://anantacompass.com/guides/gacha-monetization","name":"Gacha and monetization tracker"},{"@type":"ListItem","position":9,"url":"https://anantacompass.com/guides/character-unlocks","name":"How characters join your crew"},{"@type":"ListItem","position":10,"url":"https://anantacompass.com/guides/pc-requirements","name":"PC requirements and settings"},{"@type":"ListItem","position":11,"url":"https://anantacompass.com/guides/glossary","name":"Terminology and glossary"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://anantacompass.com/"},{"@type":"ListItem","position":2,"name":"ANANTA Guides","item":"https://anantacompass.com/guides"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
@@ -237,7 +238,7 @@
         <button class="nav-caret" type="button" aria-label="Database" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
       </div>
       <div class="nav-menu-panel" id="navDatabase-panel">
-        <div class="nav-simple-grid"><a href="characters">Characters &amp; Factions</a><a href="vehicles">Vehicles</a><a href="weapons">Weapons</a></div>
+        <div class="nav-simple-grid"><a href="characters">Characters &amp; Factions</a><a href="vehicles">Vehicles</a><a href="weapons">Weapons</a><a href="locations">Locations</a><a href="jobs">Jobs and professions</a><a href="items">Items and materials</a><a href="activities">Activities and minigames</a><a href="residents">Residents and NPCs</a><a href="quests">Quests and job scenes</a></div>
       </div>
     </div>
       <div class="nav-menu" id="navTools">
@@ -273,11 +274,63 @@
   </div>
 </section>
 
-<section class="catblock seo-orientation guide-start-orientation">
+<section class="guide-first-look">
   <div class="wrap">
-    <div class="prose rv">
-      <h2>How to choose an ANANTA guide</h2>
-      <p>Read the <a href="guides/release-date-platforms">release and platform tracker</a>, then the <a href="guides/beginner-guide">beginner guide</a>. Those two cover most first questions. For official roles and relationship charts, browse the <a href="characters">character database</a>; for pre-launch rankings, use the <a href="tier-list">tier list</a>; for maps and planning calculators, visit the <a href="tools">tools hub</a>.</p>
+    <div class="guide-feature-grid">
+      <a class="guide-hero-card rv" href="guides/beginner-guide">
+        <img src="assets/guide-beginner-chase.jpg" width="1600" height="900" alt="" fetchpriority="high">
+        <span class="guide-hero-shade" aria-hidden="true"></span>
+        <span class="guide-hero-body">
+          <span class="gtag">Getting started</span>
+          <h2>Beginner guide: before day one</h2>
+          <p>Movement, combat, jobs and a first-session checklist.</p>
+          <span class="gmore">Read guide ↗</span>
+        </span>
+      </a>
+      <div class="guide-side-stack">
+        <a class="guide-side-card rv" href="guides/release-date-platforms">
+          <span class="gtag">Official status</span>
+          <h3>Release date and platforms</h3>
+          <p>The confirmed global date, four platforms and what is still open.</p>
+          <span class="gmore">Read guide ↗</span>
+        </a>
+        <a class="guide-side-card rv" href="guides/crossplay-cross-save">
+          <span class="gtag">Platform choice</span>
+          <h3>Crossplay and cross-save tracker</h3>
+          <p>What is known about linking accounts and shared progress.</p>
+          <span class="gmore">Read guide ↗</span>
+        </a>
+        <a class="guide-side-card rv" href="guides/pre-registration">
+          <span class="gtag">Before launch</span>
+          <h3>Pre-registration guide</h3>
+          <p>Where to register, reward tiers and account safety.</p>
+          <span class="gmore">Read guide ↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="catblock guide-reading-block seo-orientation guide-start-orientation">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <h2>Recommended reading order for new players</h2>
+        <p>Start with release status, then the beginner guide. The numbered path below orders the next pages by what matters in your first sessions; use the card library if you already know the topic.</p>
+      </div>
+    </div>
+    <ol class="reading-path">
+      <li><a href="guides/release-date-platforms"><span class="rp-num">01</span><span class="rp-body"><h3>Release date and platforms</h3><p>The confirmed global date, four platforms and what is still open.</p></span><span class="rp-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="guides/beginner-guide"><span class="rp-num">02</span><span class="rp-body"><h3>Beginner guide: before day one</h3><p>Movement, combat, jobs and a first-session checklist.</p></span><span class="rp-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="guides/crossplay-cross-save"><span class="rp-num">03</span><span class="rp-body"><h3>Crossplay and cross-save tracker</h3><p>What is known about linking accounts and shared progress.</p></span><span class="rp-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="guides/pre-registration"><span class="rp-num">04</span><span class="rp-body"><h3>Pre-registration guide</h3><p>Where to register, reward tiers and account safety.</p></span><span class="rp-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="guides/gameplay-systems"><span class="rp-num">05</span><span class="rp-body"><h3>Core systems guide</h3><p>The connected loop of traversal, combat and city life.</p></span><span class="rp-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="guides/character-unlocks"><span class="rp-num">06</span><span class="rp-body"><h3>How characters join your crew</h3><p>How characters join and when you can switch.</p></span><span class="rp-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="guides/gacha-monetization"><span class="rp-num">07</span><span class="rp-body"><h3>Gacha and monetization tracker</h3><p>No character gacha — and what paid extras still mean.</p></span><span class="rp-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="guides/pc-requirements"><span class="rp-num">08</span><span class="rp-body"><h3>PC requirements and settings</h3><p>TapTap reference specs, Steam status and launch preparation.</p></span><span class="rp-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="guides/beta-tests"><span class="rp-num">09</span><span class="rp-body"><h3>Beta and playtest tracker</h3><p>TGS, Gamescom and the Shanghai playtest, separated from rumours.</p></span><span class="rp-arrow" aria-hidden="true">↗</span></a></li>
+    </ol>
+    <div class="prose guide-codes-note rv">
       <p>Waiting for gift codes? The <a href="codes">Ananta Codes tracker</a> separates reported codes from verified rewards and explains redemption limits.</p>
     </div>
   </div>
@@ -352,8 +405,8 @@
 </dialog>
 <script src="./js/i18n/home.en.js"></script>
 <script src="./js/data.js"></script>
-<script src="js/main.js?v=20261225-map-controls-fix"></script>
+<script src="js/main.js?v=20261227-world-db-v9"></script>
 <script src="js/search-index.js"></script>
-<script src="js/search.js?v=20261225-map-controls-fix"></script>
+<script src="js/search.js?v=20261227-world-db-v9"></script>
 </body>
 </html>

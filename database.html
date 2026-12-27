@@ -15,6 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="ANANTA Database — ANANTA Guide Hub">
 <meta property="og:description" content="Characters, vehicles and weapons in one source-aware ANANTA database index.">
+    <meta name="twitter:card" content="summary_large_image">
 <meta property="og:image" content="https://anantacompass.com/assets/kv.webp">
 <link rel="canonical" href="https://anantacompass.com/database">
 <link rel="alternate" hreflang="en" href="https://anantacompass.com/database">
@@ -31,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/base.css?v=20261225-map-controls-fix">
+<link rel="stylesheet" href="css/base.css?v=20261227-world-db-v9">
 <link rel="stylesheet" href="./css/i18n.css">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Independent fan-made guide and database for ANANTA players.","inLanguage":"en","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"ANANTA Database","description":"Browse the ANANTA database for characters and factions, vehicles, weapons, official handbooks, city guides, Chaos lore and verified source notes.","inLanguage":"en","dateModified":"2026-12-19","headline":"ANANTA Database","url":"https://anantacompass.com/database","datePublished":"2026-12-19","image":"https://anantacompass.com/assets/kv.webp"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are all listed characters playable?","acceptedAnswer":{"@type":"Answer","text":"No. The character archive includes official profiles, reported cast and unidentified trailer appearances. Each entry is labeled by its confirmed status, and not every listed character is confirmed as playable."}},{"@type":"Question","name":"Are vehicle and weapon numbers final?","acceptedAnswer":{"@type":"Answer","text":"Not unless they come from the launch version. Shop stats and vehicle behavior shown in pre-release footage can change through patches, balancing or regional version differences."}},{"@type":"Question","name":"Does the database include cities and factions?","acceptedAnswer":{"@type":"Answer","text":"Character-linked agencies remain in Characters & Factions, while the official Nova Faction Handbook, Nova Roaming Guide and Chaos Archive have their own database cards. City information currently remains in the map overview while the interactive marker map is still in development."}},{"@type":"Question","name":"How often is the database updated?","acceptedAnswer":{"@type":"Answer","text":"Pages are updated after official reveals, store updates, new gameplay footage and launch-version verification. Source links and correction history are maintained on the corrections page."}}]},{"@type":"ItemList","name":"ANANTA Database","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://anantacompass.com/characters","name":"Characters & Factions"},{"@type":"ListItem","position":2,"url":"https://anantacompass.com/vehicles","name":"Vehicles"},{"@type":"ListItem","position":3,"url":"https://anantacompass.com/weapons","name":"Weapons"},{"@type":"ListItem","position":4,"url":"https://anantacompass.com/nova-factions","name":"Nova Faction Handbook"},{"@type":"ListItem","position":5,"url":"https://anantacompass.com/roaming-guide","name":"Nova Roaming Guide"},{"@type":"ListItem","position":6,"url":"https://anantacompass.com/chaos-archive","name":"Chaos Archive"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://anantacompass.com/"},{"@type":"ListItem","position":2,"name":"ANANTA Database","item":"https://anantacompass.com/database"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
@@ -237,7 +238,7 @@
         <button class="nav-caret" type="button" aria-label="Database" aria-expanded="false" aria-controls="navDatabase-panel">⌄</button>
       </div>
       <div class="nav-menu-panel" id="navDatabase-panel">
-        <div class="nav-simple-grid"><a href="characters">Characters &amp; Factions</a><a href="vehicles">Vehicles</a><a href="weapons">Weapons</a></div>
+        <div class="nav-simple-grid"><a href="characters">Characters &amp; Factions</a><a href="vehicles">Vehicles</a><a href="weapons">Weapons</a><a href="locations">Locations</a><a href="jobs">Jobs and professions</a><a href="items">Items and materials</a><a href="activities">Activities and minigames</a><a href="residents">Residents and NPCs</a><a href="quests">Quests and job scenes</a></div>
       </div>
     </div>
       <div class="nav-menu" id="navTools">
@@ -270,83 +271,27 @@
       <div class="kicker">ANANTA archive</div>
       <h1>ANANTA Database</h1>
       <p class="lede">Character, vehicle and weapon records, plus official faction handbooks, city guides and the Chaos Archive, separated from pre-release speculation with quick category links.</p>
-      <div class="chips"><span class="chip2 hi">6 curated entries</span><span class="chip2">Confirmation labels</span><span class="chip2">Updated after official reveals</span></div>
+      <div class="chips"><span class="chip2 hi">12 category entries</span><span class="chip2">Confirmation labels</span><span class="chip2">Updated after official reveals</span></div>
     </div>
   </section>
 
-  <section id="categories">
+  <section id="categories" class="db-dir">
     <div class="wrap">
-      <div class="sec-head rv"><div><div class="kicker">Browse the database</div><h2>Choose a category</h2></div></div>
-      <div class="db-category-grid">
-        <article class="db-category-card rv">
-          <a class="db-card-media" href="characters" tabindex="-1" aria-hidden="true">
-            <img width="1080" height="1922" src="assets/launch-2026-12/taffy-card.webp" alt="Taffy character card art" loading="lazy">
-          </a>
-          <div class="db-card-body">
-            <div class="db-card-kicker">Character archive</div>
-            <h3><a href="characters">Characters &amp; Factions</a></h3>
-            <p>Official profiles, reported cast, agencies and gangs. Playable status and confirmation level are labeled instead of treating every reveal as a day-one character.</p>
-            <div class="db-chip-row">
-              <a class="db-chip" href="characters#group-core">Core roster</a>
-              <a class="db-chip" href="characters#group-other">Other cast</a>
-              <a class="db-chip" href="characters#factions">Factions</a>
-            </div>
-            <a class="db-card-cta" href="characters">Browse characters <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
-
-        <article class="db-category-card rv">
-          <a class="db-card-media" href="nova-factions" tabindex="-1" aria-hidden="true">
-            <img width="1080" height="900" src="assets/factions/handbook/handbook-cover.jpg" alt="Nova skyline from the official Nova Faction Handbook cover" loading="lazy">
-          </a>
-          <div class="db-card-body">
-            <div class="db-card-kicker">Official handbook</div>
-            <h3><a href="nova-factions">Nova Faction Handbook</a></h3>
-            <p>Thirteen organizations from the official handbook, grouped into public agencies, businesses and city services, and network or street groups.</p>
-            <div class="db-chip-row">
-              <a class="db-chip" href="nova-factions#public">Public</a>
-              <a class="db-chip" href="nova-factions#business">Business</a>
-              <a class="db-chip" href="nova-factions#network">Street &amp; web</a>
-            </div>
-            <a class="db-card-cta" href="nova-factions">Open handbook <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
-
-        <article class="db-category-card rv">
-          <a class="db-card-media" href="roaming-guide" tabindex="-1" aria-hidden="true">
-            <img width="1080" height="880" src="assets/roaming/roaming-cover.jpg" alt="Nova intersection from the official Nova Roaming Guide cover" loading="lazy">
-          </a>
-          <div class="db-card-body">
-            <div class="db-card-kicker">Official city guide</div>
-            <h3><a href="roaming-guide">Nova Roaming Guide</a></h3>
-            <p>Six city stops from the official guide: bowling, vehicle shops, nightlife, a fight club and an old shopping street.</p>
-            <div class="db-chip-row">
-              <a class="db-chip" href="roaming-guide#zero-gravity">Leisure</a>
-              <a class="db-chip" href="roaming-guide#speed-dust-garage">Auto</a>
-              <a class="db-chip" href="roaming-guide#qianjitiao-street">Shopping</a>
-            </div>
-            <a class="db-card-cta" href="roaming-guide">Open city guide <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
-
-        <article class="db-category-card rv">
-          <a class="db-card-media" href="chaos-archive" tabindex="-1" aria-hidden="true">
-            <img width="1080" height="900" src="assets/chaos/chaos-cover.jpg" alt="Nova waterfront skyline from the official Chaos Archive cover" loading="lazy">
-          </a>
-          <div class="db-card-body">
-            <div class="db-card-kicker">Official world archive</div>
-            <h3><a href="chaos-archive">Chaos Archive</a></h3>
-            <p>Ten lore entries from the official archive: Chaos types, anomalous spaces, Chaosification, the Anti-Chaos Directorate and Akasha.</p>
-            <div class="db-chip-row">
-              <a class="db-chip" href="chaos-archive#survey">Chaos types</a>
-              <a class="db-chip" href="chaos-archive#anti-chaos-directorate">ACD</a>
-              <a class="db-chip" href="chaos-archive#intel">World lore</a>
-            </div>
-            <a class="db-card-cta" href="chaos-archive">Open chaos archive <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
-
-        <article class="db-category-card rv">
+      <div class="sec-head db-dir-head rv">
+        <div>
+          <div class="kicker">Browse the database</div>
+          <h2>Choose a category</h2>
+          <p>Twelve indexes across characters and lore, vehicles and weapons, and everyday city life. Every category is labeled by source and confirmation level.</p>
+        </div>
+        <div class="db-dir-filters" role="group" aria-label="Filter categories">
+          <button class="db-filter is-active" type="button" data-db-filter="all" aria-pressed="true">All 12</button>
+          <button class="db-filter" type="button" data-db-filter="world" aria-pressed="false">World &amp; characters 4</button>
+          <button class="db-filter" type="button" data-db-filter="combat" aria-pressed="false">Vehicles &amp; weapons 2</button>
+          <button class="db-filter" type="button" data-db-filter="city" aria-pressed="false">City life 6</button>
+        </div>
+      </div>
+      <div class="db-category-grid" data-db-grid>
+        <article class="db-category-card rv" data-db-group="combat">
           <a class="db-card-media" href="vehicles" tabindex="-1" aria-hidden="true">
             <img width="1400" height="788" src="assets/veh-sports-dusk.webp" alt="Red sports car driving through a coastal city at dusk" loading="lazy">
           </a>
@@ -364,7 +309,7 @@
           </div>
         </article>
 
-        <article class="db-category-card rv">
+        <article class="db-category-card rv" data-db-group="combat">
           <a class="db-card-media" href="weapons" tabindex="-1" aria-hidden="true">
             <img width="1400" height="788" src="assets/wpn-street.webp" alt="Character holding a weapon during an urban combat encounter" loading="lazy">
           </a>
@@ -380,58 +325,206 @@
             <a class="db-card-cta" href="weapons">Browse weapons <span aria-hidden="true">→</span></a>
           </div>
         </article>
+
+        <article class="db-category-card rv" data-db-group="world">
+          <a class="db-card-media" href="characters" tabindex="-1" aria-hidden="true">
+            <img width="1080" height="1922" src="assets/launch-2026-12/taffy-card.webp" alt="Taffy character card art" loading="lazy" style="object-position:center 20%">
+          </a>
+          <div class="db-card-body">
+            <div class="db-card-kicker">Character archive</div>
+            <h3><a href="characters">Characters &amp; Factions</a></h3>
+            <p>Official profiles, reported cast, agencies and gangs. Playable status and confirmation level are labeled instead of treating every reveal as a day-one character.</p>
+            <div class="db-chip-row">
+              <a class="db-chip" href="characters#group-core">Core roster</a>
+              <a class="db-chip" href="characters#group-other">Other cast</a>
+              <a class="db-chip" href="characters#factions">Factions</a>
+            </div>
+            <a class="db-card-cta" href="characters">Browse characters <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="db-category-card rv" data-db-group="world">
+          <a class="db-card-media" href="nova-factions" tabindex="-1" aria-hidden="true">
+            <img width="1080" height="900" src="assets/factions/handbook/handbook-cover.jpg" alt="Nova skyline from the official Nova Faction Handbook cover" loading="lazy">
+          </a>
+          <div class="db-card-body">
+            <div class="db-card-kicker">Official handbook</div>
+            <h3><a href="nova-factions">Nova Faction Handbook</a></h3>
+            <p>Thirteen organizations from the official handbook, grouped into public agencies, businesses and city services, and network or street groups.</p>
+            <div class="db-chip-row">
+              <a class="db-chip" href="nova-factions#public">Public</a>
+              <a class="db-chip" href="nova-factions#business">Business</a>
+              <a class="db-chip" href="nova-factions#network">Street &amp; web</a>
+            </div>
+            <a class="db-card-cta" href="nova-factions">Open handbook <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="db-category-card rv" data-db-group="world">
+          <a class="db-card-media" href="roaming-guide" tabindex="-1" aria-hidden="true">
+            <img width="1080" height="880" src="assets/roaming/roaming-cover.jpg" alt="Nova intersection from the official Nova Roaming Guide cover" loading="lazy">
+          </a>
+          <div class="db-card-body">
+            <div class="db-card-kicker">Official city guide</div>
+            <h3><a href="roaming-guide">Nova Roaming Guide</a></h3>
+            <p>Six city stops from the official guide: bowling, vehicle shops, nightlife, a fight club and an old shopping street.</p>
+            <div class="db-chip-row">
+              <a class="db-chip" href="roaming-guide#zero-gravity">Leisure</a>
+              <a class="db-chip" href="roaming-guide#speed-dust-garage">Auto</a>
+              <a class="db-chip" href="roaming-guide#qianjitiao-street">Shopping</a>
+            </div>
+            <a class="db-card-cta" href="roaming-guide">Open city guide <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="db-category-card rv" data-db-group="world">
+          <a class="db-card-media" href="chaos-archive" tabindex="-1" aria-hidden="true">
+            <img width="1080" height="900" src="assets/chaos/chaos-cover.jpg" alt="Nova waterfront skyline from the official Chaos Archive cover" loading="lazy">
+          </a>
+          <div class="db-card-body">
+            <div class="db-card-kicker">Official world archive</div>
+            <h3><a href="chaos-archive">Chaos Archive</a></h3>
+            <p>Ten lore entries from the official archive: Chaos types, anomalous spaces, Chaosification, the Anti-Chaos Directorate and Akasha.</p>
+            <div class="db-chip-row">
+              <a class="db-chip" href="chaos-archive#survey">Chaos types</a>
+              <a class="db-chip" href="chaos-archive#anti-chaos-directorate">ACD</a>
+              <a class="db-chip" href="chaos-archive#intel">World lore</a>
+            </div>
+            <a class="db-card-cta" href="chaos-archive">Open chaos archive <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <!-- WORLD_DATABASE_LINKS_START -->
+        <article class="db-category-card dbx-database-entry rv" data-db-group="city">
+          <a class="db-card-media" href="locations" tabindex="-1" aria-hidden="true">
+            <img width="1400" height="788" src="assets/city-nova.webp" alt="" loading="lazy">
+          </a>
+          <div class="db-card-body">
+            <div class="db-card-kicker">City-life database</div>
+            <h3><a href="locations">Locations</a></h3>
+            <p>Every district, landmark, shop, venue and dining spot from the official city material, grouped by area. Open a card for its linked area, entry type, atlas note and related pages.</p>
+            <a class="db-card-cta" href="locations">Browse records <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="db-category-card dbx-database-entry rv" data-db-group="city">
+          <a class="db-card-media" href="jobs" tabindex="-1" aria-hidden="true">
+            <img width="960" height="704" src="assets/world/patrol-officer-street.jpg" alt="" loading="lazy">
+          </a>
+          <div class="db-card-body">
+            <div class="db-card-kicker">City-life database</div>
+            <h3><a href="jobs">Jobs and professions</a></h3>
+            <p>The job showcases tied to named characters: patrol checks, courier deliveries, hacker work, cab driving and an early kitchen glimpse. Pay tables, ranks and unlock rules have not been published.</p>
+            <a class="db-card-cta" href="jobs">Browse records <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="db-category-card dbx-database-entry rv" data-db-group="city">
+          <a class="db-card-media" href="items" tabindex="-1" aria-hidden="true">
+            <img width="1920" height="1080" src="assets/launch-2026-12/ps5-supply-pack.webp" alt="" loading="lazy">
+          </a>
+          <div class="db-card-body">
+            <div class="db-card-kicker">City-life database</div>
+            <h3><a href="items">Items and materials</a></h3>
+            <p>Launch currencies, pre-registration milestone rewards, account cosmetics and the PS5 pre-order supply pack. Where a use, color list or exchange value has not been shown, the entry says so instead of guessing.</p>
+            <a class="db-card-cta" href="items">Browse records <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="db-category-card dbx-database-entry rv" data-db-group="city">
+          <a class="db-card-media" href="activities" tabindex="-1" aria-hidden="true">
+            <img width="1000" height="964" src="assets/roaming/zero-gravity.jpg" alt="" loading="lazy">
+          </a>
+          <div class="db-card-body">
+            <div class="db-card-kicker">City-life database</div>
+            <h3><a href="activities">Activities and minigames</a></h3>
+            <p>Street sports, vehicle culture, nightlife, tabletop play, rural village games, local food and martial-arts training seen in official city material. Exact rules, rewards, matchmaking and schedules remain unconfirmed unless shown directly.</p>
+            <a class="db-card-cta" href="activities">Browse records <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="db-category-card dbx-database-entry rv" data-db-group="city">
+          <a class="db-card-media" href="residents" tabindex="-1" aria-hidden="true">
+            <img width="1400" height="788" src="assets/area-longqi.webp" alt="" loading="lazy">
+          </a>
+          <div class="db-card-body">
+            <div class="db-card-kicker">City-life database</div>
+            <h3><a href="residents">Residents and NPCs</a></h3>
+            <p>Five recognizable faces from the official city and Chongxiao tours, tagged by district. Open a resident to see what to look for, the linked district and related pages; unnamed roles are not given invented full names.</p>
+            <a class="db-card-cta" href="residents">Browse records <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="db-category-card dbx-database-entry rv" data-db-group="city">
+          <a class="db-card-media" href="quests" tabindex="-1" aria-hidden="true">
+            <img width="1280" height="720" src="assets/guide-beginner.webp" alt="" loading="lazy">
+          </a>
+          <div class="db-card-body">
+            <div class="db-card-kicker">City-life database</div>
+            <h3><a href="quests">Quests and job scenes</a></h3>
+            <p>Recognizable story beats and city-job scenes, with Captain, Taffy, Richie and Seymour. Titles here are descriptive navigation labels, not claimed official quest names; rewards and repeatability remain unconfirmed.</p>
+            <a class="db-card-cta" href="quests">Browse records <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <!-- WORLD_DATABASE_LINKS_END -->
       </div>
     </div>
   </section>
 
-  <section style="background:var(--bg2);border-block:1px solid var(--line2)">
-    <div class="wrap db-info-grid">
-      <article class="prose">
-        <div class="kicker">Source policy</div>
-        <h2>How database records are checked</h2>
-        <p>Entries are based on official websites, store pages, trailers and visible gameplay. Reported or community-sourced details are marked as unconfirmed, and missing stats are not estimated from other games.</p>
-        <ul class="db-fact-list">
-          <li>Official profiles and directly visible in-game data are separated from press summaries and community reports.</li>
-          <li>Character playable status, vehicle models, weapon balance and unlock requirements can change before the live launch version.</li>
-          <li>Corrections can be submitted with the source link through the corrections and sources page.</li>
-        </ul>
-      </article>
-      <aside class="card db-review-card">
-        <h3>Verification status</h3>
-        <p style="font-size:13px;line-height:1.68;color:var(--ink2)">Last reviewed: <strong>19 December 2026</strong>. The database will be expanded after launch-version menus, vehicle catalogs and weapon stats can be verified.</p>
-        <a class="btn btn-ghost" href="corrections-sources">Sources &amp; corrections</a>
-      </aside>
+  <section class="db-policy">
+    <div class="wrap">
+      <div class="db-policy-head rv">
+        <div>
+          <div class="kicker">Source policy</div>
+          <h2>How database records are checked</h2>
+          <p>Entries are based on official websites, store pages, trailers and visible gameplay. Reported or community-sourced details are marked as unconfirmed, and missing stats are not estimated from other games.</p>
+        </div>
+        <aside class="db-policy-review">
+          <div class="db-policy-meta"><span>Verification status</span><span>Last reviewed: <strong>19 December 2026</strong></span></div>
+          <p>The database will be expanded after launch-version menus, vehicle catalogs and weapon stats can be verified.</p>
+          <a class="btn btn-ghost" href="corrections-sources">Sources &amp; corrections</a>
+        </aside>
+      </div>
+      <ul class="db-fact-list">
+        <li><span class="db-fact-num">01</span><p>Official profiles and directly visible in-game data are separated from press summaries and community reports.</p></li>
+        <li><span class="db-fact-num">02</span><p>Character playable status, vehicle models, weapon balance and unlock requirements can change before the live launch version.</p></li>
+        <li><span class="db-fact-num">03</span><p>Corrections can be submitted with the source link through the corrections and sources page.</p></li>
+      </ul>
     </div>
   </section>
 
-  <section>
+  <section class="db-related">
     <div class="wrap">
       <div class="sec-head rv"><div><div class="kicker">Continue planning</div><h2>Related guides and tools</h2></div></div>
       <div class="db-related-links">
-        <a href="guides/beginner-guide">Beginner guide</a>
-        <a href="guides/gameplay-systems">Core systems</a>
-        <a href="team-builder">Squad Builder</a>
+        <a href="guides/beginner-guide"><span>Beginner guide</span><span class="db-rel-arrow" aria-hidden="true">→</span></a>
+        <a href="guides/gameplay-systems"><span>Core systems</span><span class="db-rel-arrow" aria-hidden="true">→</span></a>
+        <a href="team-builder"><span>Squad Builder</span><span class="db-rel-arrow" aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
 
-  <section id="faq-preview" style="background:var(--bg2);border-block:1px solid var(--line2)">
+  <section id="faq-preview" class="db-faq">
     <div class="wrap">
       <div class="sec-head rv"><div><div class="kicker">Database FAQ</div><h2>Common questions</h2></div></div>
       <div class="answers">
         <div class="ans rv">
+          <span class="idx">01</span>
           <h3>Are all listed characters playable?</h3>
           <p>No. The character archive includes official profiles, reported cast and unidentified trailer appearances. Each entry is labeled by its confirmed status, and not every listed character is confirmed as playable.</p>
         </div>
         <div class="ans rv">
+          <span class="idx">02</span>
           <h3>Are vehicle and weapon numbers final?</h3>
           <p>Not unless they come from the launch version. Shop stats and vehicle behavior shown in pre-release footage can change through patches, balancing or regional version differences.</p>
         </div>
         <div class="ans rv">
+          <span class="idx">03</span>
           <h3>Does the database include cities and factions?</h3>
           <p>Character-linked agencies remain in Characters &amp; Factions, while the official Nova Faction Handbook, Nova Roaming Guide and Chaos Archive have their own database cards. City information currently remains in the map overview while the interactive marker map is still in development.</p>
         </div>
         <div class="ans rv">
+          <span class="idx">04</span>
           <h3>How often is the database updated?</h3>
           <p>Pages are updated after official reveals, store updates, new gameplay footage and launch-version verification. Source links and correction history are maintained on the corrections page.</p>
         </div>
@@ -462,8 +555,29 @@
 
 <script src="./js/i18n/home.en.js"></script>
 <script src="./js/data.js"></script>
-<script src="js/main.js?v=20261225-map-controls-fix"></script>
+<script src="js/main.js?v=20261227-world-db-v9"></script>
 <script src="js/search-index.js"></script>
-<script src="js/search.js?v=20261225-map-controls-fix"></script>
+<script src="js/search.js?v=20261227-world-db-v9"></script>
+<script>
+(function(){
+  var filters = Array.prototype.slice.call(document.querySelectorAll('[data-db-filter]'));
+  var grid = document.querySelector('[data-db-grid]');
+  if (!filters.length || !grid) return;
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('[data-db-group]'));
+  function setFilter(value) {
+    filters.forEach(function(btn){
+      var on = btn.getAttribute('data-db-filter') === value;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    cards.forEach(function(card){
+      card.hidden = value !== 'all' && card.getAttribute('data-db-group') !== value;
+    });
+  }
+  filters.forEach(function(btn){
+    btn.addEventListener('click', function(){ setFilter(btn.getAttribute('data-db-filter')); });
+  });
+})();
+</script>
 </body>
 </html>

@@ -31,6 +31,21 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/activities</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/activities"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/activities"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/activities"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/activities"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/activities"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/activities"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/activities"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/chaos-archive</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/chaos-archive"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/chaos-archive"/>
@@ -509,6 +524,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/about"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/about"/>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/de/activities</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/activities"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/activities"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/activities"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/activities"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/activities"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/activities"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/activities"/>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://anantacompass.com/de/chaos-archive</loc>
@@ -1156,6 +1186,51 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/de/items</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/items"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/items"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/items"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/items"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/items"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/items"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/items"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/de/jobs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/jobs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/jobs"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/jobs"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/jobs"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/jobs"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/de/locations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/locations"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/locations"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/locations"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/locations"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/locations"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/locations"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/locations"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/de/map</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/map"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/map"/>
@@ -1321,6 +1396,36 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/de/quests</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/quests"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/quests"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/quests"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/quests"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/quests"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/quests"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/quests"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/de/residents</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/residents"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/residents"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/residents"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/residents"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/residents"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/residents"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/residents"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/de/roaming-guide</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/roaming-guide"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/roaming-guide"/>
@@ -1469,6 +1574,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/about"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/about"/>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/es/activities</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/activities"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/activities"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/activities"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/activities"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/activities"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/activities"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/activities"/>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://anantacompass.com/es/chaos-archive</loc>
@@ -2116,6 +2236,51 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/es/items</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/items"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/items"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/items"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/items"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/items"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/items"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/items"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/es/jobs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/jobs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/jobs"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/jobs"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/jobs"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/jobs"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/es/locations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/locations"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/locations"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/locations"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/locations"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/locations"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/locations"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/locations"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/es/map</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/map"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/map"/>
@@ -2281,6 +2446,36 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/es/quests</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/quests"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/quests"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/quests"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/quests"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/quests"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/quests"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/quests"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/es/residents</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/residents"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/residents"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/residents"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/residents"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/residents"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/residents"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/residents"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/es/roaming-guide</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/roaming-guide"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/roaming-guide"/>
@@ -2444,6 +2639,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/about"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/about"/>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/fr/activities</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/activities"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/activities"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/activities"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/activities"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/activities"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/activities"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/activities"/>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://anantacompass.com/fr/chaos-archive</loc>
@@ -3091,6 +3301,51 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/fr/items</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/items"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/items"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/items"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/items"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/items"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/items"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/items"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/fr/jobs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/jobs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/jobs"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/jobs"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/jobs"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/jobs"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/fr/locations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/locations"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/locations"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/locations"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/locations"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/locations"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/locations"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/locations"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/fr/map</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/map"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/map"/>
@@ -3254,6 +3509,36 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/privacy-policy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/privacy-policy"/>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/fr/quests</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/quests"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/quests"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/quests"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/quests"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/quests"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/quests"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/quests"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/fr/residents</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/residents"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/residents"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/residents"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/residents"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/residents"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/residents"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/residents"/>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://anantacompass.com/fr/roaming-guide</loc>
@@ -3556,6 +3841,21 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/items</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/items"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/items"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/items"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/items"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/items"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/items"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/items"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/ja/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/"/>
@@ -3584,6 +3884,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/about"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/about"/>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/ja/activities</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/activities"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/activities"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/activities"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/activities"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/activities"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/activities"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/activities"/>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://anantacompass.com/ja/chaos-archive</loc>
@@ -4231,6 +4546,51 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/ja/items</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/items"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/items"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/items"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/items"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/items"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/items"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/items"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/ja/jobs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/jobs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/jobs"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/jobs"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/jobs"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/jobs"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/ja/locations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/locations"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/locations"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/locations"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/locations"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/locations"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/locations"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/locations"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/ja/map</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/map"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/map"/>
@@ -4396,6 +4756,36 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/ja/quests</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/quests"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/quests"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/quests"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/quests"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/quests"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/quests"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/quests"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/ja/residents</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/residents"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/residents"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/residents"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/residents"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/residents"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/residents"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/residents"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/ja/roaming-guide</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/roaming-guide"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/roaming-guide"/>
@@ -4516,6 +4906,21 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/jobs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/jobs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/jobs"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/jobs"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/jobs"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/jobs"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/ko/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/"/>
@@ -4544,6 +4949,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/about"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/about"/>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/ko/activities</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/activities"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/activities"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/activities"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/activities"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/activities"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/activities"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/activities"/>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://anantacompass.com/ko/chaos-archive</loc>
@@ -5191,6 +5611,51 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/ko/items</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/items"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/items"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/items"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/items"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/items"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/items"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/items"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/ko/jobs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/jobs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/jobs"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/jobs"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/jobs"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/jobs"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/ko/locations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/locations"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/locations"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/locations"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/locations"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/locations"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/locations"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/locations"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/ko/map</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/map"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/map"/>
@@ -5356,6 +5821,36 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/ko/quests</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/quests"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/quests"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/quests"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/quests"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/quests"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/quests"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/quests"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/ko/residents</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/residents"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/residents"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/residents"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/residents"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/residents"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/residents"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/residents"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/ko/roaming-guide</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/roaming-guide"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/roaming-guide"/>
@@ -5474,6 +5969,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/weapons"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/weapons"/>
     <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/locations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/locations"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/locations"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/locations"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/locations"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/locations"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/locations"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/locations"/>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://anantacompass.com/map</loc>
@@ -5669,6 +6179,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/about"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/about"/>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/pt-br/activities</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/activities"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/activities"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/activities"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/activities"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/activities"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/activities"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/activities"/>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://anantacompass.com/pt-br/chaos-archive</loc>
@@ -6316,6 +6841,51 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/pt-br/items</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/items"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/items"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/items"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/items"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/items"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/items"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/items"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/pt-br/jobs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/jobs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/jobs"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/jobs"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/jobs"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/jobs"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/pt-br/locations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/locations"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/locations"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/locations"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/locations"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/locations"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/locations"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/locations"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/pt-br/map</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/map"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/map"/>
@@ -6481,6 +7051,36 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/pt-br/quests</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/quests"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/quests"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/quests"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/quests"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/quests"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/quests"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/quests"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/pt-br/residents</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/residents"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/residents"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/residents"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/residents"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/residents"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/residents"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/residents"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/pt-br/roaming-guide</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/roaming-guide"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/roaming-guide"/>
@@ -6599,6 +7199,36 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/weapons"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/weapons"/>
     <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/quests</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/quests"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/quests"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/quests"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/quests"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/quests"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/quests"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/quests"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/residents</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/residents"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/residents"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/residents"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/residents"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/residents"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/residents"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/residents"/>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://anantacompass.com/roaming-guide</loc>
@@ -6749,6 +7379,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/about"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/about"/>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/zh-hant/activities</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/activities"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/activities"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/activities"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/activities"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/activities"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/activities"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/activities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/activities"/>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://anantacompass.com/zh-hant/chaos-archive</loc>
@@ -7396,6 +8041,51 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://anantacompass.com/zh-hant/items</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/items"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/items"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/items"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/items"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/items"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/items"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/items"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/items"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/zh-hant/jobs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/jobs"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/jobs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/jobs"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/jobs"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/jobs"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/jobs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/jobs"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/zh-hant/locations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/locations"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/locations"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/locations"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/locations"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/locations"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/locations"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/locations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/locations"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://anantacompass.com/zh-hant/map</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/map"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/map"/>
@@ -7559,6 +8249,36 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/privacy-policy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/privacy-policy"/>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/zh-hant/quests</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/quests"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/quests"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/quests"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/quests"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/quests"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/quests"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/quests"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/quests"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anantacompass.com/zh-hant/residents</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantacompass.com/residents"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://anantacompass.com/ja/residents"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anantacompass.com/ko/residents"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://anantacompass.com/de/residents"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anantacompass.com/fr/residents"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anantacompass.com/es/residents"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://anantacompass.com/pt-br/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantacompass.com/zh-hant/residents"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantacompass.com/residents"/>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://anantacompass.com/zh-hant/roaming-guide</loc>
