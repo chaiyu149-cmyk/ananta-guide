@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261229-internal-links-v1">
+<link rel="stylesheet" href="../css/base.css?v=20261229-nav-spacing-v1">
 <link rel="stylesheet" href="../css/i18n.css">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTAプレイヤー向けの独立したファン制作攻略・データサイト。","inLanguage":"ja","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"ANANTAデータベース","description":"ANANTAのデータベース：キャラクター、車両、武器、ロケーション、仕事、アクティビティ、統合「勢力と組織」アーカイブ、混厄設定を出典メモと分類リンク付きで整理。","inLanguage":"ja","dateModified":"2026-12-19","headline":"ANANTAデータベース","url":"https://anantacompass.com/ja/database","datePublished":"2026-12-19","image":"https://anantacompass.com/assets/kv.webp"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"掲載されているキャラクターはすべてプレイ可能ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。キャラクター档案には公式プロフィール、報道ベースの登場人物、正体未確認のトレイラー出演が含まれます。各項目には確認状態が表示され、すべてがプレイアブルと確認されているわけではありません。"}},{"@type":"Question","name":"乗り物や武器の数値は最終版ですか？","acceptedAnswer":{"@type":"Answer","text":"正式リリース版のデータでない限り最終値ではありません。リリース前の映像にあるショップ性能や乗り物の挙動は、パッチ、バランス調整、地域版の違いで変わる可能性があります。"}},{"@type":"Question","name":"都市や勢力もデータベースにありますか？","acceptedAnswer":{"@type":"Answer","text":"キャラクターと紐づく機関は「キャラクターと勢力」に残し、統合された「勢力と組織」ページと混厄アーカイブは独自のデータベースカードを持ちます。都市情報は現在マップ概要にまとめ、インタラクティブマップは開発中です。"}},{"@type":"Question","name":"データベースはどのくらいの頻度で更新されますか？","acceptedAnswer":{"@type":"Answer","text":"公式発表、ストア更新、新しいゲームプレイ映像、リリース版の確認後にページを更新します。出典リンクと修正履歴は修正ページで管理しています。"}}]},{"@type":"ItemList","name":"ANANTAデータベース","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":5,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://anantacompass.com/ja/characters","name":"キャラクター＆勢力"},{"@type":"ListItem","position":2,"url":"https://anantacompass.com/ja/vehicles","name":"乗り物"},{"@type":"ListItem","position":3,"url":"https://anantacompass.com/ja/weapons","name":"武器"},{"@type":"ListItem","position":4,"url":"https://anantacompass.com/ja/factions","name":"勢力と組織"},{"@type":"ListItem","position":5,"url":"https://anantacompass.com/ja/chaos-archive","name":"混厄アーカイブ"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://anantacompass.com/ja/"},{"@type":"ListItem","position":2,"name":"ANANTAデータベース","item":"https://anantacompass.com/ja/database"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
@@ -235,6 +235,7 @@
     <button class="menubtn" id="menuBtn" aria-label="メニューを切り替え">☰</button>
     <nav id="nav" aria-label="Primary">
       <a href="guides">ガイド</a>
+      <a href="map">インタラクティブマップ</a>
       <div class="nav-menu" id="navDatabase">
       <div class="nav-menu-head">
         <a class="nav-menu-title" href="database">データベース</a>
@@ -250,7 +251,7 @@
         <button class="nav-caret" type="button" aria-label="ツール" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
       </div>
       <div class="nav-menu-panel" id="navTools-panel">
-        <div class="nav-simple-grid"><a href="map">インタラクティブマップ</a><a href="team-builder">スクワッドビルダー</a><a href="tier-list">キャラクター証拠ボード</a></div>
+        <div class="nav-simple-grid"><a href="team-builder">スクワッドビルダー</a><a href="tier-list">キャラクター証拠ボード</a></div>
       </div>
     </div>
       <a href="codes">コード</a>
@@ -541,9 +542,9 @@
 
 <script src="../js/i18n/home.ja.js"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261229-internal-links-v1"></script>
+<script src="../js/main.js?v=20261229-nav-spacing-v1"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261229-internal-links-v1"></script>
+<script src="../js/search.js?v=20261229-nav-spacing-v1"></script>
 <script>
 (function(){
   var filters = Array.prototype.slice.call(document.querySelectorAll('[data-db-filter]'));

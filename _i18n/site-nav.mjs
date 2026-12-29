@@ -55,6 +55,7 @@ export function buildSiteNav(t = {}, prefix = '') {
 
   return `<nav id="nav" aria-label="Primary">
       ${navLink(p, 'guides.html', labels.guides)}
+      ${navLink(p, 'map.html', labels.map)}
       ${navMenu(p, 'navDatabase', 'database.html', labels.database, labels.database, [
         ['characters.html', labels.characters],
         ['vehicles.html', labels.vehicles],
@@ -67,7 +68,6 @@ export function buildSiteNav(t = {}, prefix = '') {
         ['quests.html', labels.quests]
       ])}
       ${navMenu(p, 'navTools', 'tools.html', labels.tools, labels.tools, [
-        ['map.html', labels.map],
         ['team-builder.html', labels.squad],
         ['tier-list.html', labels.evidence]
       ])}

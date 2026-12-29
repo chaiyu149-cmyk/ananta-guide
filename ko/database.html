@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261229-internal-links-v1">
+<link rel="stylesheet" href="../css/base.css?v=20261229-nav-spacing-v1">
 <link rel="stylesheet" href="../css/i18n.css">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"ANANTA 플레이어를 위한 독립 팬 제작 가이드 및 데이터베이스.","inLanguage":"ko","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"ANANTA 데이터베이스","description":"캐릭터, 차량, 무기, 장소, 직업, 활동, 통합 세력·조직 아카이브, 혼액 설정을 출처 메모와 빠른 분류 링크로 정리한 ANANTA 데이터베이스.","inLanguage":"ko","dateModified":"2026-12-19","headline":"ANANTA 데이터베이스","url":"https://anantacompass.com/ko/database","datePublished":"2026-12-19","image":"https://anantacompass.com/assets/kv.webp"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"목록의 모든 캐릭터를 플레이할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 캐릭터 아카이브에는 공식 프로필, 보도된 출연진, 정체 미확인 트레일러 등장 인물이 포함됩니다. 각 항목은 확인 상태로 구분되며 모든 캐릭터가 플레이 가능한 것은 아닙니다."}},{"@type":"Question","name":"탈것과 무기 수치가 최종인가요?","acceptedAnswer":{"@type":"Answer","text":"출시 버전의 데이터가 아니라면 최종 수치가 아닙니다. 출시 전 영상의 상점 스탯과 탈것 동작은 패치, 밸런스 조정, 지역 버전 차이로 변경될 수 있습니다."}},{"@type":"Question","name":"도시와 세력도 데이터베이스에 포함되나요?","acceptedAnswer":{"@type":"Answer","text":"캐릭터와 연결된 기관은 캐릭터와 세력에 남아 있으며, 통합 세력·조직 페이지와 혼액 아카이브는 별도의 데이터베이스 카드를 갖습니다. 도시 정보는 현재 지도 개요에 모여 있고 인터랙티브 마커 지도는 개발 중입니다."}},{"@type":"Question","name":"데이터베이스는 얼마나 자주 업데이트되나요?","acceptedAnswer":{"@type":"Answer","text":"공개 발표, 스토어 업데이트, 새 게임플레이 영상, 출시 버전 검증 이후 페이지를 업데이트합니다. 출처 링크와 정정 기록은 정정 페이지에서 관리합니다."}}]},{"@type":"ItemList","name":"ANANTA 데이터베이스","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":5,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://anantacompass.com/ko/characters","name":"캐릭터 & 세력"},{"@type":"ListItem","position":2,"url":"https://anantacompass.com/ko/vehicles","name":"탈것"},{"@type":"ListItem","position":3,"url":"https://anantacompass.com/ko/weapons","name":"무기"},{"@type":"ListItem","position":4,"url":"https://anantacompass.com/ko/factions","name":"세력과 조직"},{"@type":"ListItem","position":5,"url":"https://anantacompass.com/ko/chaos-archive","name":"혼돈 아카이브"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://anantacompass.com/ko/"},{"@type":"ListItem","position":2,"name":"ANANTA 데이터베이스","item":"https://anantacompass.com/ko/database"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
@@ -235,6 +235,7 @@
     <button class="menubtn" id="menuBtn" aria-label="메뉴 전환">☰</button>
     <nav id="nav" aria-label="Primary">
       <a href="guides">가이드</a>
+      <a href="map">인터랙티브 지도</a>
       <div class="nav-menu" id="navDatabase">
       <div class="nav-menu-head">
         <a class="nav-menu-title" href="database">데이터베이스</a>
@@ -250,7 +251,7 @@
         <button class="nav-caret" type="button" aria-label="도구" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
       </div>
       <div class="nav-menu-panel" id="navTools-panel">
-        <div class="nav-simple-grid"><a href="map">인터랙티브 지도</a><a href="team-builder">분대 빌더</a><a href="tier-list">캐릭터 증거 보드</a></div>
+        <div class="nav-simple-grid"><a href="team-builder">분대 빌더</a><a href="tier-list">캐릭터 증거 보드</a></div>
       </div>
     </div>
       <a href="codes">코드</a>
@@ -541,9 +542,9 @@
 
 <script src="../js/i18n/home.ko.js"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261229-internal-links-v1"></script>
+<script src="../js/main.js?v=20261229-nav-spacing-v1"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261229-internal-links-v1"></script>
+<script src="../js/search.js?v=20261229-nav-spacing-v1"></script>
 <script>
 (function(){
   var filters = Array.prototype.slice.call(document.querySelectorAll('[data-db-filter]'));

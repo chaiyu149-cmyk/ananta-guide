@@ -87,7 +87,7 @@ nav a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;
 nav a:hover::after{width:100%}
 #nav .nav-menu{position:relative}
 #nav .nav-menu-head{
-  display:inline-flex;align-items:center;gap:1px;height:34px;padding:0 5px 0 9px;
+  display:inline-flex;align-items:center;gap:1px;height:34px;padding:0 5px;margin:0 -5px;
   border:1px solid transparent;border-radius:8px;transition:border-color .18s,background .18s;
 }
 #nav .nav-menu-title{font-size:13px;font-weight:700;color:var(--ink2);letter-spacing:.02em}
@@ -236,7 +236,7 @@ nav a:hover::after{width:100%}
   #nav.show{max-height:calc(100dvh - 66px);overflow-y:auto;overscroll-behavior:contain}
   #nav.show .nav-menu{width:100%}
   #nav.show .nav-menu-head{
-    width:100%;min-height:52px;height:auto;justify-content:space-between;padding:0;
+    width:100%;min-height:52px;height:auto;justify-content:space-between;padding:0;margin:0;
     border:0;border-bottom:1px solid var(--line2);border-radius:0;background:transparent;
   }
   #nav.show .nav-menu:hover .nav-menu-head,

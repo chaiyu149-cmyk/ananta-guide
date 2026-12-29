@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/base.css?v=20261229-internal-links-v1">
+<link rel="stylesheet" href="../css/base.css?v=20261229-nav-spacing-v1">
 <link rel="stylesheet" href="../css/i18n.css">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"ANANTA Guide Hub","url":"https://anantacompass.com/","description":"Sitio independiente de guías y base de datos creado por fans para jugadores de ANANTA.","inLanguage":"es","publisher":{"@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"Base de datos de ANANTA","description":"Base de datos de ANANTA: personajes, vehículos, armas, 43 lugares, trabajos, actividades, facciones y organizaciones, y el Caos.","inLanguage":"es","dateModified":"2026-12-19","headline":"Base de datos de ANANTA","url":"https://anantacompass.com/es/database","datePublished":"2026-12-19","image":"https://anantacompass.com/assets/kv.webp"},{"@context":"https://schema.org","@type":"Organization","name":"ANANTA Guide Hub","url":"https://anantacompass.com","logo":"https://anantacompass.com/assets/logo.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Todos los personajes listados son jugables?","acceptedAnswer":{"@type":"Answer","text":"No. El archivo incluye perfiles oficiales, elenco reportado y apariciones no identificadas en tráilers. Cada entrada indica su estado de confirmación y no todos los personajes son jugables."}},{"@type":"Question","name":"¿Son finales los números de vehículos y armas?","acceptedAnswer":{"@type":"Answer","text":"No si proceden de material previo al lanzamiento. Las estadísticas de tienda y el comportamiento de los vehículos pueden cambiar por parches, equilibrio o diferencias regionales."}},{"@type":"Question","name":"¿La base de datos incluye ciudades y facciones?","acceptedAnswer":{"@type":"Answer","text":"Las agencias vinculadas a personajes permanecen en Personajes y facciones; la página unificada de Facciones y organizaciones y el archivo del Caos tienen sus propias tarjetas. La información de ciudad sigue en la vista del mapa mientras el mapa interactivo está en desarrollo."}},{"@type":"Question","name":"¿Con qué frecuencia se actualiza la base?","acceptedAnswer":{"@type":"Answer","text":"Las páginas se actualizan tras revelaciones oficiales, cambios en tiendas, nuevo gameplay y verificación de la versión de lanzamiento. Los enlaces de fuentes y correcciones se mantienen en la página correspondiente."}}]},{"@type":"ItemList","name":"Base de datos de ANANTA","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":5,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://anantacompass.com/es/characters","name":"Personajes y facciones"},{"@type":"ListItem","position":2,"url":"https://anantacompass.com/es/vehicles","name":"Vehículos"},{"@type":"ListItem","position":3,"url":"https://anantacompass.com/es/weapons","name":"Armas"},{"@type":"ListItem","position":4,"url":"https://anantacompass.com/es/factions","name":"Facciones y organizaciones"},{"@type":"ListItem","position":5,"url":"https://anantacompass.com/es/chaos-archive","name":"Archivo del Caos"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://anantacompass.com/es/"},{"@type":"ListItem","position":2,"name":"Base de datos de ANANTA","item":"https://anantacompass.com/es/database"}]}]</script>
   <meta property="og:site_name" content="ANANTA Guide Hub">
@@ -235,6 +235,7 @@
     <button class="menubtn" id="menuBtn" aria-label="Alternar menú">☰</button>
     <nav id="nav" aria-label="Primary">
       <a href="guides">Guías</a>
+      <a href="map">Mapa interactivo</a>
       <div class="nav-menu" id="navDatabase">
       <div class="nav-menu-head">
         <a class="nav-menu-title" href="database">Base de datos</a>
@@ -250,7 +251,7 @@
         <button class="nav-caret" type="button" aria-label="Herramientas" aria-expanded="false" aria-controls="navTools-panel">⌄</button>
       </div>
       <div class="nav-menu-panel" id="navTools-panel">
-        <div class="nav-simple-grid"><a href="map">Mapa interactivo</a><a href="team-builder">Squad Builder</a><a href="tier-list">Tablero de evidencia</a></div>
+        <div class="nav-simple-grid"><a href="team-builder">Squad Builder</a><a href="tier-list">Tablero de evidencia</a></div>
       </div>
     </div>
       <a href="codes">Códigos</a>
@@ -541,9 +542,9 @@
 
 <script src="../js/i18n/home.es.js"></script>
 <script src="../js/data.js"></script>
-<script src="../js/main.js?v=20261229-internal-links-v1"></script>
+<script src="../js/main.js?v=20261229-nav-spacing-v1"></script>
 <script src="../js/search-index.js"></script>
-<script src="../js/search.js?v=20261229-internal-links-v1"></script>
+<script src="../js/search.js?v=20261229-nav-spacing-v1"></script>
 <script>
 (function(){
   var filters = Array.prototype.slice.call(document.querySelectorAll('[data-db-filter]'));
