@@ -11,7 +11,9 @@ const NAMES = {
   alan: { en: 'Alan', ja: 'Alan', ko: 'Alan', de: 'Alan', fr: 'Alan', es: 'Alan', 'pt-BR': 'Alan', 'zh-Hant': '亞蘭' },
   hendrick: { en: 'Hendrick', ja: 'Hendrick', ko: 'Hendrick', de: 'Hendrick', fr: 'Hendrick', es: 'Hendrick', 'pt-BR': 'Hendrick', 'zh-Hant': '亨德里克' },
   lykaia: { en: 'Lykaia', ja: 'Lykaia', ko: 'Lykaia', de: 'Lykaia', fr: 'Lykaia', es: 'Lykaia', 'pt-BR': 'Lykaia', 'zh-Hant': '萊卡婭' },
-  'bai-jing': { en: 'Bai Jing', ja: 'Bai Jing', ko: 'Bai Jing', de: 'Bai Jing', fr: 'Bai Jing', es: 'Bai Jing', 'pt-BR': 'Bai Jing', 'zh-Hant': '白靖' }
+  'bai-jing': { en: 'Bai Jing', ja: 'Bai Jing', ko: 'Bai Jing', de: 'Bai Jing', fr: 'Bai Jing', es: 'Bai Jing', 'pt-BR': 'Bai Jing', 'zh-Hant': '白靖' },
+  'fang-ye': { en: 'Fang Ye', ja: 'Fang Ye', ko: 'Fang Ye', de: 'Fang Ye', fr: 'Fang Ye', es: 'Fang Ye', 'pt-BR': 'Fang Ye', 'zh-Hant': '方野' },
+  'you-zhi': { en: 'You Zhi', ja: 'You Zhi', ko: 'You Zhi', de: 'You Zhi', fr: 'You Zhi', es: 'You Zhi', 'pt-BR': 'You Zhi', 'zh-Hant': '柚枝' }
 };
 
 const CITIES = {
@@ -40,7 +42,8 @@ const UI = {
     releaseTracker: 'Release tracker',
     cardRole: 'December official profile',
     weibo: 'Official Weibo',
-    xiaohongshu: 'Xiaohongshu note'
+    xiaohongshu: 'Xiaohongshu note',
+    taptap: 'Official TapTap post'
   },
   ja: {
     kicker: '2026年12月公式プロフィール',
@@ -58,7 +61,8 @@ const UI = {
     releaseTracker: 'リリース追跡',
     cardRole: '12月公式プロフィール',
     weibo: '公式Weibo',
-    xiaohongshu: '小紅書ノート'
+    xiaohongshu: '小紅書ノート',
+    taptap: '公式TapTap投稿'
   },
   ko: {
     kicker: '2026년 12월 공식 프로필',
@@ -76,7 +80,8 @@ const UI = {
     releaseTracker: '출시 추적',
     cardRole: '12월 공식 프로필',
     weibo: '공식 웨이보',
-    xiaohongshu: '샤오홍슈 노트'
+    xiaohongshu: '샤오홍슈 노트',
+    taptap: '공식 TapTap 게시물'
   },
   de: {
     kicker: 'Offizielles Profil vom Dezember 2026',
@@ -94,7 +99,8 @@ const UI = {
     releaseTracker: 'Release-Tracker',
     cardRole: 'Offizielles Dezember-Profil',
     weibo: 'Offizielles Weibo',
-    xiaohongshu: 'Xiaohongshu-Beitrag'
+    xiaohongshu: 'Xiaohongshu-Beitrag',
+    taptap: 'Offizieller TapTap-Beitrag'
   },
   fr: {
     kicker: 'Profil officiel de décembre 2026',
@@ -112,7 +118,8 @@ const UI = {
     releaseTracker: 'Suivi de sortie',
     cardRole: 'Profil officiel de décembre',
     weibo: 'Weibo officiel',
-    xiaohongshu: 'Note Xiaohongshu'
+    xiaohongshu: 'Note Xiaohongshu',
+    taptap: 'Publication officielle TapTap'
   },
   es: {
     kicker: 'Perfil oficial de diciembre de 2026',
@@ -130,7 +137,8 @@ const UI = {
     releaseTracker: 'Seguimiento de lanzamiento',
     cardRole: 'Perfil oficial de diciembre',
     weibo: 'Weibo oficial',
-    xiaohongshu: 'Nota de Xiaohongshu'
+    xiaohongshu: 'Nota de Xiaohongshu',
+    taptap: 'Publicación oficial de TapTap'
   },
   'pt-BR': {
     kicker: 'Perfil oficial de dezembro de 2026',
@@ -148,7 +156,8 @@ const UI = {
     releaseTracker: 'Acompanhamento de lançamento',
     cardRole: 'Perfil oficial de dezembro',
     weibo: 'Weibo oficial',
-    xiaohongshu: 'Nota no Xiaohongshu'
+    xiaohongshu: 'Nota no Xiaohongshu',
+    taptap: 'Publicação oficial no TapTap'
   },
   'zh-Hant': {
     kicker: '2026 年 12 月官方角色資料',
@@ -166,7 +175,8 @@ const UI = {
     releaseTracker: '上線追蹤',
     cardRole: '12 月官方資料',
     weibo: '官方微博',
-    xiaohongshu: '小紅書筆記'
+    xiaohongshu: '小紅書筆記',
+    taptap: '官方 TapTap 動態'
   }
 };
 
@@ -200,6 +210,26 @@ const QUOTES = {
     es: '«Si cooperamos, quizá podamos resolver muchos problemas de Ciudad Nova».',
     'pt-BR': '“Se cooperarmos, talvez possamos resolver muitos problemas de Nova City.”',
     'zh-Hant': '「如果我們合作的話，也許可以解決新啟很多的問題。」'
+  },
+  'fang-ye': {
+    en: '“I didn’t expect everyone here to be such experts.” “We can’t lose again in this year’s Spring Festival season, right?”',
+    ja: '「みんながこんなに腕利きだとは思わなかった。」「今年の春節興行、また負けるわけにはいかないだろ？」',
+    ko: '“다들 이렇게 고수일 줄은 몰랐어.” “올해 설 연휴 극장가에서 또 질 수는 없잖아?”',
+    de: '„Ich hätte nicht gedacht, dass hier alle so draufgängerisch sind.“ „Dieses Jahr zur Frühlingsfest-Saison können wir doch nicht wieder verlieren, oder?“',
+    fr: '« Je ne m’attendais pas à ce que tout le monde soit si doué. » « Cette année, pour la période du Nouvel An lunaire, on ne peut quand même pas perdre encore ? »',
+    es: '«No esperaba que todos aquí fueran tan expertos». «Este año, en la temporada del Año Nuevo chino, no podemos volver a perder, ¿no?»',
+    'pt-BR': '“Não esperava que todo mundo aqui fosse tão bom.” “Neste ano, na temporada do Ano-Novo chinês, não podemos perder de novo, certo?”',
+    'zh-Hant': '「沒想到大家都是高手啊。」「今年的春節檔，總不能再輸了吧？」'
+  },
+  'you-zhi': {
+    en: '“Don’t worry, I’ve planned everything.” “This Lingjing may have another trick to it — better be careful.”',
+    ja: '「安心して、ちゃんと計画は立ててある。」「この霊境には別の仕掛けがあるかもしれない、気をつけたほうがいい。」',
+    ko: '“걱정 마, 다 계획해 뒀어.” “이 영경은 다른 묘수가 있을지 모르니 조심하는 게 좋아.”',
+    de: '„Keine Sorge, ich habe alles geplant.“ „Dieses Lingjing könnte noch einen Haken haben – sei lieber vorsichtig.“',
+    fr: '« Sois tranquille, j’ai tout prévu. » « Ce Lingjing cache peut-être autre chose, mieux vaut être prudent. »',
+    es: '«Tranquilo, lo tengo todo planeado». «Este Lingjing puede esconder algo más; mejor tener cuidado».',
+    'pt-BR': '“Pode ficar tranquilo, eu já planejei tudo.” “Este Lingjing pode ter outra artimanha, é melhor tomar cuidado.”',
+    'zh-Hant': '「放心，我都計劃好了！」「這個靈境可能另有玄機，最好小心點。」'
   },
   'bai-jing': {
     en: '“You can take the passenger seat. Let’s compete with the others together.”',
@@ -245,6 +275,24 @@ const CHARACTERS = {
       { type: 'weibo', url: 'https://m.weibo.cn/detail/5379604896548952' },
       { type: 'xiaohongshu', url: 'https://www.xiaohongshu.com/explore/6b2be72c000000001300575e' }
     ]
+  },
+  'fang-ye': {
+    no: '23', month: 11, day: 23, age: 20, place: 'chongxiao',
+    image: 'fang-ye-official-20261228.jpg',
+    published: '2026-12-28',
+    sources: [
+      { type: 'weibo', url: 'https://m.weibo.cn/detail/5381055613763939' },
+      { type: 'taptap', url: 'https://www.taptap.cn/moment/885626862724713628' }
+    ]
+  },
+  'you-zhi': {
+    no: '24', month: 5, day: 21, age: 20, place: 'chongxiao',
+    image: 'you-zhi-official-20261229.jpg',
+    published: '2026-12-29',
+    sources: [
+      { type: 'weibo', url: 'https://m.weibo.cn/detail/5381416759591589' },
+      { type: 'taptap', url: 'https://www.taptap.cn/moment/886665388216027428' }
+    ]
   }
 };
 
@@ -284,7 +332,7 @@ function formatBirthday(month, day, code) {
 
 function sourceLinks(sources, ui) {
   return sources.map((source) => {
-    const label = source.type === 'xiaohongshu' ? ui.xiaohongshu : ui.weibo;
+    const label = source.type === 'xiaohongshu' ? ui.xiaohongshu : source.type === 'taptap' ? ui.taptap : ui.weibo;
     return `<a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
   }).join(' · ');
 }
@@ -354,8 +402,8 @@ function appendToGroup(html, groupId, cards) {
 
 function updateRosterCounts(value) {
   return String(value)
-    .replace(/\b20\b/g, '22')
-    .replace(/\b14\b/g, '16');
+    .replace(/\b20\b/g, '24')
+    .replace(/\b14\b/g, '18');
 }
 
 function updateIndex(html, code, meta) {
@@ -388,11 +436,11 @@ function updateIndex(html, code, meta) {
   }
 
   if (!next.includes('href="characters/hendrick.html"')) {
-    const newCards = `${cardHtml('hendrick', code, '21')}${cardHtml('bai-jing', code, '22')}`;
+    const newCards = `${cardHtml('hendrick', code, '21')}${cardHtml('bai-jing', code, '22')}${cardHtml('fang-ye', code, '23')}${cardHtml('you-zhi', code, '24')}`;
     next = appendToGroup(next, 'group-all', newCards);
     next = appendToGroup(next, 'group-other', newCards);
-    next = next.replace(/(data-group="all"[^>]*>[\s\S]*?)\(20\)/, '$1(22)');
-    next = next.replace(/(data-group="other"[^>]*>[\s\S]*?)\(14\)/, '$1(16)');
+    next = next.replace(/(data-group="all"[^>]*>[\s\S]*?)\(20\)/, '$1(24)');
+    next = next.replace(/(data-group="other"[^>]*>[\s\S]*?)\(14\)/, '$1(18)');
   }
 
   return next;
@@ -405,12 +453,12 @@ function setMetaContent(html, key, value, property = false) {
   return html;
 }
 
-const RELATION_UPDATE_DATE = '2026-12-24';
+const RELATION_UPDATE_DATE = '2026-12-29';
 const RELATION_UPDATE_SLUGS = new Set([
   'taffy', 'richie', 'seymour', 'mimiko', 'ringo', 'enomi',
-  'garm', 'mechanika', 'alan', 'hendrick', 'lykaia', 'bai-jing'
+  'garm', 'mechanika', 'alan', 'hendrick', 'lykaia', 'bai-jing', 'fang-ye', 'you-zhi'
 ]);
-const DECEMBER_PROFILE_REBUILD_SLUGS = new Set(['alan', 'hendrick', 'lykaia', 'bai-jing']);
+const DECEMBER_PROFILE_REBUILD_SLUGS = new Set(['alan', 'hendrick', 'lykaia', 'bai-jing', 'fang-ye', 'you-zhi']);
 
 function updateProfilePage(html, slug, code, meta) {
   const ui = UI[code] || UI.en;
@@ -421,8 +469,8 @@ function updateProfilePage(html, slug, code, meta) {
   if (meta) {
     meta.headline = localizedName;
     meta.image = imageUrl;
-    meta.dateModified = RELATION_UPDATE_DATE;
-    if (slug === 'hendrick' || slug === 'bai-jing') meta.datePublished = RELATION_UPDATE_DATE;
+    meta.dateModified = CHARACTERS[slug].published || RELATION_UPDATE_DATE;
+    if (CHARACTERS[slug].published) meta.datePublished = CHARACTERS[slug].published;
   }
 
   let next = html;

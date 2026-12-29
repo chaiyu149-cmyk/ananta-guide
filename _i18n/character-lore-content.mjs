@@ -51,6 +51,12 @@ const NAMES = {
   hendrick: { en: 'Hendrick', ja: 'Hendrick', ko: 'Hendrick', de: 'Hendrick', fr: 'Hendrick', es: 'Hendrick', 'pt-BR': 'Hendrick', 'zh-Hant': '亨德里克' },
   lykaia: { en: 'Lykaia', ja: 'Lykaia', ko: 'Lykaia', de: 'Lykaia', fr: 'Lykaia', es: 'Lykaia', 'pt-BR': 'Lykaia', 'zh-Hant': '萊卡婭' },
   'bai-jing': { en: 'Bai Jing', ja: 'Bai Jing', ko: 'Bai Jing', de: 'Bai Jing', fr: 'Bai Jing', es: 'Bai Jing', 'pt-BR': 'Bai Jing', 'zh-Hant': '白靖' },
+  'fang-ye': { en: 'Fang Ye', ja: 'Fang Ye', ko: 'Fang Ye', de: 'Fang Ye', fr: 'Fang Ye', es: 'Fang Ye', 'pt-BR': 'Fang Ye', 'zh-Hant': '方野' },
+  'you-zhi': { en: 'You Zhi', ja: 'You Zhi', ko: 'You Zhi', de: 'You Zhi', fr: 'You Zhi', es: 'You Zhi', 'pt-BR': 'You Zhi', 'zh-Hant': '柚枝' },
+  baijing: { en: 'Bai Jing', ja: 'Bai Jing', ko: 'Bai Jing', de: 'Bai Jing', fr: 'Bai Jing', es: 'Bai Jing', 'pt-BR': 'Bai Jing', 'zh-Hant': '白靖' },
+  jianghu: { en: 'Jiang Hu', ja: '江虎', ko: '장후', de: 'Jiang Hu', fr: 'Jiang Hu', es: 'Jiang Hu', 'pt-BR': 'Jiang Hu', 'zh-Hant': '江虎' },
+  jiyueqing: { en: 'Ji Yueqing', ja: '季月青', ko: '지웨칭', de: 'Ji Yueqing', fr: 'Ji Yueqing', es: 'Ji Yueqing', 'pt-BR': 'Ji Yueqing', 'zh-Hant': '季月青' },
+  yinglong: { en: 'Yinglong', ja: '瓔瓏', ko: '잉룽', de: 'Yinglong', fr: 'Yinglong', es: 'Yinglong', 'pt-BR': 'Yinglong', 'zh-Hant': '瓔瓏' },
   ames: { en: 'Ames', ja: 'Ames', ko: 'Ames', de: 'Ames', fr: 'Ames', es: 'Ames', 'pt-BR': 'Ames', 'zh-Hant': '阿姆斯' },
   lily: { en: 'Lily', ja: 'Lily', ko: 'Lily', de: 'Lily', fr: 'Lily', es: 'Lily', 'pt-BR': 'Lily', 'zh-Hant': '莉莉' },
   harry: { en: 'Harry', ja: 'Harry', ko: 'Harry', de: 'Harry', fr: 'Harry', es: 'Harry', 'pt-BR': 'Harry', 'zh-Hant': '哈利' },
@@ -64,7 +70,7 @@ const NAMES = {
   shiye: { en: 'Shiye', ja: 'Shiye', ko: 'Shiye', de: 'Shiye', fr: 'Shiye', es: 'Shiye', 'pt-BR': 'Shiye', 'zh-Hant': '時夜' },
   chengnian: { en: 'Chengniang', ja: 'Chengniang', ko: 'Chengniang', de: 'Chengniang', fr: 'Chengniang', es: 'Chengniang', 'pt-BR': 'Chengniang', 'zh-Hant': '程釀' },
   fangye: { en: 'Fang Ye', ja: 'Fang Ye', ko: 'Fang Ye', de: 'Fang Ye', fr: 'Fang Ye', es: 'Fang Ye', 'pt-BR': 'Fang Ye', 'zh-Hant': '方野' },
-  youzhi: { en: 'Youzhi', ja: 'Youzhi', ko: 'Youzhi', de: 'Youzhi', fr: 'Youzhi', es: 'Youzhi', 'pt-BR': 'Youzhi', 'zh-Hant': '柚枝' },
+  youzhi: { en: 'You Zhi', ja: 'You Zhi', ko: 'You Zhi', de: 'You Zhi', fr: 'You Zhi', es: 'You Zhi', 'pt-BR': 'You Zhi', 'zh-Hant': '柚枝' },
   jeffrey: { en: 'Jeffrey', ja: 'Jeffrey', ko: 'Jeffrey', de: 'Jeffrey', fr: 'Jeffrey', es: 'Jeffrey', 'pt-BR': 'Jeffrey', 'zh-Hant': '傑弗瑞' },
   gentlemanHat: { en: 'Gentleman Hat', ja: 'ジェントルマンハット', ko: '젠틀맨 햇', de: 'Gentleman-Hut', fr: 'Chapeau gentleman', es: 'Sombrero de caballero', 'pt-BR': 'Chapéu de cavalheiro', 'zh-Hant': '紳士帽' },
   electronicEye: { en: 'Electronic Eye', ja: '電子アイ', ko: '일렉트로닉 아이', de: 'Elektronisches Auge', fr: 'Œil électronique', es: 'Ojo electrónico', 'pt-BR': 'Olho eletrônico', 'zh-Hant': '電子眼' },
@@ -128,6 +134,15 @@ const PARTIES = {
     ['captain', 'shiye', 'chengnian', 'fangye', 'youzhi'],
     [],
     []
+  ],
+  'fang-ye': [
+    ['baijing', 'shiye', 'chengnian', 'captain', 'youzhi'],
+    ['jianghu'],
+    ['jiyueqing']
+  ],
+  'you-zhi': [
+    ['baijing', 'shiye', 'chengnian', 'captain', 'fangye'],
+    ['yinglong']
   ]
 };
 
@@ -147,49 +162,57 @@ const CATEGORY_LABELS = {
     squad: 'Yeet Squad', family: 'Family', patrol: 'NCCA', rival: 'Rival',
     basketball: 'Basketball', radio: 'Radio Command', demon: 'Demon Canine',
     gang: 'Gang leaders', sisters: 'Break-time besties', hacker: 'Hacker partners',
-    enemy: 'Enemies', pseudo: 'Pseudo-humans', partner: 'Partners', catExpress: 'Cat Express'
+    enemy: 'Enemies', pseudo: 'Pseudo-humans', partner: 'Partners', catExpress: 'Cat Express',
+    filmCrew: 'Film crew', village: 'Longqi Village friends & family'
   },
   ja: {
     squad: 'Yeet Squad', family: '家族', patrol: 'NCCA', rival: 'ライバル',
     basketball: 'バスケットボール', radio: 'Radio Command', demon: 'Demon Canine',
     gang: 'ギャングのボス', sisters: 'ブレイクタイムの親友', hacker: 'ハッカー仲間',
-    enemy: '敵', pseudo: '偽人', partner: '協力者', catExpress: 'Cat Express'
+    enemy: '敵', pseudo: '偽人', partner: '協力者', catExpress: 'Cat Express',
+    filmCrew: '映画の撮影班', village: '龍棲村の友人・家族'
   },
   ko: {
     squad: 'Yeet Squad', family: '가족', patrol: 'NCCA', rival: '라이벌',
     basketball: '농구', radio: 'Radio Command', demon: 'Demon Canine',
     gang: '갱단 두목', sisters: '휴식 중인 절친', hacker: '해커 동료',
-    enemy: '적', pseudo: 'Pseudo-humans', partner: '협력 관계', catExpress: 'Cat Express'
+    enemy: '적', pseudo: 'Pseudo-humans', partner: '협력 관계', catExpress: 'Cat Express',
+    filmCrew: '영화 촬영팀', village: '룽치 마을 친지'
   },
   de: {
     squad: 'Yeet Squad', family: 'Familie', patrol: 'NCCA', rival: 'Rivalen',
     basketball: 'Basketball', radio: 'Radio Command', demon: 'Demon Canine',
     gang: 'Gangbosse', sisters: 'Auszeit-Besties', hacker: 'Hacker-Partner',
-    enemy: 'Feinde', pseudo: 'Pseudomenschen', partner: 'Partner', catExpress: 'Cat Express'
+    enemy: 'Feinde', pseudo: 'Pseudomenschen', partner: 'Partner', catExpress: 'Cat Express',
+    filmCrew: 'Filmteam', village: 'Freunde & Familie im Dorf Longqi'
   },
   fr: {
     squad: 'Yeet Squad', family: 'Famille', patrol: 'NCCA', rival: 'Rivaux',
     basketball: 'Basketball', radio: 'Radio Command', demon: 'Demon Canine',
     gang: 'Chefs de gang', sisters: 'Meilleures amies en pause', hacker: 'Partenaires hackers',
-    enemy: 'Ennemis', pseudo: 'Pseudo-humains', partner: 'Partenaires', catExpress: 'Cat Express'
+    enemy: 'Ennemis', pseudo: 'Pseudo-humains', partner: 'Partenaires', catExpress: 'Cat Express',
+    filmCrew: 'Équipe de tournage', village: 'Proches du village de Longqi'
   },
   es: {
     squad: 'Yeet Squad', family: 'Familia', patrol: 'NCCA', rival: 'Rivales',
     basketball: 'Baloncesto', radio: 'Radio Command', demon: 'Demon Canine',
     gang: 'Líderes de banda', sisters: 'Mejores amigas en pausa', hacker: 'Compañeros hackers',
-    enemy: 'Enemigos', pseudo: 'Pseudohumanos', partner: 'Colaboradores', catExpress: 'Cat Express'
+    enemy: 'Enemigos', pseudo: 'Pseudohumanos', partner: 'Colaboradores', catExpress: 'Cat Express',
+    filmCrew: 'Equipo de rodaje', village: 'Allegados de la aldea Longqi'
   },
   'pt-BR': {
     squad: 'Yeet Squad', family: 'Família', patrol: 'NCCA', rival: 'Rivais',
     basketball: 'Basquete', radio: 'Radio Command', demon: 'Demon Canine',
     gang: 'Líderes de gangue', sisters: 'Melhores amigas em pausa', hacker: 'Parceiros hackers',
-    enemy: 'Inimigos', pseudo: 'Pseudo-humanos', partner: 'Parceiros', catExpress: 'Cat Express'
+    enemy: 'Inimigos', pseudo: 'Pseudo-humanos', partner: 'Parceiros', catExpress: 'Cat Express',
+    filmCrew: 'Equipe de cinema', village: 'Pessoas queridas da Vila Longqi'
   },
   'zh-Hant': {
-    squad: '踹飛小隊', family: '家人', patrol: '巡衛署', rival: '競爭對手',
+    squad: '蹦飛小隊', family: '家人', patrol: '巡衛署', rival: '競爭對手',
     basketball: '籃球', radio: '電台司令', demon: '犬魔社', gang: '幫派首領',
     sisters: '脫產姐妹', hacker: '黑客伙伴', enemy: '敵人', pseudo: '偽人',
-    partner: '合作伙伴', catExpress: '藍貓物流'
+    partner: '合作伙伴', catExpress: '藍貓物流',
+    filmCrew: '劇組', village: '龍棲村的親友'
   }
 };
 
@@ -205,7 +228,9 @@ const CATEGORIES = {
   alan: ['squad', 'basketball'],
   hendrick: ['family', 'squad'],
   lykaia: ['patrol', 'squad', 'family'],
-  'bai-jing': ['squad', 'family', 'rival']
+  'bai-jing': ['squad', 'family', 'rival'],
+  'fang-ye': ['squad', 'filmCrew', 'family'],
+  'you-zhi': ['squad', 'village']
 };
 
 const META_RELATION_COPY = {
@@ -221,12 +246,17 @@ const META_RELATION_COPY = {
 
 const CHARACTER_PAGE_KEYS = new Set([
   'taffy', 'richie', 'seymour', 'mimiko', 'ringo', 'enomi',
-  'garm', 'mechanika', 'alan', 'hendrick', 'lykaia', 'bai-jing'
+  'garm', 'mechanika', 'alan', 'hendrick', 'lykaia', 'bai-jing',
+  'fang-ye', 'you-zhi'
 ]);
 
 const KEY_TO_CHARACTER_SLUG = {
   captain: 'captain',
-  shiye: 'shi-ye'
+  shiye: 'shi-ye',
+  baijing: 'bai-jing',
+  fangye: 'fang-ye',
+  youzhi: 'you-zhi',
+  yinglong: 'wei-yinglong'
 };
 
 const CHARACTER_TITLE_COPY = {
@@ -392,6 +422,13 @@ export function getLoreDescription(slug, code, maxLength = 170) {
 
 function nameFor(key, code) {
   return NAMES[key]?.[code] || NAMES[key]?.en || key;
+}
+
+export function getCharacterAlternateNames(slug) {
+  const names = NAMES[slug];
+  if (!names) return [];
+  const english = names.en || '';
+  return [...new Set(Object.values(names).filter((value) => value && value !== english))];
 }
 
 function sourceUrl(slug) {
@@ -564,10 +601,16 @@ export function renderLoreIntro(slug, code) {
   </div>`;
 }
 
+const RELATION_IMAGE_FILES = {
+  'fang-ye': 'fang-ye-relations.jpg',
+  'you-zhi': 'you-zhi-relations.jpg'
+};
+
 export function renderRelationFigure(slug, code, displayName) {
   const ui = uiFor(code);
+  const imageFile = RELATION_IMAGE_FILES[slug] || `${slug}-relations.webp`;
   return `<figure style="margin:22px 0">
-    <img src="../assets/launch-2026-12/${esc(slug)}-relations.webp" alt="${esc(displayName)} — ${esc(ui.relationCaption)}" loading="lazy" width="1080" height="1920" style="width:100%;max-width:720px;height:auto;border-radius:14px;border:1px solid var(--line2)">
+    <img src="../assets/launch-2026-12/${esc(imageFile)}" alt="${esc(displayName)} — ${esc(ui.relationCaption)}" loading="lazy" width="1080" height="1920" style="width:100%;max-width:720px;height:auto;border-radius:14px;border:1px solid var(--line2)">
     <figcaption>${esc(ui.relationCaption)}</figcaption>
   </figure>`;
 }

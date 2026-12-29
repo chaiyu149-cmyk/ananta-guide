@@ -411,7 +411,7 @@ function buildPage(locale) {
     `<link rel="canonical" href="${pageUrl(locale)}">\n${buildHreflang()}`
   );
 
-  const assetVersion = '20261227-world-db-v9';
+  const assetVersion = '20261229-internal-links-v1';
   const dictionarySrc = `js/i18n/home.${locale.code}.js?v=${assetVersion}`;
   if (!html.includes(`js/i18n/home.${locale.code}.js`)) {
     html = html.replace(

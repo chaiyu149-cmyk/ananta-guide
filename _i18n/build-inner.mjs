@@ -9,6 +9,7 @@ import {
   cleanAbsolutePageUrl,
   cleanInternalPageLinks,
   ensureAboutFooterLink,
+  ensureMetaTag,
   injectImageDimensions,
   normalizeSemanticHtml,
   strengthenStructuredData
@@ -27,13 +28,16 @@ import { applyNewsJsonLd, applyNewsMetaOverrides, enhanceNewsArticle } from './n
 import { replaceSiteNav } from './site-nav.mjs';
 import { enhanceNovaFactions } from './nova-factions-content.mjs';
 import { enhanceRoamingGuide } from './roaming-guide-content.mjs';
+import { enhanceLingyunPages, LINGYUN_OG_IMAGES } from './lingyun-guides-content.mjs';
 import { enhanceChaosArchive } from './chaos-archive-content.mjs';
+import { enhanceFactionsHub } from './factions-hub-content.mjs';
 import { enhanceLaunchUpdateBlocks } from './launch-update-20261224.mjs';
 import { enhanceDecemberCharacterProfiles } from './december-character-profiles.mjs';
 import {
   applyCharacterTitleHead,
   buildCharacterTitle,
   characterSlugFromSource,
+  getCharacterAlternateNames,
   getSocialPersonEntities
 } from './character-lore-content.mjs';
 
@@ -43,6 +47,12 @@ const config = JSON.parse(fs.readFileSync(path.join(__dirname, 'locales.json'), 
 const toolsByLocale = JSON.parse(fs.readFileSync(path.join(__dirname, 'translations', 'tools.json'), 'utf8'));
 
 const BASE_URL = config.baseUrl.replace(/\/$/, '');
+const PAGE_OG_IMAGES = {
+  ...LINGYUN_OG_IMAGES,
+  'factions.html': { url: 'assets/factions/factions-hub-cover.jpg', width: 1080, height: 680 },
+  'characters/fang-ye.html': { url: 'assets/launch-2026-12/fang-ye-official-20261228.jpg', width: 1100, height: 1957 },
+  'characters/you-zhi.html': { url: 'assets/launch-2026-12/you-zhi-official-20261229.jpg', width: 1100, height: 1957 }
+};
 const pagesDir = path.join(__dirname, 'translations', 'pages');
 const templateDir = path.join(__dirname, 'templates');
 const localizedSitePaths = new Set(['index.html', 'tools.html', 'team-builder.html', 'tier-list.html']);
@@ -357,7 +367,7 @@ function extractGuideItemList(html, canonical, meta) {
 function extractListingItemList(html, locale, meta, canonical, sourcePath) {
   const configs = {
     'characters.html': { href: /^characters\/[^/]+\.html(?:[?#]|$)/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i },
-    'database.html': { href: /^(?:characters|vehicles|weapons|nova-factions|roaming-guide|chaos-archive)\.html(?:[?#]|$)/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i },
+    'database.html': { href: /^(?:characters|vehicles|weapons|factions|chaos-archive)\.html(?:[?#]|$)/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i },
     'nova-factions.html': { href: /^(?:nova-factions\.html)?#[^"']+$/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i, preserveHash: true },
     'roaming-guide.html': { href: /^(?:roaming-guide\.html)?#[^"']+$/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i, preserveHash: true },
     'chaos-archive.html': { href: /^(?:chaos-archive\.html)?#[^"']+$/i, heading: /<h3[^>]*>([\s\S]*?)<\/h3>/i, preserveHash: true },
@@ -410,6 +420,51 @@ function extractListingItemList(html, locale, meta, canonical, sourcePath) {
   };
 }
 
+function extractLingyunItemList(html, meta, canonical, sourcePath) {
+  if (!canonical || !(LINGYUN_OG_IMAGES[sourcePath] || sourcePath === 'factions.html')) return null;
+
+  const items = [];
+  const cardPattern = /<article\b[^>]*class="[^"]*\bnf-card\b[^"]*"[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/article>/gi;
+  let match;
+  while ((match = cardPattern.exec(html))) {
+    const id = match[1];
+    const body = match[2];
+    const nameSource = body.match(/class="[^"]*\bnf-name\b[^"]*"[^>]*>([\s\S]*?)<\/span>/i)
+      || body.match(/<h3[^>]*>([\s\S]*?)<\/h3>/i);
+    const name = plainTextFromHtml(nameSource?.[1] || '');
+    if (!id || !name) continue;
+
+    const desc = plainTextFromHtml(body.match(/<p[^>]*>([\s\S]*?)<\/p>/i)?.[1] || '');
+    const imgSrc = body.match(/<img\b[^>]*\bsrc="([^"]+)"/i)?.[1] || '';
+    let image = '';
+    if (imgSrc) {
+      try {
+        image = new URL(imgSrc, `${BASE_URL}/`).href;
+      } catch {
+        image = '';
+      }
+    }
+
+    items.push({
+      '@type': 'ListItem',
+      position: items.length + 1,
+      url: `${canonical}#${id}`,
+      name,
+      ...(desc ? { description: desc } : {}),
+      ...(image ? { image } : {})
+    });
+  }
+
+  if (items.length < 3) return null;
+  return {
+    '@type': 'ItemList',
+    '@id': `${canonical}#itemlist`,
+    name: meta?.headline || meta?.title || 'Lingyun',
+    numberOfItems: items.length,
+    itemListElement: items
+  };
+}
+
 function extractCharacterPerson(html, meta, canonical, sourcePath, locale) {
   if (!canonical || !/\/characters\//.test(canonical)) return null;
 
@@ -420,10 +475,13 @@ function extractCharacterPerson(html, meta, canonical, sourcePath, locale) {
     : undefined);
 
   const knows = getSocialPersonEntities(slug, locale.code, canonical);
+  const alternateNames = getCharacterAlternateNames(slug);
 
   return {
     '@type': 'Person',
+    '@id': `${canonical}#person`,
     name: meta.headline || meta.title,
+    ...(alternateNames.length ? { alternateName: alternateNames } : {}),
     description: meta.description,
     url: canonical,
     ...(image ? { image } : {}),
@@ -453,7 +511,7 @@ function localizeJsonLd(html, locale, meta, canonical, sourcePath = '') {
           node.url = canonical;
           node.datePublished = node.datePublished || meta.datePublished || node.dateModified || '2026-12-20';
           node.dateModified = meta.dateModified || node.dateModified || node.datePublished;
-          if (ogImage && !node.image) node.image = ogImage;
+          if (ogImage && (!node.image || PAGE_OG_IMAGES[sourcePath])) node.image = ogImage;
         }
         applyNewsJsonLd(node, sourcePath);
       }
@@ -473,6 +531,13 @@ function localizeJsonLd(html, locale, meta, canonical, sourcePath = '') {
       const listingList = extractListingItemList(html, locale, meta, canonical, sourcePath);
       if (listingList) nodes.push(listingList);
 
+      const lingyunList = extractLingyunItemList(html, meta, canonical, sourcePath);
+      if (lingyunList) {
+        nodes.push(lingyunList);
+        const collectionPage = nodes.find((node) => node?.['@type'] === 'CollectionPage');
+        if (collectionPage) collectionPage.mainEntity = { '@id': lingyunList['@id'] };
+      }
+
       if (sourcePath === 'contact.html') {
         for (const node of nodes) {
           if (node?.['@type'] === 'WebPage') node['@type'] = 'ContactPage';
@@ -480,7 +545,11 @@ function localizeJsonLd(html, locale, meta, canonical, sourcePath = '') {
       }
 
       const person = extractCharacterPerson(html, meta, canonical, sourcePath, locale);
-      if (person) nodes.push(person);
+      if (person) {
+        nodes.push(person);
+        const profilePage = nodes.find((node) => node?.['@type'] === 'ProfilePage');
+        if (profilePage) profilePage.mainEntity = { '@id': person['@id'] };
+      }
 
       const hasBreadcrumb = nodes.some((node) => node?.['@type'] === 'BreadcrumbList');
       if (!hasBreadcrumb) {
@@ -702,7 +771,12 @@ function buildPage(page, template, locale) {
   html = replaceMeta(html, 'description', meta.description);
   html = replaceMeta(html, 'og:title', meta.ogTitle);
   html = replaceMeta(html, 'og:description', meta.ogDescription);
-  html = replaceMeta(html, 'og:image', `${BASE_URL}/assets/kv.webp`);
+  const ogImage = PAGE_OG_IMAGES[sourcePath];
+  html = replaceMeta(html, 'og:image', ogImage ? `${BASE_URL}/${ogImage.url}` : `${BASE_URL}/assets/kv.webp`);
+  if (ogImage) {
+    html = ensureMetaTag(html, 'property', 'og:image:width', String(ogImage.width));
+    html = ensureMetaTag(html, 'property', 'og:image:height', String(ogImage.height));
+  }
   html = html.replace(/@@ANANTA_INLINE_SCRIPT_BLOCK_(\d+)@@/g, (match, index) => {
     const block = inlineScriptBlocks[Number(index)];
     if (!block) throw new Error(`Missing protected inline script block: ${index}`);
@@ -728,8 +802,10 @@ function buildPage(page, template, locale) {
   html = enhanceCharacterDossier(html, { sourcePath, locale, meta });
   html = enhanceDecemberCharacterProfiles(html, { sourcePath, locale, meta });
   html = enhanceTrustSignals(html, { sourcePath, locale, meta });
+  html = enhanceFactionsHub(html, { sourcePath, locale });
   html = enhanceNovaFactions(html, { sourcePath, locale });
   html = enhanceRoamingGuide(html, { sourcePath, locale });
+  html = enhanceLingyunPages(html, { sourcePath, locale });
   html = enhanceChaosArchive(html, { sourcePath, locale });
   html = enhanceLaunchUpdateBlocks(html, { sourcePath, locale, meta });
 
@@ -761,7 +837,7 @@ function buildPage(page, template, locale) {
     `<script src="${dictionarySrc}"></script>\n<script src="${prefix}/js/data.js"></script>`
   );
 
-  const assetVersion = '20261227-world-db-v9';
+  const assetVersion = '20261229-internal-links-v1';
   html = html.replace(
     /\b(href|src)="((?:\.\.\/)*css\/base\.css)(?:\?[^"]*)?"/g,
     `$1="$2?v=${assetVersion}"`
@@ -829,7 +905,7 @@ for (const file of pageFiles) {
   const template = fs.readFileSync(templatePath, 'utf8');
 
   if (!Array.isArray(sourceRows)) throw new Error(`${file}: rows must be an array`);
-  if (!sourceRows.length && !['nova-factions.html', 'roaming-guide.html', 'chaos-archive.html'].includes(sourcePath)) {
+  if (!sourceRows.length && !['factions.html', 'nova-factions.html', 'roaming-guide.html', 'chaos-archive.html', 'lingyun-roaming-guide.html', 'lingyun-food-guide.html', 'lingyun-factions.html', 'characters/fang-ye.html', 'characters/you-zhi.html'].includes(sourcePath)) {
     throw new Error(`${file}: rows must be a non-empty array`);
   }
   for (const row of sourceRows) {

@@ -225,7 +225,7 @@ const RELATED = {
   en: {
     title: 'Related ANANTA guides',
     items: [
-      ['factions.html#chaos', 'Factions & Chaos lore'],
+      ['factions.html', 'Factions & Chaos lore'],
       ['guides/glossary.html', 'Terminology glossary'],
       ['guides/gameplay-systems.html', 'Gameplay systems'],
       ['cities/chongxiao.html', 'Chongxiao & Hundun']
@@ -234,7 +234,7 @@ const RELATED = {
   ja: {
     title: '関連ガイド・都市情報',
     items: [
-      ['factions.html#chaos', '勢力と混厄の世界設定'],
+      ['factions.html', '勢力と混厄の世界設定'],
       ['guides/glossary.html', '用語集'],
       ['guides/gameplay-systems.html', 'ゲームシステム'],
       ['cities/chongxiao.html', '重霄と混沌']
@@ -243,7 +243,7 @@ const RELATED = {
   ko: {
     title: '관련 가이드 및 도시 정보',
     items: [
-      ['factions.html#chaos', '세력과 혼돈 설정'],
+      ['factions.html', '세력과 혼돈 설정'],
       ['guides/glossary.html', '용어집'],
       ['guides/gameplay-systems.html', '게임 시스템'],
       ['cities/chongxiao.html', '중소와 혼돈']
@@ -252,7 +252,7 @@ const RELATED = {
   de: {
     title: 'Verwandte Guides und Orte',
     items: [
-      ['factions.html#chaos', 'Fraktionen & Chaos-Überlieferung'],
+      ['factions.html', 'Fraktionen & Chaos-Überlieferung'],
       ['guides/glossary.html', 'Begriffslexikon'],
       ['guides/gameplay-systems.html', 'Spielsysteme'],
       ['cities/chongxiao.html', 'Chongxiao & Hundun']
@@ -261,7 +261,7 @@ const RELATED = {
   fr: {
     title: 'Guides et lieux associés',
     items: [
-      ['factions.html#chaos', 'Factions et lore du Chaos'],
+      ['factions.html', 'Factions et lore du Chaos'],
       ['guides/glossary.html', 'Glossaire'],
       ['guides/gameplay-systems.html', 'Systèmes de jeu'],
       ['cities/chongxiao.html', 'Chongxiao et Hundun']
@@ -270,7 +270,7 @@ const RELATED = {
   es: {
     title: 'Guías y lugares relacionados',
     items: [
-      ['factions.html#chaos', 'Facciones e historia del Caos'],
+      ['factions.html', 'Facciones e historia del Caos'],
       ['guides/glossary.html', 'Glosario'],
       ['guides/gameplay-systems.html', 'Sistemas de juego'],
       ['cities/chongxiao.html', 'Chongxiao y Hundun']
@@ -279,7 +279,7 @@ const RELATED = {
   'pt-BR': {
     title: 'Guias e locais relacionados',
     items: [
-      ['factions.html#chaos', 'Facções e lore do Caos'],
+      ['factions.html', 'Facções e lore do Caos'],
       ['guides/glossary.html', 'Glossário'],
       ['guides/gameplay-systems.html', 'Sistemas de gameplay'],
       ['cities/chongxiao.html', 'Chongxiao e Hundun']
@@ -288,7 +288,7 @@ const RELATED = {
   'zh-Hant': {
     title: '相關攻略與地點',
     items: [
-      ['factions.html#chaos', '陣營與混厄世界觀'],
+      ['factions.html', '陣營與混厄世界觀'],
       ['guides/glossary.html', '術語詞彙表'],
       ['guides/gameplay-systems.html', '玩法系統'],
       ['cities/chongxiao.html', '重霄與混沌']

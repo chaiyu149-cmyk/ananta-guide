@@ -11,7 +11,9 @@ export default {
     alan: `Un influenceur de streetball assez connu, très à l’aise avec tout le monde. Il ne pense qu’à gagner des abonnés et cherche à profiter de la popularité du Héros Yeet.`,
     hendrick: `Une grande star de Nova City et le jeune maître de la famille Leonis. Sa légèreté n’est qu’une façade ; l’ambition qu’il cache semble bien plus profonde.`,
     lykaia: `La cheffe de la patrouille et une personnalité influente de Nova City. Elle semble préparer un grand projet dans l’ombre, mais manque encore d’alliés fiables.`,
-    'bai-jing': `Chauffeur de taxi et ancien pilote professionnel. Quand il est de mauvaise humeur, il conduit de façon très agressive. Il est souvent de mauvaise humeur.`
+    'bai-jing': `Chauffeur de taxi et ancien pilote professionnel. Quand il est de mauvaise humeur, il conduit de façon très agressive. Il est souvent de mauvaise humeur.`,
+    'fang-ye': `Une grande star de Northern Brothers Pictures, passionné d’arts martiaux. Plutôt que de tourner des films, il rêve de parcourir le monde l’épée à la main pour devenir un vrai héros.`,
+    'you-zhi': `Excellente élève depuis toujours, solide en théorie et méticuleuse dans ses plans. Elle envisage dernièrement de quitter la finance pour reprendre le jardin de thé familial.`
   },
   notes: {
     taffy: [
@@ -69,6 +71,16 @@ export default {
       `Donnez-lui ce volant !`,
       `La famille, c’est s’accompagner mutuellement.`,
       `Un ami proche autrefois, un adversaire aujourd’hui.`
+    ],
+    'fang-ye': [
+      `Quand les ennuis arrivent, Fang Ye est toujours le plus enthousiaste !`,
+      `Un réalisateur pro et un acteur pro : comment le box-office pourrait-il ne pas être assuré ?`,
+      `« Ma mère frappe très fort » n’est pas une plaisanterie.`
+    ],
+    'you-zhi': [
+      `La personne la plus douée pour faire des plans est-elle forcément la meilleure pour les exécuter ?`,
+      `La vie à la maison après le retour : il faut s’y habituer, qu’on le veuille ou non.`
     ]
   }
 };
+

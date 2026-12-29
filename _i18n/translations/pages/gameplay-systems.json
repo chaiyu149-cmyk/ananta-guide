@@ -320,14 +320,14 @@
       "zh-Hant": "NPC 有各自的作息，市民可以被拍照、動物可以被撫摸，電影院與咖啡廳等社交空間也是地圖的一部分。與市民成為朋友，甚至可能增加加入隊伍的成員。"
     },
     {
-      "en": "Named leisure, vehicle, nightlife and shopping locations are collected in the <a class=\"inline\" href=\"../roaming-guide.html\">Nova Roaming Guide</a>, though their unlock conditions and release-version activities remain unconfirmed.",
-      "ja": "レジャー、車両、ナイトライフ、買い物の個別スポットは<a class=\"inline\" href=\"../roaming-guide.html\">新啓漫游ガイド</a>にまとめられています。ただし解放条件や製品版での内容は未確認です。",
-      "ko": "주요 여가, 차량, 나이트라이프, 쇼핑 장소는 <a class=\"inline\" href=\"../roaming-guide.html\">신계 로밍 가이드</a>에 모여 있습니다. 다만 해금 조건과 정식 버전 활동은 아직 확인되지 않았습니다.",
-      "de": "Benannte Freizeit-, Fahrzeug-, Nachtleben- und Shopping-Orte sammelt der <a class=\"inline\" href=\"../roaming-guide.html\">Nova-Roaming-Guide</a>; Freischaltbedingungen und Release-Inhalte bleiben unbestätigt.",
-      "fr": "Les lieux nommés de loisirs, véhicules, nuit et shopping sont réunis dans le <a class=\"inline\" href=\"../roaming-guide.html\">guide balade de Nova</a>, mais leurs conditions de déblocage et activités finales ne sont pas confirmées.",
-      "es": "Las ubicaciones nombradas de ocio, vehículos, vida nocturna y compras se reúnen en la <a class=\"inline\" href=\"../roaming-guide.html\">guía para recorrer Nova</a>; sus requisitos de desbloqueo y actividades finales siguen sin confirmarse.",
-      "pt-BR": "Locais nomeados de lazer, veículos, vida noturna e compras estão reunidos no <a class=\"inline\" href=\"../roaming-guide.html\">guia de passeios por Nova</a>, embora condições de desbloqueio e atividades na versão final não estejam confirmadas.",
-      "zh-Hant": "具名的休閒、車輛、夜生活與購物地點整理在<a class=\"inline\" href=\"../roaming-guide.html\">《新啟漫遊指南》</a>中；其解鎖條件與正式版活動內容仍未確認。"
+      "en": "Named leisure, vehicle, nightlife and shopping locations are indexed in the <a class=\"inline\" href=\"../locations.html\">Locations database</a>, including the six stops from the Nova Roaming Guide, though their unlock conditions and release-version activities remain unconfirmed.",
+      "ja": "レジャー、車両、ナイトライフ、買い物の個別スポットは<a class=\"inline\" href=\"../locations.html\">ロケーションDB</a>に掲載しており、新啓漫遊ガイドの6スポットも含みます。ただし解放条件や製品版での内容は未確認です。",
+      "ko": "주요 여가, 차량, 나이트라이프, 쇼핑 장소는 신계 로밍 가이드의 6곳을 포함해 <a class=\"inline\" href=\"../locations.html\">로케이션 DB</a>에 정리되어 있습니다. 다만 해금 조건과 정식 버전 활동은 아직 확인되지 않았습니다.",
+      "de": "Benannte Freizeit-, Fahrzeug-, Nachtleben- und Shopping-Orte sind in der <a class=\"inline\" href=\"../locations.html\">Ortsdatenbank</a> verzeichnet, darunter die sechs Stopps des Nova-Roaming-Guides; Freischaltbedingungen und Release-Inhalte bleiben unbestätigt.",
+      "fr": "Les lieux nommés de loisirs, véhicules, nuit et shopping sont répertoriés dans la <a class=\"inline\" href=\"../locations.html\">base des lieux</a>, dont les six étapes du guide balade de Nova, mais leurs conditions de déblocage et activités finales ne sont pas confirmées.",
+      "es": "Las ubicaciones nombradas de ocio, vehículos, vida nocturna y compras están recogidas en la <a class=\"inline\" href=\"../locations.html\">base de lugares</a>, incluidas las seis paradas de la guía para recorrer Nova; sus requisitos de desbloqueo y actividades finales siguen sin confirmarse.",
+      "pt-BR": "Locais nomeados de lazer, veículos, vida noturna e compras estão indexados no <a class=\"inline\" href=\"../locations.html\">banco de locais</a>, incluindo as seis paradas do guia de passeios por Nova, embora condições de desbloqueio e atividades na versão final não estejam confirmadas.",
+      "zh-Hant": "具名的休閒、車輛、夜生活與購物地點已整理在<a class=\"inline\" href=\"../locations.html\">地點資料庫</a>中，包含《新啟漫遊指南》的六個地點；其解鎖條件與正式版活動內容仍未確認。"
     },
     {
       "en": "Chaos incidents interrupt this ordinary rhythm with everything from animated graffiti and runaway objects to large supernatural threats.",

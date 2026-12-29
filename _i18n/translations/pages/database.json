@@ -3,56 +3,56 @@
   "meta": {
     "en": {
       "title": "ANANTA Database — Characters, Vehicles & Weapons",
-      "description": "Browse the ANANTA database for characters and factions, vehicles, weapons, official handbooks, city guides, Chaos lore and verified source notes.",
+      "description": "Browse the ANANTA database: characters, vehicles, weapons, 43 locations, jobs, activities, factions and organizations, plus Chaos lore.",
       "ogTitle": "ANANTA Database",
-      "ogDescription": "Characters, vehicles and weapons in one source-aware ANANTA database index.",
+      "ogDescription": "Browse the ANANTA database: characters, vehicles, weapons, 43 locations, jobs, activities, factions and organizations, plus Chaos lore.",
       "headline": "ANANTA Database"
     },
     "ja": {
       "title": "ANANTAデータベース — キャラクター・乗り物・武器",
-      "description": "ANANTAのキャラクター・勢力、乗り物、武器、公式ハンドブック、都市ガイド、混厄設定、出典確認をまとめたデータベース。",
+      "description": "ANANTAのデータベース：キャラクター、車両、武器、ロケーション、仕事、アクティビティ、統合「勢力と組織」アーカイブ、混厄設定を出典メモと分類リンク付きで整理。",
       "ogTitle": "ANANTAデータベース",
       "ogDescription": "出典と確認状態を分けたキャラクター、乗り物、武器の索引。",
       "headline": "ANANTAデータベース"
     },
     "ko": {
       "title": "ANANTA 데이터베이스 — 캐릭터, 탈것, 무기",
-      "description": "ANANTA 캐릭터와 세력, 탈것, 무기, 공식 핸드북, 도시 가이드, 혼돈 설정과 출처 확인을 한곳에서 찾아보세요.",
+      "description": "캐릭터, 차량, 무기, 장소, 직업, 활동, 통합 세력·조직 아카이브, 혼액 설정을 출처 메모와 빠른 분류 링크로 정리한 ANANTA 데이터베이스.",
       "ogTitle": "ANANTA 데이터베이스",
       "ogDescription": "출처와 확인 상태를 구분한 캐릭터, 탈것, 무기 색인.",
       "headline": "ANANTA 데이터베이스"
     },
     "de": {
       "title": "ANANTA-Datenbank — Charaktere, Fahrzeuge & Waffen",
-      "description": "Durchsuche die ANANTA-Datenbank nach Charakteren, Fraktionen, Fahrzeugen, Waffen, offiziellen Handbüchern, Stadtführern und Chaos-Überlieferungen.",
+      "description": "Die ANANTA-Datenbank: Charaktere, Fahrzeuge, Waffen, 43 Orte, Jobs, Aktivitäten, Fraktionen und Organisationen sowie Chaos-Wissen.",
       "ogTitle": "ANANTA-Datenbank",
-      "ogDescription": "Charaktere, Fahrzeuge und Waffen in einem quellbewussten ANANTA-Index.",
+      "ogDescription": "Die ANANTA-Datenbank: Charaktere, Fahrzeuge, Waffen, 43 Orte, Jobs, Aktivitäten, Fraktionen und Organisationen sowie Chaos-Wissen.",
       "headline": "ANANTA-Datenbank"
     },
     "fr": {
       "title": "Base de données ANANTA — Personnages, véhicules et armes",
-      "description": "Parcourez la base ANANTA : personnages, factions, véhicules, armes, manuels officiels, guides urbains et archives sur le Chaos.",
+      "description": "Base de données ANANTA : personnages, véhicules, armes, 43 lieux, métiers, activités, factions et organisations, et univers du Chaos.",
       "ogTitle": "Base de données ANANTA",
-      "ogDescription": "Un index ANANTA des personnages, véhicules et armes qui distingue les sources vérifiées.",
+      "ogDescription": "Base de données ANANTA : personnages, véhicules, armes, 43 lieux, métiers, activités, factions et organisations, et univers du Chaos.",
       "headline": "Base de données ANANTA"
     },
     "es": {
       "title": "Base de datos de ANANTA — Personajes, vehículos y armas",
-      "description": "Explora la base de ANANTA: personajes, facciones, vehículos, armas, manuales oficiales, guías urbanas y archivos del Caos.",
+      "description": "Base de datos de ANANTA: personajes, vehículos, armas, 43 lugares, trabajos, actividades, facciones y organizaciones, y el Caos.",
       "ogTitle": "Base de datos de ANANTA",
-      "ogDescription": "Un índice de ANANTA de personajes, vehículos y armas con criterios de verificación.",
+      "ogDescription": "Base de datos de ANANTA: personajes, vehículos, armas, 43 lugares, trabajos, actividades, facciones y organizaciones, y el Caos.",
       "headline": "Base de datos de ANANTA"
     },
     "pt-BR": {
       "title": "Banco de dados ANANTA — Personagens, veículos e armas",
-      "description": "Navegue pelo banco de ANANTA: personagens, facções, veículos, armas, manuais oficiais, guias urbanos e arquivos do Caos.",
+      "description": "Banco de dados ANANTA: personagens, veículos, armas, 43 locais, empregos, atividades, facções e organizações, e o Caos.",
       "ogTitle": "Banco de dados ANANTA",
-      "ogDescription": "Um índice de personagens, veículos e armas com fontes separadas de especulação.",
+      "ogDescription": "Banco de dados ANANTA: personagens, veículos, armas, 43 locais, empregos, atividades, facções e organizações, e o Caos.",
       "headline": "Banco de dados ANANTA"
     },
     "zh-Hant": {
       "title": "ANANTA 資料庫 — 角色、載具與武器",
-      "description": "瀏覽 ANANTA 資料庫，包含角色與陣營、載具、武器、官方手冊、城市指南、混厄檔案、來源查證及分類快速連結。",
+      "description": "瀏覽 ANANTA 資料庫：角色、載具、武器、地點、工作、活動、統整的「勢力與組織」檔案與混厄設定，附來源說明與快速分類連結。",
       "ogTitle": "ANANTA 資料庫",
       "ogDescription": "區分官方資料與推測內容的角色、載具、武器索引。",
       "headline": "ANANTA 資料庫"
@@ -78,16 +78,6 @@
       "es": "Base de datos de ANANTA",
       "pt-BR": "Banco de dados ANANTA",
       "zh-Hant": "ANANTA 資料庫"
-    },
-    {
-      "en": "Character, vehicle and weapon records, plus official faction handbooks, city guides and the Chaos Archive, separated from pre-release speculation with quick category links.",
-      "ja": "キャラクター、乗り物、武器の記録に加え、公式勢力ハンドブック、都市ガイド、混厄アーカイブをリリース前の推測と分けて整理。各カテゴリへ素早く移動できます。",
-      "ko": "캐릭터, 탈것, 무기 기록과 공식 세력 핸드북, 도시 가이드, 혼돈 아카이브를 출시 전 추측과 구분해 정리했으며, 각 카테고리로 빠르게 이동할 수 있습니다.",
-      "de": "Charakter-, Fahrzeug- und Waffen-Einträge sowie offizielle Fraktionshandbücher, Stadtführer und das Chaos-Archiv, getrennt von Vorab-Spekulationen, mit Schnelllinks.",
-      "fr": "Des fiches personnages, véhicules et armes, ainsi que les manuels de factions, guides urbains et archives du Chaos, distingués des spéculations, avec des accès rapides.",
-      "es": "Registros de personajes, vehículos y armas, además de manuales de facciones, guías urbanas y el Archivo del Caos, separados de las especulaciones, con enlaces rápidos.",
-      "pt-BR": "Registros de personagens, veículos e armas, além de manuais de facções, guias urbanos e o Arquivo do Caos, separados das especulações, com atalhos.",
-      "zh-Hant": "將角色、載具、武器記錄與官方勢力手冊、城市指南、混厄檔案和上市前推測分開整理，並提供各分類快速連結。"
     },
     {
       "en": "Confirmation labels",
@@ -210,36 +200,6 @@
       "zh-Hant": "塔菲角色資料卡圖片"
     },
     {
-      "en": "Official handbook",
-      "ja": "公式ハンドブック",
-      "ko": "공식 핸드북",
-      "de": "Offizielles Handbuch",
-      "fr": "Manuel officiel",
-      "es": "Manual oficial",
-      "pt-BR": "Manual oficial",
-      "zh-Hant": "官方手冊"
-    },
-    {
-      "en": "Nova Faction Handbook",
-      "ja": "新啓勢力ハンドブック",
-      "ko": "신계 세력 핸드북",
-      "de": "Nova-Fraktionshandbuch",
-      "fr": "Manuel des factions de Nova",
-      "es": "Manual de facciones de Nova",
-      "pt-BR": "Manual de facções de Nova",
-      "zh-Hant": "新啟勢力手冊"
-    },
-    {
-      "en": "Thirteen organizations from the official handbook, grouped into public agencies, businesses and city services, and network or street groups.",
-      "ja": "公式ハンドブックの13組織を、公共機関、企業・都市サービス、ネットワーク・ストリート組織に分類。",
-      "ko": "공식 핸드북의 13개 조직을 공공 기관, 기업·도시 서비스, 네트워크·거리 조직으로 분류했습니다.",
-      "de": "Dreizehn Organisationen des offiziellen Handbuchs, gruppiert in Behörden, Wirtschaft und Stadtdienste sowie Netzwerk- oder Straßenorganisationen.",
-      "fr": "Treize organisations du manuel officiel, regroupées en organismes publics, entreprises et services urbains, réseaux ou groupes de rue.",
-      "es": "Trece organizaciones del manual oficial, agrupadas en agencias públicas, empresas y servicios urbanos, y grupos digitales o callejeros.",
-      "pt-BR": "Treze organizações do manual oficial, agrupadas em órgãos públicos, empresas e serviços urbanos, e grupos digitais ou de rua.",
-      "zh-Hant": "收錄官方手冊中的 13 個組織，並按公共機構、商業與城市服務、網絡或街頭群體分類。"
-    },
-    {
       "en": "Public",
       "ja": "公共",
       "ko": "공공",
@@ -248,126 +208,6 @@
       "es": "Público",
       "pt-BR": "Público",
       "zh-Hant": "公共"
-    },
-    {
-      "en": "Business",
-      "ja": "商業",
-      "ko": "상업",
-      "de": "Wirtschaft",
-      "fr": "Affaires",
-      "es": "Comercial",
-      "pt-BR": "Comercial",
-      "zh-Hant": "商業"
-    },
-    {
-      "en": "Street &amp; web",
-      "ja": "ストリート＆ネット",
-      "ko": "거리 &amp; 네트워크",
-      "de": "Straße &amp; Web",
-      "fr": "Rue &amp; web",
-      "es": "Calle y red",
-      "pt-BR": "Rua e web",
-      "zh-Hant": "街頭與網絡"
-    },
-    {
-      "en": "Open handbook",
-      "ja": "ハンドブックを開く",
-      "ko": "핸드북 열기",
-      "de": "Handbuch öffnen",
-      "fr": "Ouvrir le manuel",
-      "es": "Abrir manual",
-      "pt-BR": "Abrir manual",
-      "zh-Hant": "開啟手冊"
-    },
-    {
-      "en": "Nova skyline from the official Nova Faction Handbook cover",
-      "ja": "公式「新啓勢力ハンドブック」表紙の新啓スカイライン",
-      "ko": "공식 신계 세력 핸드북 표지의 신계 스카이라인",
-      "de": "Nova-Skyline vom Cover des offiziellen Fraktionshandbuchs",
-      "fr": "Skyline de Nova sur la couverture du manuel officiel des factions",
-      "es": "Perfil urbano de Nova en la portada del manual oficial de facciones",
-      "pt-BR": "Horizonte de Nova na capa do manual oficial de facções",
-      "zh-Hant": "官方《新啟勢力手冊》封面中的新啟天際線"
-    },
-    {
-      "en": "Official city guide",
-      "ja": "公式シティガイド",
-      "ko": "공식 도시 가이드",
-      "de": "Offizieller Stadtführer",
-      "fr": "Guide urbain officiel",
-      "es": "Guía urbana oficial",
-      "pt-BR": "Guia urbano oficial",
-      "zh-Hant": "官方城市指南"
-    },
-    {
-      "en": "Nova Roaming Guide",
-      "ja": "新啓漫游ガイド",
-      "ko": "신계 로밍 가이드",
-      "de": "Nova-Roaming-Guide",
-      "fr": "Guide balade à Nova",
-      "es": "Guía para recorrer Nova",
-      "pt-BR": "Guia de passeios por Nova",
-      "zh-Hant": "新啟漫遊指南"
-    },
-    {
-      "en": "Six city stops from the official guide: bowling, vehicle shops, nightlife, a fight club and an old shopping street.",
-      "ja": "公式ガイドの6スポット：ボウリング、車両ショップ、ナイトライフ、格闘クラブ、古い商店街。",
-      "ko": "공식 가이드의 도시 명소 6곳: 볼링장, 차량 상점, 나이트라이프, 격투 클럽, 오래된 상업 거리.",
-      "de": "Sechs Stadtstopps aus dem offiziellen Guide: Bowling, Werkstätten, Nachtleben, Kampfclub und alte Einkaufsstraße.",
-      "fr": "Six arrêts du guide officiel : bowling, garages, vie nocturne, club de combat et ancienne rue commerçante.",
-      "es": "Seis paradas de la guía oficial: bolos, talleres, vida nocturna, club de lucha y una antigua calle comercial.",
-      "pt-BR": "Seis paradas do guia oficial: boliche, oficinas, vida noturna, clube de lutas e uma antiga rua comercial.",
-      "zh-Hant": "收錄官方指南中的 6 個城市地點：保齡球館、車行、夜生活、拳賽俱樂部與老牌商業街。"
-    },
-    {
-      "en": "Leisure",
-      "ja": "レジャー",
-      "ko": "여가",
-      "de": "Freizeit",
-      "fr": "Loisirs",
-      "es": "Ocio",
-      "pt-BR": "Lazer",
-      "zh-Hant": "休閒"
-    },
-    {
-      "en": "Auto",
-      "ja": "車両",
-      "ko": "자동차",
-      "de": "Auto",
-      "fr": "Auto",
-      "es": "Autos",
-      "pt-BR": "Autos",
-      "zh-Hant": "車行"
-    },
-    {
-      "en": "Shopping",
-      "ja": "ショッピング",
-      "ko": "쇼핑",
-      "de": "Shopping",
-      "fr": "Shopping",
-      "es": "Compras",
-      "pt-BR": "Compras",
-      "zh-Hant": "購物"
-    },
-    {
-      "en": "Open city guide",
-      "ja": "街のガイドを開く",
-      "ko": "도시 가이드 열기",
-      "de": "Stadtführer öffnen",
-      "fr": "Ouvrir le guide",
-      "es": "Abrir guía",
-      "pt-BR": "Abrir guia",
-      "zh-Hant": "開啟漫遊指南"
-    },
-    {
-      "en": "Nova intersection from the official Nova Roaming Guide cover",
-      "ja": "公式「新啓漫游ガイド」表紙の新啓の交差点",
-      "ko": "공식 신계 로밍 가이드 표지의 신계 교차로",
-      "de": "Nova-Kreuzung vom Cover des offiziellen Roaming-Guides",
-      "fr": "Carrefour de Nova sur la couverture du guide balade officiel",
-      "es": "Cruce de Nova en la portada de la guía oficial",
-      "pt-BR": "Cruzamento de Nova na capa do guia oficial",
-      "zh-Hant": "官方《新啟漫遊指南》封面中的新啟十字路口"
     },
     {
       "en": "Official world archive",
@@ -840,16 +680,6 @@
       "zh-Hant": "資料庫包含城市和陣營嗎？"
     },
     {
-      "en": "Character-linked agencies remain in Characters &amp; Factions, while the official Nova Faction Handbook, Nova Roaming Guide and Chaos Archive have their own database cards. City information currently remains in the map overview while the interactive marker map is still in development.",
-      "ja": "キャラクターに関連する組織は「キャラクター＆勢力」に残り、公式「新啓勢力ハンドブック」「新啓漫游ガイド」「混厄アーカイブ」は専用カードから開けます。都市情報は、インタラクティブマップの開発中はマップ概要ページにあります。",
-      "ko": "캐릭터와 연결된 조직은 캐릭터 &amp; 세력에 남고, 공식 신계 세력 핸드북, 신계 로밍 가이드, 혼돈 아카이브는 전용 카드로 제공됩니다. 도시 정보는 인터랙티브 지도 개발 중 지도 개요 페이지에 유지됩니다.",
-      "de": "Charakterbezogene Organisationen bleiben in Charaktere &amp; Fraktionen; Fraktionshandbuch, Roaming-Guide und Chaos-Archiv erhalten eigene Datenbankkarten. Stadtinformationen bleiben während der Kartenentwicklung in der Kartenübersicht.",
-      "fr": "Les organisations liées aux personnages restent dans Personnages et factions, tandis que le manuel des factions, le guide balade et les archives du Chaos disposent de leurs propres cartes. Les informations urbaines restent dans la vue carte pendant le développement.",
-      "es": "Las organizaciones vinculadas a personajes permanecen en Personajes y facciones, mientras el manual de facciones, la guía urbana y el Archivo del Caos tienen sus propias tarjetas. La información de ciudades sigue en la descripción del mapa.",
-      "pt-BR": "Organizações ligadas a personagens permanecem em Personagens e facções, enquanto o manual de facções, o guia de passeios e o Arquivo do Caos têm cards próprios. Informações das cidades seguem na visão geral do mapa.",
-      "zh-Hant": "與角色相關的組織仍保留在「角色與陣營」，官方《新啟勢力手冊》《新啟漫遊指南》和《混厄檔案》則有獨立資料庫卡片。互動標記地圖開發期間，城市資訊仍保留在地圖總覽頁。"
-    },
-    {
       "en": "How often is the database updated?",
       "ja": "データベースはどのくらいの頻度で更新されますか？",
       "ko": "데이터베이스는 얼마나 자주 업데이트되나요?",
@@ -958,16 +788,6 @@
       "es": "Base de datos",
       "pt-BR": "Banco de dados",
       "zh-Hant": "資料庫"
-    },
-    {
-      "en": "Every district, landmark, shop, venue and dining spot from the official city material, grouped by area. Open a card for its linked area, entry type, atlas note and related pages.",
-      "ja": "公式の都市情報に登場する地区・ランドマーク・店舗・施設・飲食店をエリア別に整理。カードを開くと関連エリア、記録の種類、アトラス情報、関連ページを確認できます。",
-      "ko": "공식 도시 자료에 나오는 구역, 랜드마크, 상점, 시설, 식당을 지역별로 모았습니다. 카드를 열면 연결 지역, 기록 유형, 지도 정보, 관련 페이지를 볼 수 있습니다.",
-      "de": "Alle Bezirke, Wahrzeichen, Läden, Orte und Restaurants aus dem offiziellen Stadtmaterial, nach Gebiet sortiert. Öffne eine Karte für zugehöriges Gebiet, Eintragsart, Atlas-Hinweis und verwandte Seiten.",
-      "fr": "Tous les quartiers, monuments, boutiques, lieux et restaurants des documents urbains officiels, classés par zone. Ouvrez une fiche pour voir la zone liée, le type de fiche, la note d’atlas et les pages liées.",
-      "es": "Todos los distritos, monumentos, tiendas, locales y restaurantes del material urbano oficial, agrupados por zona. Abre una ficha para ver zona vinculada, tipo de registro, nota del atlas y páginas relacionadas.",
-      "pt-BR": "Todos os distritos, marcos, lojas, locais e restaurantes do material urbano oficial, agrupados por área. Abra um card para ver a área vinculada, o tipo de registro, a nota do atlas e páginas relacionadas.",
-      "zh-Hant": "官方城市資料中出現的行政區、地標、商店、場所與餐飲店，依地區整理；點開卡片可查看關聯區域、條目類型、地圖集註記與相關頁面。"
     },
     {
       "en": "The job showcases tied to named characters: patrol checks, courier deliveries, hacker work, cab driving and an early kitchen glimpse. Pay tables, ranks and unlock rules have not been published.",
@@ -1088,6 +908,86 @@
       "es": "Vida urbana 6",
       "pt-BR": "Vida urbana 6",
       "zh-Hant": "城市生活 6"
+    },
+    {
+      "en": "Character, vehicle and weapon records, plus the unified Factions &amp; Organizations archive and the Chaos Archive, separated from pre-release speculation with quick category links.",
+      "ja": "キャラクター・車両・武器の記録に加え、統合された「勢力と組織」アーカイブと混厄アーカイブを収録。発売前の憶測と公式情報を分け、カテゴリからすぐ移動できます。",
+      "ko": "캐릭터, 차량, 무기 기록과 함께 통합 세력·조직 아카이브와 혼액 아카이브를 수록했습니다. 출시 전 추측과 공식 정보를 구분하고 빠른 카테고리 링크를 제공합니다.",
+      "de": "Charakter-, Fahrzeug- und Waffenaufzeichnungen sowie das gebündelte Fraktionen-&-Organisationen-Archiv und das Chaos-Archiv – getrennt von Spekulationen vor dem Release, mit schnellen Kategorie-Links.",
+      "fr": "Fiches de personnages, véhicules et armes, ainsi que les archives unifiées Factions et organisations et Chaos, séparées des spéculations d'avant sortie avec des liens par catégorie.",
+      "es": "Fichas de personajes, vehículos y armas, además de los archivos unificados de Facciones y organizaciones y del Caos, separados de la especulación previa al lanzamiento con accesos por categoría.",
+      "pt-BR": "Registros de personagens, veículos e armas, além dos arquivos unificados de Facções e organizações e do Caos, separados de especulações pré-lançamento com links rápidos por categoria.",
+      "zh-Hant": "角色、載具與武器紀錄，加上統整後的「勢力與組織」檔案與混厄檔案，與發售前臆測分開整理，並提供快速分類連結。"
+    },
+    {
+      "en": "Official handbooks",
+      "ja": "公式ハンドブック",
+      "ko": "공식 핸드북",
+      "de": "Offizielle Handbücher",
+      "fr": "Manuels officiels",
+      "es": "Manuales oficiales",
+      "pt-BR": "Manuais oficiais",
+      "zh-Hant": "官方手冊"
+    },
+    {
+      "en": "Factions &amp; Organizations",
+      "ja": "勢力と組織",
+      "ko": "세력과 조직",
+      "de": "Fraktionen &amp; Organisationen",
+      "fr": "Factions et organisations",
+      "es": "Facciones y organizaciones",
+      "pt-BR": "Facções e organizações",
+      "zh-Hant": "勢力與組織"
+    },
+    {
+      "en": "Eighteen organizations from the official Nova and Lingyun faction handbooks, grouped by city: public agencies, businesses, networks, public safety and street groups.",
+      "ja": "公式の新啓・凌雲勢力ハンドブックから18組織を都市別に整理。公共機関、企業、ネットワーク、公共安全、街の組織を収録。",
+      "ko": "공식 신계·링윈 세력 핸드북의 18개 조직을 도시별로 정리했습니다. 공공 기관, 기업, 네트워크, 공공 안전, 거리 조직을 포함합니다.",
+      "de": "Achtzehn Organisationen aus den offiziellen Nova- und Lingyun-Faktionen-Handbüchern, nach Stadt gruppiert: Behörden, Unternehmen, Netzwerke, öffentliche Sicherheit und Straßengruppen.",
+      "fr": "Dix-huit organisations issues des manuels officiels de Nova et Lingyun, classées par ville : agences publiques, entreprises, réseaux, sécurité publique et groupes de rue.",
+      "es": "Dieciocho organizaciones de los manuales oficiales de facciones de Nova y Lingyun, agrupadas por ciudad: agencias públicas, empresas, redes, seguridad pública y grupos callejeros.",
+      "pt-BR": "Dezoito organizações dos manuais oficiais de facções de Nova e Lingyun, agrupadas por cidade: agências públicas, empresas, redes, segurança pública e grupos de rua.",
+      "zh-Hant": "官方新啟與凌雲勢力手冊的 18 個組織，按城市整理：公共機關、企業、網絡、公共安全與街頭團體。"
+    },
+    {
+      "en": "Browse organizations",
+      "ja": "組織を見る",
+      "ko": "조직 보기",
+      "de": "Organisationen ansehen",
+      "fr": "Parcourir les organisations",
+      "es": "Explorar organizaciones",
+      "pt-BR": "Ver organizações",
+      "zh-Hant": "查看組織"
+    },
+    {
+      "en": "Covers of the official Nova and Lingyun Faction Handbooks",
+      "ja": "公式「新啓勢力ハンドブック」と「凌雲勢力ハンドブック」の表紙",
+      "ko": "공식 신계 세력 핸드북과 링윈 세력 핸드북 표지",
+      "de": "Cover der offiziellen Nova- und Lingyun-Faktionen-Handbücher",
+      "fr": "Couvertures des manuels officiels des factions de Nova et Lingyun",
+      "es": "Portadas de los manuales oficiales de facciones de Nova y Lingyun",
+      "pt-BR": "Capas dos manuais oficiais de facções de Nova e Lingyun",
+      "zh-Hant": "官方《新啟勢力手冊》與《凌雲勢力手冊》封面"
+    },
+    {
+      "en": "Character-linked agencies remain in Characters &amp; Factions, while the unified Factions &amp; Organizations page and Chaos Archive have their own database cards. City information currently remains in the map overview while the interactive marker map is still in development.",
+      "ja": "キャラクターと紐づく機関は「キャラクターと勢力」に残し、統合された「勢力と組織」ページと混厄アーカイブは独自のデータベースカードを持ちます。都市情報は現在マップ概要にまとめ、インタラクティブマップは開発中です。",
+      "ko": "캐릭터와 연결된 기관은 캐릭터와 세력에 남아 있으며, 통합 세력·조직 페이지와 혼액 아카이브는 별도의 데이터베이스 카드를 갖습니다. 도시 정보는 현재 지도 개요에 모여 있고 인터랙티브 마커 지도는 개발 중입니다.",
+      "de": "Mit Charakteren verbundene Behörden bleiben unter Charaktere &amp; Fraktionen; die gebündelte Seite Fraktionen &amp; Organisationen und das Chaos-Archiv haben eigene Datenbankkarten. Stadtinfos stehen derzeit in der Kartenübersicht, während die interaktive Markerkarte noch in Entwicklung ist.",
+      "fr": "Les agences liées aux personnages restent dans Personnages et factions ; la page unifiée Factions et organisations et les archives du Chaos disposent de leurs propres cartes. Les infos de ville restent dans l'aperçu de la carte en attendant la carte interactive.",
+      "es": "Las agencias vinculadas a personajes permanecen en Personajes y facciones; la página unificada de Facciones y organizaciones y el archivo del Caos tienen sus propias tarjetas. La información de ciudad sigue en la vista del mapa mientras el mapa interactivo está en desarrollo.",
+      "pt-BR": "As agências ligadas a personagens permanecem em Personagens e facções; a página unificada de Facções e organizações e o arquivo do Caos têm cartões próprios. As informações das cidades ficam na visão do mapa enquanto o mapa interativo ainda está em desenvolvimento.",
+      "zh-Hant": "與角色相關的機構仍留在「角色與勢力」，統整後的「勢力與組織」頁與混厄檔案則有各自的資料庫卡片。城市資訊目前仍整理在地圖總覽，互動標點地圖還在開發中。"
+    },
+    {
+      "en": "All 43 ANANTA locations: districts, landmarks, shops, venues and dining spots across Nova City and Chongxiao &amp; Lingyun. Includes 6 Nova Roaming Guide stops and 20 Lingyun guide places.",
+      "ja": "全43か所のANANTAロケーション：新啓と重霄・凌雲の行政区、ランドマーク、店舗、施設、サービス、飲食店を一つのデータベースに。新啓漫遊ガイドの6スポットと凌雲ガイドの20か所も収録。",
+      "ko": "ANANTA 로케이션 43곳을 한 데이터베이스에: 신계와 충샤오·링윈의 구역, 랜드마크, 상점, 시설, 서비스, 식당. 신계 로밍 가이드 6곳과 링윈 가이드 20곳도 수록.",
+      "de": "Alle 43 ANANTA-Schauplätze in einer Datenbank: Bezirke, Wahrzeichen, Läden, Orte, Dienste und Restaurants in Nova City sowie Chongxiao &amp; Lingyun. Enthält 6 Stopps aus dem Nova Roaming Guide und 20 Orte aus den Lingyun-Guides.",
+      "fr": "Les 43 lieux ANANTA dans une base unique : quartiers, monuments, boutiques, lieux, services et restaurants de Nova City et de Chongxiao &amp; Lingyun. Comprend 6 étapes du Nova Roaming Guide et 20 lieux des guides de Lingyun.",
+      "es": "Los 43 lugares de ANANTA en una base de datos: distritos, monumentos, tiendas, locales, servicios y restaurantes de Nova City y Chongxiao &amp; Lingyun. Incluye 6 paradas de la Nova Roaming Guide y 20 lugares de las guías de Lingyun.",
+      "pt-BR": "Todos os 43 locais de ANANTA em um banco de dados: distritos, marcos, lojas, locais, serviços e restaurantes de Nova City e Chongxiao &amp; Lingyun. Inclui 6 paradas do Nova Roaming Guide e 20 locais dos guias de Lingyun.",
+      "zh-Hant": "全 43 處 ANANTA 地點整理於單一資料庫：新啟與重霄・凌雲的行政區、地標、商店、場所、服務與餐飲店。收錄新啟漫遊指南 6 個地點與凌雲指南 20 個地點。"
     }
   ]
 }

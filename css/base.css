@@ -1353,3 +1353,14 @@ html.dbx-modal-open,html.dbx-modal-open body{overflow:hidden}
   .dbx-chip{min-height:34px;padding:0 11px;font-size:11px}
 }
 @media(max-width:420px){.dbx-grid-cards{gap:9px}.dbx-entry-tag{font-size:8px;padding:2px 6px;left:6px;top:6px}}
+
+/* related-pages enrichment + factions quick facts */
+.related-pages{padding:34px 0 44px;border-top:1px solid var(--line2);background:var(--bg2)}
+.related-pages .sec-head{margin-bottom:16px}
+.related-pages-grid{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.nf-quick-facts{display:grid;gap:6px;margin:14px 0 0;padding:0;list-style:none}
+.nf-quick-facts li{position:relative;padding-left:15px;font-size:13px;line-height:1.65;color:var(--ink2)}
+.nf-quick-facts li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.nf-explore a.inline{color:var(--accent);border-bottom:1px solid color-mix(in srgb,var(--accent) 42%,transparent)}
+.nf-explore a.inline:hover{border-color:var(--accent)}
+@media(max-width:760px){.related-pages{padding:26px 0 32px}.related-pages-grid{grid-template-columns:1fr}}

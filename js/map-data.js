@@ -329,7 +329,7 @@ window.ANANTA_MAP_DATA = {
       original: '疾速烟尘',
       summary: { en: 'Vehicle shop for repairs, purchases and performance customization.' },
       links: [
-        { type: 'roaming', href: 'roaming-guide.html#speed-dust-garage' },
+        { type: 'roaming', href: 'locations.html#entry-speed-dust-garage' },
         { type: 'vehicles', href: 'vehicles.html' }
       ]
     },
@@ -354,7 +354,7 @@ window.ANANTA_MAP_DATA = {
       original: '焱风车行',
       summary: { en: 'A seaside repair shop in northern Nova known more for troublemaking than good reviews.' },
       links: [
-        { type: 'roaming', href: 'roaming-guide.html#yanfeng-auto' },
+        { type: 'roaming', href: 'locations.html#entry-yanfeng-auto' },
         { type: 'vehicles', href: 'vehicles.html' }
       ]
     },
@@ -378,7 +378,7 @@ window.ANANTA_MAP_DATA = {
       },
       original: '零重力',
       summary: { en: 'Casual bowling venue built around quick matches with friends.' },
-      links: [{ type: 'roaming', href: 'roaming-guide.html#zero-gravity' }]
+      links: [{ type: 'roaming', href: 'locations.html#entry-zero-gravity' }]
     },
     {
       id: 'overclock-coast',
@@ -400,7 +400,7 @@ window.ANANTA_MAP_DATA = {
       },
       original: '超频海岸',
       summary: { en: 'Nightlife spot known for its rhythm-focused dance floor.' },
-      links: [{ type: 'roaming', href: 'roaming-guide.html#overclock-coast' }]
+      links: [{ type: 'roaming', href: 'locations.html#entry-overclock-coast' }]
     },
     {
       id: 'drowning-dog-club',
@@ -422,7 +422,7 @@ window.ANANTA_MAP_DATA = {
       },
       original: '落水狗俱乐部',
       summary: { en: 'Kuangbei club combining a bar, fight matches and a gritty street atmosphere.' },
-      links: [{ type: 'roaming', href: 'roaming-guide.html#drowning-dog-club' }]
+      links: [{ type: 'roaming', href: 'locations.html#entry-drowning-dog-club' }]
     },
     {
       id: 'qianjitiao-street',
@@ -444,7 +444,7 @@ window.ANANTA_MAP_DATA = {
       },
       original: '千集条商业街',
       summary: { en: 'Long-established shopping street with small shops and a merchant-led revival program.' },
-      links: [{ type: 'roaming', href: 'roaming-guide.html#qianjitiao-street' }]
+      links: [{ type: 'roaming', href: 'locations.html#entry-qianjitiao-street' }]
     },
     {
       id: 'solution-pawn',

@@ -11,7 +11,9 @@ export default {
     alan: `Ein bekannter Streetball-Influencer, der sofort mit jedem warm wird. Er denkt nur an mehr Follower und will unbedingt vom Hype des Yeet-Helden profitieren.`,
     hendrick: `Ein großer Star in Nova City und der junge Herr der Familie Leonis. Seine Leichtfertigkeit ist nur Fassade; sein verborgener Ehrgeiz reicht womöglich viel weiter.`,
     lykaia: `Die Leiterin der Streifenbehörde und eine einflussreiche Persönlichkeit in Nova City. Sie scheint im Hintergrund einen großen Plan zu verfolgen, doch es fehlen ihr verlässliche Verbündete.`,
-    'bai-jing': `Ein Taxifahrer und ehemaliger Profirennfahrer. Wenn er schlecht gelaunt ist, fährt er sehr wild. Er ist häufig schlecht gelaunt.`
+    'bai-jing': `Ein Taxifahrer und ehemaliger Profirennfahrer. Wenn er schlecht gelaunt ist, fährt er sehr wild. Er ist häufig schlecht gelaunt.`,
+    'fang-ye': `Ein großer Star von Northern Brothers Pictures und leidenschaftlicher Kampfkunst-Fan. Lieber als filmen würde er mit dem Schwert durch die Welt ziehen und ein echter Held werden.`,
+    'you-zhi': `Seit Kindheit eine Musterschülerin mit solider Theorie und sorgfältiger Planung. Neuerdings überlegt sie, ihren Job im Finanzbereich zu kündigen und daheim die Teeplantage der Familie zu übernehmen.`
   },
   notes: {
     taffy: [
@@ -69,6 +71,16 @@ export default {
       `Gebt ihm das Lenkrad!`,
       `Familie bedeutet, einander beizustehen.`,
       `Einst ein enger Freund, heute ein Gegner.`
+    ],
+    'fang-ye': [
+      `Wenn Ärger droht, ist Fang Ye garantiert der Aufgeregteste!`,
+      `Ein professioneller Regisseur und ein professioneller Schauspieler – wie sollte da der Kinoerfolg ausbleiben?`,
+      `„Meine Mutter schlägt sehr fest zu“ ist kein Scherz.`
+    ],
+    'you-zhi': [
+      `Ist, wer am besten plant, auch am besten darin, den Plan umzusetzen?`,
+      `Das Leben daheim nach der Rückkehr: Man gewöhnt sich daran, ob man will oder nicht.`
     ]
   }
 };
+

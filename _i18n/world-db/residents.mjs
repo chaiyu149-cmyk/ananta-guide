@@ -80,7 +80,7 @@ export const residents = [
     ],
     related: [
       { label: veluxity, href: 'locations.html' },
-      { label: L('Faction handbook', '勢力手冊', '세력 핸드북', 'Fraktionshandbuch', 'Manuel des factions', 'Manual de facciones', 'Manual de facções', '勢力手冊'), href: 'nova-factions.html' }
+      { label: L('Faction handbook', '勢力手冊', '세력 핸드북', 'Fraktionshandbuch', 'Manuel des factions', 'Manual de facciones', 'Manual de facções', '勢力手冊'), href: 'factions.html' }
     ]
   },
   {

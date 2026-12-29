@@ -36,7 +36,7 @@
       editor: 'Calibration mode: click the map to copy percentage coordinates.',
       noResults: 'No matching locations.',
       link: {
-        roaming: 'Read the roaming guide',
+        roaming: 'View in Locations database',
         vehicles: 'View vehicles',
         weapons: 'View weapons',
         character: 'View character profile',
@@ -78,7 +78,7 @@
       editor: '校正モード：マップをクリックするとパーセント座標をコピーします。',
       noResults: '一致する場所がありません。',
       link: {
-        roaming: 'ローミングガイドを読む',
+        roaming: 'ロケーションDBで見る',
         vehicles: '乗り物を見る',
         weapons: '武器を見る',
         character: 'キャラクタープロフィールを見る',
@@ -120,7 +120,7 @@
       editor: '보정 모드: 지도를 클릭하면 백분율 좌표가 복사됩니다.',
       noResults: '일치하는 장소가 없습니다.',
       link: {
-        roaming: '로밍 가이드 읽기',
+        roaming: '로케이션 DB에서 보기',
         vehicles: '차량 보기',
         weapons: '무기 보기',
         character: '캐릭터 프로필 보기',
@@ -162,7 +162,7 @@
       editor: 'Kalibrierungsmodus: Karte anklicken, um Prozentkoordinaten zu kopieren.',
       noResults: 'Keine passenden Orte.',
       link: {
-        roaming: 'Roaming-Guide lesen',
+        roaming: 'In der Ortsdatenbank ansehen',
         vehicles: 'Fahrzeuge ansehen',
         weapons: 'Waffen ansehen',
         character: 'Charakterprofil ansehen',
@@ -204,7 +204,7 @@
       editor: 'Mode calibrage : cliquez sur la carte pour copier les coordonnées en pourcentage.',
       noResults: 'Aucun lieu correspondant.',
       link: {
-        roaming: 'Lire le guide roaming',
+        roaming: 'Voir dans la base des lieux',
         vehicles: 'Voir les véhicules',
         weapons: 'Voir les armes',
         character: 'Voir la fiche du personnage',
@@ -246,7 +246,7 @@
       editor: 'Modo de calibración: haz clic en el mapa para copiar coordenadas porcentuales.',
       noResults: 'No hay lugares coincidentes.',
       link: {
-        roaming: 'Leer la guía de roaming',
+        roaming: 'Ver en la base de lugares',
         vehicles: 'Ver vehículos',
         weapons: 'Ver armas',
         character: 'Ver perfil del personaje',
@@ -288,7 +288,7 @@
       editor: 'Modo de calibragem: clique no mapa para copiar coordenadas percentuais.',
       noResults: 'Nenhum local correspondente.',
       link: {
-        roaming: 'Ler o guia de roaming',
+        roaming: 'Ver no banco de locais',
         vehicles: 'Ver veículos',
         weapons: 'Ver armas',
         character: 'Ver perfil do personagem',
@@ -330,7 +330,7 @@
       editor: '校正模式：點擊地圖可複製百分比坐標。',
       noResults: '沒有符合的地點。',
       link: {
-        roaming: '閱讀漫遊指南',
+        roaming: '在地點資料庫查看',
         vehicles: '查看載具',
         weapons: '查看武器',
         character: '查看角色檔案',

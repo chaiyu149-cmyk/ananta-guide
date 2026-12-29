@@ -1,10 +1,20 @@
 # ANANTA Guide Hub
 
-> Independent, source-aware fan reference for ANANTA, covering release details, beginner guides, characters, cities, vehicles, weapons, the interactive map and a six-part city-life database. Unconfirmed rewards, schedules and mechanics are labeled instead of estimated.
+> Independent, source-aware fan reference for ANANTA, covering release details, beginner guides, characters, cities, factions and organizations, the 43-place locations database, vehicles, weapons, the interactive map and a six-part city-life database. Unconfirmed rewards, schedules and mechanics are labeled instead of estimated. Last updated: 29 December 2026.
 
 Site: https://anantacompass.com
 Sitemap: https://anantacompass.com/sitemap.xml
 Languages: English (default), 日本語, 한국어, Deutsch, Français, Español, Português (Brasil), 繁體中文
+
+## Key facts
+
+- Release: 15 January 2027 on PC, PS5, iOS and Android.
+- Monetization: no character gacha; official materials describe characters unlocked through story, quests, affinity and city interactions, with paid focus on cosmetics. This does not mean no random paid items exist at all; Google Play has listed random-item purchases.
+- World: Nova City is the first playable city; the second city is Chongxiao, home to the smaller city of Lingyun.
+- Roster: 24 character profile pages, including December 2026 additions Bai Jing, Fang Ye and You Zhi.
+- Factions: 18 organizations from the official Nova and Lingyun Faction Handbooks — 13 in Nova City and 5 in Lingyun. The handbooks do not confirm joinable factions or reputation systems.
+- Locations: 43 indexed places across Nova City and Chongxiao & Lingyun, including the 6 Nova Roaming Guide stops and 20 places from the Lingyun guides.
+- Latest archive update (29 December 2026): unified Factions & Organizations archive (18 organizations), Nova Roaming Guide stops merged into the Locations database, plus Fang Ye and You Zhi profiles.
 
 ## Start here
 
@@ -18,7 +28,7 @@ Languages: English (default), 日本語, 한국어, Deutsch, Français, Español
 ## Database
 
 - [Database hub](https://anantacompass.com/database): Index of characters, vehicles, weapons and the city-life database.
-- [Locations](https://anantacompass.com/locations): Districts, landmarks, shops, venues and dining spots grouped by area.
+- [Locations](https://anantacompass.com/locations): All 43 places across Nova City and Chongxiao & Lingyun — districts, landmarks, shops, venues, services and dining spots.
 - [Jobs and professions](https://anantacompass.com/jobs): Character-linked job showcases such as patrol, delivery, hacking and cab driving.
 - [Items and materials](https://anantacompass.com/items): Currencies, pre-registration rewards and account cosmetics.
 - [Activities and minigames](https://anantacompass.com/activities): Street sports, nightlife, tabletop games and local activities.
@@ -28,6 +38,7 @@ Languages: English (default), 日本語, 한국어, Deutsch, Français, Español
 ## Characters, world and tools
 
 - [Characters and factions](https://anantacompass.com/characters): Character profiles, factions and relationship details.
+- [Factions and Organizations](https://anantacompass.com/factions): All 18 organizations from the official Nova and Lingyun Faction Handbooks, grouped by city, with official cards, descriptions and FAQ.
 - [Nova City](https://anantacompass.com/cities/nova-city): Districts, landmarks, transport and factions in Nova City.
 - [Chongxiao and Lingyun](https://anantacompass.com/cities/chongxiao): Official area details, motifs and landmarks.
 - [Interactive map](https://anantacompass.com/map): City map with switchable areas and points of interest.
@@ -36,6 +47,15 @@ Languages: English (default), 日本語, 한국어, Deutsch, Français, Español
 - [Codes](https://anantacompass.com/codes): Current code status and redemption notes.
 - [News](https://anantacompass.com/news): Announcement breakdowns and trailers.
 - [Chaos archive](https://anantacompass.com/chaos-archive): Chaos types, related organizations and glossary.
+
+## Nova City and Lingyun updates (29 December 2026)
+
+- [Factions and Organizations](https://anantacompass.com/factions): 13 Nova City organizations and 5 Lingyun organizations from the official faction handbooks, including Patrol Bureau, A.C.D., Cat Express, Jinghu Institute, Lingjing Administration, Zenith Project, N.B. Studios and Lingyun Sentinels.
+- [Locations database](https://anantacompass.com/locations): All Nova City and Lingyun landmarks, shops, venues and restaurants, including the 6 Nova Roaming Guide stops (Zero Gravity, Speed Dust Auto Shop, Yanfeng Auto Shop, Overclock Coast, Drowning Dog Club and Qianjitiao Shopping Street) and the 20 places from the Lingyun guides.
+- [Fang Ye](https://anantacompass.com/characters/fang-ye): December 2026 character profile for the N.B. Studios actor from Chongxiao.
+- [You Zhi](https://anantacompass.com/characters/you-zhi): December 2026 character profile from Chongxiao and member of Yeet Squad.
+
+Localized versions use the same slug under `/ja/`, `/ko/`, `/de/`, `/fr/`, `/es/`, `/pt-br/` and `/zh-hant/`.
 
 ## Localized editions
 

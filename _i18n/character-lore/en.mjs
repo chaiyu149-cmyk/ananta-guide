@@ -11,7 +11,9 @@ export default {
     alan: `A moderately famous streetball influencer who makes friends instantly. His mind is full of follower growth, and he is determined to ride the Yeet Hero’s traffic.`,
     hendrick: `A major celebrity in Nova City and the young master of the Leonis family. His frivolous manner is only a surface; the ambition he hides may run much deeper.`,
     lykaia: `The head of the patrol agency and one of Nova City’s most influential figures. She gives the impression of quietly arranging a major plan, though she still lacks reliable allies around her.`,
-    'bai-jing': `A taxi driver and former professional racer. He drives wildly when he is unhappy. He is unhappy quite often.`
+    'bai-jing': `A taxi driver and former professional racer. He drives wildly when he is unhappy. He is unhappy quite often.`,
+    'fang-ye': `A big star under Northern Brothers Pictures, deeply obsessed with martial arts. More than making movies, he would rather roam the world with a sword and become a true hero.`,
+    'you-zhi': `A diligent student with solid theory and meticulous planning. Lately she has been thinking about quitting her finance job and going home to take over the family tea garden.`
   },
   notes: {
     taffy: [
@@ -69,6 +71,16 @@ export default {
       `Hand him that steering wheel!`,
       `Family means accompanying one another.`,
       `A former close friend, now an opponent.`
+    ],
+    'fang-ye': [
+      `When trouble comes knocking, Fang Ye is definitely the most excited one!`,
+      `A professional director and a professional actor — how could the box office not be guaranteed?`,
+      `“My mom hits really hard” is no joke.`
+    ],
+    'you-zhi': [
+      `Is the person best at making plans necessarily best at carrying them out?`,
+      `Life back home takes getting used to — whether you like it or not.`
     ]
   }
 };
+

@@ -11,7 +11,9 @@ export default {
     alan: `Um influenciador de basquete de rua conhecido, que faz amizade instantaneamente. Só pensa em ganhar seguidores e quer aproveitar a popularidade do Herói Yeet.`,
     hendrick: `Uma grande estrela de Nova City e o jovem mestre da família Leonis. Sua frivolidade é apenas aparência; a ambição que esconde pode ser muito maior.`,
     lykaia: `A chefe da patrulha e uma figura influente em Nova City. Ela parece estar preparando um grande plano nos bastidores, mas ainda não tem aliados confiáveis suficientes.`,
-    'bai-jing': `Motorista de táxi e ex-piloto profissional. Quando está de mau humor, dirige de forma muito agressiva. Ele fica de mau humor com frequência.`
+    'bai-jing': `Motorista de táxi e ex-piloto profissional. Quando está de mau humor, dirige de forma muito agressiva. Ele fica de mau humor com frequência.`,
+    'fang-ye': `Uma grande estrela da Northern Brothers Pictures, apaixonado por artes marciais. Mais do que filmar, prefere andar pelo mundo com uma espada e se tornar um verdadeiro herói.`,
+    'you-zhi': `Sempre foi uma aluna exemplar, com teoria sólida e planos detalhados. Ultimamente anda pensando em largar o trabalho no setor financeiro e voltar para casa para cuidar do plantio de chá da família.`
   },
   notes: {
     taffy: [
@@ -69,6 +71,16 @@ export default {
       `Entreguem aquele volante a ele!`,
       `Família significa acompanhar uns aos outros.`,
       `Um antigo amigo próximo, agora adversário.`
+    ],
+    'fang-ye': [
+      `Quando a confusão aparece, Fang Ye é com certeza o mais empolgado!`,
+      `Um diretor profissional e um ator profissional — como a bilheteria não estaria garantida?`,
+      `“Minha mãe bate muito forte” não é brincadeira.`
+    ],
+    'you-zhi': [
+      `Quem é melhor em fazer planos é necessariamente melhor em executá-los?`,
+      `A vida em casa depois de voltar: é preciso se adaptar, goste ou não.`
     ]
   }
 };
+

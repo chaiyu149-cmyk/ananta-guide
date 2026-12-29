@@ -79,17 +79,17 @@ export const locations = [
     related: [R.map, R.yinglong, R.activities, R.chongxiao, R.combat]
   },
   {
-    id: 'weilan', name: P.weilan, type: T.Landmark, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindFull, atlas: ui.kindPhoto,
-    img: 'assets/area-weilan.webp', position: 'center 50%',
+    id: 'weilan', name: L('Weilan Lake', '未瀾湖', 'Weilan Lake', 'Weilan-See', 'lac Weilan', 'lago Weilan', 'Lago Weilan', '未瀾湖'), type: T.Landmark, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindFull, atlas: ui.kindPhoto,
+    img: 'assets/world/weilan-lake.jpg', position: 'center 50%',
     desc: L(
-      'A wide lake in the heart of Chongxiao, dotted with stone lanterns above the water and a red boat near the shore. Bachong Pagoda rises from the wooded bank, and the lake tour links to Joy Cart Market.',
-      '重霄の中心に広がる湖。水面に立つ石灯籠と岸辺の赤い小舟が目印で、木々の向こうに八崇塔がそびえます。湖のツアーはJoy Cart Marketともつながっています。',
-      '중샤오 중심에 펼쳐진 넓은 호수다. 물 위의 돌등과 물가의 붉은 배가 눈에 띄고, 숲 너머로 바총탑이 솟아 있다. 호수 투어는 Joy Cart Market과도 이어진다.',
-      'Ein weiter See im Herzen von Chongxiao mit Steinlaternen im Wasser und einem roten Boot am Ufer. Über dem bewaldeten Ufer erhebt sich die Bachong-Pagode; die Seetour führt zum Joy Cart Market.',
-      'Un vaste lac au cœur de Chongxiao, parsemé de lanternes de pierre sur l’eau, avec une barque rouge près de la rive. La pagode de Bachong domine le boisement et la visite rejoint le Joy Cart Market.',
-      'Un amplio lago en el corazón de Chongxiao, con faroles de piedra sobre el agua y un bote rojo junto a la orilla. La pagoda de Bachong se alza entre los árboles y el recorrido enlaza con Joy Cart Market.',
-      'Um lago amplo no coração de Chongxiao, com lanternas de pedra sobre a água e um barco vermelho perto da margem. A pagode Bachong ergue-se na mata e o tour liga ao Joy Cart Market.',
-      '重霄核心的寬闊湖泊，水面立著石燈、岸邊停著紅船，林間山丘上則是八崇塔；湖區導覽也與 Joy Cart 市集相連。'
+      'A lakeside leisure spot in Lingyun with willow-lined banks, painted boats and a lakeshore promenade. Walk, cycle or take a boat to enjoy a rare slow moment between the water and the breeze.',
+      '凌雲の湖畔レジャースポット。柳並木の岸辺、画舫（観光船）、湖沿いの遊歩道が続き、散策やサイクリング、舟遊びをしながら湖とそよ風の中で久しぶりのゆとりを楽しめる。',
+      '링윈의 호숫가 휴양 명소로 버들 나무가 늘어선 둑, 유람선과 호숫가 산책로가 있다. 산책이나 자전거, 뱃놀이를 하며 호수와 미풍 사이에서 도시에서 드문 여유를 즐길 수 있다.',
+      'Ein Erholungsort am See in Lingyun mit Weidenufer, Ausflugsbooten und Uferpromenade. Beim Spazieren, Radfahren oder Bootfahren findet man zwischen Wasser und Brise eine seltene ruhige Auszeit.',
+      'Un lieu de détente au bord du lac à Lingyun : rives bordées de saules, bateaux et promenade lacustre. À pied, à vélo ou en barque, on profite d’une parenthèse rare entre l’eau et la brise.',
+      'Un lugar de ocio junto al lago en Lingyun, con orillas de sauces, barcos y un paseo lacustre. Caminando, en bicicleta o en barca se disfruta de un raro momento de calma entre el agua y la brisa.',
+      'Um ponto de lazer à beira do lago em Lingyun, com margens de salgueiros, barcos e uma orla para caminhar. A pé, de bicicleta ou de barco, dá para aproveitar um raro momento de calma entre a água e a brisa.',
+      '凌雲的湖畔休閒勝地，柳岸、畫舫與沿湖步道相伴。無論漫步、騎行還是泛舟，都能在湖光與微風之間，找到城市裡難得的悠閒。'
     ),
     related: [R.map, R.chongxiao, R.residents, R.combat]
   },
@@ -172,34 +172,34 @@ export const locations = [
     related: [R.factions]
   },
   {
-    id: 'bachong', name: L('Bachong Pagoda', '八崇塔', '바총탑', 'Bachong-Pagode', 'Pagode de Bachong', 'Pagoda de Bachong', 'Pagode Bachong', '八崇塔'),
+    id: 'bachong', name: L('Bachong Pagoda', '八崇塔', '바총탑', 'Bachong-Pagode', 'pagode de Bachong', 'pagoda de Bachong', 'pagode Bachong', '八崇塔'),
     type: T.Landmark, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.weilan }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/bachong-pagoda.jpg', position: 'center 45%',
     desc: L(
-      'A multi-tiered Chinese pagoda on the hill above Weilan Lake, visible from the lakeside path and shoreline. It is a fixed atlas photo and a quick way to orient yourself near the lake.',
-      '未瀾湖を見下ろす丘に建つ多層の中国式塔。湖畔の道からも見え、マップ写真の固定ランドマークとして湖周辺の位置確認に便利です。',
-      'Weilan Lake 위 언덕에 선 다층 중국식 탑이다. 호숫가 길에서도 보이며, 지도 사진의 고정 지표로 호수 주변 위치를 잡기 좋다.',
-      'Eine mehrstöckige chinesische Pagode auf dem Hügel über dem Weilan-See, sichtbar vom Uferweg. Sie ist ein festes Atlasfoto und gute Orientierung am See.',
-      'Une pagode chinoise à étages sur la colline au-dessus du lac Weilan, visible depuis les rives. C’est une photo d’atlas fixe et un bon repère autour du lac.',
-      'Una pagoda china de varios pisos en la colina sobre el lago Weilan, visible desde el paseo y la orilla. Es foto fija del atlas y buena referencia junto al lago.',
-      'Uma pagode chinesa de vários andares na colina acima do lago Weilan, visível da margem. É foto fixa do atlas e boa referência para se orientar perto do lago.',
-      '坐落於未瀾湖上方山丘的多層中式寶塔，從湖畔步道就能看見；它是地圖集固定照片，也是湖區定位的簡便地標。'
+      'An ancient pagoda standing beside Weilan Lake, its silhouette mirrored in the water. At dusk the setting sun gilds the tower, making this landmark feel even more serene and dignified. Locals like to say a secret is buried here.',
+      '未瀾湖のほとりにそびえる古塔で、湖面に塔の影が映る。夕暮れ時には夕日が塔身を金色に染め、古跡はいっそう静かで重厚な趣を帯びる。この下に秘密が眠るという市民の噂も絶えない。',
+      '웨이란호 변에 서 있는 고탑으로, 탑 그림자가 호수에 비친다. 해 질 녘 노을이 탑을 금빛으로 물들여 이 유적은 더욱 고요하고 묵직하게 느껴진다. 이곳에 비밀이 묻혀 있다는 시민들의 이야기도 전해진다.',
+      'Eine alte Pagode direkt am Weilan-See, deren Schatten sich im Wasser spiegelt. Im Abendlicht vergoldet die untergehende Sonne den Turm und lässt das Denkmal noch ruhiger und würdevoller wirken. Man munkelt, hier liege ein Geheimnis begraben.',
+      'Une pagode ancienne au bord du lac Weilan, dont l’ombre se reflète dans l’eau. Au crépuscule, le soleil couchant dore la tour et rend ce monument encore plus paisible et imposant. Les habitants racontent qu’un secret repose ici.',
+      'Una pagoda antigua junto al lago Weilan, con su silueta reflejada en el agua. Al anochecer, el sol poniente dora la torre y acentúa la serenidad y solemnidad del monumento. Los vecinos dicen que aquí se guarda un secreto.',
+      'Uma pagode antiga às margens do lago Weilan, com a silhueta refletida na água. Ao anoitecer, o sol poente doura a torre e torna o monumento ainda mais sereno e imponente. Os moradores dizem que ali se esconde um segredo.',
+      '矗立於未瀾湖畔的古塔，塔影與湖光相映。黃昏時，夕照為塔身鍍上一層金色，讓這處古蹟更顯寧靜與厚重。總有市民傳言，這裡壓著秘密。'
     ),
     related: [R.map, { label: P.weilan, href: 'locations.html' }, R.combat]
   },
   {
-    id: 'diurnal-port', name: L('Diurnal Port', 'Diurnal Port', 'Diurnal Port', 'Diurnal Port', 'Port Diurnal', 'Puerto Diurnal', 'Porto Diurnal', '白晝港'),
+    id: 'diurnal-port', name: L('Buye Port', '不夜港', '부예항', 'Buye-Hafen', 'port de Buye', 'puerto de Buye', 'Porto Buye', '不夜港'),
     type: T.Landmark, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/diurnal-port.jpg', position: 'center 50%',
     desc: L(
-      "A working harbor on Chongxiao's waterfront, with cranes, moored boats and open views back toward the city. The atlas keeps a photo of it as a landmark for the shore road.",
-      '重霄の水辺に広がる現役の港。クレーン、係留された船、街へ抜ける見通しのよい景色が特徴で、アトラスには沿岸道路の目印として写真が収録されています。',
-      '중샤오 해안가의 현역 항구다. 크레인과 정박한 배들, 도시로 이어지는 탁 트인 전망이 있으며 지도집에는 해안 도로의 지표로 사진이 실려 있다.',
-      'Ein aktiver Hafen am Wasser von Chongxiao mit Kränen, vertäuten Booten und freiem Blick zurück zur Stadt. Im Atlas dient ein Foto als Anhaltspunkt an der Uferstraße.',
-      'Un port actif sur le front de mer de Chongxiao, avec grues, bateaux amarrés et vue dégagée vers la ville. L’atlas en garde une photo comme repère de la route côtière.',
-      'Un puerto activo en el frente marítimo de Chongxiao, con grúas, barcos amarrados y vistas abiertas hacia la ciudad. El atlas guarda una foto como referencia de la carretera costera.',
-      'Um porto ativo na orla de Chongxiao, com guindastes, barcos atracados e vista aberta para a cidade. O atlas guarda uma foto como referência da estrada costeira.',
-      '重霄水岸的運作中港口，有吊臂、停泊的船隻與望向市區的開闊視野；地圖集收錄照片，作為沿岸道路的地標。'
+      'A commercial and leisure landmark on Lingyun’s riverside, where busy streets meet the waterfront view. After dark, lights shimmer on both banks; a walk in the river breeze shows the city’s lively, never-sleeping side.',
+      '凌雲の川沿いにある商業・レジャーのランドマーク。賑やかな街並みとリバーフロントの景色が調和する。夜になると両岸の灯りが川面に輝き、川風の中を歩けば、この街の早く寝ない活力を感じられる。',
+      '링윈 강변의 상업·레저 랜드마크로 번화한 거리와 강변 풍경이 어우러진다. 밤이 내리면 양안의 불빛이 흐드러지고 강바람을 맞으며 걸으면 이 도시가 일찍 잠들지 않는 활력을 느낄 수 있다.',
+      'Ein Einkaufs- und Freizeit-Hotspot am Fluss in Lingyun, wo lebhafte Straßen auf den Flussblick treffen. Nach Einbruch der Dunkelheit leuchten beide Ufer; beim Spaziergang im Flusswind spürt man die Energie einer Stadt, die nicht früh schlafen geht.',
+      'Un repère commerçant et de loisirs au bord du fleuve à Lingyun, où l’animation des rues côtoie le panorama fluvial. À la nuit tombée, les deux rives s’illuminent et une promenade dans la brise fluviale fait sentir l’énergie d’une ville qui ne dort jamais vraiment.',
+      'Un referente comercial y de ocio junto al río en Lingyun, donde las calles animadas conviven con las vistas fluviales. Al caer la noche, ambas orillas se llenan de luces; pasear junto a la brisa del río deja sentir la vitalidad de una ciudad que nunca se acuesta temprano.',
+      'Um marco comercial e de lazer à beira do rio em Lingyun, onde ruas movimentadas encontram a vista fluvial. Quando anoitece, as duas margens se iluminam; caminhar na brisa do rio revela a energia de uma cidade que nunca dorme cedo.',
+      '凌雲沿江的商業休閒地標，繁華街景與濱江風光相映。夜幕降臨後，兩岸燈火流光溢彩，迎著江風漫步，便能感受這座城市不肯早睡的活力。'
     ),
     related: [R.map, R.chongxiao]
   },
@@ -208,270 +208,270 @@ export const locations = [
     type: T.Store, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/n8-mall.jpg', position: 'center 50%',
     desc: L(
-      'A large shopping complex in Chongxiao whose illuminated sign also advertises a cinema. Its lit facade is easy to spot at night and serves as an atlas photo landmark.',
-      '重霄にある大型商業施設。光る看板にはシネマの表示もあり、夜でも見つけやすい外観がアトラスの写真ランドマークになっています。',
-      '중샤오의 대형 쇼핑 시설로, 빛나는 간판에 영화관 표시도 함께 보인다. 밤에도 눈에 띄는 외관이 지도 사진의 지표 역할을 한다.',
-      'Ein großes Einkaufszentrum in Chongxiao, dessen beleuchtetes Schild auch ein Kino anzeigt. Die helle Fassade ist nachts leicht zu finden und dient als Atlasfoto.',
-      'Un grand complexe commercial de Chongxiao dont l’enseigne lumineuse annonce aussi un cinéma. Sa façade éclairée se repère la nuit et sert de photo repère dans l’atlas.',
-      'Un gran complejo comercial en Chongxiao cuya enseña luminosa también anuncia un cine. Su fachada iluminada se localiza de noche y sirve como foto de referencia del atlas.',
-      'Um grande complexo comercial em Chongxiao cuja placa iluminada também anuncia um cinema. A fachada acesa é fácil de achar à noite e serve como foto de referência do atlas.',
-      '重霄的大型商場，發光招牌上還標有電影院字樣；夜間格外醒目的外牆讓它成為地圖集照片地標。'
+      'A popular shopping center in Lingyun packed with trend shops, designer toys and pop-up events. Whether shopping, browsing or meeting friends, it shows the city’s youthful, lively side.',
+      '凌雲の人気ショッピングセンター。流行のショップ、アートトイ、期間限定のポップアップイベントが集まる。買い物や散策、友達との待ち合わせにもぴったりで、街の若く賑やかな一面を感じられる。',
+      '링윈의 인기 쇼핑 센터로 트렌디한 상점, 아트 토이, 오프라인 팝업 행사가 모여 있다. 쇼핑이나 구경, 친구와의 약속에도 좋으며 도시의 젊고 활기찬 면모를 느낄 수 있다.',
+      'Ein beliebtes Einkaufszentrum in Lingyun mit Trendläden, Designer-Spielzeug und Pop-up-Aktionen. Ob Shoppen, Bummeln oder Treffen mit Freunden – hier zeigt sich die junge, lebhafte Seite der Stadt.',
+      'Un centre commercial populaire de Lingyun réunissant boutiques tendance, jouets de collection et événements éphémères. Pour faire des achats, flâner ou retrouver des amis, on y sent le côté jeune et animé de la ville.',
+      'Un centro comercial popular en Lingyun con tiendas de moda, juguetes de diseño y eventos pop-up. De compras, de paseo o con amigos, aquí se percibe el lado joven y animado de la ciudad.',
+      'Um shopping popular em Lingyun, com lojas descoladas, brinquedos de coleção e ações pop-up. Para comprar, passear ou encontrar amigos, é onde se sente o lado jovem e agitado da cidade.',
+      '凌雲的人氣購物中心，匯集潮流店舖、潮玩商品與線下快閃活動。購物、閒逛或與朋友相約，都能在這裡感受到城市年輕而熱鬧的一面。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'tabletop-game-corner', name: L('Tabletop Game Corner', 'Tabletop Game Corner', 'Tabletop Game Corner', 'Tabletop Game Corner', 'Coin jeux de table', 'Rincón de juegos de mesa', 'Cantinho de jogos de mesa', '桌遊角'),
+    id: 'tabletop-game-corner', name: L('Board & Card Corner', '棋牌コーナー', '기패 코너', 'Brett- und Kartenecke', 'coin jeux de société et de cartes', 'rincón de ajedrez y cartas', 'Cantinho de xadrez e cartas', '棋牌角'),
     type: T.Leisure, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/tabletop-game-corner.jpg', position: 'center 50%',
     desc: L(
-      'An outdoor corner set up for tabletop and tile games in the Chongxiao style. The atlas tags it as a photo, though specific games, opening hours and rules are not listed.',
-      '重霄らしい趣の屋外スペースに設けられた卓上ゲーム・牌ゲームの一角。アトラスでは写真付きで紹介されていますが、具体的な種目や利用時間は示されていません。',
-      '중샤오 분위기의 야외 공간에 마련된 테이블·패 게임 코너다. 지도에는 사진으로 표시되지만 구체적인 종목, 이용 시간, 규칙은 나오지 않는다.',
-      'Eine Außenecke für Tisch- und Steinspiele im Chongxiao-Stil. Der Atlas markiert sie mit Foto; konkrete Spiele, Öffnungszeiten und Regeln fehlen.',
-      'Un coin extérieur aménagé pour les jeux de table et de tuiles dans le style de Chongxiao. L’atlas le signale par une photo, sans jeux précis, horaires ni règles.',
-      'Un rincón al aire libre acondicionado para juegos de mesa y de fichas al estilo de Chongxiao. El atlas lo marca con foto, pero no se listan juegos, horarios ni reglas.',
-      'Um cantinho ao ar livre preparado para jogos de mesa e de peças no estilo de Chongxiao. O atlas o marca com foto, mas jogos, horários e regras não são listados.',
-      '重霄風格的戶外桌遊與牌類角落，在地圖集中以照片標示；實際提供哪些遊戲、開放時間與規則都沒有列出。'
+      'A casual corner for gomoku, Chinese chess and mahjong. Gather a couple of friends around a table and a friendly match begins.',
+      '五目並べ、中国将棋、麻雀が楽しめる気軽な一角。友人と二、三人で卓を囲めば、すぐに熱い勝負が始まる。',
+      '오목, 중국 장기, 마작을 즐길 수 있는 캐주얼한 코너. 친구 두세 명이 둘러앉으면 곧바로 한판 승부가 시작된다.',
+      'Eine lockere Ecke für Gomoku, chinesisches Schach und Mahjong. Setzen sich zwei oder drei Freunde an einen Tisch, beginnt gleich ein kleiner Wettkampf.',
+      'Un coin décontracté pour jouer au gomoku, aux échecs chinois et au mahjong. Deux ou trois amis autour d’une table suffisent à lancer une partie.',
+      'Un rincón informal para jugar al gomoku, al ajedrez chino y al mahjong. Con un par de amigos alrededor de la mesa, empieza enseguida una partida.',
+      'Um cantinho descontraído para gomoku, xadrez chinês e mahjong. Basta reunir dois ou três amigos em volta da mesa para começar uma disputa.',
+      '匯聚五子棋、象棋與麻將的休閒角落，三兩好友圍桌對坐，便能開啟一場較量。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'red-panda-workshop', name: L('Red Panda Workshop Toy Shop', 'Red Panda Workshop 玩具店', 'Red Panda Workshop 장난감 가게', 'Red Panda Workshop Spielzeugladen', 'Boutique de jouets Red Panda Workshop', 'Tienda de juguetes Red Panda Workshop', 'Loja de brinquedos Red Panda Workshop', '小熊貓工坊玩具店'),
+    id: 'red-panda-workshop', name: L('Red Panda Workshop Toy Shop', 'レッドパンダ工房おもちゃ店', '레드판다 공방 장난감 가게', 'Red Panda Workshop Spielzeugladen', 'boutique de jouets Red Panda Workshop', 'tienda de juguetes Red Panda Workshop', 'loja de brinquedos Red Panda Workshop', '小熊貓工坊玩具店'),
     type: T.Store, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/red-panda-toy-shop.jpg', position: 'center 50%',
     desc: L(
-      'A toy and collectibles shop in Chongxiao with shelves of figures, plush toys and gacha capsules. It has an atlas photo; stock, prices and gacha odds are not shown.',
-      'フィギュア、ぬいぐるみ、カプセルトイが棚に並ぶ重霄の玩具・コレクションショップ。アトラスに写真がありますが、在庫や価格、カプセルの確率は示されていません。',
-      '피규어, 봉제 인형, 캡슐 토이가 진열된 중샤오의 장난감·수집품 상점이다. 지도에 사진이 있지만 재고, 가격, 가챠 확률은 공개되지 않았다.',
-      'Ein Spielzeug- und Sammlerladen in Chongxiao mit Regalen voll Figuren, Plüschtieren und Kapselautomaten. Es gibt ein Atlasfoto; Bestand, Preise und Zufallsquoten sind nicht genannt.',
-      'Une boutique de jouets et de collection à Chongxiao, avec figurines, peluches et capsules. Elle a une photo d’atlas ; stocks, prix et probabilités ne sont pas indiqués.',
-      'Una tienda de juguetes y coleccionables en Chongxiao con estanterías de figuras, peluches y cápsulas. Tiene foto en el atlas; no se muestran existencias, precios ni probabilidades.',
-      'Uma loja de brinquedos e colecionáveis em Chongxiao, com prateleiras de figuras, pelúcias e cápsulas. Tem foto no atlas; estoque, preços e probabilidades não são mostrados.',
-      '重霄的玩具與收藏品店，架上擺滿公仔、玩偶與扭蛋；地圖集有照片，但商品庫存、價格與扭蛋機率未公開。'
+      'A toy shop known for its red panda mascot. Behind its playful name are always unexpected finds — drop by and see what surprise “the red panda’s pocket” holds this time.',
+      'レッサーパンダを看板とする特色あるおもちゃ屋。童話のような名前の奥には、思いがけない商品がいつも隠れている。店に立ち寄り、「レッサーパンダのポケット」に今回はどんな驚きが入っているか見てみよう。',
+      '레서판다를 간판으로 내세운 장난감 가게. 동심 가득한 이름 아래에는 늘 예상치 못한 물건이 숨어 있다. 매장에 들어가 이번에는 ‘레서판다의 주머니’에 어떤 깜짝 상품이 들어왔는지 살펴보자.',
+      'Ein Spielzeugladen mit dem Roten Panda als Markenzeichen. Hinter dem kindlichen Namen verbergen sich immer wieder unerwartete Fundstücke – schau vorbei und entdecke, welche Überraschung diesmal in der „Tasche des Roten Pandas“ steckt.',
+      'Une boutique de jouets reconnaissable à son petit panda roux. Sous ce nom enfantin se cachent toujours des trouvailles inattendues : entrez voir ce que réserve cette fois « la poche du petit panda ».',
+      'Una tienda de juguetes con un panda rojo como mascota. Bajo ese nombre infantil siempre se esconden hallazgos inesperados: entra a ver qué sorpresa trae esta vez «el bolsillo del panda rojo».',
+      'Uma loja de brinquedos com um panda-vermelho como mascote. Por trás do nome infantil sempre há achados inesperados: entre para ver qual surpresa o “bolso do panda-vermelho” guarda desta vez.',
+      '以小熊貓為招牌的特色玩具店，童趣的名字下總藏著意想不到的貨品。走進店裡，看看「小熊貓的口袋」這次又裝了什麼驚喜。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'smart-salon', name: L('Smart Salon', 'Smart Salon', 'Smart Salon', 'Smart Salon', 'Smart Salon', 'Smart Salon', 'Smart Salon', 'Smart Salon'),
+    id: 'smart-salon', name: L('Smart Salon', 'スマートサロン', '스마트 살롱', 'Smart Salon', 'salon Smart', 'salón Smart', 'Salão Smart', '斯瑪特髮廊'),
     type: T.Service, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/smart-salon.jpg', position: 'center 30%',
     desc: L(
-      'A hair salon with a Smart Salon styling menu seen in preview footage. The sign and service screen are documented, but the full menu and prices are not published.',
-      '体験版映像でSmart Salonのヘアスタイルメニューが確認された美容室。看板とメニュー画面は記録されていますが、全メニューや料金は公開されていません。',
-      '체험 영상에서 Smart Salon 스타일링 메뉴가 확인된 미용실이다. 간판과 메뉴 화면은 확인되지만 전체 메뉴와 가격은 공개되지 않았다.',
-      'Ein Friseursalon mit einer Smart-Salon-Stilmenü, das in Vorschauaufnahmen zu sehen war. Schild und Menübildschirm sind belegt; Preise und volle Liste nicht.',
-      'Un salon de coiffure avec un menu de styles Smart Salon visible dans les images d’aperçu. L’enseigne et l’écran sont documentés, pas la carte complète ni les prix.',
-      'Una peluquería con un menú de estilos Smart Salon visto en imágenes de avance. Se documentan el letrero y la pantalla, pero no la carta completa ni los precios.',
-      'Um salão de cabelo com o menu de estilos Smart Salon visto em imagens de prévia. A placa e a tela são documentadas, mas cardápio completo e preços não.',
-      '試玩影像中看得到 Smart Salon 髮型選單的理髮店；招牌與服務選單畫面有記錄，但完整項目與價格未公布。'
+      'An old-style barbershop that has served the neighborhood for years in Yanli Lane. Its spinning pole and familiar haircuts feel reassuring, and with no membership cards or upselling, the owner only wants to give you a fresh new look.',
+      '煙里巷で長年街の人々に寄り添うレトロな床屋。入口の回転灯と慣れ親しんだ職人技に、どこか温かみがある。カード勧誘も押し売りもなく、店主はただあなたを「新しい姿」にしたいだけだ。',
+      '옌리 골목에서 오랫동안 동네 사람들과 함께해 온 옛날식 이발소. 입구의 회전등과 익숙한 손길이 정겹다. 회원권도, 판매 권유도 없이 주인은 오직 당신에게 ‘새로운 모습’을 선물하고 싶어 한다.',
+      'Ein altmodischer Friseursalon, der die Nachbarschaft in der Yanli-Gasse seit Jahren begleitet. Die Drehsäule am Eingang und das vertraute Handwerk wirken heimelig; ohne Kundenkarten oder Verkaufsdruck möchte der Besitzer nur für einen frischen Look sorgen.',
+      'Un salon de coiffure à l’ancienne qui accompagne les habitants de la ruelle Yanli depuis des années. Sa enseigne rotative et son savoir-faire familier rassurent ; sans carte de fidélité ni vente forcée, le patron veut simplement vous offrir une « nouvelle apparence ».',
+      'Una peluquería de barrio de toda la vida en el callejón Yanli. Su poste giratorio y su oficio conocido transmiten cercanía; sin tarjetas ni ventas insistentes, el dueño solo quiere darte “un nuevo aspecto”.',
+      'Um salão de bairro à moda antiga que atende os moradores do Beco Yanli há anos. O poste giratório e o corte de sempre trazem aconchego; sem cartela de fidelidade nem insistência, o dono só quer dar um “novo visual”.',
+      '煙里巷裡陪伴街坊多年的老式髮廊，門口的轉燈與熟悉的理髮手藝總是讓人倍感親切。沒有辦卡，也沒有推銷，這家店的老闆只想給你換上「嶄新的面貌」。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'riptide-hotel', name: L('Riptide Hotel', 'Riptide Hotel', 'Riptide Hotel', 'Riptide Hotel', 'Hôtel Riptide', 'Hotel Riptide', 'Hotel Riptide', 'Riptide 飯店'),
+    id: 'riptide-hotel', name: L('Lanyue Hotel', '瀾悦ホテル', '란웨 호텔', 'Lanyue-Hotel', 'hôtel Lanyue', 'hotel Lanyue', 'Hotel Lanyue', '瀾悅酒店'),
     type: T.Landmark, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/riptide-hotel.jpg', position: 'center 50%',
     desc: L(
-      'A Chongxiao hotel landmark fronted by a plaza with a large golden sphere sculpture and fountains. The atlas uses the plaza as its photo, making it easy to spot while exploring.',
-      '大きな金色の球体彫刻と噴水のある広場を構える重霄のホテル。アトラスの写真はこの広場で、探索中の目印になります。',
-      '커다란 금빛 구체 조각과 분수가 있는 광장을 앞세운 중샤오의 호텔 랜드마크다. 지도 사진은 이 광장을 담아 탐색 중 찾기 쉽다.',
-      'Ein Hotel-Wahrzeichen in Chongxiao mit einem Vorplatz, auf dem eine große goldene Kugelskulptur und Springbrunnen stehen. Das Atlasfoto zeigt den Platz.',
-      'Un hôtel emblématique de Chongxiao, précédé d’une place avec une grande sphère dorée et des fontaines. La photo de l’atlas montre cette place.',
-      'Un hotel emblemático de Chongxiao con una plaza presidida por una gran esfera dorada y fuentes. La foto del atlas muestra esa plaza.',
-      'Um hotel emblemático de Chongxiao, com uma praça em frente onde se destaca uma grande esfera dourada e fontes. A foto do atlas mostra a praça.',
-      '重霄的地標酒店，門前廣場立著巨大的金色球體雕塑與噴泉；地圖集以廣場作照片，探索時很容易辨認。'
+      'A hotel landmark famous for its striking “big golden sphere” design, whose silhouette is unforgettable at a glance. It is both a place to rest on a journey and one of the city’s most recognizable sights.',
+      '鮮やかな「大きな金の球」の造形が特徴のホテルランドマーク。一度見たら忘れられない建築の輪郭は、旅の休憩所でありながら街の風景を代表する存在でもある。',
+      '눈에 띄는 ‘커다란 금빛 구체’ 디자인으로 유명한 호텔 랜드마크다. 한눈에 잊히지 않는 건축 실루엣은 여행 중 쉬어 가는 곳이자 도시 풍경에서 존재감이 뚜렷한 장면이다.',
+      'Ein Hotel-Wahrzeichen mit auffälliger „großer goldener Kugel“. Die einprägsame Silhouette bleibt sofort im Gedächtnis – zugleich Rastplatz auf Reisen und markantes Motiv der Stadtsilhouette.',
+      'Un hôtel emblématique reconnaissable à sa spectaculaire « grande sphère dorée ». Son architecture marque les esprits : c’est à la fois une halte pour les voyageurs et un repère distinctif du paysage urbain.',
+      'Un hotel emblemático por su llamativo diseño de “gran esfera dorada”. Su silueta única se recuerda al instante: es tanto un lugar de descanso en el viaje como uno de los rasgos más reconocibles de la ciudad.',
+      'Um hotel emblemático pelo desenho inconfundível de ‘grande esfera dourada’. A silhueta marcante fica na memória: é parada para descansar em viagem e um dos traços mais reconhecíveis da cidade.',
+      '以醒目的「大金球」造型為特色的酒店地標，獨特的建築輪廓讓人一眼難忘。既是旅途中停駐休憩的地方，也是城市風景中頗具辨識度的一筆。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'wutong-building', name: L('Wutong Building', 'Wutong Building', 'Wutong Building', 'Wutong Building', 'Immeuble Wutong', 'Edificio Wutong', 'Edifício Wutong', '梧桐大樓'),
+    id: 'wutong-building', name: L('Wutong Mansion', '梧桐公館', '우통 맨션', 'Wutong-Residenz', 'résidence Wutong', 'residencia Wutong', 'Residência Wutong', '梧桐公館'),
     type: T.Landmark, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/wutong-building.jpg', position: 'center 50%',
     desc: L(
-      'A named building in Chongxiao used as a navigation reference. It appears in the atlas list, but only its name and district presence are documented — interior, purpose and hours are unconfirmed.',
-      '重霄で位置確認の目安として使われる建物。アトラスの一覧には載っていますが、確認できるのは名称と所在地区だけで、用途や利用時間は未確認です。',
-      '중샤오에서 위치 기준으로 쓰이는 건물이다. 지도 목록에는 있지만 이름과 소재 구역만 확인되며 용도와 운영 시간은 밝혀지지 않았다.',
-      'Ein benanntes Gebäude in Chongxiao, das als Orientierung dient. Es steht in der Atlasliste, belegt sind aber nur Name und Bezirk; Zweck und Zeiten sind offen.',
-      'Un bâtiment nommé de Chongxiao servant de repère. Il figure dans la liste de l’atlas, mais seuls son nom et son quartier sont documentés ; usage et horaires restent à confirmer.',
-      'Un edificio con nombre en Chongxiao usado como referencia de navegación. Aparece en la lista del atlas, pero solo se documentan nombre y distrito; uso y horarios no se confirman.',
-      'Um edifício nomeado de Chongxiao usado como referência. Está na lista do atlas, mas só nome e região estão documentados; uso e horários não são confirmados.',
-      '重霄具名的建築，可作為導航參照點；它列在地圖集名稱中，但目前只記錄名稱與所在區域，用途與開放時間均未確認。'
+      'A residential apartment complex carrying everyday neighborhood life. People coming and going, chats at the entrance and students heading home after school fill the place with warmth.',
+      '住民の日常生活を支える集合住宅。行き交う住人、入口での立ち話、下校して帰ってくる学生たちが、ここに生活の温もりを生んでいる。',
+      '주민들의 일상을 담아내는 주거용 아파트다. 드나드는 주민들, 입구에서 나누는 잡담, 하교하는 학생들이 어우러져 생활의 온기가 가득하다.',
+      'Eine Wohnanlage, in der sich der Alltag der Bewohner abspielt. Kommende und gehende Nachbarn, Plaudereien am Eingang und heimkehrende Schüler erfüllen den Ort mit Leben.',
+      'Une résidence où se déroule le quotidien des habitants. Allées et venues, causeries devant l’entrée et élèves rentrant de l’école remplissent les lieux de vie.',
+      'Una residencia de apartamentos que reúne la vida cotidiana de sus vecinos. El ir y venir de residentes, las charlas en la entrada y los estudiantes que vuelven de clase llenan el lugar de vida.',
+      'Um conjunto residencial que abriga o cotidiano dos moradores. O vai e vem dos vizinhos, as conversas na entrada e os estudantes voltando da escola enchem o lugar de vida.',
+      '承載居民日常生活的住宅公寓，來往的住戶、門口的閒聊與放學歸來的學生，讓這裡充滿生活氣息。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'melodic', name: L('Melodic', 'Melodic', 'Melodic', 'Melodic', 'Melodic', 'Melodic', 'Melodic', 'Melodic'),
+    id: 'melodic', name: L('Melodic', '悦声', '멜로딕', 'Melodic', 'Melodic', 'Melodic', 'Melodic', '悅聲'),
     type: T.Leisure, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/melodic.jpg', position: 'center 50%',
     desc: L(
-      'A music and karaoke venue in Chongxiao lit in violet and pink, with private rooms for singing. It is tagged as an atlas photo; song lists, booking rules and prices are not shown.',
-      '紫とピンクの照明が灯る重霄の音楽・カラオケ施設。個室で歌える造りですが、曲リストや予約方法、料金は示されていません。',
-      '보라와 분홍 조명이 감도는 중샤오의 음악·노래방 시설이다. 개인실에서 노래할 수 있지만 곡 목록, 예약 방식, 가격은 나오지 않는다.',
-      'Ein Musik- und Karaoke-Ort in Chongxiao mit violetten und rosa Lichtern und Zimmern zum Singen. Als Atlasfoto markiert; Liederlisten, Buchung und Preise fehlen.',
-      'Un lieu de musique et de karaoké à Chongxiao, éclairé de violet et de rose, avec des salles privées. Taggué comme photo d’atlas ; chansons, réservation et prix ne sont pas montrés.',
-      'Un local de música y karaoke en Chongxiao, iluminado en violeta y rosa, con salas privadas para cantar. Está marcado como foto de atlas; no se muestran canciones, reservas ni precios.',
-      'Uma casa de música e karaokê em Chongxiao, iluminada em roxo e rosa, com salas privadas para cantar. Está marcada como foto do atlas; músicas, reserva e preços não são mostrados.',
-      '重霄的音樂與卡拉 OK 場所，店內洋溢紫粉色燈光，設有包廂；地圖集有照片，但歌單、預約方式與價格未公開。'
+      'A KTV made for gathering with friends and singing your heart out. Familiar tunes and a microphone passed around turn a meetup into a lively night — step into a room, pick a song and take the stage for yourself.',
+      '友人との集まりや歌い込みにぴったりのKTV。おなじみのメロディと回し渡すマイクが、集まりににぎやかさを添える。個室に入り、好きな曲を選んで、今夜は自分にステージを譲ろう。',
+      '친구들과 어울려 마음껏 노래 부르기 좋은 KTV. 익숙한 멜로디와 돌아가는 마이크가 모임을 더욱 떠들썩하게 만든다. 방에 들어가 좋아하는 곡을 골라 오늘 밤의 무대는 자신에게 양보하자.',
+      'Ein KTV für Treffen mit Freunden und ausgelassenes Singen. Bekannte Melodien und ein weitergegebenes Mikrofon machen jedes Treffen lebendig – Raum betreten, Lieblingslied wählen und die Bühne heute Abend selbst übernehmen.',
+      'Un KTV idéal pour se retrouver entre amis et chanter à tue-tête. Mélodies familières et micro qui passe de main en main réchauffent la soirée : entrez dans une salle, choisissez une chanson et prenez la scène pour vous.',
+      'Un KTV pensado para reunirse con amigos y cantar a gusto. Melodías conocidas y un micrófono que pasa de mano en mano animan la quedada: entra en una sala, elige una canción y queda la noche para ti.',
+      'Um KTV perfeito para reunir os amigos e cantar à vontade. Melodias conhecidas e o microfone passando de mão em mão deixam o encontro mais animado: entre na sala, escolha uma música e assuma o palco hoje.',
+      '適合朋友相聚、盡情歡唱的 KTV，熟悉的旋律與輪流傳遞的話筒，讓聚會多了幾分熱鬧。走進包廂，點一首喜歡的歌，今晚就把舞台留給自己。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'tea-time', name: L('Tea Time', 'Tea Time', 'Tea Time', 'Tea Time', 'Tea Time', 'Tea Time', 'Tea Time', '茶時光'),
+    id: 'tea-time', name: L('Yuhu Tea', '与湖', '위후', 'Yuhu-Tee', 'thé Yuhu', 'té Yuhu', 'chá Yuhu', '與湖'),
     type: T.Dining, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/tea-time.jpg', position: 'center 50%',
     desc: L(
-      'A teahouse-style restaurant in Chongxiao hung with red lanterns. The atlas keeps a photo of its storefront; dishes, prices and opening hours are not listed.',
-      '赤ちょうちんが下がる重霄の茶館風レストラン。アトラスに店先の写真があり、料理や価格、営業時間は示されていません。',
-      '붉은 등이 걸린 중샤오의 찻집풍 식당이다. 지도에 가게 외관 사진이 있으며 메뉴, 가격, 영업시간은 나오지 않는다.',
-      'Ein Restaurant im Teehaus-Stil in Chongxiao mit roten Laternen. Im Atlas gibt es ein Foto der Fassade; Gerichte, Preise und Öffnungszeiten fehlen.',
-      'Un restaurant de style maison de thé à Chongxiao, orné de lanternes rouges. L’atlas garde une photo de la façade ; plats, prix et horaires ne sont pas listés.',
-      'Un restaurante de estilo casa de té en Chongxiao, decorado con farolillos rojos. El atlas guarda una foto de la fachada; platos, precios y horarios no se listan.',
-      'Um restaurante em estilo casa de chá em Chongxiao, decorado com lanternas vermelhas. O atlas guarda uma foto da fachada; pratos, preços e horários não são listados.',
-      '重霄的茶館風格餐館，門面掛著紅燈籠；地圖集收有店面照片，菜色、價格與營業時間未列出。'
+      'A tea shop known for pairing fine tea with toppings, so even one cup can taste different every time. Pause while shopping and leave a little moment of leisure to a cup of tea “shared with the lake”.',
+      '良い茶葉とトッピングの組み合わせが特徴のティーショップ。一杯の茶でもさまざまな味わいが楽しめる。買い物の途中で少し立ち止まり、ひと時の余裕を「湖と共に」味わう一杯に預けよう。',
+      '좋은 찻잎과 토핑 배합이 특징인 차 전문점이다. 한 잔의 차로도 저마다 다른 맛을 낼 수 있다. 쇼핑 도중 잠시 멈춰 호수와 함께하는 한 잔의 차에 여유를 맡겨 보자.',
+      'Ein Teeladen, bekannt für die Kombination aus gutem Tee und Toppings, sodass selbst eine Tasse jedes Mal anders schmeckt. Unterbrich deinen Einkaufsbummel und schenk einen Moment Muße einer Tasse Tee „gemeinsam mit dem See“.',
+      'Une maison de thé réputée pour l’accord entre bon thé et garnitures : une seule tasse peut offrir mille saveurs. Faites une pause pendant vos achats et offrez un instant de calme à un thé « savouré avec le lac ».',
+      'Una casa de té conocida por combinar buen té con toppings, de modo que cada taza sabe distinta. Haz una pausa mientras paseas y regálale un rato de calma a una taza de té “compartida con el lago”.',
+      'Uma casa de chá conhecida por combinar bom chá com coberturas, tanto que uma única xícara revela sabores diferentes. Pare durante as compras e reserve um instante de descanso para um chá “compartilhado com o lago”.',
+      '以好茶與配料搭配為特色的茶飲店，一杯茶也能喝出不同的滋味。逛街途中停一停，把片刻閒暇留給一杯「與你共湖」的好茶。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'fuli-milk-tea', name: L('Fuli Milk Tea', 'Fuli Milk Tea', 'Fuli Milk Tea', 'Fuli Milk Tea', 'Fuli Milk Tea', 'Fuli Milk Tea', 'Fuli Milk Tea', 'Fuli 奶茶'),
+    id: 'fuli-milk-tea', name: L('Fuli Milk Tea', '福鯉ミルクティー', '푸리 밀크티', 'Fuli-Milchtee', 'thé au lait Fuli', 'té con leche Fuli', 'chá com leite Fuli', '福鯉奶茶'),
     type: T.Dining, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/fuli-milk-tea.jpg', position: 'center 50%',
     desc: L(
-      "A milk tea shop in Chongxiao counted among the region's casual drink stops. Only its name and map photo are recorded; drinks and prices are unconfirmed.",
-      '重霄の気軽なドリンク店のひとつに数えられるミルクティー専門店。名称と地図写真のみ記録され、メニューや価格は未確認です。',
-      '중샤오의 가벼운 음료 휴식처로 꼽히는 밀크티 가게다. 이름과 지도 사진만 기록되어 있으며 음료와 가격은 확인되지 않았다.',
-      'Ein Milchteeladen in Chongxiao, gezählt zu den schnellen Getränkestopps der Region. Nur Name und Kartenfoto sind erfasst; Getränke und Preise unbestätigt.',
-      'Une boutique de thé au lait de Chongxiao, comptée parmi les pauses boissons du quartier. Seuls le nom et la photo carte sont notés ; boissons et prix restent à confirmer.',
-      'Una tienda de té con leche en Chongxiao, una de las paradas rápidas de bebidas de la zona. Solo se registran nombre y foto del mapa; bebidas y precios no se confirman.',
-      'Uma loja de chá com leite em Chongxiao, entre as paradas rápidas de bebida da região. Só nome e foto do mapa são registrados; bebidas e preços não confirmados.',
-      '重霄的奶茶店，被列為此區的輕鬆飲品站之一；目前只記錄名稱與地圖照片，飲品與價格尚未確認。'
+      'A popular milk tea shop themed around koi and good luck. A sweet cup satisfies your craving and brings a little extra luck.',
+      '錦鯉と幸運をテーマにした人気のミルクティー店。甘い一杯はのどを癒すだけでなく、ちょっとした縁起担ぎにもなる。',
+      '잉어와 행운을 테마로 한 인기 밀크티 가게다. 달콤한 한 잔은 입맛을 돋우면서 좋은 기운도 불러온다.',
+      'Ein beliebter Milchtee-Laden rund um Koi und Glück. Eine süße Tasse stillt den Genusshunger und soll zugleich ein bisschen Glück bringen.',
+      'Une boutique de thé au lait populaire autour des koïs et de la chance. Une tasse sucrée satisfait l’envie et porte bonheur.',
+      'Una tienda de té con leche popular inspirada en las carpas koi y la buena suerte. Una taza dulce quita el antojo y también atrae buena fortuna.',
+      'Uma loja de chá com leite popular inspirada em carpas koi e boa sorte. Uma xícara doce mata a vontade e ainda traz um pouco de sorte.',
+      '以錦鯉與好運為主題的人氣奶茶店，甜甜的一杯，既解饞，也討個好彩頭。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'serene-cloud', name: L('Serene Cloud', 'Serene Cloud', 'Serene Cloud', 'Serene Cloud', 'Serene Cloud', 'Serene Cloud', 'Serene Cloud', 'Serene Cloud 餐館'),
+    id: 'serene-cloud', name: L('Yunmengji', '雲夢記', '윈멍지', 'Yunmengji', 'Yunmengji', 'Yunmengji', 'Yunmengji', '雲夢記'),
     type: T.Dining, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/serene-cloud.jpg', position: 'center 50%',
     desc: L(
-      'A sit-down restaurant in Chongxiao with a calm, classic interior. The atlas photo marks the entrance; menu items and prices have not been published.',
-      '落ち着いた古典的な内装の重霄のレストラン。アトラスの写真が入口の目印ですが、料理や価格は公開されていません。',
-      '차분하고 고전적인 내부의 중샤오 레스토랑이다. 지도 사진이 입구를 알려 주지만 메뉴와 가격은 공개되지 않았다.',
-      'Ein Bedienrestaurant in Chongxiao mit ruhigem, klassischem Interieur. Das Atlasfoto zeigt den Eingang; Gerichte und Preise sind nicht veröffentlicht.',
-      'Un restaurant avec service à table à Chongxiao, à l’intérieur calme et classique. La photo de l’atlas marque l’entrée ; plats et prix ne sont pas publiés.',
-      'Un restaurante con servicio de mesa en Chongxiao, de interior tranquilo y clásico. La foto del atlas marca la entrada; platos y precios no se han publicado.',
-      'Um restaurante com serviço de mesa em Chongxiao, de interior calmo e clássico. A foto do atlas marca a entrada; pratos e preços não foram divulgados.',
-      '重霄內用型餐館，室內沉靜典雅；地圖集照片標出入口，菜色與價格未公開。'
+      'A restaurant specializing in home-style cooking and Lingyun flavors, serving familiar tastes at the table. In every meal and bowl of rice, you taste something warm and comforting.',
+      '家庭料理と凌雲の味を中心に据えたレストラン。慣れ親しんだ味を食卓へ届け、一食一飯の間に親しみやすく口当たりのよい日々の滋味を味わわせてくれる。',
+      '가정식과 링윈의 풍미를 주력으로 하는 식당으로 익숙한 맛을 식탁에 올린다. 한 끼 한 끼 사이에서 정겹고 순한 생활의 맛을 느낄 수 있다.',
+      'Ein Restaurant für Hausmannskost und Lingyun-Aromen, das vertraute Geschmäcker auf den Tisch bringt. Zwischen Mahlzeit und Reisschüssel schmeckt man herzliche, angenehme Alltagsfreude.',
+      'Un restaurant centré sur la cuisine familiale et les saveurs de Lingyun, qui met des goûts familiers sur la table. Dans chaque repas, on retrouve une saveur chaleureuse et rassurante du quotidien.',
+      'Un restaurante especializado en cocina casera y sabores de Lingyun que lleva los gustos familiares a la mesa. Entre bocado y bocado se percibe el sabor cercano y reconfortante de la vida diaria.',
+      'Um restaurante especializado em comida caseira e sabores de Lingyun, que leva gostos familiares à mesa. Entre uma refeição e outra, sente-se o sabor acolhedor e gostoso da vida cotidiana.',
+      '主打家常菜與凌雲風味的餐廳，把熟悉的味道端上餐桌。在一餐一飯之間，讓人嘗到親切、順口的生活滋味。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'gather-inn', name: L('Gather Inn', 'Gather Inn', 'Gather Inn', 'Gather Inn', 'Auberge Gather Inn', 'Posada Gather Inn', 'Pousada Gather Inn', 'Gather Inn 客棧'),
+    id: 'gather-inn', name: L('Dulai Restaurant', '都来飯店', '두라이 반점', 'Dulai-Restaurant', 'restaurant Dulai', 'restaurante Dulai', 'Restaurante Dulai', '都來飯店'),
     type: T.Dining, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/gather-inn.jpg', position: 'center 50%',
     desc: L(
-      "A wooden inn-style restaurant in Chongxiao built for shared meals and long tables. It has an atlas photo; the kitchen's menu and prices are not confirmed.",
-      '相席や大卓の食事に向いた、木造の宿屋風レストラン。アトラスに写真がありますが、料理や価格は未確認です。',
-      '여럿이 함께 먹기 좋은 큰 상을 갖춘 중샤오의 목조 여관풍 식당이다. 지도에 사진이 있으나 메뉴와 가격은 확인되지 않았다.',
-      'Ein hölzernes Wirtshaus-Restaurant in Chongxiao für gemeinsame Mahlzeiten an langen Tischen. Es gibt ein Atlasfoto; Speisekarte und Preise sind nicht bestätigt.',
-      'Une auberge-restaurant en bois de Chongxiao, pensée pour les repas partagés à de longues tables. Elle a une photo d’atlas ; carte et prix ne sont pas confirmés.',
-      'Un restaurante de estilo posada de madera en Chongxiao, pensado para comidas compartidas en mesas largas. Tiene foto en el atlas; carta y precios no se confirman.',
-      'Um restaurante de madeira em estilo pousada em Chongxiao, feito para refeições compartilhadas em mesas longas. Tem foto no atlas; cardápio e preços não confirmados.',
-      '重霄的木造客棧風餐館，適合多人圍坐長桌用餐；地圖集有照片，但菜單與價格尚未確認。'
+      'A small neighborhood eatery in Yanli Lane much loved by locals. Hot, comforting home-style dishes are its friendliest signature.',
+      '煙里巷で街の人々に愛される小さな食堂。温かくて口当たりのよい家庭料理こそが、この店のいちばん親しみやすい看板だ。',
+      '옌리 골목에서 동네 사람들의 사랑을 받는 작은 식당이다. 따뜻하고 순한 가정식이 이곳의 가장 친근한 간판이다.',
+      'Ein kleines Lokal in der Yanli-Gasse, das die Nachbarschaft liebt. Warme, bekömmliche Hausmannskost ist seine freundlichste Visitenkarte.',
+      'Un petit restaurant de quartier de la ruelle Yanli, très apprécié des habitants. Une cuisine familiale chaude et réconfortante est sa signature la plus accueillante.',
+      'Un pequeño restaurante de barrio en el callejón Yanli, muy querido por los vecinos. La comida casera caliente y reconfortante es su seña más cercana.',
+      'Um pequeno restaurante de bairro no Beco Yanli, muito querido pelos moradores. A comida caseira quentinha e agradável é a sua assinatura mais acolhedora.',
+      '煙里巷裡深受街坊喜愛的小飯館，熱乎順口的家常菜，是它最親切的招牌。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'boreas-restaurant', name: L('Boreas Restaurant', 'Boreas Restaurant', 'Boreas Restaurant', 'Boreas Restaurant', 'Restaurant Boreas', 'Restaurante Boreas', 'Restaurante Boreas', 'Boreas 餐館'),
+    id: 'boreas-restaurant', name: L('Beifeng Restaurant', '北風飯荘', '베이펑 식당', 'Beifeng-Restaurant', 'restaurant Beifeng', 'restaurante Beifeng', 'Restaurante Beifeng', '北風飯莊'),
     type: T.Dining, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/boreas-restaurant.jpg', position: 'center 50%',
     desc: L(
-      'A Chongxiao restaurant where big pots of stew simmer by the entrance. It is a full dining room rather than a snack stall; dishes and prices are not confirmed.',
-      '入口の近くで大きな鍋が煮込まれている重霄のレストラン。屋台ではなく本格的な食事処で、料理や価格は未確認です。',
-      '입구 근처에서 커다란 냄비가 끓고 있는 중샤오의 레스토랑이다. 노점이 아닌 제대로 된 식당이며 메뉴와 가격은 확인되지 않았다.',
-      'Ein Restaurant in Chongxiao, in dem große Töpfe mit Eintopf am Eingang köcheln. Es ist ein volles Speiselokal, kein Imbiss; Gerichte und Preise sind nicht bestätigt.',
-      'Un restaurant de Chongxiao où de grandes marmites mijotent près de l’entrée. C’est une vraie salle à manger, pas un stand ; plats et prix ne sont pas confirmés.',
-      'Un restaurante de Chongxiao donde grandes ollas de guiso hierven junto a la entrada. Es un comedor completo, no un puesto; platos y precios no se confirman.',
-      'Um restaurante em Chongxiao com panelas grandes de ensopado borbulhando na entrada. É um salão completo, não uma barraca; pratos e preços não confirmados.',
-      '重霄的餐館，門口擺著大鍋燉煮料理；它是正式餐廳而不是小吃攤，菜色與價格未確認。'
+      'A restaurant that welcomes guests with big-pot stews and generous bowls in a hearty northern style. Steaming home-style dishes are all about substance and satisfaction.',
+      '大きな鍋の煮込みとたっぷり盛ったどんぶりで、豪快な北のスタイルでもてなす食堂。湯気の立つ家庭料理は、実のある満足感を大切にしている。',
+      '큰 솥에 끓인 요리와 푸짐한 그릇으로 호탕한 북방 스타일로 손님을 맞는다. 김이 나는 가정식은 실속과 만족을 중시한다.',
+      'Ein Restaurant, das Gäste mit Eintopf aus großen Töpfen und großzügigen Schalen im herzhaften Nordstil empfängt. Dampfende Hausmannskost steht für Substanz und Sättigung.',
+      'Un restaurant qui accueille à la manière généreuse du Nord, avec mijotés en grande marmite et bols copieux. Les plats familiaux fumants misent sur le goût et la satiété.',
+      'Un restaurante que recibe al estilo generoso del norte, con guisos en olla grande y cuencos abundantes. Los platos caseros humeantes buscan contundencia y satisfacción.',
+      'Um restaurante que recebe no estilo generoso do norte, com cozidos em panela grande e tigelas fartas. A comida caseira fumegante aposta em substância e satisfação.',
+      '以大鍋燉、大碗盛的豪爽風格招呼來客，熱氣騰騰的家常菜講究實在與滿足。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'jade-essence', name: L('Jade Essence', 'Jade Essence', 'Jade Essence', 'Jade Essence', 'Jade Essence', 'Jade Essence', 'Jade Essence', 'Jade Essence 餐廳'),
+    id: 'jade-essence', name: L('Pinyuxuan', '品玉軒', '핀위쉬안', 'Pinyuxuan', 'Pinyuxuan', 'Pinyuxuan', 'Pinyuxuan', '品玉軒'),
     type: T.Dining, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/jade-essence.jpg', position: 'center 50%',
     desc: L(
-      "A dining room in Chongxiao listed among the region's restaurants. Only its name and map presence are recorded; menu, prices and interior details are not published.",
-      '重霄のレストラン一覧に名を連ねる食事処。名称と地図上の存在だけが記録され、メニューや価格、店内の詳細は公開されていません。',
-      '중샤오의 식당 목록에 이름을 올린 식당이다. 이름과 지도상 위치만 기록되어 있으며 메뉴, 가격, 내부 정보는 공개되지 않았다.',
-      'Ein Speiselokal in Chongxiao aus der Restaurantliste der Region. Nur Name und Karteneintrag sind erfasst; Karte, Preise und Innenraum sind nicht veröffentlicht.',
-      'Une salle à manger de Chongxiao citée dans la liste des restaurants de la région. Seuls le nom et la présence sur la carte sont notés ; carte, prix et intérieur ne sont pas publiés.',
-      'Un comedor de Chongxiao incluido en la lista de restaurantes de la región. Solo se registran nombre y presencia en el mapa; carta, precios e interior no se publican.',
-      'Um salão de refeições em Chongxiao listado entre os restaurantes da região. Só nome e presença no mapa são registrados; cardápio, preços e interior não são divulgados.',
-      '名列重霄餐館名單的用餐場所；目前只記錄名稱與地圖位置，菜單、價格與店內細節未公開。'
+      'A dining spot known for morning tea and refined dim sum, paying close attention to the delicate character of every dish.',
+      '朝のお茶と繊細な点心を特色とする飲食店。一皿一皿の丁寧な味わいを大切にしている。',
+      '아침 차와 정교한 딤섬을 특징으로 하는 식당이다. 한 접시 한 접시의 섬세한 맛을 중시한다.',
+      'Ein Restaurant für Morgentee und feine Dim Sum, das Wert auf die sorgfältige Note jedes einzelnen Gerichts legt.',
+      'Une adresse connue pour son thé du matin et ses dim sum raffinés, attentive à la délicatesse de chaque plat.',
+      'Un local conocido por el té de la mañana y el dim sum refinado, con atención al detalle delicado de cada plato.',
+      'Uma casa conhecida pelo chá da manhã e pelo dim sum refinado, com atenção ao toque delicado de cada prato.',
+      '以早茶與精細菜點為特色的餐飲去處，講究一餐一味的細緻。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'tides-edge', name: L('Tide’s Edge', 'Tide’s Edge', 'Tide’s Edge', 'Tide’s Edge', 'Tide’s Edge', 'Tide’s Edge', 'Tide’s Edge', '潮畔餐廳'),
+    id: 'tides-edge', name: L('Linchaoguan', '臨潮観', '린차오관', 'Linchaoguan', 'Linchaoguan', 'Linchaoguan', 'Linchaoguan', '臨潮觀'),
     type: T.Dining, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/tides-edge.jpg', position: 'center 50%',
     desc: L(
-      'A waterside restaurant whose outdoor tables face the lake and skyline — a natural stop after a Weilan Lake walk. Its menu and prices are not shown.',
-      '屋外の席から湖とスカイラインを望める水辺のレストラン。未瀾湖の散策の後に立ち寄りやすい場所ですが、メニューや価格は示されていません。',
-      '야외 테이블에서 호수와 스카이라인을 바라볼 수 있는 물가 레스토랑이다. Weilan Lake 산책 뒤 들르기 좋지만 메뉴와 가격은 나오지 않는다.',
-      'Ein Restaurant am Wasser, dessen Außentische auf den See und die Skyline blicken – ideal nach einem Spaziergang am Weilan-See. Karte und Preise sind nicht gezeigt.',
-      'Un restaurant au bord de l’eau dont les tables extérieures donnent sur le lac et la skyline : une halte naturelle après une promenade au lac Weilan. Carte et prix ne sont pas montrés.',
-      'Un restaurante a orillas del agua con mesas exteriores frente al lago y el horizonte: parada natural tras pasear por el lago Weilan. No se muestran carta ni precios.',
-      'Um restaurante à beira da água, com mesas externas voltadas para o lago e o skyline: parada natural após um passeio no lago Weilan. Cardápio e preços não são mostrados.',
-      '水畔餐廳，戶外座位眺望湖面與天際線，很適合排在未瀾湖散步之後；菜單與價格未公開。'
+      'A Western restaurant set right beside the river, pairing the flavors on the table with the shimmering ripples outside.',
+      '川辺に臨む洋食レストラン。食卓の味わいが、川面にきらめく波の光と寄り添う。',
+      '강가에 자리한 서양식 레스토랑으로, 식탁 위의 맛이 강면에 반짝이는 물결과 어우러진다.',
+      'Ein westliches Restaurant direkt am Fluss, das die Aromen auf dem Tisch mit dem schimmernden Wasser begleitet.',
+      'Un restaurant occidental au bord du fleuve, où les saveurs de la table accompagnent les reflets scintillants de l’eau.',
+      'Un restaurante occidental a orillas del río, donde los sabores de la mesa acompañan el brillo ondulante del agua.',
+      'Um restaurante ocidental à beira do rio, que harmoniza os sabores da mesa com o brilho das águas.',
+      '臨江而設的西餐廳，將餐桌上的滋味與江面的粼粼波光相伴。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'zhiwei-house', name: L('Zhiwei House', 'Zhiwei House', 'Zhiwei House', 'Zhiwei House', 'Zhiwei House', 'Zhiwei House', 'Zhiwei House', '知味館'),
+    id: 'zhiwei-house', name: L('Zhiwei Lou', '知味楼', '즈웨이루', 'Zhiwei Lou', 'Zhiwei Lou', 'Zhiwei Lou', 'Zhiwei Lou', '知味樓'),
     type: T.Dining, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.delta }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/zhiwei-house.jpg', position: 'center 50%',
     desc: L(
-      'A restaurant beside Weilan Lake with a balcony dining area overlooking the water. It is listed under both Chongxiao & Lingyun and Weilan Lake; its menu is not published.',
-      '未瀾湖のほとりにあり、水辺を見下ろすバルコニー席を備えたレストラン。重霄・凌雲と未瀾湖の両方に掲載されていますが、メニューは未公開です。',
-      'Weilan Lake 옆에 있는 레스토랑으로, 물을 내려다보는 발코니 좌석이 있다. Chongxiao & Lingyun과 Weilan Lake 양쪽에 등재되어 있으나 메뉴는 공개되지 않았다.',
-      'Ein Restaurant am Weilan-See mit Balkonsitzplätzen über dem Wasser. Es ist sowohl unter Chongxiao & Lingyun als auch unter Weilan-See gelistet; die Karte fehlt.',
-      'Un restaurant au bord du lac Weilan, avec une terrasse en balcon sur l’eau. Il est référencé sous Chongxiao & Lingyun et sous le lac Weilan ; sa carte n’est pas publiée.',
-      'Un restaurante junto al lago Weilan con terraza en balcón sobre el agua. Aparece tanto en Chongxiao & Lingyun como en el lago Weilan; su carta no se publica.',
-      'Um restaurante às margens do lago Weilan, com varanda sobre a água. Está listado em Chongxiao & Lingyun e também no lago Weilan; o cardápio não é divulgado.',
-      '未瀾湖畔的餐廳，設有俯瞰湖面的陽台座位；它同時列在重霄與凌雲及未瀾湖之下，菜單未公開。'
+      'A century-old landmark building beside Weilan Lake and a fine spot to dine with a view. Climb up for a meal or a drink, and take in the whole misty lake with every bite and sip.',
+      '未瀾湖のほとりに立つ百年の歴史を持つ名楼で、景観を楽しみながら食事ができる。階に上がって食事や一杯を楽しめば、箸と器の合間に湖いっぱいの霞んだ波を一望できる。',
+      '웨이란호 옆에 서 있는 백년 역사의 명루이자 풍경을 즐기며 식사하기 좋은 곳이다. 올라가서 식사나 술을 하다 보면 젓가락과 잔 사이에 호수 가득한 안개 물결이 들어온다.',
+      'Ein hundertjähriges bekanntes Gebäude direkt am Weilan-See und ein schöner Ort zum Essen mit Aussicht. Oben genießt man Speis und Trank und nimmt mit jedem Bissen den nebelweichen See mit auf.',
+      'Un bâtiment centenaire au bord du lac Weilan, apprécié pour ses repas avec vue. En montant manger ou boire un verre, on savoure le lac brumeux entre chaque bouchée et gorgée.',
+      'Un edificio centenario junto al lago Weilan y un buen lugar para comer con vistas. Al subir a comer o a tomar algo, la neblinosa extensión del lago acompaña cada bocado y sorbo.',
+      'Um prédio centenário às margens do lago Weilan e um ótimo lugar para comer com vista. Suba para uma refeição ou um drinque e leve o lago enevoado junto com cada garfada.',
+      '臨未瀾湖而立的百年名樓，也是賞景用餐的好去處。登樓吃飯或小酌，在一箸一盞之間，將滿湖煙波收入眼底。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'ayus-noodle-shop', name: L('Ayu’s Noodle Shop', 'Ayu’s Noodle Shop', 'Ayu’s Noodle Shop', 'Ayu’s Noodle Shop', 'Ayu’s Noodle Shop', 'Ayu’s Noodle Shop', 'Ayu’s Noodle Shop', '阿玉麵館'),
+    id: 'ayus-noodle-shop', name: L('Ayu’s Noodle Shop', '阿魚麺館', '아위 국숫집', 'Ayus Nudelladen', 'nouillerie d’Ayu', 'fideos de Ayu', 'casa de noodles da Ayu', '阿魚麵館'),
     type: T.Dining, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/ayus-noodle-shop.jpg', position: 'center 50%',
     desc: L(
-      'A small noodle shop in Chongxiao where you eat at the counter or a table inside. The atlas keeps a photo of the shop; dishes and prices are not listed.',
-      'カウンターや店内の卓で麺をすする重霄の小さな麺屋。アトラスに店の写真がありますが、メニューや価格は示されていません。',
-      '카운터나 매장 안 탁자에서 국수를 먹는 중샤오의 작은 국수집이다. 지도에 가게 사진이 있으나 메뉴와 가격은 나오지 않는다.',
-      'Ein kleines Nudellokal in Chongxiao, in dem man am Tresen oder am Tisch isst. Im Atlas steht ein Foto des Ladens; Gerichte und Preise fehlen.',
-      'Un petit restaurant de nouilles à Chongxiao, où l’on mange au comptoir ou à table. L’atlas garde une photo de la boutique ; plats et prix ne sont pas listés.',
-      'Una pequeña tienda de fideos en Chongxiao donde se come en la barra o en una mesa. El atlas guarda una foto del local; platos y precios no se listan.',
-      'Uma pequena loja de macarrão em Chongxiao, onde se come no balcão ou em uma mesa. O atlas guarda uma foto da loja; pratos e preços não são listados.',
-      '重霄的小麵館，可以在吧台或店內桌子用餐；地圖集收有店面照片，菜色與價格未列出。'
+      'A mixed-noodle shop tucked in a side street. Its unusual signboard mascot has made it Lingyun’s quirkiest photo spot.',
+      '路地裏にある拌麺店。看板のユニークなマスコットのおかげで、凌雲でもっとも奇妙なフォトスポットになっている。',
+      '골목 안의 비빔면 가게다. 간판에 있는 독특한 마스코트 덕분에 링윈에서 가장 기묘한 포토 스폿이 되었다.',
+      'Ein Nudelladen mit gemischten Nudeln in einer Gasse. Seine ungewöhnliche Maskotte auf dem Schild macht ihn zu Lingyuns schrägstem Fotospot.',
+      'Un petit restaurant de nouilles mélangées dans une ruelle. Sa mascotte étonnante sur l’enseigne en fait le spot photo le plus singulier de Lingyun.',
+      'Una casa de fideos mezclados en un callejón. La peculiar mascota de su letrero la ha convertido en el punto fotográfico más excéntrico de Lingyun.',
+      'Uma casa de macarrão misturado em um beco. A mascote inusitada da placa transformou o lugar no ponto fotográfico mais esquisito de Lingyun.',
+      '街巷裡的一家拌川麵館，其招牌上獨特的吉祥物，讓這裡成為了凌雲最古怪的打卡點。'
     ),
     related: [R.map, R.chongxiao]
   },
   {
-    id: 'old-stove-hot-pot', name: L('Old Stove Hot Pot', 'Old Stove Hot Pot', 'Old Stove Hot Pot', 'Old Stove Hot Pot', 'Old Stove Hot Pot', 'Old Stove Hot Pot', 'Old Stove Hot Pot', '老灶火鍋'),
+    id: 'old-stove-hot-pot', name: L('Laozaotai Hot Pot', '老灶台火鍋', '라오자오타이 훠궈', 'Laozaotai-Heißtopf', 'fondue chinoise Laozaotai', 'hot pot Laozaotai', 'hot pot Laozaotai', '老灶台'),
     type: T.Dining, area: A.chong, linkedArea: { label: ui.factLinkedArea, value: P.chong }, kind: ui.kindOverview, atlas: ui.kindPhoto,
     img: 'assets/world/old-stove-hot-pot.jpg', position: 'center 50%',
     desc: L(
-      'A hot-pot restaurant in Chongxiao where pots bubble on burners set into the table. The photo marks the spot; menu, broth choices and prices are not confirmed.',
-      'テーブルに埋め込んだコンロで鍋が煮える重霄の火鍋店。写真が場所の目印ですが、メニューやスープの種類、価格は未確認です。',
-      '테이블에 묻힌 버너 위에서 냄비가 끓는 중샤오의 훠궈 식당이다. 사진이 위치를 알려 주지만 메뉴, 육수 종류, 가격은 확인되지 않았다.',
-      'Ein Hotpot-Restaurant in Chongxiao, in dem die Töpfe auf Tischbrennern brodeln. Das Foto zeigt den Ort; Karte, Brühen und Preise sind nicht bestätigt.',
-      'Un restaurant de fondue chinoise à Chongxiao, où les marmites mijotent sur des brûleurs intégrés à la table. La photo repère le lieu ; carte, bouillons et prix ne sont pas confirmés.',
-      'Un restaurante de olla caliente en Chongxiao, con ollas hirviendo en quemadores integrados en la mesa. La foto ubica el lugar; carta, caldos y precios no se confirman.',
-      'Um restaurante de hot pot em Chongxiao, com panelas borbulhando em bocais embutidos na mesa. A foto marca o lugar; cardápio, caldos e preços não são confirmados.',
-      '重霄的火鍋店，鍋具嵌在桌面爐上現煮；照片可辨認位置，但菜單、湯底選擇與價格尚未確認。'
+      'A hot-pot spot found in streets and alleys all over Lingyun. With a bubbling pot of broth and plates of meat and vegetables on the table, it fits whenever you want a lively meal, a full stomach or a little everyday warmth.',
+      '凌雲の街角や路地でよく見かける火鍋の小店。ぐつぐつ煮立つスープと数皿の肉・野菜を囲めば、賑やかに食べたい時も、お腹を満たしたい時も、日常の温もりを探したい時にも、ちょうどいい。',
+      '링윈 곳곳 골목마다 흔히 볼 수 있는 훠궈 작은 식당이다. 보글보글 끓는 국물과 몇 접시의 고기·채소를 올리면, 떠들썩하게 먹고 싶거나 배를 채우고 싶거나 일상의 따뜻함을 찾고 싶을 때 딱 맞다.',
+      'Ein kleines Hotpot-Lokal in den Straßen und Gassen von Lingyun. Mit brodelnder Brühe und ein paar Tellern Fleisch und Gemüse passt es genau, wenn du lebhaft essen, satt werden oder ein Stück Alltagswärme finden willst.',
+      'Un petit restaurant de fondue chinoise que l’on croise dans les rues et ruelles de Lingyun. Avec un bouillon frémissant et quelques plats de viande et de légumes, il convient quand on cherche de l’animation, un bon repas ou un peu de chaleur quotidienne.',
+      'Un pequeño restaurante de hot pot presente en calles y callejones de Lingyun. Con un caldo burbujeante y varios platos de carne y verduras, encaja cuando apetece jolgorio, llenar el estómago o encontrar un poco de calidez cotidiana.',
+      'Uma pequena casa de hot pot espalhada pelas ruas e vielas de Lingyun. Com caldo fervendo e alguns pratos de carne e legumes, cai bem quando você quer animação, matar a fome ou encontrar um pouco de aconchego no dia a dia.',
+      '凌雲街頭巷尾隨處可見的火鍋小館，一鍋熱湯翻騰，幾盤肉菜上桌。想熱鬧、想填肚子、想找點煙火氣，這裡都剛好合適。'
     ),
     related: [R.map, R.chongxiao]
   },
@@ -586,5 +586,101 @@ export const locations = [
       '夕速區的格鬥俱樂部，擂臺與鐵籠比賽總能吸引觀眾；這裡也是戰鬥畫面的舞台，但比賽規則、下注與獎勵尚未確認。'
     ),
     related: [{ label: P.veluxity, href: 'locations.html' }, R.combat]
+  },
+  {
+    id: 'zero-gravity', name: L('Zero Gravity', 'ゼログラビティ', '제로 그래비티', 'Zero Gravity', 'Zero Gravity', 'Zero Gravity', 'Zero Gravity', '零重力'),
+    type: T.Leisure, area: A.nova, linkedArea: { label: ui.factLinkedArea, value: P.nova }, kind: ui.kindFull, atlas: null,
+    img: 'assets/roaming/zero-gravity.jpg', position: 'center 50%',
+    desc: L(
+      'A casual sports venue built around bowling. Send a ball down the lane, compete with friends to the crisp sound of scattering pins, and set everyday pressure aside for a while.',
+      'ボウリングを中心としたカジュアルなスポーツ施設。レーンに球を転がし、ピンが弾ける音とともに友人と競い合えば、日々の重圧もしばし忘れられる。',
+      '볼링을 중심으로 한 캐주얼 스포츠 공간. 레인으로 공을 보내고 핀이 부딪히는 경쾌한 소리 속에서 친구와 실력을 겨루며 일상의 부담을 잠시 내려놓을 수 있다.',
+      'Eine lockere Sportlocation mit Bowling im Mittelpunkt. Schicke die Kugel die Bahn hinunter, wetteifere mit Freunden zum Klang der Pins und wirf den Alltagsdruck für eine Weile ab.',
+      'Un lieu de sport décontracté consacré au bowling. Lancez la boule sur la piste, rivalisez avec vos amis au son des quilles et mettez de côté la pression du quotidien.',
+      'Un espacio deportivo informal centrado en los bolos. Lanza la bola por la pista, compite con amigos al sonido de los bolos y deja a un lado la presión cotidiana.',
+      'Um espaço esportivo descontraído com boliche como atração principal. Jogue a bola na pista, dispute com amigos ao som dos pinos e deixe a pressão do dia a dia de lado.',
+      '以保齡球為主打的休閒運動場所。沿球道推出一球，在球瓶碰撞的清脆聲響裡與朋友較量，也把日常壓力暫時甩開。'
+    ),
+    related: [R.map, R.activities, R.factions]
+  },
+  {
+    id: 'speed-dust-garage', name: L('Speed Dust Auto Shop', 'スピードダスト・オートショップ', '스피드 더스트 오토 숍', 'Speed Dust Autowerkstatt', 'Garage Speed Dust', 'Taller Speed Dust', 'Oficina Speed Dust', '疾速煙塵'),
+    type: T.Service, area: A.nova, linkedArea: { label: ui.factLinkedArea, value: P.nova }, kind: ui.kindFull, atlas: null,
+    img: 'assets/roaming/speed-dust-garage.jpg', position: 'center 50%',
+    desc: L(
+      'A vehicle shop selling speed and personalized modification. It handles repairs, vehicle purchases and custom work, from routine maintenance to tuning upgrades, returning cars to the street in fresh condition.',
+      '速度と個性的な改造を売りにする車両ショップ。修理、車両購入、カスタムに対応し、日常メンテナンスから改造・アップグレードまで、愛車を新しい状態で街へ戻す。',
+      '속도와 개성 있는 튜닝을 내세운 차량 상점. 수리, 차량 구매, 맞춤 제작을 제공하며 일상 정비부터 개조 업그레이드까지 맡아 차를 새 상태로 거리에 돌려보낸다.',
+      'Eine Werkstatt für Tempo und individuelle Umbauten mit Reparatur, Fahrzeugkauf und Customizing. Von der Wartung bis zum Tuning-Upgrade bringt sie Wagen in frischem Zustand zurück auf die Straße.',
+      'Un garage spécialisé dans la vitesse et les modifications personnalisées : réparation, achat de véhicules et personnalisation. De l’entretien courant aux améliorations, il rend les voitures à la rue dans un état neuf.',
+      'Un taller centrado en la velocidad y las modificaciones personalizadas. Ofrece reparación, compra de vehículos y personalización, desde mantenimiento diario hasta mejoras de rendimiento.',
+      'Uma oficina voltada para velocidade e modificações personalizadas. Oferece reparo, compra de veículos e customização, da manutenção básica aos upgrades, devolvendo o carro às ruas em novo estado.',
+      '以速度與個性改裝為賣點的車行，提供載具修理、採購及定制服務。從日常維修到改裝升級，讓愛車以新的狀態回到街頭。'
+    ),
+    related: [R.vehicles, R.map, R.activities]
+  },
+  {
+    id: 'yanfeng-auto', name: L('Yanfeng Auto Shop', '焱風オートショップ', '옌펑 오토 숍', 'Yanfeng-Autowerkstatt', 'Garage Yanfeng', 'Taller Yanfeng', 'Oficina Yanfeng', '焱風車行'),
+    type: T.Service, area: A.nova, linkedArea: { label: ui.factLinkedArea, value: P.nova }, kind: ui.kindFull, atlas: null,
+    img: 'assets/roaming/yanfeng-auto.jpg', position: 'center 50%',
+    desc: L(
+      'A repair shop by the sea in northern Nova, famous for its poor service reviews. Repairing cars is not really the main business; making a stir around Nova is what its crew treats as the fun part.',
+      '新啓北部の海辺にある修理工場で、接客態度の悪さが悪評として知られる。車を直すのは本業ではなく、新啓で騒ぎを起こすことこそが彼らの楽しみだ。',
+      '신계 북쪽 바닷가에 있는 정비소로, 서비스 태도에 대한 악평이 자자하다. 수리가 진짜 본업은 아니며 신계에서 소동을 일으키는 것이 이들의 낙이다.',
+      'Eine Werkstatt am Meer im Norden Novas, die für schlechte Servicebewertungen bekannt ist. Autoreparatur ist nicht das eigentliche Geschäft; Aufsehen in Nova zu erregen, macht der Crew mehr Spaß.',
+      'Un garage en bord de mer au nord de Nova, célèbre pour ses avis désastreux sur le service. La réparation n’est pas vraiment le métier principal : faire du bruit dans Nova est ce qui amuse son équipe.',
+      'Un taller junto al mar en el norte de Nova, conocido por sus malas reseñas de servicio. Reparar coches no es su verdadero negocio; divertirse creando disturbios en Nova es lo que disfruta su equipo.',
+      'Uma oficina à beira-mar no norte de Nova, conhecida pelas más avaliações de atendimento. Consertar carros não é exatamente o negócio principal; causar confusão em Nova é a diversão da equipe.',
+      '位於新啟北面海邊的修車行，服務態度的差評頗為出名。修車不是正事，在新啟鬧出點動靜才是他們的樂子。'
+    ),
+    related: [R.vehicles, R.map, R.factions]
+  },
+  {
+    id: 'overclock-coast', name: L('Overclock Coast', 'オーバークロック・コースト', '오버클록 코스트', 'Overclock Coast', 'Overclock Coast', 'Overclock Coast', 'Overclock Coast', '超頻海岸'),
+    type: T.Venue, area: A.nova, linkedArea: { label: ui.factLinkedArea, value: P.nova }, kind: ui.kindFull, atlas: null,
+    img: 'assets/roaming/overclock-coast.jpg', position: 'center 50%',
+    desc: L(
+      'Stay long enough and it becomes hard to tell whether you are stepping to the beat or the beat is pushing you forward. That is why it is best known: a place where people lose themselves in the rhythm.',
+      '長く過ごすほど、自分がリズムに乗っているのか、リズムに動かされているのか分からなくなる。それが最も有名な理由でもある——リズムの中で自分を見失える場所。',
+      '오래 머무를수록 자신이 박자를 밟는지, 박자가 자신을 밀어주는지 구분하기 어려워진다. 리듬 속에서 자아를 잃는 곳, 이것이 이곳의 가장 유명한 이유다.',
+      'Wer lange genug bleibt, weiß nicht mehr, ob er den Takt tritt oder der Takt ihn bewegt. Genau dafür ist der Ort bekannt: Man verliert sich im Rhythmus.',
+      'À force de rester, on ne sait plus si l’on suit le rythme ou si le rythme nous pousse. C’est précisément sa réputation : un lieu où se perdre dans la musique.',
+      'Si te quedas suficiente tiempo, cuesta distinguir si sigues el ritmo o el ritmo te empuja. Por eso es tan famoso: un lugar donde perderse en la música.',
+      'Depois de muito tempo, fica difícil saber se você segue a batida ou se a batida impulsiona você. É por isso que ficou famoso: um lugar para se perder no ritmo.',
+      '待得久了，人會分不清是自己踩在節奏上，還是節奏在推著自己走。這也是它最出名的原因：在節奏中迷失自我。'
+    ),
+    related: [R.map, R.activities, R.novaCity]
+  },
+  {
+    id: 'drowning-dog-club', name: L('Drowning Dog Club', 'ドラウニング・ドッグ・クラブ', '드라우닝 독 클럽', 'Drowning Dog Club', 'Drowning Dog Club', 'Drowning Dog Club', 'Drowning Dog Club', '落水狗俱樂部'),
+    type: T.Venue, area: A.nova, linkedArea: { label: ui.factLinkedArea, value: P.nova }, kind: ui.kindFull, atlas: null,
+    img: 'assets/roaming/drowning-dog-club.jpg', position: 'center 50%',
+    desc: L(
+      'A club in the rough Kuangbei neighborhood that combines a bar with fighting matches. It values nerve, strength and the rules of the ring; drinks and the cage together form a gritty, flamboyant street atmosphere.',
+      '狂悖街区にある、バーと格闘試合を併設したクラブ。度胸、実力、リング上の掟が重んじられ、酒とケージが荒々しくも派手なストリートの空気を作る。',
+      '광패 거리에 위치한 바와 격투 경기장을 겸한 클럽. 배짱, 실력, 링 위의 규칙을 중시하며 술잔과 케이지가 거칠고 강렬한 거리 분위기를 만든다.',
+      'Ein Club im rauen Viertel Kuangbei, der Bar und Kampfkäfig verbindet. Hier zählen Mut, Stärke und die Regeln des Rings; Drinks und Käfig erzeugen eine derbe, schillernde Straßenatmosphäre.',
+      'Un club du quartier brut de Kuangbei qui réunit bar et combats. Le courage, la force et les règles du ring y comptent ; les verres et la cage composent une ambiance de rue rugueuse et flamboyante.',
+      'Un club en el barrio conflictivo de Kuangbei que combina bar y combates. Se valoran el coraje, la fuerza y las reglas del ring; las copas y la jaula crean un ambiente callejero áspero y llamativo.',
+      'Um clube no bairro bruto de Kuangbei que combina bar e lutas. Coragem, força e as regras do ringue importam; os copos e o cage formam uma atmosfera de rua rude e chamativa.',
+      '位於狂悖街區、兼有酒吧與拳賽的俱樂部。這裡看重膽量、實力與拳台上的規矩，酒杯與擂台共同構成粗糲而張揚的街頭氣息。'
+    ),
+    related: [R.map, R.activities, R.combat]
+  },
+  {
+    id: 'qianjitiao-street', name: L('Qianjitiao Shopping Street', '千集條商店街', '치엔지티아오 쇼핑 거리', 'Qianjitiao-Einkaufsstraße', 'Rue commerçante de Qianjitiao', 'Calle comercial Qianjitiao', 'Rua Comercial Qianjitiao', '千集條商業街'),
+    type: T.Street, area: A.nova, linkedArea: { label: ui.factLinkedArea, value: P.nova }, kind: ui.kindFull, atlas: null,
+    img: 'assets/roaming/qianjitiao-street.jpg', position: 'center 50%',
+    desc: L(
+      'A long-established commercial street packed with small shops in central Nova. It gradually lost momentum as large malls expanded and online shopping spread. Merchants formed an association to run promotions, improve street facilities and attract visitors, hoping to revive local business.',
+      '新啓中心部にある小店がひしめく老舗商店街。大型モールの拡大とネットショッピングの普及で次第に活気を失った。再生のため商店主らは組合を結成し、販促や設備改善、観光客誘致に取り組んでいる。',
+      '신계 중심가에 작은 가게가 모인 오래된 상업 거리. 대형 쇼핑몰 확장과 온라인 쇼핑 확산 속에서 점차 활기를 잃었다. 상인들은 상가 번영회를 꾸려 할인 행사, 시설 개선, 방문객 유치에 나서고 있다.',
+      'Eine alte, von kleinen Läden geprägte Einkaufsstraße im Zentrum Novas, die durch große Malls und Online-Handel an Schwung verlor. Ein Händlerverband soll Aktionen, bessere Straßenanlagen und mehr Besucher bringen, um das lokale Geschäft wiederzubeleben.',
+      'Une ancienne rue commerçante du centre de Nova, dense en petites boutiques, fragilisée par les grands centres commerciaux et les achats en ligne. Les commerçants ont créé une association pour organiser des promotions, améliorer les équipements et attirer les visiteurs.',
+      'Una histórica calle comercial de Nova central llena de pequeños negocios, debilitada por los grandes centros comerciales y las compras online. Los comerciantes formaron una asociación para promover ventas, mejorar instalaciones y atraer visitantes.',
+      'Uma antiga rua comercial do centro de Nova cheia de pequenas lojas, enfraquecida pela expansão dos shoppings e pelas compras online. Os lojistas criaram uma associação para promoções, melhorias na rua e atração de visitantes.',
+      '新啟城中區小店扎堆的老牌商業街，在大型商場擴張與網購日益流行的衝擊下逐漸受到冷落。為了振興街區，商戶們聯合組建商會，致力於組織促銷、改善街道設施、吸引遊客，讓本地生意重新煥發生機。'
+    ),
+    related: [R.map, R.novaCity, R.activities]
   }
 ];

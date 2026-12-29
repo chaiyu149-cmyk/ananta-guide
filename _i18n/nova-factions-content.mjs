@@ -1,4 +1,4 @@
-const ORGS = [
+export const ORGS = [
   {
     id: 'patrol-bureau',
     img: 'assets/factions/handbook/patrol-bureau.jpg',

@@ -705,9 +705,40 @@ export function injectGoogleAnalytics(html, measurementId = GA_MEASUREMENT_ID) {
   return `${snippet}\n${html}`;
 }
 
+function addTwitterCards(html) {
+  const readMeta = (key) => {
+    const tag = html.match(new RegExp(`<meta\\b[^>]*\\b(?:property|name)=["']${key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}["'][^>]*>`, 'i'))?.[0] || '';
+    return tag.match(/\bcontent=["']([^"']*)["']/i)?.[1] || '';
+  };
+  const hasMeta = (key) => new RegExp(`<meta\\b[^>]*\\bname=["']${key}["']`, 'i').test(html);
+  const ogTitle = readMeta('og:title');
+  const ogDescription = readMeta('og:description');
+  const ogImage = readMeta('og:image');
+  const tags = [];
+
+  if (!hasMeta('twitter:card')) {
+    tags.push(`<meta name="twitter:card" content="${ogImage ? 'summary_large_image' : 'summary'}">`);
+  }
+  if (!hasMeta('twitter:title') && ogTitle) {
+    tags.push(`<meta name="twitter:title" content="${ogTitle}">`);
+  }
+  if (!hasMeta('twitter:description') && ogDescription) {
+    tags.push(`<meta name="twitter:description" content="${ogDescription}">`);
+  }
+  if (!hasMeta('twitter:image') && ogImage) {
+    tags.push(`<meta name="twitter:image" content="${ogImage}">`);
+  }
+
+  if (!tags.length) return html;
+  const block = tags.map((tag) => `  ${tag}`).join('\n');
+  if (/<\/head>/i.test(html)) return html.replace(/<\/head>/i, `${block}\n</head>`);
+  return `${block}\n${html}`;
+}
+
 export function applySeoHead(html, canonicalUrl = '') {
   let next = normalizeCopyrightBrand(ensureOgSiteName(normalizeBrandTitleTags(html)));
   if (canonicalUrl) next = ensureMetaTag(next, 'property', 'og:url', canonicalUrl);
+  next = addTwitterCards(next);
   next = injectGoogleAnalytics(next);
   return next;
 }

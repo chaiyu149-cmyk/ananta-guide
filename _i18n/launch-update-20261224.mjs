@@ -867,7 +867,7 @@ function pathFor(key, sourcePath) {
     monetization: `${guidePrefix}gacha-monetization.html`,
     characters: `${rootPrefix}characters.html`,
     database: `${rootPrefix}database.html`,
-    factions: `${rootPrefix}nova-factions.html`
+    factions: `${rootPrefix}factions.html`
   };
   return map[key] || '#';
 }

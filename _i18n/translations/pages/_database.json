@@ -1618,5 +1618,195 @@
     "es": " — Perfil de personaje de ANANTA",
     "pt-BR": " — Perfil de personagem de ANANTA",
     "zh-Hant": " — ANANTA 角色檔案"
+  },
+  {
+    "en": "Official Lingyun handbook",
+    "ja": "公式凌雲勢力ハンドブック",
+    "ko": "공식 링윈 세력 핸드북",
+    "de": "Offizielles Lingyun-Fraktionen-Handbuch",
+    "fr": "Manuel officiel des factions de Lingyun",
+    "es": "Manual oficial de facciones de Lingyun",
+    "pt-BR": "Manual oficial de facções de Lingyun",
+    "zh-Hant": "官方凌雲勢力手冊"
+  },
+  {
+    "en": "Lingyun Faction Handbook",
+    "ja": "凌雲勢力ハンドブック",
+    "ko": "링윈 세력 핸드북",
+    "de": "Lingyun-Fraktionen-Handbuch",
+    "fr": "Manuel des factions de Lingyun",
+    "es": "Manual de facciones de Lingyun",
+    "pt-BR": "Manual de facções de Lingyun",
+    "zh-Hant": "凌雲勢力手冊"
+  },
+  {
+    "en": "Five Lingyun organizations from the official handbook: Jinghu Institute, Lingjing Administration, Zenith Project, N.B. Studios and Lingyun Sentinels.",
+    "ja": "公式ハンドブックの凌雲関連5組織：鏡湖学院、霊境管理局、Zenith Project、N.B. Studios、凌雲センティネル。",
+    "ko": "공식 핸드북에 수록된 링윈 관련 5개 조직: 징후 학원, 영경 관리국, Zenith Project, N.B. Studios, 능운 센티널.",
+    "de": "Fünf Lingyun-Organisationen aus dem offiziellen Handbuch: Jinghu-Institut, Lingjing-Verwaltung, Zenith Project, N.B. Studios und Lingyun Sentinels.",
+    "fr": "Cinq organisations de Lingyun issues du manuel officiel : institut Jinghu, administration du Lingjing, Zenith Project, N.B. Studios et Lingyun Sentinels.",
+    "es": "Cinco organizaciones de Lingyun del manual oficial: Instituto Jinghu, Administración del Lingjing, Zenith Project, N.B. Studios y Lingyun Sentinels.",
+    "pt-BR": "Cinco organizações de Lingyun do manual oficial: Instituto Jinghu, Administração do Lingjing, Zenith Project, N.B. Studios e Lingyun Sentinels.",
+    "zh-Hant": "官方手冊收錄的 5 個凌雲組織：鏡湖學院、靈境管理局、雲宙計劃（Zenith Project）、北方兄弟影業（N.B. Studios）與凌雲城安。"
+  },
+  {
+    "en": "Public safety",
+    "ja": "公共安全",
+    "ko": "공공 안전",
+    "de": "Öffentliche Sicherheit",
+    "fr": "Sécurité publique",
+    "es": "Seguridad pública",
+    "pt-BR": "Segurança pública",
+    "zh-Hant": "公共安全"
+  },
+  {
+    "en": "Lingyun skyline from the official Lingyun Faction Handbook cover",
+    "ja": "公式「凌雲勢力ハンドブック」表紙の凌雲の街並み",
+    "ko": "공식 링윈 세력 핸드북 표지의 링윈 거리 풍경",
+    "de": "Lingyun-Skyline vom Cover des offiziellen Lingyun-Fraktionen-Handbuchs",
+    "fr": "Panorama de Lingyun sur la couverture du manuel officiel des factions de Lingyun",
+    "es": "Panorama de Lingyun en la portada del manual oficial de facciones de Lingyun",
+    "pt-BR": "Vista de Lingyun na capa do manual oficial de facções de Lingyun",
+    "zh-Hant": "官方《凌雲勢力手冊》封面中的凌雲城市天際線"
+  },
+  {
+    "en": "Official Lingyun guide",
+    "ja": "公式凌雲ガイド",
+    "ko": "공식 링윈 가이드",
+    "de": "Offizieller Lingyun-Guide",
+    "fr": "Guide officiel de Lingyun",
+    "es": "Guía oficial de Lingyun",
+    "pt-BR": "Guia oficial de Lingyun",
+    "zh-Hant": "官方凌雲指南"
+  },
+  {
+    "en": "Lingyun Roaming Guide",
+    "ja": "凌雲漫游ガイド",
+    "ko": "링윈 로밍 가이드",
+    "de": "Lingyun-Roaming-Guide",
+    "fr": "Guide balade à Lingyun",
+    "es": "Guía para recorrer Lingyun",
+    "pt-BR": "Guia de passeios por Lingyun",
+    "zh-Hant": "凌雲漫遊指南"
+  },
+  {
+    "en": "Ten Lingyun stops from the official guide: Weilan Lake, Bachong Pagoda, Buye Port, N.8, Board & Card Corner, Red Panda Workshop, Smart Salon, Lanyue Hotel, Wutong Mansion and Melodic.",
+    "ja": "公式ガイドの凌雲10スポット：未瀾湖、八崇塔、不夜港、N.8、棋牌コーナー、レッドパンダ工房おもちゃ店、スマートサロン、瀾悦ホテル、梧桐公館、悦声。",
+    "ko": "공식 가이드의 링윈 10곳: 웨이란호, 바총탑, 부예항, N.8, 기패 코너, 레드판다 공방 장난감 가게, 스마트 살롱, 란웨 호텔, 우통 맨션, 멜로딕.",
+    "de": "Zehn Lingyun-Stationen aus dem offiziellen Guide: Weilan-See, Bachong-Pagode, Buye-Hafen, N.8, Brett- und Kartenecke, Red Panda Workshop, Smart Salon, Lanyue-Hotel, Wutong-Residenz und Melodic.",
+    "fr": "Dix étapes de Lingyun dans le guide officiel : lac Weilan, pagode de Bachong, port de Buye, N.8, coin jeux de société et de cartes, Red Panda Workshop, Smart Salon, hôtel Lanyue, résidence Wutong et Melodic.",
+    "es": "Diez paradas de Lingyun de la guía oficial: lago Weilan, pagoda de Bachong, puerto de Buye, N.8, rincón de ajedrez y cartas, Red Panda Workshop, Smart Salon, hotel Lanyue, residencia Wutong y Melodic.",
+    "pt-BR": "Dez paradas de Lingyun do guia oficial: Lago Weilan, Pagode Bachong, Porto Buye, N.8, Cantinho de xadrez e cartas, Red Panda Workshop, Smart Salon, Hotel Lanyue, Residência Wutong e Melodic.",
+    "zh-Hant": "官方指南的 10 處凌雲地點：未瀾湖、八崇塔、不夜港、N.8、棋牌角、小熊貓工坊玩具店、斯瑪特髮廊、瀾悅酒店、梧桐公館、悅聲。"
+  },
+  {
+    "en": "N.8",
+    "ja": "N.8",
+    "ko": "N.8",
+    "de": "N.8",
+    "fr": "N.8",
+    "es": "N.8",
+    "pt-BR": "N.8",
+    "zh-Hant": "N.8"
+  },
+  {
+    "en": "Melodic",
+    "ja": "Melodic",
+    "ko": "Melodic",
+    "de": "Melodic",
+    "fr": "Melodic",
+    "es": "Melodic",
+    "pt-BR": "Melodic",
+    "zh-Hant": "悅聲"
+  },
+  {
+    "en": "Open Lingyun guide",
+    "ja": "凌雲ガイドを開く",
+    "ko": "링윈 가이드 열기",
+    "de": "Lingyun-Guide öffnen",
+    "fr": "Ouvrir le guide de Lingyun",
+    "es": "Abrir la guía de Lingyun",
+    "pt-BR": "Abrir o guia de Lingyun",
+    "zh-Hant": "開啟凌雲指南"
+  },
+  {
+    "en": "Lingyun street scene from the official Lingyun Roaming Guide cover",
+    "ja": "公式「凌雲漫游ガイド」表紙の凌雲の街並み",
+    "ko": "공식 링윈 로밍 가이드 표지의 링윈 거리 풍경",
+    "de": "Lingyun-Straßenszene vom Cover des offiziellen Lingyun-Roaming-Guides",
+    "fr": "Scène de rue de Lingyun sur la couverture du guide officiel de Lingyun",
+    "es": "Escena callejera de Lingyun en la portada de la guía oficial de Lingyun",
+    "pt-BR": "Cena de rua de Lingyun na capa do guia oficial de Lingyun",
+    "zh-Hant": "官方《凌雲漫遊指南》封面中的凌雲街景"
+  },
+  {
+    "en": "Lingyun Popular Dining Special",
+    "ja": "凌雲漫游ガイド・人気グルメ特集",
+    "ko": "링윈 인기 미식 특집",
+    "de": "Lingyun-Gastrospecial",
+    "fr": "Spécial gastronomie de Lingyun",
+    "es": "Especial gastronómico de Lingyun",
+    "pt-BR": "Especial gastronômico de Lingyun",
+    "zh-Hant": "凌雲人氣餐飲特輯"
+  },
+  {
+    "en": "Ten Lingyun dining favorites from the official special: Yuhu Tea, Fuli Milk Tea, Yunmengji, Dulai Restaurant, Beifeng Restaurant, Pinyuxuan, Linchaoguan, Zhiwei Lou, Ayu’s Noodle Shop and Laozaotai Hot Pot.",
+    "ja": "公式特集の凌雲の人気店10軒：与湖、福鯉ミルクティー、雲夢記、都来飯店、北風飯荘、品玉軒、臨潮観、知味楼、阿魚麺館、老灶台火鍋。",
+    "ko": "공식 특집의 링윈 인기 식당 10곳: 위후, 푸리 밀크티, 윈멍지, 두라이 반점, 베이펑 식당, 핀위쉬안, 린차오관, 즈웨이루, 아위 국숫집, 라오자오타이 훠궈.",
+    "de": "Zehn beliebte Lingyun-Lokale aus dem offiziellen Special: Yuhu-Tee, Fuli-Milchtee, Yunmengji, Dulai-Restaurant, Beifeng-Restaurant, Pinyuxuan, Linchaoguan, Zhiwei Lou, Ayus Nudelladen und Laozaotai-Heißtopf.",
+    "fr": "Dix adresses populaires de Lingyun dans le spécial officiel : thé Yuhu, thé au lait Fuli, Yunmengji, restaurant Dulai, restaurant Beifeng, Pinyuxuan, Linchaoguan, Zhiwei Lou, nouillerie d’Ayu et fondue Laozaotai.",
+    "es": "Diez locales populares de Lingyun del especial oficial: té Yuhu, té con leche Fuli, Yunmengji, restaurante Dulai, restaurante Beifeng, Pinyuxuan, Linchaoguan, Zhiwei Lou, fideos de Ayu y hot pot Laozaotai.",
+    "pt-BR": "Dez casas populares de Lingyun do especial oficial: chá Yuhu, chá com leite Fuli, Yunmengji, Restaurante Dulai, Restaurante Beifeng, Pinyuxuan, Linchaoguan, Zhiwei Lou, casa de noodles da Ayu e hot pot Laozaotai.",
+    "zh-Hant": "官方特輯的 10 家凌雲人氣餐飲：與湖、福鯉奶茶、雲夢記、都來飯店、北風飯莊、品玉軒、臨潮觀、知味樓、阿魚麵館、老灶台。"
+  },
+  {
+    "en": "Tea",
+    "ja": "お茶",
+    "ko": "차",
+    "de": "Tee",
+    "fr": "Thé",
+    "es": "Té",
+    "pt-BR": "Chá",
+    "zh-Hant": "茶飲"
+  },
+  {
+    "en": "Dining",
+    "ja": "食事",
+    "ko": "식사",
+    "de": "Essen",
+    "fr": "Restauration",
+    "es": "Comida",
+    "pt-BR": "Gastronomia",
+    "zh-Hant": "餐廳"
+  },
+  {
+    "en": "Hot pot",
+    "ja": "火鍋",
+    "ko": "훠궈",
+    "de": "Heißtopf",
+    "fr": "Fondue chinoise",
+    "es": "Hot pot",
+    "pt-BR": "Hot pot",
+    "zh-Hant": "火鍋"
+  },
+  {
+    "en": "Open dining special",
+    "ja": "グルメ特集を開く",
+    "ko": "미식 특집 열기",
+    "de": "Gastrospecial öffnen",
+    "fr": "Ouvrir le spécial gastronomie",
+    "es": "Abrir el especial gastronómico",
+    "pt-BR": "Abrir o especial gastronômico",
+    "zh-Hant": "開啟餐飲特輯"
+  },
+  {
+    "en": "Lingyun dining illustration from the official Popular Dining Special",
+    "ja": "公式「人気グルメ特集」の凌雲グルメイラスト",
+    "ko": "공식 인기 미식 특집의 링윈 미식 일러스트",
+    "de": "Lingyun-Gastro-Illustration aus dem offiziellen Gastrospecial",
+    "fr": "Illustration gastronomique de Lingyun du spécial officiel",
+    "es": "Ilustración gastronómica de Lingyun del especial oficial",
+    "pt-BR": "Ilustração gastronômica de Lingyun do especial oficial",
+    "zh-Hant": "官方《人氣餐飲特輯》中的凌雲餐飲插圖"
   }
 ]
