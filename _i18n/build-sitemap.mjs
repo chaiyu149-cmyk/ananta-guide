@@ -5,15 +5,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { applyInternalLinksToSite } from './internal-links.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
 const sitemapPath = path.join(root, 'sitemap.xml');
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
-
-const internalLinkResult = applyInternalLinksToSite();
-console.log(`internal links: enriched ${internalLinkResult.updated} page(s).`);
 
 function walkHtml(dir) {
   const out = [];
